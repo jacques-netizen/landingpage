@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-11-29
 
+- Brand site reference screenshots without Nintendo (owner approved in writing) · Requested by: owner · Made by: Claude Code session …oZc8T8 · 03f68c2
 - Remove Nintendo from the brand site's logo wall and copy · Requested by: owner · Made by: Claude Code session …oZc8T8 · 4997290
 
 ## 2026-11-26
