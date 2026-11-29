@@ -9,6 +9,10 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-11-29
+
+- Remove Nintendo from the brand site's logo wall and copy · Requested by: owner · Made by: Claude Code session …oZc8T8 · 4997290
+
 ## 2026-11-26
 
 - Whop setup errors show Whop's own reason, and are logged for staff · Requested by: owner · Made by: Claude Code session …oZc8T8 · 5b123ba
