@@ -172,7 +172,7 @@ export const brandsContent: Record<string, string> = {
   "brands.169": "Put your content",
   "brands.170": "to work.",
   "brands.171": "BUILT FOR REACH. PAID FOR VIEWS.",
-  "brands.172": "Walmart, Nintendo, WYDE, Sony and DEF JAM have run campaigns through our network.",
+  "brands.172": "Walmart, WYDE, Sony and DEF JAM have run campaigns through our network.",
   "brands.173": "Book a call",
   "brands.174": "→",
   "brands.175": "Legal",

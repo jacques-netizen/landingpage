@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { REASON_CODES } from '@mde/config'
 import { importArchivedClips } from './archived-clips-import'
 import { importPostInsights } from './post-insights-import'
+import { removeNintendoFromBrandCopy } from './content'
 import { createDb } from './client'
 import { deploys, reasonCodes } from './schema'
 import { seedSettingsDefaults } from './settings'
@@ -41,6 +42,13 @@ export async function runMigrations(url: string) {
     await importArchivedClips(db)
   } catch (err) {
     console.error(JSON.stringify({ level: 'error', msg: 'archived clips import failed', err: String(err) }))
+  }
+  // Owner, 2026-11-29: "remove the nintendo claims from my website". The approved copy no longer names
+  // Nintendo; this also takes it out of any wording staff saved for the brand site. Never blocks a deploy.
+  try {
+    await removeNintendoFromBrandCopy(db)
+  } catch (err) {
+    console.error(JSON.stringify({ level: 'error', msg: 'brand copy cleanup failed', err: String(err) }))
   }
   // One-off reporting figures the owner asked for (2026-11-19); never blocks a deploy, never moves money.
   try {

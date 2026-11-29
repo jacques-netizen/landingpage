@@ -44,3 +44,36 @@ export async function updateContentOverrides(d: Db, actorId: string, page: Conte
     })
   })
 }
+
+/** Takes "Nintendo" out of any staff-saved brand site wording (owner, 2026-11-29). Audited; a no-op once done. */
+export async function removeNintendoFromBrandCopy(d: Db) {
+  const [row] = await d
+    .select()
+    .from(settings)
+    .where(eq(settings.key, keyFor('brands')))
+  if (!row || typeof row.value !== 'object' || row.value === null) return
+  const before = row.value as Record<string, unknown>
+  const after: Record<string, unknown> = {}
+  let changed = false
+  for (const [k, v] of Object.entries(before)) {
+    const next =
+      typeof v === 'string' ? v.replace(/\bNintendo,\s*/gi, '').replace(/,?\s*(and\s+)?\bNintendo\b/gi, '') : v
+    if (next !== v) changed = true
+    after[k] = next
+  }
+  if (!changed) return
+  await d.transaction(async (tx) => {
+    await tx
+      .update(settings)
+      .set({ value: after })
+      .where(eq(settings.key, keyFor('brands')))
+    await writeAudit(tx, {
+      actorId: null,
+      action: 'content.update',
+      entity: 'setting',
+      entityId: null,
+      before: { key: keyFor('brands'), value: before },
+      after: { key: keyFor('brands'), value: after, reason: 'Owner, 2026-11-29: remove the Nintendo claims' },
+    })
+  })
+}
