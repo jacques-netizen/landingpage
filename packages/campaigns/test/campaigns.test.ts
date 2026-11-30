@@ -331,6 +331,12 @@ describe('changes after publishing', () => {
     const [closed] = await db.select().from(tables.campaigns).where(eq(tables.campaigns.id, c.id))
     expect(closed!.status).toBe('closed')
     expect(closed!.releaseAt!.getTime() - closed!.closedAt!.getTime()).toBe(7 * 86_400_000)
+    // The audit log says why, for the campaign page (owner, 2026-11-30).
+    const [audit] = await db
+      .select()
+      .from(tables.auditLog)
+      .where(and(eq(tables.auditLog.action, 'campaign.close'), eq(tables.auditLog.entityId, c.id)))
+    expect((audit!.after as { reason?: string }).reason).toBe('The end date passed')
     expect((await runCampaignLifecycle(db)).closed).toBe(0) // safe to run twice
   })
 

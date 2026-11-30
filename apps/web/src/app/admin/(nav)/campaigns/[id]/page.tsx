@@ -7,7 +7,7 @@ import { serviceFeeCents } from '@mde/money/quote'
 import { listViewProofs } from '@mde/review'
 import { CREATOR_STATE } from '@mde/submissions/states'
 import { EmptyState, StatusBadge } from '@mde/ui'
-import { asc, eq } from 'drizzle-orm'
+import { and, asc, desc, eq } from 'drizzle-orm'
 import { notFound } from 'next/navigation'
 import { clientHolding } from '@/server/admin-queries'
 import { campaignReport } from '@mde/campaigns'
@@ -126,6 +126,20 @@ export default async function CampaignAdminPage({
       ? ['minViewsToEarn', 'clientId', 'budget']
       : []
   const status = CAMPAIGN_STATUS[c.status]
+  // Why an ended campaign closed (owner, 2026-11-30: DALU kept closing and nobody could say why).
+  const [lastClose] =
+    c.status === 'closed'
+      ? await d
+          .select({ after: tables.auditLog.after, actorId: tables.auditLog.actorId, at: tables.auditLog.createdAt })
+          .from(tables.auditLog)
+          .where(and(eq(tables.auditLog.action, 'campaign.close'), eq(tables.auditLog.entityId, id)))
+          .orderBy(desc(tables.auditLog.id))
+          .limit(1)
+      : []
+  const closeReason = lastClose
+    ? ((lastClose.after as { reason?: string } | null)?.reason ??
+      (lastClose.actorId ? 'Closed by staff' : 'Closed automatically (end date or budget)'))
+    : null
   const head = await campaignHeadline(id)
   // The Music tab shows on music campaigns and on any campaign with a tracked song (owner, 2026-11-12);
   // other campaigns keep their tabs as they were. ?tab=music opens it on any campaign, to start tracking.
@@ -303,6 +317,12 @@ export default async function CampaignAdminPage({
             </div>
             <div className="flex flex-col items-end gap-3">
               <StatusBadge status={status?.dot ?? 'neutral'}>{status?.label ?? c.status}</StatusBadge>
+              {closeReason ? (
+                <span className="max-w-[260px] text-right text-[12px] text-muted">
+                  {closeReason}
+                  {lastClose?.at ? `, ${day(lastClose.at)}` : ''}
+                </span>
+              ) : null}
               {canMoney ? <CopyReportLink campaignId={c.id} /> : null}
             </div>
           </div>

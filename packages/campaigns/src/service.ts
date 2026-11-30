@@ -413,7 +413,14 @@ export async function copyCampaign(db: Db, actorId: string, id: string) {
  * Close a campaign (02_DATA_AND_MONEY.md section 5.4): no new earnings, posts in approved or earning
  * become final, and earnings are released after the review window. actorId is null for the job.
  */
-export async function closeCampaign(tx: DbOrTx, actorId: string | null, id: string, now = new Date()) {
+export async function closeCampaign(
+  tx: DbOrTx,
+  actorId: string | null,
+  id: string,
+  now = new Date(),
+  /** Why it closed, for the audit log and the admin (owner, 2026-11-30: DALU kept closing and nobody could say why). */
+  reason: string = actorId ? 'Closed by staff' : 'Closed automatically',
+) {
   const c = await load(tx, id, true)
   if (!['live', 'closing'].includes(c.status))
     throw new CampaignError('wrong_status', `A ${c.status} campaign cannot be closed.`)
@@ -433,7 +440,7 @@ export async function closeCampaign(tx: DbOrTx, actorId: string | null, id: stri
     entity: 'campaign',
     entityId: id,
     before: { status: c.status },
-    after: { status: 'closed', releaseAt },
+    after: { status: 'closed', releaseAt, reason },
   })
   await noticeClosed(tx, c)
 }
