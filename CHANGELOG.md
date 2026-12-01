@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-01
 
+- Support links go to the Maison d'Élites Discord · Requested by: owner · Made by: Claude Code session …oZc8T8 · 5f75f6f
 - Support points to Discord, not email, once the Discord link is set · Requested by: owner · Made by: Claude Code session …oZc8T8 · 2457fa1
 
 ## 2026-11-30
