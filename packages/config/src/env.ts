@@ -91,6 +91,7 @@ export function brand() {
     legalEntity: e.LEGAL_ENTITY,
     businessAddress: e.BUSINESS_ADDRESS ?? null,
     contactEmail: e.CONTACT_EMAIL,
-    supportDiscordUrl: e.SUPPORT_DISCORD_URL,
+    // The Maison d'Élites Discord (owner, 2026-12-01: support goes to Discord, not email). SUPPORT_DISCORD_URL overrides it.
+    supportDiscordUrl: e.SUPPORT_DISCORD_URL ?? 'https://discord.gg/zqCtfqgrcw',
   }
 }

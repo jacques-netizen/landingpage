@@ -34,10 +34,13 @@ test('a creator sets a username, Discord name and picture, and Home greets them 
   await expect(page.getByText('Connect an account to get started')).toBeVisible()
 })
 
-test('the Support page tells creators to open a Discord ticket', async ({ page }) => {
-  // The menu's Support goes to the Discord server when SUPPORT_DISCORD_URL is set, otherwise here.
-  await page.goto('/campaigns')
-  await page.getByRole('link', { name: 'Support', exact: true }).first().click()
-  await page.waitForURL('**/help')
+test('Support goes to the Discord server, and the help page sends people there too', async ({ page }) => {
+  // Support goes to Discord, not email (owner, 2026-12-01).
+  const r = await page.request.get('/support', { maxRedirects: 0 })
+  expect(r.status()).toBe(307)
+  expect(r.headers()['location']).toMatch(/^https:\/\/discord\.gg\//)
+  await page.goto('/help')
   await expect(page.getByRole('heading', { name: 'Stuck? Open a ticket in our Discord.' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Open a ticket on Discord/ })).toHaveAttribute('href', /discord\.gg/)
+  await expect(page.getByText('Still stuck? Open a ticket in our')).toBeVisible()
 })
