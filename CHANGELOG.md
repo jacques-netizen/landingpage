@@ -9,6 +9,10 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-01
+
+- Support points to Discord, not email, once the Discord link is set · Requested by: owner · Made by: Claude Code session …oZc8T8 · 2457fa1
+
 ## 2026-11-30
 
 - Closed campaigns show why they closed: end date, budget used up, or client budget reached · Requested by: owner · Made by: Claude Code session …oZc8T8 · d077a96
