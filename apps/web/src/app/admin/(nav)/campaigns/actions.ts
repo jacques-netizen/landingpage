@@ -13,6 +13,7 @@ import {
   goLive,
   publishCampaign,
   reopenCampaign,
+  setKeepOpen,
   TEMPLATES,
   updateCampaign,
   type CampaignType,
@@ -139,6 +140,16 @@ export async function campaignAction(id: string, _prev: BuilderState, form: Form
       await db().transaction((tx) => closeCampaign(tx, viewer.id, id))
       revalidatePath(`/admin/campaigns/${id}`)
       return { ok: 'Closed. Earnings are released after the review window.' }
+    }
+    if (what === 'keep-open' || what === 'auto-close') {
+      await setKeepOpen(db(), viewer.id, id, what === 'keep-open')
+      revalidatePath(`/admin/campaigns/${id}`)
+      return {
+        ok:
+          what === 'keep-open'
+            ? 'Kept open. It will not close by itself; close it yourself when it is done. Clippers still cannot earn past the budget.'
+            : 'It closes by itself again when its end date passes or its budget is used up.',
+      }
     }
     if (what === 'resume-new') {
       const r = await reopenCampaign(db(), viewer.id, id, new Date(), { newPostsOnly: true })

@@ -16,6 +16,8 @@ type Props = {
     delete?: boolean
     /** A closed campaign whose earnings are not released yet can be resumed. */
     resume?: boolean
+    /** Whether it is kept open (never closed automatically), when the switch applies. */
+    keepOpen?: boolean | null
   }
   /** Whether deleting keeps the campaign's records (it has money or posts) or removes it. */
   keepsRecords?: boolean
@@ -103,6 +105,16 @@ export function CampaignActions({ id, can, fundLabel, goLive, keepsRecords }: Pr
         {can.resume ? (
           <Button size="sm" variant="secondary" onClick={() => setConfirm('resume-new')} disabled={pending}>
             Resume for new posts only
+          </Button>
+        ) : null}
+        {can.keepOpen === true || can.keepOpen === false ? (
+          <Button
+            size="sm"
+            variant="secondary"
+            onClick={() => submit(can.keepOpen ? 'auto-close' : 'keep-open')}
+            disabled={pending}
+          >
+            {can.keepOpen ? 'Let it close automatically' : 'Keep open (never close automatically)'}
           </Button>
         ) : null}
         {can.cancel ? (

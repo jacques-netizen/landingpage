@@ -642,3 +642,28 @@ export async function updateClient(
     return after!
   })
 }
+
+/**
+ * Keep a campaign open (owner, 2026-12-01: "stop the DALU campaign from closing"): it is never closed
+ * automatically, by end date or budget, only by staff. Clippers still cannot earn past the budget.
+ * Turning it off lets the lifecycle job close it again when due. Audited.
+ */
+export async function setKeepOpen(db: Db, actorId: string | null, id: string, keepOpen: boolean) {
+  return db.transaction(async (tx) => {
+    const c = await load(tx, id, true)
+    if (c.keepOpen === keepOpen) return { changed: false }
+    await tx.update(tables.campaigns).set({ keepOpen }).where(eq(tables.campaigns.id, id))
+    // Already moved to closing because the budget ran out: back to live, as it is kept open now.
+    if (keepOpen && c.status === 'closing')
+      await tx.update(tables.campaigns).set({ status: 'live' }).where(eq(tables.campaigns.id, id))
+    await writeAudit(tx, {
+      actorId,
+      action: keepOpen ? 'campaign.keep_open' : 'campaign.auto_close',
+      entity: 'campaign',
+      entityId: id,
+      before: { keepOpen: c.keepOpen, status: c.status },
+      after: { keepOpen },
+    })
+    return { changed: true }
+  })
+}

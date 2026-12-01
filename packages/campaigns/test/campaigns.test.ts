@@ -18,6 +18,7 @@ import {
   publishCampaign,
   recordClientFunding,
   runCampaignLifecycle,
+  setKeepOpen,
   updateCampaign,
   type CampaignFormInput,
 } from '../src'
@@ -338,6 +339,19 @@ describe('changes after publishing', () => {
       .where(and(eq(tables.auditLog.action, 'campaign.close'), eq(tables.auditLog.entityId, c.id)))
     expect((audit!.after as { reason?: string }).reason).toBe('The end date passed')
     expect((await runCampaignLifecycle(db)).closed).toBe(0) // safe to run twice
+  })
+
+  it('never closes a campaign staff keep open, until they turn it off', async () => {
+    const { actor, client, c } = await liveCampaign()
+    await setKeepOpen(db, actor, c.id, true)
+    await updateCampaign(db, actor, c.id, form(client.id, { endAt: new Date(Date.now() - 1000).toISOString() }))
+    await runCampaignLifecycle(db)
+    const [kept] = await db.select().from(tables.campaigns).where(eq(tables.campaigns.id, c.id))
+    expect(kept!.status).toBe('live')
+    await setKeepOpen(db, actor, c.id, false)
+    await runCampaignLifecycle(db)
+    const [closed] = await db.select().from(tables.campaigns).where(eq(tables.campaigns.id, c.id))
+    expect(closed!.status).toBe('closed')
   })
 
   it('cancels only campaigns that were never funded', async () => {

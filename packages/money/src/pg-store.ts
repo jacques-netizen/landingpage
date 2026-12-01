@@ -94,6 +94,7 @@ function pgTx(tx: Tx): MoneyTx {
         minViewsToEarn: c.minViewsToEarn,
         clientBudgetCents: c.clientBudgetCents,
         clientSpendFactor: c.clientSpendFactor,
+        keepOpen: c.keepOpen,
       }
     },
 

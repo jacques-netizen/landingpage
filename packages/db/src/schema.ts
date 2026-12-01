@@ -282,6 +282,8 @@ export const campaigns = pgTable(
     // The client report counts what was spent at this many times the clippers' earnings (owner rule,
     // 2026-10-17: Marrz-Audio only, clippers $1 and the agency $1 per 1,000 views). 1 everywhere else.
     clientSpendFactor: integer('client_spend_factor').notNull().default(1),
+    // Staff keep it open (owner, 2026-12-01): never closed automatically, by end date or budget; staff close it.
+    keepOpen: boolean('keep_open').notNull().default(false),
     // The budget the client report shows, in cents, when it differs from the clippers' budget (owner
     // request, 2026-10-17: Davido X Winnerman-Audio shows $2,000). Null shows the campaign's budget.
     clientBudgetCents: cents('client_budget_cents'),

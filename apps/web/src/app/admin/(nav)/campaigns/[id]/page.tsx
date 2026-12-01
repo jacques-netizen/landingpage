@@ -317,6 +317,11 @@ export default async function CampaignAdminPage({
             </div>
             <div className="flex flex-col items-end gap-3">
               <StatusBadge status={status?.dot ?? 'neutral'}>{status?.label ?? c.status}</StatusBadge>
+              {c.keepOpen ? (
+                <span className="max-w-[260px] text-right text-[12px] text-muted">
+                  Kept open: never closes by itself
+                </span>
+              ) : null}
               {closeReason ? (
                 <span className="max-w-[260px] text-right text-[12px] text-muted">
                   {closeReason}
@@ -399,6 +404,7 @@ export default async function CampaignAdminPage({
               cancel: open && !funded,
               delete: viewer.roles.includes('admin'),
               resume: c.status === 'closed' && !c.deletedAt && !c.demo && !!c.releaseAt && c.releaseAt > new Date(),
+              keepOpen: live || c.status === 'closed' ? c.keepOpen : null,
             }}
             keepsRecords={funded || hasPosts}
           />

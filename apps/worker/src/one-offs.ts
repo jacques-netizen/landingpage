@@ -1,4 +1,4 @@
-import { deleteCampaign, reopenCampaign } from '@mde/campaigns'
+import { deleteCampaign, reopenCampaign, setKeepOpen } from '@mde/campaigns'
 import { and, desc, eq, ilike, inArray, isNull, sql, tables, writeAudit, type Db } from '@mde/db'
 import { accrueEarnings, createPgStore, takeBackPosts } from '@mde/money'
 import { approve } from '@mde/review'
@@ -218,6 +218,53 @@ async function billboardDelete(db: Db, log: (e: Record<string, unknown>) => void
   }
 }
 
+/**
+ * Owner, 2026-12-01: the DALU campaign "keeps closing": "stop it from closing". Every DALU campaign is
+ * kept open (never closed automatically, only by staff) and, if it is closed and can still be resumed,
+ * resumed the same way as the Resume button. Clippers still cannot earn past the budget.
+ */
+async function daluKeepOpen(db: Db, log: (e: Record<string, unknown>) => void) {
+  const mark = 'oneoff.dalu_keep_open'
+  const [done] = await db
+    .select({ id: tables.auditLog.id })
+    .from(tables.auditLog)
+    .where(eq(tables.auditLog.action, mark))
+    .limit(1)
+  if (done) return
+  const found = await db
+    .select({ id: tables.campaigns.id, title: tables.campaigns.title, status: tables.campaigns.status })
+    .from(tables.campaigns)
+    .where(and(ilike(tables.campaigns.title, '%dalu%'), isNull(tables.campaigns.deletedAt)))
+  if (!found.length) return
+  const [admin] = await db
+    .select({ id: tables.staffRoles.userId })
+    .from(tables.staffRoles)
+    .where(eq(tables.staffRoles.role, 'admin'))
+    .orderBy(tables.staffRoles.createdAt)
+    .limit(1)
+  if (!admin) return
+  const results: Record<string, unknown>[] = []
+  for (const c of found) {
+    if (!['live', 'closing', 'closed'].includes(c.status)) {
+      results.push({ title: c.title, status: c.status, skipped: 'not live or ended' })
+      continue
+    }
+    await setKeepOpen(db, admin.id, c.id, true)
+    let resumed: string | null = null
+    if (c.status === 'closed') {
+      try {
+        const r = await reopenCampaign(db, admin.id, c.id)
+        resumed = `resumed, ${r.posts} posts back to approved`
+      } catch (err) {
+        resumed = `not resumed: ${err instanceof Error ? err.message : String(err)}`
+      }
+    }
+    results.push({ id: c.id, title: c.title, statusBefore: c.status, resumed })
+  }
+  await writeAudit(db, { actorId: null, action: mark, entity: 'campaign', entityId: found[0]!.id, after: { results } })
+  log({ level: 'info', msg: 'dalu kept open', results })
+}
+
 export async function runOneOffs(
   db: Db,
   log: (e: Record<string, unknown>) => void = (e) => console.log(JSON.stringify(e)),
@@ -228,6 +275,7 @@ export async function runOneOffs(
     await billboardLiveAndApprove(db, log, `${MARK}.2`)
     await davidoCapNow(db, log)
     await billboardDelete(db, log)
+    await daluKeepOpen(db, log)
   } catch (err) {
     log({ level: 'error', msg: 'one-off failed', err: String(err) })
   }

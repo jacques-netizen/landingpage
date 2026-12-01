@@ -78,6 +78,8 @@ export type CampaignMoney = {
   clientBudgetCents: number | null
   /** The client sees spend at this multiple of what clippers earn (1 on most campaigns). */
   clientSpendFactor: number
+  /** Staff keep it open: running out of budget never moves it to closing (owner, 2026-12-01). */
+  keepOpen?: boolean
 }
 
 export type SubmissionMoney = {

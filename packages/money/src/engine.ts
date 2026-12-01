@@ -265,7 +265,8 @@ export async function accrueEarnings(store: MoneyStore, i: { submissionId: strin
     // The campaign closes for new earnings once no further cent can be paid (section 5.3).
     const after = available - delta
     let campaignClosing = false
-    if (c.status === 'live' && after < 1) {
+    // A campaign staff keep open stays live; earnings still stop at the budget (owner, 2026-12-01).
+    if (c.status === 'live' && after < 1 && !c.keepOpen) {
       await tx.setCampaignStatus(c.id, 'closing')
       campaignClosing = true
     }
