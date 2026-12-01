@@ -70,7 +70,8 @@ export default async function HelpPage() {
     {
       topic: 'Getting started',
       q: 'I am stuck. How do I get help?',
-      a: `Open a ticket in our Discord${b.supportDiscordUrl ? '' : ' server'} and the team will reply there. You can also email ${b.contactEmail}.`,
+      // Support goes to Discord, not email (owner, 2026-12-01).
+      a: `Open a ticket in our Discord${b.supportDiscordUrl ? '' : ' server'} and the team will reply there.`,
     },
     {
       topic: 'Clients',

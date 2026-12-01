@@ -59,14 +59,16 @@ export function HelpSearch({
         )}
       </div>
       <p className="mt-4 mb-0 border-0 border-t border-solid border-line pt-8 text-[15px]">
-        Still stuck? Email <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+        {/* Support goes to Discord, not email (owner, 2026-12-01); email only until the Discord link is set. */}
         {supportHref ? (
           <>
-            {' '}
-            or open a ticket in our <a href={supportHref}>Discord</a>
+            Still stuck? Open a ticket in our <a href={supportHref}>Discord</a>.
           </>
-        ) : null}
-        .
+        ) : (
+          <>
+            Still stuck? Email <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+          </>
+        )}
       </p>
     </div>
   )
