@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-01
 
+- Keep open: a campaign staff keep open never closes by itself; DALU kept open and resumed · Requested by: owner · Made by: Claude Code session …oZc8T8 · 247981d
 - Support links go to the Maison d'Élites Discord · Requested by: owner · Made by: Claude Code session …oZc8T8 · 5f75f6f
 - Support points to Discord, not email, once the Discord link is set · Requested by: owner · Made by: Claude Code session …oZc8T8 · 2457fa1
 
