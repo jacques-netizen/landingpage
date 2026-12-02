@@ -185,7 +185,7 @@
   // "Opened" counts as link sent: the client has looked but not answered yet.
   var STATUS = { sent:'Link sent', opened:'Link sent', in_progress:'In progress', submitted:'Submitted' };
   var STATUS_FILTER = { sent:'Link sent', in_progress:'In progress', submitted:'Submitted' };
-  var OFFERS = { clipping:'Clipping campaign', coaching:'1-on-1 coaching', consulting:'Consulting' };
+  var OFFERS = { clipping:'Clipping campaign', coaching:'1-on-1 coaching', consulting:'Consulting', build_release:'Build and release' };
   function statusKey(st){ return st === 'opened' ? 'sent' : st; }
   var BASE = 'https://onboarding.maisondelites.com';
   var LINKS = [];
@@ -325,7 +325,7 @@
   function renderHealth(open){
     var h = HEALTH, el = $('#health'); if (!h || !el) return;
     var st = h.settings || {};
-    var src = function(v){ return v === 'admin' ? 'set here' : v === 'variable' ? 'from the Worker variable' : v === 'default' ? 'Resend test default' : 'not set'; };
+    var src = function(v){ return v === 'admin' ? 'set here' : v === 'variable' ? 'from the Worker variable' : v === 'builtin' ? 'built-in default, change it here' : v === 'default' ? 'Resend test default' : 'not set'; };
     el.innerHTML = (h.problems && h.problems.length ? '<div class="health"><b>Setup problems</b><ul>' + h.problems.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' : '')
       + '<details class="setup"' + (open || (h.problems && h.problems.length) ? ' open' : '') + '><summary>Booking links and email sender</summary><div class="newbox">'
       + '<div class="fgrid">'
