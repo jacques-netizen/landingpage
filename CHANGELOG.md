@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-02
 
+- Clippers earn the internal campaign budget; the client budget only changes the client report. DALU recounted · Requested by: owner · Made by: Claude Code session …oZc8T8 · a218c0b
 - Payouts need final approval by the owner: the team approves, only the owner sends the money · Requested by: owner · Made by: Claude Code session …oZc8T8 · 8fed337
 
 ## 2026-12-01
