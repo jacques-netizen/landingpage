@@ -204,21 +204,10 @@ export async function accrueEarnings(store: MoneyStore, i: { submissionId: strin
     const [pendingId] = await tx.lockAccounts([account.pending(s.creatorId)])
 
     const budgetBalance = await tx.balance(budgetId!)
-    // Clippers stop earning once the client's budget is used up (owner rule, 2026-11-06). A campaign that
-    // shows the client its own budget, or spend at a multiple of what clippers earn, lets clippers earn
-    // in total at most that budget divided by the factor, rounded down. Under the budget lock above, so
-    // parallel accruals cannot both take the last cents. Nothing already earned is taken back.
-    const clientCapped = c.clientBudgetCents !== null || c.clientSpendFactor > 1
-    const available = clientCapped
-      ? Math.min(
-          budgetBalance,
-          Math.max(
-            0,
-            Math.floor((c.clientBudgetCents ?? c.budgetCents) / Math.max(1, c.clientSpendFactor)) -
-              (await tx.campaignEarned(c.id)),
-          ),
-        )
-      : budgetBalance
+    // Clippers earn the campaign budget set internally, nothing else (owner, 2026-12-02, replacing the
+    // 2026-11-06 client cap: "they can earn the budget that we set internally, that's it"). The client
+    // budget and spend factor only change what the client's report shows.
+    const available = budgetBalance
     const r = postEarnings({
       countedViews: s.countedViews,
       rateCentsPer1000Locked: s.rateCentsPer1000Locked,

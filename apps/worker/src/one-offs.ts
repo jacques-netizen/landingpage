@@ -265,6 +265,63 @@ async function daluKeepOpen(db: Db, log: (e: Record<string, unknown>) => void) {
   log({ level: 'info', msg: 'dalu kept open', results })
 }
 
+/**
+ * Owner, 2026-12-02: DALU stopped counting earnings at $500, its client budget limit. Clippers now earn
+ * the internal campaign budget only (engine change); this keeps every DALU campaign open, resumes it if it
+ * closed and can still be resumed, and recounts every post's earnings now with no provider calls.
+ */
+async function daluRecount(db: Db, log: (e: Record<string, unknown>) => void) {
+  const mark = 'oneoff.dalu_recount'
+  const [done] = await db
+    .select({ id: tables.auditLog.id })
+    .from(tables.auditLog)
+    .where(eq(tables.auditLog.action, mark))
+    .limit(1)
+  if (done) return
+  const found = await db
+    .select({ id: tables.campaigns.id, title: tables.campaigns.title, status: tables.campaigns.status })
+    .from(tables.campaigns)
+    .where(and(ilike(tables.campaigns.title, '%dalu%'), isNull(tables.campaigns.deletedAt)))
+  if (!found.length) return
+  const [admin] = await db
+    .select({ id: tables.staffRoles.userId })
+    .from(tables.staffRoles)
+    .where(eq(tables.staffRoles.role, 'admin'))
+    .orderBy(tables.staffRoles.createdAt)
+    .limit(1)
+  if (!admin) return
+  const store = createPgStore(db)
+  const results: Record<string, unknown>[] = []
+  for (const c of found) {
+    if (!['live', 'closing', 'closed'].includes(c.status)) continue
+    await setKeepOpen(db, admin.id, c.id, true)
+    let resumed: string | null = null
+    if (c.status === 'closed') {
+      try {
+        resumed = `resumed, ${(await reopenCampaign(db, admin.id, c.id)).posts} posts back to approved`
+      } catch (err) {
+        resumed = `not resumed: ${err instanceof Error ? err.message : String(err)}`
+      }
+    }
+    const posts = await db
+      .select({ id: tables.submissions.id })
+      .from(tables.submissions)
+      .where(and(eq(tables.submissions.campaignId, c.id), inArray(tables.submissions.state, ['approved', 'earning'])))
+    let addedCents = 0
+    const failed: string[] = []
+    for (const p of posts) {
+      try {
+        addedCents += (await accrueEarnings(store, { submissionId: p.id })).deltaCents
+      } catch (err) {
+        failed.push(`${p.id}: ${err instanceof Error ? err.message : String(err)}`)
+      }
+    }
+    results.push({ id: c.id, title: c.title, statusBefore: c.status, resumed, posts: posts.length, addedCents, failed })
+  }
+  await writeAudit(db, { actorId: null, action: mark, entity: 'campaign', entityId: found[0]!.id, after: { results } })
+  log({ level: 'info', msg: 'dalu recounted', results })
+}
+
 export async function runOneOffs(
   db: Db,
   log: (e: Record<string, unknown>) => void = (e) => console.log(JSON.stringify(e)),
@@ -276,6 +333,7 @@ export async function runOneOffs(
     await davidoCapNow(db, log)
     await billboardDelete(db, log)
     await daluKeepOpen(db, log)
+    await daluRecount(db, log)
   } catch (err) {
     log({ level: 'error', msg: 'one-off failed', err: String(err) })
   }

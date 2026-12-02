@@ -27,7 +27,7 @@ export async function runCampaignLifecycle(db: Db, now = new Date()) {
       : Number(budget) < 1
         ? 'The budget is used up: clippers have earned all of it'
         : capped
-          ? 'The client budget is reached: clippers have earned the client budget divided by the spend factor'
+          ? 'Closed by the old client budget limit (removed 2026-12-02)'
           : 'No more can be earned from the budget'
     await db.transaction(async (tx) => {
       // Re-check under the row lock: another run may have closed it already.

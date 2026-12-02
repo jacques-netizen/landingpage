@@ -1,21 +1,12 @@
-// Owner rule (2026-11-06, Davido X Winnerman-Audio was overspent): clippers stop earning once the
-// client's budget is used up. A campaign that shows the client a budget of its own, or spend at a
-// multiple of what clippers earn, lets clippers earn in total at most that budget divided by the spend
-// factor, rounded down. Posts that already earned more keep it; nothing is taken back.
+// Owner rule (2026-12-02, replacing the 2026-11-06 client cap): clippers can earn the campaign budget set
+// internally, nothing else. The client budget and the spend factor only change what the client's report
+// shows; they never stop clippers earning or close the campaign. ("They can earn the budget that we set
+// internally, that's it.") The DALU campaign had stopped counting earnings at its client budget.
 import { tables } from '@mde/db'
 import { eq } from 'drizzle-orm'
 import { afterAll, describe, expect, it } from 'vitest'
 import { accrueEarnings } from '../src'
-import {
-  balanceOf,
-  campaign,
-  connect,
-  fundedCampaign,
-  makeSubmission,
-  makeUser,
-  setCountedViews,
-  submission,
-} from './fixtures'
+import { balanceOf, campaign, connect, fundedCampaign, makeSubmission, makeUser, submission } from './fixtures'
 
 const ctx = connect()
 const { db, store } = ctx
@@ -31,56 +22,37 @@ async function clientCap(campaignId: string, clientBudgetCents: number | null, c
     .where(eq(tables.campaigns.id, campaignId))
 }
 
-describe('clippers stop earning at the client budget', () => {
-  it('caps the campaign total at the client budget divided by the spend factor', async () => {
+describe('clippers earn the internal campaign budget', () => {
+  it('ignores the client budget and spend factor', async () => {
     const c = await fundedCampaign(ctx, OPEN)
-    // The client sees $20.00 at twice what clippers earn: clippers may earn 1,000 cents in all.
-    await clientCap(c.campaignId, 2_000, 2)
-    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 3_000 }) // 600 uncapped
-    const b = await makeSubmission(db, c, await makeUser(db), { countedViews: 3_000 }) // 600 uncapped
-    expect((await accrueEarnings(store, { submissionId: a })).postCents).toBe(600)
-    const r = await accrueEarnings(store, { submissionId: b })
-    expect(r.postCents).toBe(400)
-    expect((await submission(db, b)).earnedCents).toBe(400)
-    // The ledger budget still holds the rest, but no further cent can be earned: the campaign closes.
-    expect(await balanceOf(db, 'campaign_budget', c.campaignId)).toBe(99_000)
-    expect(r.campaignClosing).toBe(true)
-    expect((await campaign(db, c.campaignId)).status).toBe('closing')
-  })
-
-  it('uses the campaign budget when only the spend factor is set', async () => {
-    const c = await fundedCampaign(ctx, { ...OPEN, budgetCents: 1_000 })
-    await clientCap(c.campaignId, null, 2)
-    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 5_000 }) // 1,000 uncapped
-    expect((await accrueEarnings(store, { submissionId: a })).postCents).toBe(500)
-  })
-
-  it('rounds the cap down to whole cents', async () => {
-    const c = await fundedCampaign(ctx, OPEN)
-    await clientCap(c.campaignId, 1_001, 2) // 500.5 cents: 500
-    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 })
-    expect((await accrueEarnings(store, { submissionId: a })).postCents).toBe(500)
-  })
-
-  it('takes nothing back from a campaign that was already over the cap', async () => {
-    const c = await fundedCampaign(ctx, OPEN)
-    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 })
+    // The client sees $5.00 at twice what clippers earn; clippers still earn by the campaign budget.
+    await clientCap(c.campaignId, 500, 2)
+    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 }) // 2,000
+    const b = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 }) // 2,000
     expect((await accrueEarnings(store, { submissionId: a })).postCents).toBe(2_000)
-    // The cap is set afterwards, below what was already earned.
-    await clientCap(c.campaignId, 1_000, 2)
-    await setCountedViews(db, a, 20_000)
-    const again = await accrueEarnings(store, { submissionId: a })
-    expect(again.deltaCents).toBe(0)
-    expect((await submission(db, a)).earnedCents).toBe(2_000)
-    const b = await makeSubmission(db, c, await makeUser(db), { countedViews: 5_000 })
-    expect((await accrueEarnings(store, { submissionId: b })).postCents).toBe(0)
-  })
-
-  it('leaves a campaign without a client budget or factor exactly as before', async () => {
-    const c = await fundedCampaign(ctx, OPEN)
-    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 })
-    const r = await accrueEarnings(store, { submissionId: a })
+    const r = await accrueEarnings(store, { submissionId: b })
     expect(r.postCents).toBe(2_000)
     expect(r.campaignClosing).toBe(false)
+    expect((await submission(db, b)).earnedCents).toBe(2_000)
+    expect(await balanceOf(db, 'campaign_budget', c.campaignId)).toBe(96_000)
+    expect((await campaign(db, c.campaignId)).status).toBe('live')
+  })
+
+  it('still stops at the campaign budget, and closes then', async () => {
+    const c = await fundedCampaign(ctx, { ...OPEN, budgetCents: 1_000 })
+    await clientCap(c.campaignId, 100_000, 1)
+    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 }) // 2,000 uncapped
+    const r = await accrueEarnings(store, { submissionId: a })
+    expect(r.postCents).toBe(1_000)
+    expect(r.campaignClosing).toBe(true)
+  })
+
+  it('a post held back by the old client cap earns its full amount on the next check', async () => {
+    const c = await fundedCampaign(ctx, OPEN)
+    await clientCap(c.campaignId, 1_000, 2)
+    const a = await makeSubmission(db, c, await makeUser(db), { countedViews: 10_000 })
+    // As if the old rule had held it at 500 cents.
+    expect((await accrueEarnings(store, { submissionId: a })).postCents).toBe(2_000)
+    expect((await accrueEarnings(store, { submissionId: a })).deltaCents).toBe(0)
   })
 })
