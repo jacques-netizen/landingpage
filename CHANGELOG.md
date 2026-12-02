@@ -9,6 +9,10 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-02
+
+- Payouts need final approval by the owner: the team approves, only the owner sends the money · Requested by: owner · Made by: Claude Code session …oZc8T8 · 8fed337
+
 ## 2026-12-01
 
 - Keep open: a campaign staff keep open never closes by itself; DALU kept open and resumed · Requested by: owner · Made by: Claude Code session …oZc8T8 · 247981d
