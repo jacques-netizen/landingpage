@@ -79,9 +79,15 @@ test('admins credit a user, who withdraws to a crypto wallet set up in three ste
   await page.goto('/admin/payouts')
   const row = page.getByRole('region').filter({ hasText: me.email })
   await expect(row.getByText('TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE')).toBeVisible()
-  await row.getByRole('button', { name: 'Verify' }).click()
+  // The team approves; only the final approver sends the money (owner, 2026-12-02).
+  await row.getByRole('button', { name: 'Approve' }).click()
   await expect(row).toHaveCount(0)
   expect((await sql`select status from withdrawals where id = ${req!.id}`)[0]!.status).toBe('approved')
+  await page.goto('/admin/payouts?show=send')
+  const waiting = page.getByRole('region').filter({ hasText: me.email })
+  await expect(waiting.getByText('Waiting for final approval by')).toBeVisible()
+  await expect(waiting.getByRole('button', { name: 'Mark as sent' })).toHaveCount(0)
+  await signInAs(page, 'admin@seed.invalid')
   await page.goto('/admin/payouts?show=send')
   const sendRow = page.getByRole('region').filter({ hasText: me.email })
   await sendRow.getByLabel('Transaction hash').fill('not-a-hash')
@@ -113,8 +119,8 @@ test('staff mark a withdrawal sent in one step, without a reference, and the cre
   await page.getByRole('dialog', { name: 'Withdraw' }).getByRole('button', { name: 'Request withdrawal' }).click()
   await expect(page.getByText('Verifying').first()).toBeVisible()
 
-  // Straight from "To verify": staff already sent it, so they mark it sent with no hash.
-  await signInAs(page, 'finance@seed.invalid')
+  // Straight from "To verify": the final approver already sent it, so marks it sent with no hash.
+  await signInAs(page, 'admin@seed.invalid')
   await page.goto('/admin/payouts')
   const row = page.getByRole('region').filter({ hasText: me.email })
   await row.getByRole('button', { name: 'Mark as sent' }).click()
@@ -187,8 +193,9 @@ test('a creator withdraws to a bank account; staff pay it with the bank referenc
   await page.goto('/admin/payouts')
   const row = page.getByRole('region').filter({ hasText: me.email })
   await expect(row.getByText('Chase Bank')).toBeVisible()
-  await row.getByRole('button', { name: 'Verify' }).click()
+  await row.getByRole('button', { name: 'Approve' }).click()
   await expect(row).toHaveCount(0)
+  await signInAs(page, 'admin@seed.invalid')
   await page.goto('/admin/payouts?show=send')
   const sendRow = page.getByRole('region').filter({ hasText: me.email })
   await sendRow.getByLabel('Bank reference').fill('WIRE-2026-001')

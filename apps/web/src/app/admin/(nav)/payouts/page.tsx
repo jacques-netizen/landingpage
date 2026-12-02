@@ -4,6 +4,7 @@ import { desc, eq, inArray, sql } from 'drizzle-orm'
 import { countryName } from '@/lib/countries'
 import { bankAddress, describeDestination, explorerLink, parseBank, parseDestination } from '@/lib/crypto-wallets'
 import { requireStaff } from '@/server/guard'
+import { isFinalApprover, maskedApprover } from '@/server/payout-approver'
 import { AdminPage } from '../_components/ui'
 import { PayoutRow } from './row'
 
@@ -11,7 +12,7 @@ export const dynamic = 'force-dynamic'
 
 const TABS = {
   verify: { label: 'To verify', statuses: ['requested'] },
-  send: { label: 'To send', statuses: ['approved', 'in_batch', 'sent'] },
+  send: { label: 'Final approval', statuses: ['approved', 'in_batch', 'sent'] },
   paid: { label: 'Sent', statuses: ['paid'] },
   returned: { label: 'Returned', statuses: ['failed', 'cancelled'] },
 } as const
@@ -19,7 +20,9 @@ type Tab = keyof typeof TABS
 
 // Crypto withdrawals for finance and admins (owner request, 2026-10-08).
 export default async function PayoutsPage({ searchParams }: { searchParams: Promise<{ show?: string }> }) {
-  await requireStaff('money', '/admin/payouts')
+  const viewer = await requireStaff('money', '/admin/payouts')
+  const final = isFinalApprover(viewer)
+  const approver = maskedApprover() ?? 'the owner'
   const { show } = await searchParams
   const tab: Tab = show && show in TABS ? (show as Tab) : 'verify'
   const d = db()
@@ -46,7 +49,7 @@ export default async function PayoutsPage({ searchParams }: { searchParams: Prom
   return (
     <AdminPage
       title="Payouts"
-      lead="Withdrawals to crypto wallets and bank accounts. Verify each one, pay it, then mark it paid with the transaction hash or bank reference."
+      lead={`The team approves each withdrawal; only ${approver} gives the final approval that pays it.`}
     >
       <nav aria-label="Payouts" className="mb-5 flex gap-1 rounded-[12px] bg-panel p-1 text-[13px]">
         {(Object.keys(TABS) as Tab[]).map((t) => (
@@ -73,6 +76,8 @@ export default async function PayoutsPage({ searchParams }: { searchParams: Prom
               <PayoutRow
                 key={w.id}
                 id={w.id}
+                final={final}
+                approver={approver}
                 status={w.status}
                 creator={username ? `@${username}` : email}
                 creatorId={w.creatorId}

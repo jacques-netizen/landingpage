@@ -64,6 +64,9 @@ export const envSchema = z.object({
   APP_URL: z.string().url().default('http://localhost:3000'),
   // Comma-separated emails that become admin when they sign in. How the owner gets in on a fresh deploy.
   ADMIN_EMAIL: optional,
+  // The one person who gives final approval to every payout (owner, 2026-12-02: "the final approval sits
+  // with me personally and literally only me"). Unset: the first address in ADMIN_EMAIL.
+  PAYOUT_APPROVER_EMAIL: optional,
   // The brand site's domain (maisondelites.com); the app runs on APP_URL's domain. Unset: no routing.
   BRAND_HOST: optional,
 })

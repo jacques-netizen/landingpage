@@ -4,10 +4,11 @@ import { db, notify } from '@mde/db'
 import { approveWithdrawal, createPgStore, markWithdrawalFailed, markWithdrawalPaid, MoneyError } from '@mde/money'
 import { formatDollars } from '@mde/money/dollars'
 import { tables } from '@mde/db'
-import { eq } from 'drizzle-orm'
+import { eq, sql } from 'drizzle-orm'
 import { revalidatePath } from 'next/cache'
 import { explorerLink, parseBank, validTransaction } from '@/lib/crypto-wallets'
 import { requireStaff } from '@/server/guard'
+import { finalApproverEmail, isFinalApprover, maskedApprover } from '@/server/payout-approver'
 import { WhopError } from '@/server/whop'
 import { checkWhopTransfer, payWithWhop } from '@/server/whop-payouts'
 
@@ -24,8 +25,27 @@ export async function payoutAction(id: string, _prev: PayoutState, form: FormDat
   if (!w) return { error: 'No such withdrawal.' }
   const store = createPgStore(d)
   const amount = formatDollars(w.netCents)
+  // Two steps (owner, 2026-12-02): the team approves; only the owner gives the final approval that sends
+  // the money (paying through Whop, or marking it sent). Checked here on the server, not only in the page.
+  const final = isFinalApprover(viewer)
+  const PAYS = ['whop-pay', 'paid']
+  if (PAYS.includes(what) && !final)
+    return { error: `Only the final approver (${maskedApprover() ?? 'the owner'}) can send a payout.` }
   try {
-    // Whop payout accounts (owner, 2026-11-24): verifying pays it through Whop straight away.
+    if (what === 'approve' && !final) {
+      await approveWithdrawal(store, { withdrawalId: id, actorId: viewer.id })
+      await notify(d, w.creatorId, 'withdrawal_status', {
+        title: 'Your withdrawal is verified',
+        body: `We verified your withdrawal of ${formatDollars(w.amountCents)}. ${amount} is sent after a final check.`,
+        link: '/wallet',
+      })
+      await notifyFinalApprover(d, w, viewer.email)
+      revalidatePath('/admin/payouts')
+      return {
+        ok: `Approved. It now waits for final approval by ${maskedApprover() ?? 'the owner'}; nothing is paid until then.`,
+      }
+    }
+    // Whop payout accounts (owner, 2026-11-24): the final approval pays it through Whop straight away.
     if (w.method === 'whop' && (what === 'approve' || what === 'whop-pay')) {
       try {
         const t = await payWithWhop(id, viewer.id)
@@ -105,4 +125,24 @@ export async function payoutAction(id: string, _prev: PayoutState, form: FormDat
     throw e
   }
   return { error: 'Unknown action.' }
+}
+
+/** Tell the final approver a withdrawal is ready for them, in the app and by email. */
+async function notifyFinalApprover(
+  d: ReturnType<typeof db>,
+  w: { id: string; netCents: number; creatorId: string },
+  approvedBy: string,
+) {
+  const approver = finalApproverEmail()
+  if (!approver) return
+  const [u] = await d
+    .select({ id: tables.users.id })
+    .from(tables.users)
+    .where(sql`lower(${tables.users.email}) = ${approver}`)
+  if (!u) return
+  await notify(d, u.id, 'withdrawal_status', {
+    title: 'A payout is waiting for your final approval',
+    body: `${formatDollars(w.netCents)}, approved by ${approvedBy}. Nothing is paid until you approve it.`,
+    link: '/admin/payouts?show=send',
+  })
 }

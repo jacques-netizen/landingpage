@@ -54,6 +54,8 @@ jobs:
       DESIGN_STATES: '1'
       # Account and post data come from the scripted mock provider in CI.
       MOCK_PROVIDER: '1'
+      # The seed admin gives final approval to payouts in the end to end tests (owner, 2026-12-02).
+      PAYOUT_APPROVER_EMAIL: admin@seed.invalid
       # YouTube login runs against a fake Google started by the end to end test (e2e/youtube-login.spec.ts).
       AUTH_GOOGLE_ID: fake-client
       AUTH_GOOGLE_SECRET: fake-secret

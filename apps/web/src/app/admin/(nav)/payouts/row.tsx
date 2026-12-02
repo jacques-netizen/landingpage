@@ -7,7 +7,7 @@ import { payoutAction, type PayoutState } from './actions'
 
 const STATUS: Record<string, string> = {
   requested: 'To verify',
-  approved: 'Verified, to send',
+  approved: 'Approved, waiting for final approval',
   in_batch: 'To send',
   sent: 'To send',
   paid: 'Sent',
@@ -32,6 +32,9 @@ export function PayoutRow(p: {
   hash: string | null
   explorer: string | null
   reason: string | null
+  /** The viewer gives final approval (owner, 2026-12-02); everyone else only approves. */
+  final: boolean
+  approver: string
 }) {
   const [state, action, pending] = useActionState<PayoutState, FormData>(payoutAction.bind(null, p.id), {})
   const [rejecting, setRejecting] = useState(false)
@@ -133,19 +136,30 @@ export function PayoutRow(p: {
             <form action={action} className="flex gap-3">
               <input type="hidden" name="action" value="approve" />
               <Button type="submit" size="sm" loading={pending}>
-                {p.kind === 'whop' ? 'Verify and pay with Whop' : 'Verify'}
+                {!p.final ? 'Approve' : p.kind === 'whop' ? 'Final approval: pay with Whop' : 'Verify'}
               </Button>
               <Button type="button" size="sm" variant="secondary" onClick={() => setRejecting((r) => !r)}>
                 Reject
               </Button>
             </form>
           ) : null}
+          {/* Only the final approver sends money (owner, 2026-12-02); the team sees who it waits for. */}
+          {!p.final && p.status !== 'requested' && p.status !== 'sent' ? (
+            <div className="flex flex-wrap items-center gap-3">
+              <p className="m-0 text-[13px] text-muted-2">
+                Waiting for final approval by {p.approver}. Nothing is paid until then.
+              </p>
+              <Button type="button" size="sm" variant="secondary" onClick={() => setRejecting((r) => !r)}>
+                Reject
+              </Button>
+            </div>
+          ) : null}
           {/* Whop pays itself: send again after an error, or ask Whop where a sent payment is. */}
-          {p.kind === 'whop' && p.status !== 'requested' ? (
+          {p.kind === 'whop' && p.status !== 'requested' && (p.final || p.status === 'sent') ? (
             <form action={action} className="flex flex-wrap items-center gap-3">
               <input type="hidden" name="action" value={p.status === 'sent' ? 'whop-check' : 'whop-pay'} />
               <Button type="submit" size="sm" loading={pending}>
-                {p.status === 'sent' ? 'Check with Whop' : 'Pay with Whop'}
+                {p.status === 'sent' ? 'Check with Whop' : 'Final approval: pay with Whop'}
               </Button>
               <Button type="button" size="sm" variant="secondary" onClick={() => setRejecting((r) => !r)}>
                 Reject
@@ -153,7 +167,7 @@ export function PayoutRow(p: {
             </form>
           ) : null}
           {/* Already sent it? Mark it sent straight away, from either tab; the reference is optional. */}
-          {p.kind === 'whop' ? null : (
+          {p.kind === 'whop' || !p.final ? null : (
             <form action={action} className="flex flex-wrap items-center gap-3">
               <input type="hidden" name="action" value="paid" />
               <Input
