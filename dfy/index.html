@@ -12,578 +12,293 @@
 <link rel="preload" href="/booked/assets/Archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/booked/assets/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
 <!--
-  Done-for-you landing page (proposals.maisondelites.com/dfy/).
-  Light paper version of the house style: ink #15120D, gold #B8944F / #D4B26A, Archivo 800 + EB Garamond.
-
-  WELCOME VIDEO
-  - First choice: the R2 slot /v/welcome ("A quick hello before we call"), uploaded via /admin.
-    The page checks it with a HEAD request and plays it muted on loop if it is an MP4 or WebM.
-  - Otherwise: the YouTube welcome video WELCOME_YT (same id as booked/ #thanksVideo), muted autoplay.
-  - "Click for sound" restarts it from 0 with sound and controls.
-
-  CALENDAR: same Cal.com embed as book/index.html, utm_source passed through as utmSource.
+  Done-for-you page (hello.maisondelites.com/dfy/).
+  Layout: one clear headline, the video, then the application that leads straight into the calendar.
+    Step 1 is a qualifying question, step 2 takes contact details (Discord ping for the team),
+    then the remaining questions, then the Cal.com calendar with name and email filled in.
+  VIDEO: YouTube "Before your call | Maison d'Élites" (VSL_YT). Plays muted until "Click for sound".
+  CALENDAR: same Cal.com event as book/index.html, utm_source passed through as utmSource.
 -->
 <style>
   @font-face{font-family:"EB Garamond";src:url(/booked/assets/EBGaramond.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
   @font-face{font-family:"Archivo";src:url(/booked/assets/Archivo.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
   :root{
-    --paper:#f4f0e8;--paper2:#ebe5d9;--white:#fbf9f4;--line:#ddd3c2;--ink:#15120d;--mid:#5c554b;--muted:#8a8275;
-    --gold:#b8944f;--gold2:#d4b26a;--gold3:#ebd69e;
+    --paper:#f4f0e8;--white:#fbf9f4;--line:#ddd3c2;--ink:#15120d;--mid:#5c554b;--muted:#8a8275;
+    --gold:#b8944f;--gold2:#d4b26a;
     --serif:"EB Garamond",Georgia,serif;--sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
-    --wrap:1180px;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   html,body{margin:0}
   body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
   img{display:block;max-width:100%}
-  a{color:inherit}
-  button{font:inherit;color:inherit}
+  button,input{font:inherit;color:inherit}
   .gold{color:var(--gold)}
-  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
 
-  /* progress bar */
-  #dfyProg{position:fixed;top:0;left:0;height:2px;width:0;background:var(--gold);z-index:60}
+  .top{height:64px;display:flex;align-items:center;justify-content:center}
+  .top img{height:17px;width:auto}
 
-  /* header */
-  .dfy-top{position:relative;z-index:2;height:68px;display:flex;align-items:center;justify-content:center}
-  .dfy-top img{height:18px;width:auto}
+  .hero{position:relative;padding:18px 0 0;text-align:center}
+  .pill{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--white);font:500 14px/1.2 var(--sans);color:var(--mid)}
+  h1{margin:22px auto 0;max-width:16ch;font:800 clamp(38px,7vw,84px)/.98 var(--sans);letter-spacing:-.04em;text-wrap:balance}
+  .sub{margin:20px auto 0;max-width:36ch;font:400 clamp(19px,2.2vw,24px)/1.38 var(--serif);color:var(--mid);text-wrap:balance}
 
-  /* hero */
-  .dfy-hero{position:relative;padding:34px 0 0;text-align:center}
-  .dfy-hero::before{content:"";position:absolute;top:-68px;left:0;right:0;height:640px;z-index:0;pointer-events:none;
-    background-image:linear-gradient(rgba(21,18,13,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(21,18,13,.055) 1px,transparent 1px);
-    background-size:64px 64px;background-position:center top;
-    -webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 35%,#000 25%,transparent 70%);mask-image:radial-gradient(ellipse 70% 70% at 50% 35%,#000 25%,transparent 70%)}
-  .dfy-hero>*{position:relative;z-index:1}
-  .dfy-pill{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--white);font:500 14px/1.2 var(--sans);color:var(--mid)}
-  .dfy-h1{margin:26px auto 0;max-width:15ch;font:800 clamp(42px,7.4vw,96px)/.97 var(--sans);letter-spacing:-.04em;text-wrap:balance}
-  .dfy-sub{margin:22px auto 0;max-width:34ch;font:400 clamp(20px,2.3vw,26px)/1.35 var(--serif);color:var(--mid);text-wrap:balance}
+  .film{margin:34px auto 0;max-width:900px;border-radius:18px;overflow:hidden;background:var(--ink);
+    box-shadow:0 36px 80px -40px rgba(21,18,13,.55),0 16px 36px -24px rgba(21,18,13,.35)}
+  .player{position:relative;aspect-ratio:16/9;background:var(--ink) center/cover no-repeat}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .player.muted iframe{pointer-events:none}
+  .sound{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;display:inline-flex;align-items:center;gap:10px;white-space:nowrap;
+    padding:14px 22px;border:0;border-radius:999px;background:rgba(21,18,13,.88);color:#fff;font:600 16px/1 var(--sans);cursor:pointer;
+    box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+  .sound svg{width:18px;height:18px;fill:none;stroke:var(--gold2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .player.on .sound{display:none}
 
-  /* welcome video */
-  .dfy-film{margin:42px auto 0;max-width:940px;border-radius:20px;overflow:hidden;background:var(--ink);
-    box-shadow:0 2px 0 rgba(21,18,13,.04),0 40px 90px -40px rgba(21,18,13,.55),0 18px 40px -24px rgba(21,18,13,.35)}
-  .dfy-player{position:relative;aspect-ratio:16/9;background:var(--ink) center/cover no-repeat}
-  .dfy-player iframe,.dfy-player video{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--ink)}
-  .dfy-player video{object-fit:cover}
-  .dfy-player.muted iframe{pointer-events:none}
-  .dfy-sound{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;display:inline-flex;align-items:center;gap:10px;
-    padding:14px 22px;border:0;border-radius:999px;background:rgba(21,18,13,.86);color:#fff;font:600 16px/1 var(--sans);cursor:pointer;
-    box-shadow:0 10px 30px -10px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .2s,background .2s}
-  .dfy-sound:hover{transform:translate(-50%,-50%) scale(1.04);background:rgba(21,18,13,.95)}
-  .dfy-sound svg{width:18px;height:18px;fill:none;stroke:var(--gold2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-  .dfy-player.sound .dfy-sound{display:none}
+  .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:30px;padding:18px 34px;border:0;border-radius:999px;
+    background:var(--ink);color:#fff;font:700 18px/1 var(--sans);letter-spacing:-.01em;text-decoration:none;cursor:pointer}
+  .cta:active{transform:translateY(1px)}
 
-  /* calendar */
-  .dfy-book{padding:64px 0 0;text-align:center;scroll-margin-top:10px}
-  .dfy-h2{margin:0;font:800 clamp(34px,5vw,64px)/1 var(--sans);letter-spacing:-.035em;text-wrap:balance}
-  .dfy-book .dfy-h2{font-size:clamp(28px,3.6vw,44px)}
-  .dfy-book p{margin:14px auto 0;max-width:46ch;font:400 20px/1.4 var(--serif);color:var(--mid)}
-  .dfy-cal{margin:30px auto 0;max-width:1000px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  #dfyEmbed{min-width:300px;min-height:700px}
-  .dfy-fallback{margin:16px 0 0;font-size:14px;color:var(--muted)}
-  .dfy-fallback a{color:var(--gold);text-underline-offset:3px}
+  .apply{padding:72px 0 0;text-align:center;scroll-margin-top:8px}
+  h2{margin:0;font:800 clamp(30px,4.2vw,48px)/1.02 var(--sans);letter-spacing:-.035em;text-wrap:balance}
+  .card{margin:28px auto 0;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px 28px;text-align:left}
+  .steps{display:flex;gap:6px;margin-bottom:26px}
+  .steps i{flex:1;height:3px;border-radius:3px;background:var(--line)}
+  .steps i.on{background:var(--gold)}
+  .q{display:none}
+  .q.on{display:block}
+  .q h3{margin:0 0 18px;font:800 24px/1.15 var(--sans);letter-spacing:-.025em}
+  .opt{display:block;width:100%;margin-top:10px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--white);
+    text-align:left;font:600 17px/1.3 var(--sans);cursor:pointer}
+  .opt:hover,.opt:focus-visible{border-color:var(--ink);outline:0}
+  label{display:block;margin-top:14px;font:600 14px/1.2 var(--sans);color:var(--mid)}
+  input{display:block;width:100%;margin-top:7px;padding:15px 16px;border:1px solid var(--line);border-radius:12px;background:var(--white);font:500 17px/1.2 var(--sans)}
+  input:focus{outline:0;border-color:var(--ink)}
+  .next{width:100%;margin-top:22px;padding:17px 20px;border:0;border-radius:12px;background:var(--ink);color:#fff;font:700 17px/1 var(--sans);cursor:pointer}
+  .err{display:none;margin-top:12px;font:500 14px/1.3 var(--sans);color:#a03a2a}
+  .err.on{display:block}
+  .back{margin-top:16px;padding:0;border:0;background:none;font:500 14px/1 var(--sans);color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .consent{margin:16px 0 0;font:400 13px/1.45 var(--sans);color:var(--muted)}
 
-  /* sections */
-  .dfy-sec{padding:120px 0 0}
-  .dfy-head{text-align:center;margin-bottom:56px}
-  .dfy-head p{margin:16px auto 0;max-width:44ch;font:400 21px/1.4 var(--serif);color:var(--mid);text-wrap:balance}
+  .cal{display:none;margin:28px auto 0;max-width:1000px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .cal.on{display:block}
+  #embed{min-width:300px;min-height:700px}
+  .fallback{margin:14px 0 0;font-size:14px;color:var(--muted)}
+  .fallback a{color:var(--gold);text-underline-offset:3px}
 
-  /* client wall */
-  .dfy-wall{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
-  .dfy-names{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 30px;max-width:1120px}
-  .dfy-names span{font:700 clamp(18px,2.2vw,28px)/1.3 var(--sans);letter-spacing:-.02em;color:var(--muted)}
-  .dfy-names span.k{color:var(--ink)}
-  .dfy-names span.s{font-family:var(--serif);font-weight:400;font-size:clamp(20px,2.4vw,31px);letter-spacing:0}
-  .dfy-wall .dfy-h2{font-size:clamp(56px,10vw,140px);letter-spacing:-.05em;line-height:.95;margin:22px 0}
+  footer{margin-top:110px;padding:44px 0 56px;border-top:1px solid var(--line);text-align:center}
+  footer .n{font:800 20px/1.2 var(--sans);letter-spacing:-.02em}
+  footer .r{margin-top:6px;font:400 19px/1.3 var(--serif);color:var(--mid)}
+  footer a{display:inline-block;margin-top:6px;font:500 15px/1.2 var(--sans);color:var(--gold);text-underline-offset:3px}
 
-  /* stats */
-  .dfy-stats{margin-top:90px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
-  .dfy-stat{padding:34px 28px 36px;text-align:left}
-  .dfy-stat+.dfy-stat{border-left:1px solid var(--line)}
-  .dfy-stat .n{font:400 clamp(64px,8vw,116px)/.9 var(--serif);letter-spacing:-.03em}
-  .dfy-stat .l{margin-top:16px;font:500 16px/1.4 var(--sans);color:var(--mid);max-width:24ch}
-
-  /* featured case */
-  .dfy-feature{margin-top:90px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;padding-bottom:56px;border-bottom:1px solid var(--line)}
-  .dfy-cat{font:600 14px/1.2 var(--sans);color:var(--gold)}
-  .dfy-feature h3{margin:12px 0 0;font:800 clamp(34px,4.4vw,58px)/1 var(--sans);letter-spacing:-.035em}
-  .dfy-feature .role{margin:10px 0 0;font:400 22px/1.3 var(--serif);color:var(--mid)}
-  .dfy-feature .big{font:400 clamp(96px,14vw,200px)/.82 var(--serif);letter-spacing:-.04em}
-  .dfy-feature .big-l{margin-top:14px;font:500 17px/1.4 var(--sans);color:var(--mid)}
-  .dfy-lines{margin:28px 0 0;padding:0;list-style:none}
-  .dfy-lines li{padding:14px 0;border-top:1px solid var(--line);font:400 20px/1.35 var(--serif)}
-  .dfy-lines li b{font-family:var(--sans);font-weight:700;font-size:18px;letter-spacing:-.01em}
-
-  /* case grid */
-  .dfy-cases{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px}
-  .dfy-case{min-width:0}
-  .dfy-media{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--ink);border:0;padding:0;width:100%;display:block;cursor:pointer}
-  .dfy-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-  .dfy-media:hover img{transform:scale(1.03)}
-  .dfy-media.contain img{object-fit:contain;background:#1a1a1a}
-  .dfy-media.contain:hover img{transform:none}
-  .dfy-media.still{cursor:default}
-  .dfy-media .word{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 clamp(30px,3.4vw,44px)/1 var(--sans);letter-spacing:-.04em;color:var(--paper)}
-  .dfy-figure{aspect-ratio:4/5;border-radius:14px;background:var(--paper2);display:flex;flex-direction:column;justify-content:flex-end;padding:26px}
-  .dfy-figure .n{font:400 clamp(72px,7.4vw,108px)/.85 var(--serif);letter-spacing:-.04em}
-  .dfy-figure .u{margin-top:10px;font:500 15px/1.3 var(--sans);color:var(--mid)}
-  .dfy-play{position:absolute;left:18px;bottom:18px;width:52px;height:52px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.5)}
-  .dfy-play::after{content:"";margin-left:4px;border-left:15px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
-  .dfy-case .dfy-cat{margin-top:20px}
-  .dfy-case h3{margin:8px 0 0;font:800 24px/1.15 var(--sans);letter-spacing:-.025em}
-  .dfy-case .dfy-lines{margin-top:14px}
-  .dfy-case .dfy-lines li{font-size:18px;padding:11px 0}
-  .dfy-more{margin-top:56px;text-align:center;font:400 19px/1.4 var(--serif);color:var(--mid)}
-  .dfy-more a{color:var(--ink);text-underline-offset:4px;text-decoration-color:var(--gold)}
-
-  /* viral videos rail */
-  .dfy-rail{display:grid;grid-auto-flow:column;grid-auto-columns:236px;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
-    padding:0 max(22px,calc((100vw - var(--wrap))/2 + 22px)) 6px}
-  .dfy-rail::-webkit-scrollbar{display:none}
-  .dfy-clip{scroll-snap-align:center;min-width:0}
-  .dfy-clip .cm{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--ink);cursor:pointer}
-  .dfy-clip .cm img{width:100%;height:100%;object-fit:cover}
-  .dfy-clip .cm iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
-  .dfy-clip .cm iframe.ig{background:#fff}
-  .dfy-clip .cm .dfy-play{left:14px;bottom:14px;width:46px;height:46px}
-  .dfy-clip.playing .dfy-play,.dfy-clip.playing img{display:none}
-  .dfy-clip .v{margin-top:14px;font:400 34px/1 var(--serif);letter-spacing:-.02em}
-  .dfy-clip .c{margin-top:6px;font:500 15px/1.3 var(--sans);color:var(--mid)}
-  .dfy-rail-nav{display:flex;justify-content:center;gap:10px;margin-top:26px}
-  .dfy-rail-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font:400 20px/1 var(--sans)}
-  .dfy-rail-nav button:hover{border-color:var(--ink)}
-
-  /* process */
-  .dfy-steps{border-top:1px solid var(--ink)}
-  .dfy-step{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:baseline;padding:34px 0;border-bottom:1px solid var(--line)}
-  .dfy-step .no{font:400 54px/1 var(--serif);color:var(--gold);letter-spacing:-.02em}
-  .dfy-step h3{margin:0;font:800 clamp(28px,3vw,40px)/1 var(--sans);letter-spacing:-.035em}
-  .dfy-step p{margin:0;font:400 21px/1.45 var(--serif);color:var(--mid);max-width:44ch}
-  .dfy-step.extra h3 .plus{color:var(--gold)}
-
-  /* faq */
-  .dfy-faq{max-width:860px;margin:0 auto;border-top:1px solid var(--ink)}
-  .dfy-faq details{border-bottom:1px solid var(--line)}
-  .dfy-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font:700 clamp(20px,2.2vw,25px)/1.25 var(--sans);letter-spacing:-.02em}
-  .dfy-faq summary::-webkit-details-marker{display:none}
-  .dfy-faq summary i{flex:none;position:relative;width:18px;height:18px}
-  .dfy-faq summary i::before,.dfy-faq summary i::after{content:"";position:absolute;left:0;top:8px;width:18px;height:2px;background:var(--gold);transition:transform .25s}
-  .dfy-faq summary i::after{transform:rotate(90deg)}
-  .dfy-faq details[open] summary i::after{transform:rotate(0)}
-  .dfy-faq .a{padding:0 40px 28px 0;font:400 21px/1.5 var(--serif);color:var(--mid);max-width:60ch}
-
-  /* close */
-  .dfy-close{padding:140px 0 120px;text-align:center}
-  .dfy-close .dfy-h2{font-size:clamp(44px,7.4vw,100px);max-width:13ch;margin:0 auto;letter-spacing:-.045em;line-height:.96}
-  .dfy-btn{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:19px 30px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font:700 17px/1 var(--sans);transition:transform .2s,background .2s}
-  .dfy-btn:hover{transform:translateY(-2px);background:#000}
-  .dfy-btn span{color:var(--gold2)}
-
-  /* sticky button */
-  .dfy-sticky{position:fixed;z-index:50;right:22px;bottom:22px;padding:16px 24px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font:700 16px/1 var(--sans);
-    box-shadow:0 14px 40px -12px rgba(21,18,13,.6);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
-  .dfy-sticky span{color:var(--gold2)}
-  .dfy-sticky.on{opacity:1;transform:none;pointer-events:auto}
-
-  /* sign-off */
-  .dfy-sign{border-top:1px solid var(--line);padding:40px 22px calc(110px + env(safe-area-inset-bottom));text-align:center}
-  .dfy-sign .b{font:800 22px/1 var(--sans);letter-spacing:-.02em}
-  .dfy-sign .p{margin-top:8px;font:400 18px/1.3 var(--serif);color:var(--mid)}
-  .dfy-sign a{display:inline-block;margin-top:10px;font:500 15px/1 var(--sans);color:var(--gold);text-decoration:none}
-
-  /* lightbox */
-  .dfy-lb{position:fixed;inset:0;z-index:80;background:rgba(21,18,13,.86);display:none;align-items:center;justify-content:center;padding:20px}
-  .dfy-lb.open{display:flex}
-  .dfy-lb-box{position:relative;width:min(420px,100%);aspect-ratio:9/16;max-height:calc(100vh - 80px);background:#000;border-radius:14px;overflow:hidden}
-  .dfy-lb-box iframe,.dfy-lb-box video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
-  .dfy-lb-box iframe.ig{background:#fff}
-  .dfy-lb-x{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font:400 26px/1 var(--sans);cursor:pointer}
-
-  /* reveals */
-  .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-  .rv.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-  @media(max-width:980px){
-    .dfy-feature{grid-template-columns:1fr;gap:30px}
-    .dfy-cases{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .dfy-step{grid-template-columns:80px minmax(0,1fr);row-gap:12px}
-    .dfy-step p{grid-column:2}
-  }
-  @media(max-width:640px){
-    .wrap{padding:0 18px}
-    .dfy-hero{padding-top:18px}
-    .dfy-film{margin-top:32px;border-radius:14px;box-shadow:0 22px 40px -26px rgba(21,18,13,.55)}
-    .dfy-sound{padding:12px 18px;font-size:15px}
-    .dfy-sec{padding-top:88px}
-    .dfy-stats{grid-template-columns:1fr}
-    .dfy-stat{padding:26px 0}
-    .dfy-stat+.dfy-stat{border-left:0;border-top:1px solid var(--line)}
-    .dfy-cases{grid-template-columns:1fr;gap:44px}
-    .dfy-figure{aspect-ratio:auto;min-height:220px}
-    .dfy-media.contain{aspect-ratio:16/10}
-    .dfy-rail{grid-auto-columns:64%;padding:0 18px 6px}
-    .dfy-step{grid-template-columns:1fr;gap:10px;padding:28px 0}
-    .dfy-step p{grid-column:auto}
-    .dfy-step .no{font-size:40px}
-    .dfy-names{gap:4px 20px}
-    .dfy-faq .a{padding-right:0}
-    .dfy-sticky{left:18px;right:18px;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center}
-    .dfy-close{padding:110px 0 90px}
+  @media (max-width:560px){
+    .top{height:56px}
+    .hero{padding-top:10px}
+    .film{margin-top:28px;border-radius:14px}
+    .sound{padding:12px 18px;font-size:15px}
+    .cta{width:100%;padding:18px 20px}
+    .apply{padding-top:56px}
+    .card{padding:24px 18px 22px;border-radius:16px}
+    .q h3{font-size:22px}
+    footer{margin-top:80px}
   }
 </style>
 </head>
 <body>
-<div id="dfyProg"></div>
 
-<header class="dfy-top"><img src="/booked/assets/logo.png" alt="Maison d'Élites" width="173" height="18"></header>
+<header class="top"><img src="/booked/assets/logo.png" alt="Maison d'Élites" width="173" height="18"></header>
 
 <main>
-  <!-- 1 to 3: pill, headline, welcome video -->
-  <section class="dfy-hero">
+  <section class="hero">
     <div class="wrap">
-      <span class="dfy-pill">For educational creators, coaches and founders</span>
-      <h1 class="dfy-h1"><span class="gold">500M+</span> views for clients like Walmart, Davido and Wale.</h1>
-      <p class="dfy-sub">Done-for-you social media and personal branding. We plan it, write it, edit it and post it for you.</p>
-      <div class="dfy-film">
-        <div class="dfy-player muted" id="dfyHello">
-          <button type="button" class="dfy-sound" id="dfySound" aria-label="Play the video with sound">
+      <span class="pill">For coaches, educators and founders</span>
+      <h1>We get your content in front of <span class="gold">millions.</span> Done for you.</h1>
+      <p class="sub">500M+ views for clients like Walmart, Davido and Wale. We plan, script, edit and post your short-form content.</p>
+      <div class="film">
+        <div class="player muted" id="player">
+          <button type="button" class="sound" id="sound" aria-label="Play the video with sound">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
             Click for sound
           </button>
         </div>
       </div>
+      <a class="cta" href="#apply">Book your strategy call <span aria-hidden="true">&rarr;</span></a>
     </div>
   </section>
 
-  <!-- 4: calendar -->
-  <section class="dfy-book" id="book">
+  <section class="apply" id="apply">
     <div class="wrap">
-      <h2 class="dfy-h2">Book your discovery call.</h2>
-      <p>A short call to see if we are the right fit for you.</p>
-      <div class="dfy-cal"><div id="dfyEmbed"></div></div>
-      <p class="dfy-fallback" id="dfyFallback"></p>
-    </div>
-  </section>
+      <h2>Book your strategy call.</h2>
 
-  <!-- 5: our work -->
-  <section class="dfy-sec" id="work">
-    <div class="wrap">
-      <div class="dfy-wall rv">
-        <div class="dfy-names">
-          <span class="k">Walmart</span><span class="s">Davido</span><span>Sony</span><span class="k">Wale</span><span class="s">Kojo Blak</span><span>WYDE</span>
+      <div class="card" id="card">
+        <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+
+        <div class="q on" data-step="0">
+          <h3>What do you run?</h3>
+          <button type="button" class="opt" data-k="business" data-v="A coaching or education business">A coaching or education business</button>
+          <button type="button" class="opt" data-k="business" data-v="A service business or brand">A service business or brand</button>
+          <button type="button" class="opt" data-k="business" data-v="I am an artist or run a label">I am an artist or run a label</button>
+          <button type="button" class="opt" data-k="business" data-v="None of these" data-nq="1">None of these</button>
         </div>
-        <h2 class="dfy-h2">Our <span class="gold">work.</span></h2>
-        <div class="dfy-names">
-          <span class="s">Mannywellz</span><span class="k">Winner Man</span><span>Friday Santana</span><span class="k">Hubert Adjetey</span><span class="s">ItzDanielMichael</span>
+
+        <form class="q" data-step="1" id="contact" novalidate>
+          <h3>Where can we reach you?</h3>
+          <label for="fName">First name</label>
+          <input id="fName" name="name" type="text" autocomplete="given-name" required>
+          <label for="fEmail">Email</label>
+          <input id="fEmail" name="email" type="email" autocomplete="email" inputmode="email" required>
+          <label for="fPhone">WhatsApp number, with country code</label>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+1" required>
+          <p class="err" id="err">Please fill in your name, a valid email and your number.</p>
+          <button type="submit" class="next">Next</button>
+          <p class="consent">By sharing your details you agree that Maison d'Élites may contact you by phone, WhatsApp or email about your call.</p>
+          <button type="button" class="back" data-back>Back</button>
+        </form>
+
+        <div class="q" data-step="2">
+          <h3>Where do most of your views come from right now?</h3>
+          <button type="button" class="opt" data-k="views" data-v="My own posts">My own posts</button>
+          <button type="button" class="opt" data-k="views" data-v="Paid ads">Paid ads</button>
+          <button type="button" class="opt" data-k="views" data-v="Clips and fan pages">Clips and fan pages</button>
+          <button type="button" class="opt" data-k="views" data-v="I barely get views yet">I barely get views yet</button>
+          <button type="button" class="back" data-back>Back</button>
+        </div>
+
+        <div class="q" data-step="3">
+          <h3>What can you invest per month in your content?</h3>
+          <button type="button" class="opt" data-k="budget" data-v="Under $2,000" data-nq="1">Under $2,000</button>
+          <button type="button" class="opt" data-k="budget" data-v="$2,000 to $5,000">$2,000 to $5,000</button>
+          <button type="button" class="opt" data-k="budget" data-v="$5,000 to $10,000">$5,000 to $10,000</button>
+          <button type="button" class="opt" data-k="budget" data-v="$10,000 or more">$10,000 or more</button>
+          <button type="button" class="back" data-back>Back</button>
+        </div>
+
+        <div class="q" data-step="4">
+          <h3>If the plan makes sense on the call, are you in a position to start?</h3>
+          <button type="button" class="opt" data-k="timing" data-v="Yes, I can start right away">Yes, I can start right away</button>
+          <button type="button" class="opt" data-k="timing" data-v="I need time" data-nq="1">I need time</button>
+          <button type="button" class="back" data-back>Back</button>
         </div>
       </div>
 
-      <div class="dfy-stats rv">
-        <div class="dfy-stat"><div class="n"><span class="cu" data-target="500" data-dec="0">500</span>M+</div><div class="l">Views generated for our clients</div></div>
-        <div class="dfy-stat"><div class="n"><span class="cu" data-target="180" data-dec="0">180</span>K</div><div class="l">Monthly listeners for one artist in a month, up from 10K</div></div>
-        <div class="dfy-stat"><div class="n"><span class="cu" data-target="1" data-dec="0">1</span>M+</div><div class="l">Monthly views on our own page</div></div>
-      </div>
-
-      <!-- Featured: Hubert Adjetey -->
-      <article class="dfy-feature rv">
-        <div>
-          <div class="dfy-cat">Personal brand</div>
-          <h3>Hubert Adjetey</h3>
-          <p class="role">AI creative director</p>
-          <ul class="dfy-lines">
-            <li><b>4.4M views</b> in 30 days</li>
-            <li><b>20K followers</b> and a signed brand deal</li>
-            <li>Brand deals with <b>CapCut</b> and <b>Dreamina</b></li>
-          </ul>
-        </div>
-        <div>
-          <div class="big"><span class="cu" data-target="6.2" data-dec="1">6.2</span>M</div>
-          <div class="big-l">Views on a single reel</div>
-        </div>
-      </article>
-
-      <div class="dfy-cases">
-        <article class="dfy-case rv">
-          <button type="button" class="dfy-media" data-video="/v/walmart" data-fallback="https://drive.google.com/file/d/1VokNjTLeT7TbSu6ajt59x5LYRgzHWAUp/preview" aria-label="Play the Walmart campaign video"><span class="word">Walmart</span><span class="dfy-play" aria-hidden="true"></span></button>
-          <div class="dfy-cat">Retail</div>
-          <h3>Walmart</h3>
-          <ul class="dfy-lines"><li><b>3M views</b> from clipping</li><li>Beauty box subscription campaign</li></ul>
-        </article>
-        <article class="dfy-case rv">
-          <div class="dfy-media contain still"><img src="img/wyde-eat-card.jpg" alt="The EAT Card by WYDE" loading="lazy"></div>
-          <div class="dfy-cat">Nonprofit</div>
-          <h3>WYDE</h3>
-          <ul class="dfy-lines"><li><b>Thousands of sign-ups</b> in the first weeks, at <b>$1</b> per sign-up</li><li>Featured in <b>USA Today</b></li></ul>
-        </article>
-        <article class="dfy-case rv">
-          <button type="button" class="dfy-media" data-yt="n140a7k9fQ4" aria-label="Play Kojo Blak's video testimonial"><img src="img/kojo-blak.webp" alt="Kojo Blak" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></button>
-          <div class="dfy-cat">Music</div>
-          <h3>Kojo Blak</h3>
-          <ul class="dfy-lines"><li><b>2M views</b> at a <b>$1.30</b> CPM</li><li>Then won <b>Best New Artist</b> in Ghana</li></ul>
-        </article>
-        <article class="dfy-case rv">
-          <button type="button" class="dfy-media" data-ig="DfSYu4GAU3k" aria-label="Play a clip from the Davido and Winner Man campaign"><img src="img/clips/DfSYu4GAU3k.jpg" alt="Davido" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></button>
-          <div class="dfy-cat">Music</div>
-          <h3>Davido x Winner Man</h3>
-          <ul class="dfy-lines"><li><b>10K to 180K</b> monthly listeners in a month</li><li><b>15,000</b> Shazams</li></ul>
-        </article>
-        <article class="dfy-case rv">
-          <div class="dfy-figure"><div class="n">4.6M</div><div class="u">views</div></div>
-          <div class="dfy-cat">Music</div>
-          <h3>Wale and Mannywellz</h3>
-          <ul class="dfy-lines"><li><b>19 creators</b> posting clips of the release</li><li>At <b>$0.48</b> per 1,000 views</li></ul>
-        </article>
-        <article class="dfy-case rv">
-          <div class="dfy-figure"><div class="n">Millions</div><div class="u">of views</div></div>
-          <div class="dfy-cat">Music</div>
-          <h3>Friday Santana</h3>
-          <ul class="dfy-lines"><li><b>Millions of views</b> on his latest release</li></ul>
-        </article>
-      </div>
-      <p class="dfy-more rv">More results on <a href="https://maisondelites.com/#case-studies" target="_blank" rel="noopener">our case studies page</a>.</p>
-    </div>
-  </section>
-
-  <!-- 6: viral videos -->
-  <section class="dfy-sec" id="viral">
-    <div class="wrap"><div class="dfy-head rv"><h2 class="dfy-h2">Viral <span class="gold">videos.</span></h2></div></div>
-    <div class="dfy-rail" id="dfyRail">
-      <div class="dfy-clip" data-pf="ig" data-id="DfSYu4GAU3k"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/DfSYu4GAU3k.jpg" alt="Quote page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">1.4M views</div><div class="c">Quotes</div></div>
-      <div class="dfy-clip" data-pf="ig" data-id="DfUd7YVAr9o"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/DfUd7YVAr9o.jpg" alt="Entertainment page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">889K views</div><div class="c">Entertainment</div></div>
-      <div class="dfy-clip" data-pf="tt" data-id="7699941567578082591"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/7699941567578082591.jpg" alt="Film and TV page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">503K views</div><div class="c">Film and TV</div></div>
-      <div class="dfy-clip" data-pf="ig" data-id="DeZUhxLiDww"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/DeZUhxLiDww.jpg" alt="Football page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">409K views</div><div class="c">Football</div></div>
-      <div class="dfy-clip" data-pf="ig" data-id="DeZ_L-woWub"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/DeZ_L-woWub.jpg" alt="Motivation page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">241K views</div><div class="c">Motivation</div></div>
-      <div class="dfy-clip" data-pf="tt" data-id="7700648487251184903"><div class="cm" role="button" tabindex="0" aria-label="Play clip"><img src="img/clips/7700648487251184903.jpg" alt="Comedy page clip" loading="lazy"><span class="dfy-play" aria-hidden="true"></span></div><div class="v">167K views</div><div class="c">Comedy</div></div>
-    </div>
-    <div class="dfy-rail-nav"><button type="button" data-dir="-1" aria-label="Previous">&larr;</button><button type="button" data-dir="1" aria-label="Next">&rarr;</button></div>
-  </section>
-
-  <!-- 7: process -->
-  <section class="dfy-sec" id="process">
-    <div class="wrap">
-      <div class="dfy-head rv"><h2 class="dfy-h2">Our done-for-you <span class="gold">process.</span></h2></div>
-      <div class="dfy-steps">
-        <div class="dfy-step rv"><div class="no">01</div><h3>Strategy</h3><p>We study your market, the top pages in your space and what is already working for them. Then we plan the topics and formats for your page.</p></div>
-        <div class="dfy-step rv"><div class="no">02</div><h3>Scripts</h3><p>We write your hooks and scripts in your voice. Each video teaches your audience something useful, so people follow you for it.</p></div>
-        <div class="dfy-step rv"><div class="no">03</div><h3>Recording</h3><p>You record with the scripts in front of you. We tell you what to film and how, so it takes as little of your time as possible.</p></div>
-        <div class="dfy-step rv"><div class="no">04</div><h3>Editing</h3><p>Our editors cut every video for short-form: strong hook, tight pacing, clean captions. You never open an editing app.</p></div>
-        <div class="dfy-step rv"><div class="no">05</div><h3>Posting</h3><p>We post on your pages, track what each video does and make more of what works.</p></div>
-        <div class="dfy-step extra rv"><div class="no">+</div><h3>Distribution</h3><p>When you want more reach, our creator network clips your best videos and posts them across their own pages.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8: faq -->
-  <section class="dfy-sec" id="faq">
-    <div class="wrap">
-      <div class="dfy-head rv"><h2 class="dfy-h2">Questions, <span class="gold">answered.</span></h2></div>
-      <div class="dfy-faq rv">
-        <details><summary>How much does it cost?<i aria-hidden="true"></i></summary><div class="a">It depends on what you need. We go through pricing on the call, once we know your goals.</div></details>
-        <details><summary>What happens on the call?<i aria-hidden="true"></i></summary><div class="a">It is a short call to see if we are the right fit. We ask what you are building, where you want it to go and what fits your budget. If it is a fit, we book your main strategy session.</div></details>
-        <details><summary>Do I have to edit my videos?<i aria-hidden="true"></i></summary><div class="a">No. Scripts, editing and posting are all done for you. Your part is recording.</div></details>
-        <details><summary>Can I learn to do it myself instead?<i aria-hidden="true"></i></summary><div class="a">Yes. We also coach people who want to learn to do it themselves, with us guiding each step. Ask about it on the call.</div></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9: close -->
-  <section class="dfy-close">
-    <div class="wrap">
-      <h2 class="dfy-h2 rv">Your page, done <span class="gold">for you.</span></h2>
-      <a class="dfy-btn rv" href="#book">Book your call <span aria-hidden="true">&rarr;</span></a>
+      <div class="cal" id="cal"><div id="embed"></div></div>
+      <p class="fallback" id="fallback"></p>
     </div>
   </section>
 </main>
 
-<footer class="dfy-sign">
-  <div class="b">Maison d&rsquo;Élites</div>
-  <div class="p">Jacques &middot; Founder</div>
-  <a href="https://maisondelites.com" target="_blank" rel="noopener">maisondelites.com</a>
+<footer>
+  <div class="wrap">
+    <div class="n">Maison d'Élites</div>
+    <div class="r">Jacques · Founder</div>
+    <a href="https://maisondelites.com">maisondelites.com</a>
+  </div>
 </footer>
-
-<a class="dfy-sticky" id="dfySticky" href="#book">Book your call <span aria-hidden="true">&rarr;</span></a>
-
-<div class="dfy-lb" id="dfyLb" aria-hidden="true"><div class="dfy-lb-box" id="dfyLbBox"></div><button type="button" class="dfy-lb-x" id="dfyLbX" aria-label="Close">&times;</button></div>
 
 <script>
 (function(){
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-
-  /* ---------- Welcome video ---------- */
-  var WELCOME_YT = "oSAzj0RcyZM";       // same video as booked/ #thanksVideo
-  var WELCOME_R2 = "/v/welcome";        // R2 slot "A quick hello before we call", used first if uploaded
-  var hello = document.getElementById('dfyHello');
-  var soundBtn = document.getElementById('dfySound');
-  var mode = null, vid = null;
-  hello.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + WELCOME_YT + '/hqdefault.jpg")';
-
-  function ytSrc(muted){
-    var q = muted
-      ? 'autoplay=1&mute=1&playsinline=1&controls=0&loop=1&playlist=' + WELCOME_YT + '&rel=0&modestbranding=1&disablekb=1'
-      : 'autoplay=1&playsinline=1&controls=1&start=0&rel=0&modestbranding=1';
-    return 'https://www.youtube.com/embed/' + WELCOME_YT + '?' + q;
+  /* ---------- Video ---------- */
+  var VSL_YT = "belcgTCyj_Q";   // "Before your call | Maison d'Élites"
+  var player = document.getElementById('player'), sound = document.getElementById('sound');
+  player.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + VSL_YT + '/maxresdefault.jpg")';
+  function src(muted){
+    return 'https://www.youtube.com/embed/' + VSL_YT + '?' + (muted
+      ? 'autoplay=1&mute=1&playsinline=1&controls=0&loop=1&playlist=' + VSL_YT + '&rel=0&modestbranding=1&disablekb=1'
+      : 'autoplay=1&playsinline=1&controls=1&start=0&rel=0&modestbranding=1');
   }
-  function useYouTube(){
-    if (mode === 'yt') return;
-    mode = 'yt';
-    if (vid) { vid.remove(); vid = null; }
-    var f = document.createElement('iframe');
-    f.src = ytSrc(true);
-    f.title = 'A quick hello before we call';
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.setAttribute('allowfullscreen', '');
-    f.referrerPolicy = 'strict-origin-when-cross-origin';
-    hello.insertBefore(f, soundBtn);
-  }
-  function useFile(){
-    mode = 'file';
-    vid = document.createElement('video');
-    vid.src = WELCOME_R2; vid.muted = true; vid.defaultMuted = true; vid.loop = true;
-    vid.autoplay = true; vid.playsInline = true; vid.preload = 'auto';
-    vid.setAttribute('muted', ''); vid.setAttribute('playsinline', ''); vid.setAttribute('webkit-playsinline', '');
-    vid.addEventListener('error', useYouTube);
-    hello.insertBefore(vid, soundBtn);
-    var p = vid.play(); if (p && p.catch) p.catch(function(){});
-  }
-  try {
-    fetch(WELCOME_R2, { method: 'HEAD' }).then(function(r){
-      var t = (r.headers.get('content-type') || '').toLowerCase();
-      if (r.ok && /mp4|webm/.test(t)) useFile(); else useYouTube();
-    }).catch(useYouTube);
-  } catch (e) { useYouTube(); }
-  setTimeout(function(){ if (!mode) useYouTube(); }, 2500);
-
-  soundBtn.addEventListener('click', function(){
-    hello.classList.remove('muted'); hello.classList.add('sound');
-    if (mode === 'file' && vid) {
-      vid.loop = false; vid.currentTime = 0; vid.muted = false; vid.controls = true;
-      var p = vid.play(); if (p && p.catch) p.catch(function(){});
-    } else {
-      mode = 'yt';
-      var f = hello.querySelector('iframe');
-      if (!f) { f = document.createElement('iframe'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.setAttribute('allowfullscreen', ''); hello.appendChild(f); }
-      f.src = ytSrc(false);
-    }
+  var frame = document.createElement('iframe');
+  frame.title = "Before your call";
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.setAttribute('allowfullscreen', '');
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.src = src(true);
+  player.insertBefore(frame, sound);
+  sound.addEventListener('click', function(){
+    player.classList.remove('muted'); player.classList.add('on');
+    frame.src = src(false);
   });
 
-  /* ---------- Cal.com (same embed as book/index.html) ---------- */
-  var CAL_ACCOUNT = "maison-d-elites-tvxf8y";
-  var CAL_EVENT = "discovery-call";
-  var CAL_LINK = CAL_ACCOUNT + "/" + CAL_EVENT + (function () {
+  /* ---------- Application ---------- */
+  var card = document.getElementById('card'), bars = document.querySelectorAll('#steps i');
+  var qs = card.querySelectorAll('.q'), step = 0, lead = {}, nq = {};
+  var utm = (function(){ try { var s = new URLSearchParams(location.search).get('utm_source'); return s ? s.trim().slice(0, 60) : ''; } catch (e) { return ''; } })();
+
+  function show(n){
+    step = n;
+    qs.forEach(function(q){ q.classList.toggle('on', Number(q.dataset.step) === n); });
+    bars.forEach(function(b, i){ b.classList.toggle('on', i <= n); });
+    if (n === 1) { var f = document.getElementById('fName'); if (f && !f.value) setTimeout(function(){ f.focus({ preventScroll: true }); }, 50); }
+  }
+  function ping(done){
+    var qualified = !Object.keys(nq).some(function(k){ return nq[k]; });
+    var body = JSON.stringify({ lead: {
+      stage: done ? 'application_done' : 'application_started',
+      qualified: done ? (qualified ? 'Yes' : 'No') : '',
+      name: lead.name, phone: lead.phone, email: lead.email, business: lead.business,
+      budget: lead.budget, timing: lead.timing,
+      notes: [lead.views ? 'Views come from: ' + lead.views : '', utm ? 'Source: ' + utm : '', 'Page: done-for-you'].filter(Boolean).join(' · ')
+    }});
     try {
-      var src = new URLSearchParams(window.location.search).get("utm_source");
-      src = src ? src.trim().slice(0, 60) : "";
-      return src ? ("?utmSource=" + encodeURIComponent(src)) : "";
-    } catch (e) {
-      return "";
-    }
-  })();
-  function goHome(){ setTimeout(function(){ window.location.href = '/booked'; }, 1200); }
-  (function (C, A, L) {
-    var p = function (a, ar) { a.q.push(ar); };
-    var d = C.document;
-    C.Cal = C.Cal || function () {
-      var cal = C.Cal; var ar = arguments;
-      if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; }
-      if (ar[0] === L) {
-        var api = function () { p(api, arguments); };
-        var namespace = ar[1]; api.q = api.q || [];
-        if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); }
-        else p(cal, ar);
-        return;
-      }
-      p(cal, ar);
-    };
-  })(window, "https://app.cal.com/embed/embed.js", "init");
-  Cal("init", { origin: "https://cal.com" });
-  Cal("inline", { elementOrSelector: "#dfyEmbed", calLink: CAL_LINK, layout: "month_view" });
-  Cal("ui", { hideEventTypeDetails: false, layout: "month_view",
-    cssVarsPerTheme: { light: { "cal-brand": "#c7a867" }, dark: { "cal-brand": "#c7a867" } } });
-  Cal("on", { action: "bookingSuccessful", callback: goHome });
-  document.getElementById('dfyFallback').innerHTML = "Trouble with the calendar? <a href='https://cal.com/" + CAL_LINK + "' target='_blank' rel='noopener'>Open it directly &rarr;</a>";
-
-  /* ---------- Reveals and count-ups ---------- */
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
-
-  var cio = new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if (!e.isIntersecting) return;
-      var el = e.target; cio.unobserve(el);
-      var target = parseFloat(el.dataset.target), dec = parseInt(el.dataset.dec || '0', 10), t0 = performance.now();
-      (function step(now){
-        var t = Math.min(1, (now - t0) / 1400), k = 1 - Math.pow(1 - t, 3);
-        el.textContent = (target * k).toFixed(dec);
-        if (t < 1) requestAnimationFrame(step); else el.textContent = target.toFixed(dec);
-      })(t0);
-    });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('.cu[data-target]').forEach(function(el){ cio.observe(el); });
-
-  /* ---------- Viral clips: play in the tile ---------- */
-  var TT = '?autoplay=1&controls=1&progress_bar=1&play_button=1&volume_control=1&fullscreen_button=1&timestamp=1&loop=1&music_info=0&description=0&rel=0&native_context_menu=0&closed_caption=0';
-  function clipFrame(pf, id){
-    var f = document.createElement('iframe');
-    if (pf === 'ig') { f.src = 'https://www.instagram.com/p/' + id + '/embed/'; f.className = 'ig'; f.setAttribute('scrolling', 'no'); f.title = 'Instagram clip'; }
-    else { f.src = 'https://www.tiktok.com/player/v1/' + id + TT; f.title = 'TikTok clip'; }
-    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.setAttribute('allowfullscreen', '');
-    return f;
+      if (navigator.sendBeacon) navigator.sendBeacon('/api/notify', new Blob([body], { type: 'application/json' }));
+      else fetch('/api/notify', { method: 'POST', headers: { 'content-type': 'application/json' }, body: body, keepalive: true }).catch(function(){});
+    } catch (e) {}
   }
-  document.querySelectorAll('.dfy-clip').forEach(function(t){
-    var m = t.querySelector('.cm');
-    function play(){ if (t.classList.contains('playing')) return; t.classList.add('playing'); m.appendChild(clipFrame(t.dataset.pf, t.dataset.id)); }
-    m.addEventListener('click', play);
-    m.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
-  });
-  window.addEventListener('message', function(e){
-    if (typeof e.data !== 'object' || !e.data || !e.data['x-tiktok-player'] || e.data.type !== 'onPlayerReady') return;
-    try { e.source.postMessage({ 'x-tiktok-player': true, type: 'play' }, '*'); e.source.postMessage({ 'x-tiktok-player': true, type: 'unMute' }, '*'); } catch (err) {}
-  });
-  var rail = document.getElementById('dfyRail');
-  document.querySelectorAll('.dfy-rail-nav button').forEach(function(b){
-    b.addEventListener('click', function(){
-      var c = rail.querySelector('.dfy-clip'); var step = c ? c.getBoundingClientRect().width + 18 : 260;
-      rail.scrollBy({ left: step * Number(b.dataset.dir), behavior: 'smooth' });
-    });
+
+  card.addEventListener('click', function(e){
+    var o = e.target.closest('.opt'), b = e.target.closest('[data-back]');
+    if (b) { show(Math.max(0, step - 1)); return; }
+    if (!o) return;
+    lead[o.dataset.k] = o.dataset.v;
+    nq[o.dataset.k] = !!o.dataset.nq;
+    if (step < 4) show(step + 1); else finish();
   });
 
-  /* ---------- Case study media: lightbox ---------- */
-  var lb = document.getElementById('dfyLb'), box = document.getElementById('dfyLbBox');
-  function openLb(html){ box.innerHTML = html; lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); }
-  function closeLb(){ lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); box.innerHTML = ''; }
-  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.id === 'dfyLbX') closeLb(); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && lb.classList.contains('open')) closeLb(); });
-  var allow = ' allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen';
-  document.querySelectorAll('button.dfy-media').forEach(function(b){
-    b.addEventListener('click', function(){
-      if (b.dataset.yt) openLb('<iframe src="https://www.youtube.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0&playsinline=1" title="Video"' + allow + ' referrerpolicy="strict-origin-when-cross-origin"></iframe>');
-      else if (b.dataset.ig) openLb('<iframe class="ig" src="https://www.instagram.com/p/' + encodeURIComponent(b.dataset.ig) + '/embed/" scrolling="no" title="Instagram clip"' + allow + '></iframe>');
-      else if (b.dataset.video) openLb('<video src="' + esc(b.dataset.video) + '" controls autoplay playsinline></video>');
-    });
-  });
-  // If the Walmart video is not in R2, fall back to its backup link.
-  document.querySelectorAll('button.dfy-media[data-video][data-fallback]').forEach(function(b){
-    fetch(b.dataset.video, { method: 'HEAD' }).then(function(r){ if (!r.ok) swap(); }).catch(swap);
-    function swap(){ var fb = b.dataset.fallback; b.removeAttribute('data-video'); b.addEventListener('click', function(){ openLb('<iframe src="' + esc(fb) + '" title="Video"' + allow + '></iframe>'); }); }
+  document.getElementById('contact').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('fName').value.trim(), em = document.getElementById('fEmail').value.trim(), ph = document.getElementById('fPhone').value.trim();
+    var ok = n.length > 1 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em) && ph.replace(/\D/g, '').length >= 7;
+    document.getElementById('err').classList.toggle('on', !ok);
+    if (!ok) return;
+    lead.name = n; lead.email = em; lead.phone = ph;
+    ping(false);
+    show(2);
   });
 
-  /* ---------- Progress bar and sticky button ---------- */
-  var prog = document.getElementById('dfyProg'), sticky = document.getElementById('dfySticky');
-  var bookEl = document.getElementById('book'), closeEl = document.querySelector('.dfy-close');
-  function onScroll(){
-    var h = document.documentElement.scrollHeight - innerHeight;
-    prog.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
-    var b = bookEl.getBoundingClientRect(), c = closeEl.getBoundingClientRect();
-    var calInView = b.top < innerHeight * 0.85 && b.bottom > innerHeight * 0.15;
-    var pastCal = b.bottom < innerHeight * 0.15;
-    var closeInView = c.top < innerHeight;
-    sticky.classList.toggle('on', pastCal && !calInView && !closeInView);
+  /* ---------- Calendar (same Cal.com event as book/index.html) ---------- */
+  var CAL_ACCOUNT = "maison-d-elites-tvxf8y", CAL_EVENT = "discovery-call";
+  function finish(){
+    ping(true);
+    card.style.display = 'none';
+    var p = [];
+    if (lead.name) p.push('name=' + encodeURIComponent(lead.name));
+    if (lead.email) p.push('email=' + encodeURIComponent(lead.email));
+    if (utm) p.push('utmSource=' + encodeURIComponent(utm));
+    var link = CAL_ACCOUNT + '/' + CAL_EVENT + (p.length ? '?' + p.join('&') : '');
+    document.getElementById('cal').classList.add('on');
+    (function (C, A, L) {
+      var q = function (a, ar) { a.q.push(ar); };
+      var d = C.document;
+      C.Cal = C.Cal || function () {
+        var cal = C.Cal; var ar = arguments;
+        if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; }
+        if (ar[0] === L) {
+          var api = function () { q(api, arguments); };
+          var namespace = ar[1]; api.q = api.q || [];
+          if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; q(cal.ns[namespace], ar); q(cal, ["initNamespace", namespace]); }
+          else q(cal, ar);
+          return;
+        }
+        q(cal, ar);
+      };
+    })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", { origin: "https://cal.com" });
+    Cal("inline", { elementOrSelector: "#embed", calLink: link, layout: "month_view" });
+    Cal("ui", { hideEventTypeDetails: false, layout: "month_view",
+      cssVarsPerTheme: { light: { "cal-brand": "#c7a867" }, dark: { "cal-brand": "#c7a867" } } });
+    Cal("on", { action: "bookingSuccessful", callback: function(){ setTimeout(function(){ location.href = '/booked'; }, 1200); } });
+    document.getElementById('fallback').innerHTML = "Trouble with the calendar? <a href='https://cal.com/" + link + "' target='_blank' rel='noopener'>Open it directly &rarr;</a>";
+    document.getElementById('apply').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
 })();
 </script>
 </body>
