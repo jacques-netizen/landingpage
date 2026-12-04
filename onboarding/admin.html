@@ -185,7 +185,7 @@
   // "Opened" counts as link sent: the client has looked but not answered yet.
   var STATUS = { sent:'Link sent', opened:'Link sent', in_progress:'In progress', submitted:'Submitted' };
   var STATUS_FILTER = { sent:'Link sent', in_progress:'In progress', submitted:'Submitted' };
-  var OFFERS = { clipping:'Clipping campaign', coaching:'1-on-1 coaching', consulting:'Consulting', build_release:'Build and release' };
+  var OFFERS = { clipping:'Clipping campaign', coaching:'1-on-1 coaching', group_coaching:'Group coaching', consulting:'Consulting', build_release:'Build and release' };
   function statusKey(st){ return st === 'opened' ? 'sent' : st; }
   var BASE = 'https://onboarding.maisondelites.com';
   var LINKS = [];
