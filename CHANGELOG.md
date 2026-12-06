@@ -9,6 +9,16 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-06
+
+- Fix the findings of the code review before launch · Requested by: owner · Made by: Claude Code session …KjXFrY · ab6b21d
+- Record the member platform decisions · Requested by: owner · Made by: Claude Code session …KjXFrY · a15215c
+- Add membership billing through Whop and member campaigns · Requested by: owner · Made by: Claude Code session …KjXFrY · 3ad14ca
+- Add member accounts, the member home, the join page and adding members by hand · Requested by: owner · Made by: Claude Code session …KjXFrY · 9434f1a
+- Add the member modules area with progress · Requested by: owner · Made by: Claude Code session …KjXFrY · 77f791e
+- Add the eleven member modules as text · Requested by: owner · Made by: Claude Code session …KjXFrY · 9a34951
+- Add member tables, settings and the member guard · Requested by: owner · Made by: Claude Code session …KjXFrY · f0ea7e0
+
 ## 2026-12-02
 
 - Clippers earn the internal campaign budget; the client budget only changes the client report. DALU recounted · Requested by: owner · Made by: Claude Code session …oZc8T8 · a218c0b
