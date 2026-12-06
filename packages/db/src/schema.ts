@@ -1244,7 +1244,10 @@ export const memberCampaignRequests = pgTable(
     title: text('title').notNull(),
     brief: text('brief').notNull().default(''),
     contentUrl: text('content_url'),
-    platforms: text('platforms').array().notNull().default(sql`'{}'::text[]`),
+    platforms: text('platforms')
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
     // What the member pays. The fee comes off it; the rest is the budget clippers are paid from.
     budgetCents: cents('budget_cents').notNull().default(0),
     feeBps: integer('fee_bps').notNull().default(0),
@@ -1268,6 +1271,9 @@ export const memberCampaignRequests = pgTable(
     index('member_campaign_requests_status').on(t.status, t.createdAt),
     check('member_campaign_requests_kind_check', inList('kind', MEMBER_CAMPAIGN_KINDS)),
     check('member_campaign_requests_status_check', inList('status', MEMBER_CAMPAIGN_STATUSES)),
-    check('member_campaign_requests_money_check', sql`budget_cents >= 0 and fee_cents >= 0 and creator_budget_cents >= 0 and fee_cents + creator_budget_cents = budget_cents`),
+    check(
+      'member_campaign_requests_money_check',
+      sql`budget_cents >= 0 and fee_cents >= 0 and creator_budget_cents >= 0 and fee_cents + creator_budget_cents = budget_cents`,
+    ),
   ],
 )
