@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-06
 
+- Add the schema snapshot for the member tables so the migration check passes · Requested by: owner · Made by: Claude Code session …KjXFrY · 4650646
 - Fix the findings of the code review before launch · Requested by: owner · Made by: Claude Code session …KjXFrY · ab6b21d
 - Record the member platform decisions · Requested by: owner · Made by: Claude Code session …KjXFrY · a15215c
 - Add membership billing through Whop and member campaigns · Requested by: owner · Made by: Claude Code session …KjXFrY · 3ad14ca
