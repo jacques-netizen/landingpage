@@ -30,6 +30,7 @@ export async function requireMember(next = '/member'): Promise<Member> {
   if (!viewer) redirect(`/sign-in?next=${encodeURIComponent(next)}`)
   const membership = await getMembership(viewer.id)
   const isStaff = viewer.roles.length > 0
-  if (!membershipIsActive(membership) && !isStaff) redirect('/join')
+  if (!membershipIsActive(membership) && !isStaff)
+    redirect(next === '/member' ? '/join' : `/join?next=${encodeURIComponent(next)}`)
   return { viewer, membership, isStaff }
 }

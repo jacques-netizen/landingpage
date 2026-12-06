@@ -21,6 +21,13 @@ export async function proxy(req: NextRequest) {
     url.pathname = route.path
     return NextResponse.rewrite(url)
   }
+  // The member area's layout sends people to sign in or to /join and back to the page they asked for;
+  // layouts cannot see the path, so it is passed on here (always overwritten, never trusted from outside).
+  if (/^\/member(\/|$)/.test(req.nextUrl.pathname)) {
+    const headers = new Headers(req.headers)
+    headers.set('x-mde-member-path', req.nextUrl.pathname)
+    return NextResponse.next({ request: { headers } })
+  }
   if (!STAFF_PATH.test(req.nextUrl.pathname)) return NextResponse.next()
 
   const isApi = req.nextUrl.pathname.startsWith('/api/')

@@ -21,4 +21,5 @@ export const EMAIL_SUBJECT: Record<NotificationKind, string> = {
   view_proof: 'An update on your view proof',
   payout_method_changed: 'A clipper changed their payout method',
   staff_message: 'A message from the team',
+  membership: 'An update on your membership',
 }

@@ -22,6 +22,7 @@ export type NotificationKind =
   | 'view_proof'
   | 'payout_method_changed'
   | 'staff_message'
+  | 'membership'
 
 export async function notify(
   d: DbOrTx,

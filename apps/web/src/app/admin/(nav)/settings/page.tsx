@@ -1,8 +1,10 @@
-import { db } from '@mde/db'
+import { db, getSettings } from '@mde/db'
 import { listReasonCodes } from '@mde/submissions'
 import { EmptyState } from '@mde/ui'
 import { requireStaff } from '@/server/guard'
 import { AdminPage } from '../_components/ui'
+import { bpsToPercent, priceLabel } from '@/member/progress'
+import { MemberSettingsForm } from './member-settings'
 import { ReasonCodeRow } from './reason-code-row'
 
 export const dynamic = 'force-dynamic'
@@ -11,7 +13,7 @@ export const dynamic = 'force-dynamic'
 // thresholds, templates, terms versions and staff roles join in Phase 5. Admin only.
 export default async function SettingsPage() {
   await requireStaff('admin', '/admin/settings')
-  const codes = await listReasonCodes(db())
+  const [codes, s] = await Promise.all([listReasonCodes(db()), getSettings(db())])
   return (
     <AdminPage title="Settings" lead="Admin only. Every change is written to the audit log.">
       <section aria-labelledby="reason-codes">
@@ -38,6 +40,19 @@ export default async function SettingsPage() {
             )}
           </div>
         </div>
+      </section>
+      <section aria-labelledby="membership" className="mt-12">
+        <h2 id="membership" className="m-0 font-app text-[16px] font-semibold">
+          Membership
+        </h2>
+        <p className="mt-1 mb-4 max-w-[640px] text-[13px] text-muted-2">
+          The monthly price, the smallest budget for a member's own campaign, and the share of it the company keeps.
+        </p>
+        <MemberSettingsForm
+          price={priceLabel(s.member_price_cents).slice(1)}
+          min={priceLabel(s.member_campaign_min_cents).slice(1)}
+          fee={bpsToPercent(s.member_campaign_fee_bps)}
+        />
       </section>
     </AdminPage>
   )
