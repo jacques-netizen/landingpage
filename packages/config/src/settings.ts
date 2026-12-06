@@ -34,6 +34,11 @@ export const settingsSchema = z.object({
   // terms (https://www.soundcharts.com/en/terms) forbid its data in a paid service to third parties without
   // written permission, so it stays false until that permission is in hand. Admin screens always show it.
   music_client_display_allowed: z.object({ soundcharts: z.boolean() }),
+  // Members (owner, 2026-12-06). Price of the membership per month, the smallest budget a member can
+  // launch a campaign with, and the share of a member's campaign budget the company keeps.
+  member_price_cents: z.number().int().positive(),
+  member_campaign_min_cents: z.number().int().positive(),
+  member_campaign_fee_bps: z.number().int().min(0).max(10000),
 })
 
 export type Settings = z.infer<typeof settingsSchema>
@@ -66,4 +71,9 @@ export const SETTINGS_DEFAULTS: Settings = {
   bio_code_prefix: 'MDE',
   require_staff_2fa: true,
   music_client_display_allowed: { soundcharts: false },
+  // $50 a month and a $500 minimum are the owner's (2026-12-06). 20% is the figure the owner floated on
+  // 2026-12-02 and has not confirmed; change it in Admin, Settings.
+  member_price_cents: 5000,
+  member_campaign_min_cents: 50000,
+  member_campaign_fee_bps: 2000,
 }

@@ -1173,3 +1173,101 @@ export const musicJobRuns = pgTable(
     check('music_job_runs_status_check', sql`status in ('running','ok','failed')`),
   ],
 )
+
+// ---------- Members (owner, 2026-12-06: the $50 a month membership) ----------
+// A member is a normal user with an active membership row. Membership comes from Whop (a paid
+// subscription) or from staff (granted by hand in the admin). Members read the modules, set up their
+// own campaigns and see the coaching page under /member.
+
+export const MEMBERSHIP_STATUSES = ['active', 'past_due', 'cancelled'] as const
+export const MEMBERSHIP_SOURCES = ['staff', 'whop'] as const
+
+export const memberships = pgTable(
+  'memberships',
+  {
+    userId: uuid('user_id')
+      .primaryKey()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    status: text('status').notNull().default('active'),
+    source: text('source').notNull(),
+    // Whop's id for the subscription (mem_...), when it came from Whop.
+    whopMembershipId: text('whop_membership_id').unique(),
+    // End of the paid period Whop last reported. Null for staff grants (no end).
+    currentPeriodEnd: tz('current_period_end'),
+    grantedBy: uuid('granted_by').references(() => users.id),
+    note: text('note'),
+    ...timestamps,
+  },
+  () => [
+    check('memberships_status_check', inList('status', MEMBERSHIP_STATUSES)),
+    check('memberships_source_check', inList('source', MEMBERSHIP_SOURCES)),
+  ],
+)
+
+// One row per lesson a member marked done. lesson_key is "<module slug>/<lesson slug>".
+export const lessonProgress = pgTable(
+  'lesson_progress',
+  {
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    lessonKey: text('lesson_key').notNull(),
+    completedAt: tz('completed_at').notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.lessonKey] })],
+)
+
+// A campaign a member asked for. self_serve: the member pays the budget and staff approve it before it
+// goes live. large: an application for the done-for-you team, no payment here.
+export const MEMBER_CAMPAIGN_KINDS = ['self_serve', 'large'] as const
+export const MEMBER_CAMPAIGN_STATUSES = [
+  'draft',
+  'awaiting_payment',
+  'paid',
+  'approved',
+  'rejected',
+  'live',
+  'refunded',
+  'submitted',
+  'contacted',
+] as const
+
+export const memberCampaignRequests = pgTable(
+  'member_campaign_requests',
+  {
+    id: id(),
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id),
+    kind: text('kind').notNull(),
+    status: text('status').notNull().default('draft'),
+    title: text('title').notNull(),
+    brief: text('brief').notNull().default(''),
+    contentUrl: text('content_url'),
+    platforms: text('platforms').array().notNull().default(sql`'{}'::text[]`),
+    // What the member pays. The fee comes off it; the rest is the budget clippers are paid from.
+    budgetCents: cents('budget_cents').notNull().default(0),
+    feeBps: integer('fee_bps').notNull().default(0),
+    feeCents: cents('fee_cents').notNull().default(0),
+    creatorBudgetCents: cents('creator_budget_cents').notNull().default(0),
+    rateCentsPer1000: integer('rate_cents_per_1000'),
+    // Large campaign applications only.
+    company: text('company'),
+    phone: text('phone'),
+    goal: text('goal'),
+    whopPaymentId: text('whop_payment_id').unique(),
+    paidAt: tz('paid_at'),
+    reviewedBy: uuid('reviewed_by').references(() => users.id),
+    reviewedAt: tz('reviewed_at'),
+    staffNote: text('staff_note'),
+    campaignId: uuid('campaign_id').references(() => campaigns.id),
+    ...timestamps,
+  },
+  (t) => [
+    index('member_campaign_requests_user').on(t.userId, t.createdAt),
+    index('member_campaign_requests_status').on(t.status, t.createdAt),
+    check('member_campaign_requests_kind_check', inList('kind', MEMBER_CAMPAIGN_KINDS)),
+    check('member_campaign_requests_status_check', inList('status', MEMBER_CAMPAIGN_STATUSES)),
+    check('member_campaign_requests_money_check', sql`budget_cents >= 0 and fee_cents >= 0 and creator_budget_cents >= 0 and fee_cents + creator_budget_cents = budget_cents`),
+  ],
+)

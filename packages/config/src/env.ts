@@ -51,6 +51,10 @@ export const envSchema = z.object({
   WHOP_COMPANY_ID: optional,
   WHOP_API_URL: z.string().url().default('https://api.whop.com/api/v1'),
   WHOP_WEBHOOK_SECRET: optional,
+  // Members (owner, 2026-12-06): the Whop plan (plan_...) of the $50 a month membership. With it and
+  // the WHOP_ values above, /join sells the membership through Whop checkout and members can pay a
+  // campaign budget by card. Unset: staff add members by hand and card payment is not offered.
+  WHOP_MEMBER_PLAN_ID: optional,
   SENTRY_DSN: optional,
   // Claude writes and edits the campaign reports (owner brief, 2026-10-26).
   ANTHROPIC_API_KEY: optional,
