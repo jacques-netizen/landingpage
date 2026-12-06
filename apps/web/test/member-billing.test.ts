@@ -134,6 +134,13 @@ describe('membership events', () => {
     expect(await membership(ids.other)).toBeUndefined()
   })
 
+  it('refuses a new membership that does not name the plan at all (code review, 2026-12-06)', async () => {
+    await send(
+      memEvent('membership.activated', { id: 'mem_no_plan', status: 'active', metadata: { user_id: ids.other } }),
+    )
+    expect(await membership(ids.other)).toBeUndefined()
+  })
+
   it('ignores an unknown user and a missing user id', async () => {
     await send(
       memEvent('membership.activated', { id: 'mem_ghost', status: 'active', metadata: { user_id: randomUUID() } }),
@@ -150,6 +157,16 @@ describe('membership events', () => {
     expect(await countNotes(ids.member, 'membership')).toBe(3)
   })
 
+  it('does not switch an ended membership back on from a late "updated" event, only from "activated"', async () => {
+    expect((await membership(ids.member))!.status).toBe('cancelled')
+    await send(memEvent('membership.updated', { id: 'mem_A', status: 'active', variant_id: 'plan_member' }))
+    expect((await membership(ids.member))!.status).toBe('cancelled')
+    await send(memEvent('membership.activated', { id: 'mem_A', status: 'active', variant_id: 'plan_member' }))
+    expect((await membership(ids.member))!.status).toBe('active')
+    await send(memEvent('membership.deactivated', { id: 'mem_A', status: 'canceled', variant_id: 'plan_member' }))
+    expect((await membership(ids.member))!.status).toBe('cancelled')
+  })
+
   it('never cancels a staff grant for a different Whop membership, or for its own', async () => {
     await sql`insert into memberships (user_id, status, source, granted_by) values (${ids.granted}, 'active', 'staff', ${ids.admin})`
     // A Whop membership this row does not hold.
@@ -162,7 +179,14 @@ describe('membership events', () => {
     )
     expect(await membership(ids.granted)).toMatchObject({ status: 'active', source: 'staff' })
     // They also pay through Whop: the staff grant stays, the Whop membership is noted.
-    await send(memEvent('membership.activated', { id: 'mem_G', status: 'active', metadata: { user_id: ids.granted } }))
+    await send(
+      memEvent('membership.activated', {
+        id: 'mem_G',
+        status: 'active',
+        variant_id: 'plan_member',
+        metadata: { user_id: ids.granted },
+      }),
+    )
     expect(await membership(ids.granted)).toMatchObject({
       status: 'active',
       source: 'staff',

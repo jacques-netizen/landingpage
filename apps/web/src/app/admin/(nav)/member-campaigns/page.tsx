@@ -74,7 +74,7 @@ const COLUMNS: Column<Row>[] = [
 export default async function MemberCampaignsQueue({ searchParams }: { searchParams: Promise<{ show?: string }> }) {
   await requireStaff('money', '/admin/member-campaigns')
   const { show } = await searchParams
-  const filter: QueueFilter = show && show in QUEUE_FILTERS ? (show as QueueFilter) : 'review'
+  const filter: QueueFilter = show && Object.hasOwn(QUEUE_FILTERS, show) ? (show as QueueFilter) : 'review'
   const d = db()
   await syncLive(d)
   const [rows, counts] = await Promise.all([listQueue(d, filter), queueCounts(d)])

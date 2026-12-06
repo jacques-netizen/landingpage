@@ -11,11 +11,8 @@ export const dynamic = 'force-dynamic'
 
 type Params = { params: Promise<{ module: string; lesson: string }> }
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const { module, lesson } = await params
-  const found = getLesson(module, lesson)
-  return { title: `${found?.lesson.title ?? 'Lesson'} | Maison d'Élites` }
-}
+// One fixed title: a signed-out visitor is redirected, and must not learn a lesson's name from the tab.
+export const metadata: Metadata = { title: "Modules | Maison d'Élites" }
 
 function Neighbour({
   dir,

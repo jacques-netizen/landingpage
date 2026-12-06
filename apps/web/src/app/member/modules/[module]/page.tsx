@@ -7,10 +7,8 @@ import { BackLink, LessonList, lessonsDone, PrimaryLink, ProgressLine } from '..
 
 export const dynamic = 'force-dynamic'
 
-export async function generateMetadata({ params }: { params: Promise<{ module: string }> }): Promise<Metadata> {
-  const m = getModule((await params).module)
-  return { title: `${m?.title ?? 'Module'} | Maison d'Élites` }
-}
+// One fixed title: a signed-out visitor is redirected, and must not learn a lesson's name from the tab.
+export const metadata: Metadata = { title: "Modules | Maison d'Élites" }
 
 // One module: its lessons with done marks, and a button to start or carry on.
 export default async function ModulePage({ params }: { params: Promise<{ module: string }> }) {

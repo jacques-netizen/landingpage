@@ -166,6 +166,10 @@ export async function handleMemberBillingEvent(event: WhopEvent): Promise<Billin
   const type = str(event.type)
   const data = obj(event.data)
   if (!type || !data) return 'ignored'
+  // Off until the owner switches member billing on (all four Whop values, the plan included). Without
+  // this, the webhook secret production already has for payouts would let any signed membership or
+  // payment event through (code review, 2026-12-06).
+  if (!membershipCheckoutEnabled()) return 'ignored'
   if (type === 'membership.activated' || type === 'membership.deactivated' || type === 'membership.updated')
     return membershipEvent(type, data)
   if (type === 'payment.succeeded') return paymentSucceeded(data)
@@ -178,7 +182,7 @@ async function membershipEvent(type: string, m: Obj): Promise<BillingOutcome> {
   if (!whopId?.startsWith('mem_')) return 'ignored'
   const plan = str(m.variant_id) ?? str(obj(m.plan)?.id) ?? str(m.plan_id)
   const ourPlan = env().WHOP_MEMBER_PLAN_ID
-  if (plan && ourPlan && plan !== ourPlan) return 'not_our_plan'
+  if (!ourPlan || (plan && plan !== ourPlan)) return 'not_our_plan'
   const target =
     type === 'membership.activated'
       ? (ourMembershipStatus(str(m.status)) ?? 'active')
@@ -197,6 +201,9 @@ async function membershipEvent(type: string, m: Obj): Promise<BillingOutcome> {
       .where(eq(tables.memberships.whopMembershipId, whopId))
       .for('update')
     let row = byWhop ?? null
+    // A Whop membership we have not seen before must name our plan. One we already hold was checked
+    // when it was first saved, so a later event without the plan field still applies to it.
+    if (!row && plan !== ourPlan) return 'not_our_plan'
     if (!row && target !== 'cancelled') {
       if (!metaUser || !UUID.test(metaUser)) return 'unknown_user'
       const [u] = await tx.select({ id: tables.users.id }).from(tables.users).where(eq(tables.users.id, metaUser))
@@ -223,6 +230,9 @@ async function membershipEvent(type: string, m: Obj): Promise<BillingOutcome> {
     // or another Whop membership is never cancelled by it.
     if (!row) return 'no_match'
     const before = { status: row.status, source: row.source, whopMembershipId: row.whopMembershipId }
+    // An ended membership (ended by Whop, or removed by staff) is only switched back on by Whop's
+    // "activated" event, never by an "updated" one, which can arrive late or out of order.
+    if (row.status === 'cancelled' && target !== 'cancelled' && type !== 'membership.activated') return 'ignored'
     const staffGrant = row.source === 'staff' && row.status !== 'cancelled'
     let next: { status: string; source: string; whopMembershipId: string | null; currentPeriodEnd: Date | null }
     if (staffGrant) {

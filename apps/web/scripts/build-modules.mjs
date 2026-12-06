@@ -438,12 +438,16 @@ function splitCells(inner) {
 export function buildModules(dir) {
   const errors = []
   const modules = []
-  const names = fs.existsSync(dir)
-    ? fs
-        .readdirSync(dir)
-        .filter((f) => f.endsWith('.md'))
-        .sort()
-    : []
+  // A missing folder is an error, not zero modules: a build must never ship an empty member area.
+  if (!fs.existsSync(dir))
+    return {
+      modules: [],
+      errors: [new ContentError(path.relative(process.cwd(), dir) || dir, 1, 'The modules folder is missing.')],
+    }
+  const names = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith('.md'))
+    .sort()
   for (const name of names) {
     const full = path.join(dir, name)
     const shown = path.relative(process.cwd(), full) || name

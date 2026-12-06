@@ -274,9 +274,12 @@ describe('buildModules over a folder', () => {
     expect(text).toMatch(/02-beta\.md:1: Module slug "beta" is also used by 08-beta\.md/)
   })
 
-  it('an empty or missing folder gives no modules and no errors', () => {
+  it('an empty folder gives no modules and no errors; a missing folder is an error', () => {
     expect(buildModules(tmp())).toEqual({ modules: [], errors: [] })
-    expect(buildModules(path.join(tmp(), 'missing'))).toEqual({ modules: [], errors: [] })
+    const missing = buildModules(path.join(tmp(), 'missing'))
+    expect(missing.modules).toEqual([])
+    expect(missing.errors).toHaveLength(1)
+    expect(String(missing.errors[0].message ?? missing.errors[0])).toContain('missing')
   })
 
   it('the script reads MODULES_DIR, writes MODULES_OUT, and fails loudly on a bad file', () => {

@@ -5,6 +5,7 @@ import { parseDollarsToCents } from '@mde/money/dollars'
 import { revalidatePath } from 'next/cache'
 import { percentToBps } from '@/member/progress'
 import { requireStaff } from '@/server/guard'
+import { rateLimit } from '@/server/rate-limit'
 
 export type MemberSettingsState = { error?: string; ok?: string }
 
@@ -18,6 +19,8 @@ export async function saveMemberSettingsAction(
   form: FormData,
 ): Promise<MemberSettingsState> {
   const viewer = await requireStaff('admin', '/admin/settings')
+  if (!(await rateLimit(`member-settings:${viewer.id}`, 120, 3600)))
+    return { error: 'Too many changes in a short time. Wait a moment and try again.' }
   const price = parseDollarsToCents(String(form.get('price') ?? ''))
   if (!price.ok || price.cents <= 0) return { error: 'Enter the monthly price in dollars, like 50.' }
   const min = parseDollarsToCents(String(form.get('min') ?? ''))
