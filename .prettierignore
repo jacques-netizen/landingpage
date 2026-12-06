@@ -10,3 +10,6 @@ packages/db/migrations/**
 pnpm-lock.yaml
 apps/web/src/styles/fonts.css
 apps/web/src/reports/reference/
+# Member modules: the markdown follows its own strict format and the TypeScript is generated from it.
+apps/web/content/
+apps/web/src/member/modules/content.generated.ts
