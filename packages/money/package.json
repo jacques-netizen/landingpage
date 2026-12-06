@@ -5,7 +5,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./quote": "./src/fees.ts",
-    "./dollars": "./src/dollars.ts"
+    "./dollars": "./src/dollars.ts",
+    "./member-split": "./src/member-split.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",

@@ -127,6 +127,7 @@ Set the same values on the web and worker services.
 | `ADMIN_EMAIL` | Comma-separated addresses that become admin when they sign in |
 | `BRAND_NAME`, `LEGAL_ENTITY`, `CONTACT_EMAIL`, `SUPPORT_DISCORD_URL` | Shown in the interface and emails |
 | `BUSINESS_ADDRESS` | The company postal address, printed in every email footer (one line) |
+| `WHOP_API_KEY`, `WHOP_COMPANY_ID`, `WHOP_WEBHOOK_SECRET`, `WHOP_API_URL`, `WHOP_MEMBER_PLAN_ID` | Whop: clipper payouts, and card payments in (the membership plan and member campaign budgets; webhook `APP_URL/api/whop/webhook`). Unset: no Whop, staff add members and mark budgets paid by hand |
 | `STRIPE_*`, `PAYPAL_*`, `META_*`, `TIKTOK_*`, `SENTRY_DSN` | Reserved; not in use yet |
 
 Test-only, never in production: `MOCK_PROVIDER`, `MOCK_PROVIDER_FILE`, `EMAIL_DEV_OUTBOX`,
