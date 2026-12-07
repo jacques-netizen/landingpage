@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-07
 
+- Health check can report database storage: size, biggest tables, write-ahead log and replication slots · Requested by: owner · Made by: Claude Code session …oZc8T8 · bc3e504
 - CI: give the member tests their database addresses with CI's password · Requested by: owner · Made by: Claude Code session …oZc8T8 · 1a1ca40
 - Sign-in no longer crashes when the email service refuses; the page says why · Requested by: owner · Made by: Claude Code session …oZc8T8 · 0de1383
 - Add a calls calendar where members say if they are joining · Requested by: owner · Made by: Claude Code session …KjXFrY · e970c1f
