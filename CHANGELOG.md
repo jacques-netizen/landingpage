@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-07
 
+- Add a calls calendar where members say if they are joining · Requested by: owner · Made by: Claude Code session …KjXFrY · e970c1f
 - Let staff add a member by email when they have no account yet · Requested by: owner · Made by: Claude Code session …KjXFrY · 9165390
 - Convert the other ten modules to steps with diagrams, examples and quick checks · Requested by: owner · Made by: Claude Code session …KjXFrY · d20c30e
 - Show lessons as steps with diagrams, examples and saved answers; rebuild the Scripting module as the pilot · Requested by: owner · Made by: Claude Code session …KjXFrY · e5ce93c
