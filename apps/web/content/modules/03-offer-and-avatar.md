@@ -8,18 +8,17 @@ summary: You will have your offer written out in full, a detailed avatar of the 
 # Your offer
 > You write down the one thing you sell so clearly that a stranger understands it in one sentence.
 
-Everything you do later reads off two things: what you sell and who you sell it to. Which platform you pick, which references you study, what your scripts say and how you handle a sales conversation all come from here. If your offer is vague, all of that will be vague too.
+Everything later reads off two things: what you sell and who you sell it to. Your platform, your references, your scripts and your sales conversations all come from here. A vague offer makes all of that vague too.
 
-This module is a link through the whole membership, not a gate. You can start making content before every answer here is perfect. But the more of it you fill in, the sharper everything else gets.
+This module is a link through the whole membership, not a gate. You can start making content before every answer is perfect. But the more you fill in, the sharper everything else gets.
 
 ## The offer in one sentence
 
-Your offer is the one thing you sell, written so a stranger gets it in a sentence. It has four parts:
+Your offer is the one thing you sell, written so a stranger gets it in a sentence. It has four parts: who it is for, what they get, how it is delivered and what it costs.
 
-1. **Who it is for.**
-2. **What they get.**
-3. **How it is delivered.**
-4. **What it costs.**
+:::template Offer in one sentence
+I help [who it is for] get [what they get] through [how it is delivered], for [what it costs].
+:::
 
 ## Three ways to package the same skill
 
@@ -29,17 +28,20 @@ Your offer is the one thing you sell, written so a stranger gets it in a sentenc
 
 ## Start at the top
 
-Sell the highest-priced version first. Do your first few for free or close to free, to get proof. Proof is what every later sale runs on.
+Do not start with the cheap version and hope to move up.
 
-Do not start with the cheap version and hope to move up. The cheaper versions come later, for the people who cannot afford the top one.
+:::diagram Start at the top
+type: flow
+- Your first few :: Free or close to free, to get proof
+- The highest-priced version :: Sell it first. Proof is what every later sale runs on.
+- The cheaper versions :: Later, for people who cannot afford the top one
+:::
 
 ## How to fill in the questionnaire
 
-The offer questionnaire below is long on purpose, and it is split over this lesson and the next two. Answer in plain language. Be specific, use numbers and be honest. Where you can, use the exact words your clients use. If an answer changes for different kinds of clients, write down each version.
+The offer questionnaire is long on purpose, and it is split over this lesson and the next two. Answer in plain language. Be specific, use numbers and be honest. Where you can, use your clients' exact words. If an answer changes for different kinds of clients, write down each version.
 
-:::template Offer in one sentence
-I help [who it is for] get [what they get] through [how it is delivered], for [what it costs].
-:::
+## Part 1 of the questionnaire
 
 :::worksheet Offer questionnaire, part 1: the basics
 1. What core problem does your offer solve, in the client's own words?
@@ -79,6 +81,24 @@ I help [who it is for] get [what they get] through [how it is delivered], for [w
 35. Which results tell you a client is ready for more?
 :::
 
+## Check yourself
+
+:::quiz Quick check
+q: Which version of your offer do you sell first?
+- The cheapest, so more people can say yes
+- * The highest-priced, with your first few free or close to free to get proof
+- All three at once
+why: Proof is what every later sale runs on. The cheaper versions come later, for people who cannot afford the top one.
+:::
+
+:::quiz Quick check
+q: What are the four parts of your offer in one sentence?
+- * Who it is for, what they get, how it is delivered, what it costs
+- Your name, your story, your price, your guarantee
+- The problem, the platform, the price, the deadline
+why: Those four parts let a stranger understand what you sell in one sentence.
+:::
+
 :::action Do this now
 1. Write your offer in one sentence using the template.
 2. Read it to someone outside your field. If they cannot repeat it back, rewrite it.
@@ -88,30 +108,56 @@ I help [who it is for] get [what they get] through [how it is delivered], for [w
 # Your mechanism, and the old way versus the new way
 > You explain how your offer gets results, and why your way beats the way people do it now.
 
-Your mechanism is how your offer produces results. People need to understand it well enough to believe it will work for them. But a mechanism on its own is easy to copy and easy to ignore. It becomes powerful when you set it against the way people do things now: the old way versus the new way.
+Your mechanism is how your offer produces results. People need to understand it well enough to believe it will work for them. But a mechanism on its own is easy to copy and easy to ignore. It becomes powerful when you set it against the way people do things now.
 
 ## Old way versus new way
 
-Every buyer is stuck at an obstacle. They want to get from where they are to where they want to be, but something is in the way. If there were nothing in the way, they would already be there.
+Every buyer is stuck at an obstacle between where they are and where they want to be. If nothing were in the way, they would already be there.
 
-They are stuck because they are using the old way: the habits and beliefs most people in their position follow. Your offer is the new way. It gets them past the obstacle.
+:::diagram Old way versus new way
+type: compare
+left: The old way
+right: The new way
+- The habits and beliefs most people in their position follow :: Your offer
+- Keeps them stuck at the obstacle :: Gets them past it
+- Costs them every day they keep doing it :: Backed by proof: your mechanism, your stories, your results
+:::
 
-When you write it out, you:
+## How to write it out
 
-1. **State the old belief clearly,** the way your buyer would say it.
-2. **Point out what is wrong with it.**
-3. **Describe the frustration** of pushing against the obstacle with the old way. The pain lives in the gap between where they are and where they want to be.
-4. **Show what the old way is costing them,** every day they keep doing it.
-5. **Bring in the new belief,** and back it with proof: your mechanism, your stories, your results.
+The pain lives in the gap between where they are and where they want to be.
+
+:::diagram Five moves, in order
+type: flow
+- State the old belief :: Clearly, the way your buyer would say it
+- Point out what is wrong with it
+- Describe the frustration :: Of pushing against the obstacle with the old way
+- Show what it costs :: Every day they keep doing it
+- Bring in the new belief :: Backed by proof: your mechanism, your stories, your results
+:::
 
 ## One enemy, or two extremes
 
-Your old way can take one of two shapes:
+Your old way takes one of two shapes: one wrong view that your new way is against, or two opposite extremes, both wrong, with your new way as the path between them. Your enemy from your brand story is the old way.
 
-- **One wrong view,** and your new way is against it.
-- **Two opposite extremes,** both wrong, and your new way is the path between them.
+:::recall Your enemy, from your brand story
+from: identity-and-brand-story/your-brand-story-mission-enemy-challenges/brand-story
+questions: 3, 4, 5
+empty: You have not filled in your brand story yet. Your enemy there is the old way here.
+:::
 
-This connects to the enemy you wrote in your brand story. Your enemy is the old way.
+## Both shapes, made up
+
+:::diagram Made-up examples of both shapes
+type: compare
+left: The old way
+right: The new way
+- Do the books once a year when tax is due :: Ten minutes a week, so you always know where your money is
+- Every video must be perfectly produced, or just talk to the camera with no plan :: Simple phone videos, built on references that are already proven to work
+note: Made up. Row one is one wrong view, for an accountant who serves small shops. Row two is two extremes, for a content coach.
+:::
+
+## Write your old way and new way
 
 :::template Old way versus new way
 The old way: Most [type of buyer] believe [old belief], so they [what they do].
@@ -127,13 +173,7 @@ The new way: Instead, [new belief], so you [new action].
 Why to believe it: [proof: a result, a story, or how your mechanism works].
 :::
 
-:::example Hypothetical old way versus new way
-These are made up to show the two shapes.
-
-One wrong view, for an accountant who serves small shops: the old way is "do the books once a year when tax is due". The new way is "ten minutes a week, so you always know where your money is".
-
-Two extremes, for a content coach: one extreme says "every video must be perfectly produced", the other says "just talk to the camera with no plan". The new way sits between them: simple phone videos, built on references that are already proven to work.
-:::
+## Part 2 of the questionnaire
 
 :::worksheet Offer questionnaire, part 2: how it works
 1. Describe, at a high level, how your offer produces results. Use no brand names.
@@ -164,6 +204,24 @@ Two extremes, for a content coach: one extreme says "every video must be perfect
 26. What would make the offer ten times better?
 :::
 
+## Check yourself
+
+:::quiz Quick check
+q: Why are your buyers stuck?
+- They do not want the outcome enough
+- * They are using the old way: the habits and beliefs most people in their position follow
+- They have not found the right platform
+why: The old way keeps them at the obstacle. Your offer is the new way that gets them past it.
+:::
+
+:::quiz Quick check
+q: When does a mechanism become powerful?
+- When it has a clever name
+- * When you set it against the old way
+- When you keep it secret
+why: On its own a mechanism is easy to copy and easy to ignore. Set against the old way, it shows why your way beats what people do now.
+:::
+
 :::action Do this now
 1. Fill in the old way versus new way template for your main buyer.
 2. Decide: is your enemy one wrong view, or two extremes? Write one sentence on why.
@@ -173,29 +231,41 @@ Two extremes, for a content coach: one extreme says "every video must be perfect
 # Proof, objections and positioning
 > You collect your proof, prepare for doubts, and decide what you want to be known for.
 
-People do not buy because you tell them you are good. They buy because they see proof and because their doubts are answered before they say them. This lesson collects both, and pins down the one idea you want people to remember about you.
+People do not buy because you tell them you are good. They buy because they see proof and their doubts are answered before they say them. This lesson collects both, and pins down the one idea you want people to remember about you.
 
 ## Proof
 
-Proof is any real result you can show. Case studies, client quotes, numbers, screenshots. A case study is strongest when it shows the full arc: where the client started, what you did, what changed and how long it took.
+Proof is any real result you can show: case studies, client quotes, numbers, screenshots. A case study is strongest when it shows the full arc.
 
-Only use quotes with permission. Tag each quote to the pain it solved or the result it describes, so you know where to use it.
+:::diagram The full arc of a case study
+type: flow
+- Where the client started
+- What you did
+- What changed
+- How long it took
+:::
 
-Write down your proof gaps too. If you have no proof for a promise you make, either get that proof or stop making the promise.
+Only use quotes with permission. Tag each to the pain it solved or the result it describes, so you know where to use it. Write down your proof gaps too: if you have no proof for a promise, get the proof or stop making the promise.
 
 ## Objections
 
-Every buyer has doubts. Most of them come up again and again. Behind every objection is a fear. If you answer only the words of the objection and not the fear behind it, the doubt stays.
+Every buyer has doubts, and most come up again and again. Behind every objection is a fear. Answer only the words and not the fear, and the doubt stays.
 
-Write down the objections you hear most, the fear behind each, and a short answer backed by proof. Then think about what you can say early, in your content and your conversations, so the objection never comes up at all.
+:::diagram From objection to answer
+type: flow
+- The objection :: The words you hear most
+- The fear behind it :: What they are really worried about
+- A short answer :: Backed by proof
+- Say it early :: In your content and conversations, so it never comes up
+:::
 
-## Positioning
+## Positioning, before and after
 
 Positioning is the one sentence you want people to remember about you, and the space you want to own in their head. It connects to your brand story: the enemy you fight, the old way you are against.
 
-## Before and after
-
 The clearest way to show your offer is the change it creates. Describe the before and the after so vividly that a buyer sees their own life in it. Use their words, not yours.
+
+## Part 3 of the questionnaire
 
 :::worksheet Offer questionnaire, part 3: proof and positioning
 1. List your top five best results, with numbers.
@@ -230,12 +300,32 @@ The clearest way to show your offer is the change it creates. Describe the befor
 30. What questions should they ask but do not?
 :::
 
+## Proof check
+
 :::checklist Proof check
 - Every number I use is real and I can show where it came from
 - Every client quote has permission
 - Each quote is tagged to a pain or a result
 - I have a short case study with a start, a middle and an end
 - I have listed my proof gaps
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: Why answer the fear behind an objection, not just its words?
+- Because the words do not matter
+- * If you answer only the words, the doubt stays
+- Because fears are easier to answer
+why: Behind every objection is a fear. Answer the fear, backed by proof, and the doubt goes.
+:::
+
+:::quiz Quick check
+q: You make a promise you have no proof for. What do you do?
+- Keep making it and hope nobody asks
+- * Get that proof, or stop making the promise
+- Use a result from someone else in your field
+why: Write down your proof gaps. Either fill them or drop the promise.
 :::
 
 :::action Do this now
@@ -247,25 +337,40 @@ The clearest way to show your offer is the change it creates. Describe the befor
 # Your avatar: the one person you talk to
 > You describe your ideal buyer as one real person, not a group of statistics.
 
-Your avatar is the one person you are talking to in every post, every message and every call. Not a demographic like "women aged 25 to 40". A person: what they complain about, what they want, what they believe, what words they use and where they spend time online.
+Your avatar is the one person you are talking to in every post, every message and every call.
 
-When you write for everyone, nobody feels spoken to. When you write for one person, the people like that person feel you are reading their mind.
+:::diagram A demographic versus a person
+type: compare
+left: A demographic
+right: A person
+- "Women aged 25 to 40" :: What they complain about, what they want and what they believe
+- A group of statistics :: The words they use and where they spend time online
+- Written for everyone, so nobody feels spoken to :: Written for one, so people like them feel you are reading their mind
+:::
 
 ## More than one avatar
 
-You can have more than one avatar if you sell to more than one kind of buyer. Each one gets its own full profile. Do not blend them into one.
+If you sell to more than one kind of buyer, you can have more than one avatar. Each gets its own full profile. Do not blend them into one.
 
 ## The person you do not want
 
-Just as you have an ideal buyer, you have the opposite: the people you do not want to work with. Write them down too. Knowing who you are not for makes your content sharper and saves you time in sales conversations.
+You also have the opposite of your ideal buyer: the people you do not want to work with. Write them down too. Knowing who you are not for makes your content sharper and saves you time in sales conversations.
 
 ## The avatar picks your platform
 
-Your avatar decides where you post. The platform they spend their time on is the one you pick. This is the one platform you focus on in your 120 day plan.
+The platform your avatar spends their time on is the one you pick. It is the one platform in your 120 day plan.
+
+:::recall Your platform, from your 120 day plan
+from: start-here/your-120-day-plan/your-120-day-plan
+questions: 3, 4
+empty: You have not filled in your 120 day plan yet. Check your platform there once you know your avatar.
+:::
 
 ## How to fill it in
 
-The avatar questionnaire is split over this lesson and the next. Answer from real conversations where you can. If you have had sales calls or messages with buyers, look back at them for their exact words. Where you are guessing, mark it as a guess, and replace it with real answers as you have more conversations.
+The avatar questionnaire is split over this lesson and the next. Answer from real conversations where you can: look back at sales calls or messages with buyers for their exact words. Where you are guessing, mark it as a guess, and replace it with real answers as you have more conversations.
+
+## Part 1 of the avatar questionnaire
 
 :::worksheet Avatar questionnaire, part 1: who they are and what they want
 1. What specific type of business or person do you serve?
@@ -299,11 +404,31 @@ The avatar questionnaire is split over this lesson and the next. Answer from rea
 29. Whose approval do they want?
 :::
 
+## The person you do not want
+
 :::worksheet The person you do not want
 1. Who are the worst clients or customers you could have?
 2. What do they say or do that warns you early?
 3. Why do they not get results with you?
 4. What content of yours would they like, that you should stop making?
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: Which of these is an avatar?
+- Women aged 25 to 40
+- * One person: what they complain about, want and believe, the words they use and where they spend time online
+- Everyone who might buy from you
+why: An avatar is one person, not a demographic. Write for one person and people like them feel you are reading their mind.
+:::
+
+:::quiz Quick check
+q: You sell to two very different kinds of buyer. What do you do?
+- Blend them into one avatar
+- * Give each its own full avatar
+- Pick one and ignore the other
+why: You can have more than one avatar. Each gets its own full profile.
 :::
 
 :::action Do this now
@@ -316,7 +441,7 @@ The avatar questionnaire is split over this lesson and the next. Answer from rea
 # How your avatar thinks and talks
 > You capture your avatar's beliefs, habits and exact words, and give them a colour that guides your tone.
 
-Knowing what your avatar wants is not enough. You also need to know what they believe, how they decide, and the exact words they use. That is what lets your content sound like it was written by one of them.
+Knowing what your avatar wants is not enough. You also need what they believe, how they decide and the exact words they use. That is what makes your content sound like one of them wrote it.
 
 ## Beliefs and decisions
 
@@ -324,25 +449,27 @@ Every buyer has beliefs that keep them stuck and doubts about whether your way w
 
 ## Their exact words
 
-Write down the words your avatar uses to describe their problems, their goals, success and failure. Use those words in your hooks and scripts. People stop scrolling when they hear their own words.
+Write down the words your avatar uses for their problems, their goals, success and failure. Use those words in your hooks and scripts. People stop scrolling when they hear their own words.
 
 ## The colours
 
-You can give each avatar a colour: red, yellow, green or blue. The colour is a simple label for how this person comes across with other people, so you can pick the right tone for your content and your conversations.
+You can give each avatar a colour: red, yellow, green or blue. It is a simple label for how this person comes across with others, so you can pick the right tone for your content and conversations.
 
-The colours rest on two personality traits that research links to how people behave with others:
+The colours rest on two personality traits that research links to how people behave with others: how outgoing they are (talkative, assertive, energetic at one end, quiet and reserved at the other) and how warm they are (warm and cooperative at one end, blunt and competitive at the other).
 
-- **How outgoing they are.** Talkative, assertive, energetic people are at one end. Quiet, reserved people are at the other.
-- **How warm they are.** Warm, cooperative people are at one end. Blunt, competitive people are at the other.
+:::diagram The four colours
+type: compare
+left: Outgoing, assertive
+right: Quieter, reserved
+- Yellow: outgoing and warm :: Green: warm, and quieter
+- Red: assertive, and more blunt than warm :: Blue: reserved, and not especially warm
+:::
 
-Where your avatar sits on those two gives the colour:
+## An estimate, not a test
 
-- **Yellow:** outgoing and warm.
-- **Red:** assertive, and more blunt than warm.
-- **Green:** warm, and quieter.
-- **Blue:** reserved, and not especially warm.
+The colour is your label, not a personality test. Studies have found that messages matched to a person's personality traits tend to persuade them more, so it is a useful guide for your tone. But it is an estimate. Place your avatar from their own words in real sales calls and messages, not from your guesses. If you are not sure, note two colours and decide once you have more conversations.
 
-The colour is your label, not a personality test. Studies have found that messages matched to a person's personality traits tend to persuade them more, so the colour is a useful guide for your tone. But it is an estimate. The best way to place your avatar is from their own words in real sales calls and messages, not from your guesses. If you are not sure, note two colours and decide once you have more conversations.
+## Part 2 of the avatar questionnaire
 
 :::worksheet Avatar questionnaire, part 2: how they think and talk
 1. Why might they not believe your approach works?
@@ -384,12 +511,40 @@ The colour is your label, not a personality test. Studies have found that messag
 37. What would a perfect, stress-free system feel like to them?
 :::
 
+## Your avatar's colour
+
 :::worksheet Your avatar's colour
 1. From real conversations: does my avatar talk a lot, push their opinion and bring a lot of energy? Or are they quiet and reserved? Quote two things they said.
 2. From real conversations: are they warm and cooperative, or blunt and competitive? Quote two things they said.
 3. My avatar's colour (or two colours, if unsure):
 4. What this means for my tone in content:
 5. How sure am I, and how many real conversations is this based on?
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: Why use your avatar's exact words in your hooks and scripts?
+- They are shorter than yours
+- * People stop scrolling when they hear their own words
+- Platforms reward certain words
+why: Their own words make your content sound like one of them wrote it.
+:::
+
+:::quiz Quick check
+q: Your avatar is warm and quieter. Which colour fits?
+- Yellow
+- Red
+- * Green
+why: Yellow is outgoing and warm, red is assertive and more blunt than warm, green is warm and quieter, blue is reserved and not especially warm.
+:::
+
+:::quiz Quick check
+q: What is the best way to place your avatar's colour?
+- Your own guess
+- * Their own words in real sales calls and messages
+- An online personality test
+why: The colour is an estimate. Real conversations place it better than guesses. If unsure, note two colours.
 :::
 
 :::action Do this now
@@ -405,41 +560,14 @@ Your avatar is never finished. The first version is your best guess. Every real 
 
 ## Feed it real conversations
 
-After every sales call or message thread with a buyer:
+Do this after every sales call or message thread with a buyer.
 
-1. Save the transcript or the messages.
-2. Pull out the language they used, their pains, their desires, their objections and anything that hints at their colour.
-3. Update your avatar with anything new.
-4. Write down what changed and the date, so you can see how your avatar moves over time.
-
-## Talk to your avatar
-
-You can use any AI assistant to talk to your avatar. Paste in your filled-in avatar and your real transcripts, then ask it questions in character: what would stop you from buying, what do you want in your own words, what did the last person who tried to sell to you get wrong. Use it to find objections and phrases you can save to your avatar.
-
-Do not use it to write your hooks or scripts. Those come from proven references, which you will learn in the ideation and scripting modules. Your avatar tells you what to say. References tell you how to shape it.
-
-## Content pillars: achievement, but challenge
-
-Your content pillars are the main situations your content speaks to. Write one for each kind of buyer who can pay you. Write each pillar as "achievement, but challenge": first a real achievement the buyer already has, then the challenge they still face.
-
-Why this shape? Leading with an achievement shows you see them as capable, not as a beginner. The challenge is the gap your offer closes. Together they make the buyer feel seen.
-
-:::template Talk to your avatar
-You are [avatar's made-up name], a [one line description from my avatar]. Here is everything I know about you: [paste your filled-in avatar questionnaire]. Here are real conversations with people like you: [paste transcripts or messages]. Stay in character and answer as this person would, in the words they use. Do not write hooks, scripts or posts. My question: [for example, what would stop you from buying an offer like mine?]
-:::
-
-:::template Content pillar
-You have [real achievement this buyer already has], but [the challenge they still face].
-:::
-
-:::example Hypothetical content pillars
-These are made up to show the shape.
-
-For a business coach: "You have built a business that pays the bills, but you are still the one doing everything."
-
-For a brand selling skincare: "You have a product your customers love, but nobody new is finding it."
-
-For an artist: "You have a loyal group of fans at your shows, but online nobody knows who you are."
+:::diagram After every conversation
+type: cycle
+- Save it :: The transcript or the messages
+- Pull out :: Their language, pains, desires, objections and hints at their colour
+- Update :: Your avatar, with anything new
+- Note it :: What changed and the date, so you see how your avatar moves
 :::
 
 :::checklist After every sales conversation
@@ -448,6 +576,91 @@ For an artist: "You have a loyal group of fans at your shows, but online nobody 
 - I updated my avatar
 - I noted what changed and the date
 - I checked whether my avatar's colour still fits
+:::
+
+## Talk to your avatar
+
+You can use any AI assistant to talk to your avatar. Paste in your filled-in avatar and your real transcripts, then ask it questions in character: what would stop you from buying, what do you want in your own words, what did the last person who tried to sell to you get wrong. Use it to find objections and phrases you can save to your avatar.
+
+:::chat A made-up session with your avatar
+you: You are a made-up owner of a small yoga studio. Here is my avatar and two real conversations. What would stop you from buying an offer like mine?
+ai: I have paid for marketing help before and nothing changed. I am scared of wasting money again.
+note: An objection and the fear behind it. Save both to your avatar.
+you: What do you want, in your own words?
+ai: I just want my evening classes full without spending every night on my phone.
+note: Their exact words. Save the phrase to your avatar.
+you: What did the last person who tried to sell to you get wrong?
+ai: They kept talking about followers. I do not care about followers. I care about people on the mats.
+:::
+
+## Hooks come from references
+
+Do not use the assistant to write your hooks or scripts. Those come from proven references, which you will learn in the ideation and scripting modules. Your avatar tells you what to say. References tell you how to shape it.
+
+## Have your avatar ready
+
+Paste these into the template below.
+
+:::recall Your avatar, part 1, from this module
+from: offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want
+empty: You have not filled this in yet. The assistant needs it to answer as your avatar.
+:::
+
+:::recall Your avatar, part 2, from this module
+from: offer-and-avatar/how-your-avatar-thinks-and-talks/avatar-questionnaire-part-2-how-they-think-and-talk
+empty: You have not filled this in yet. It gives the assistant your avatar's beliefs and exact words.
+:::
+
+## The template
+
+:::template Talk to your avatar
+You are [avatar's made-up name], a [one line description from my avatar]. Here is everything I know about you: [paste your filled-in avatar questionnaire]. Here are real conversations with people like you: [paste transcripts or messages]. Stay in character and answer as this person would, in the words they use. Do not write hooks, scripts or posts. My question: [for example, what would stop you from buying an offer like mine?]
+:::
+
+## Content pillars: achievement, but challenge
+
+Your content pillars are the main situations your content speaks to. Write one for each kind of buyer who can pay you, as "achievement, but challenge": first a real achievement the buyer already has, then the challenge they still face.
+
+Leading with an achievement shows you see them as capable, not as a beginner. The challenge is the gap your offer closes. Together they make the buyer feel seen.
+
+:::diagram Made-up content pillars
+type: compare
+left: You have
+right: But
+- A business that pays the bills :: You are still the one doing everything
+- A product your customers love :: Nobody new is finding it
+- A loyal group of fans at your shows :: Online nobody knows who you are
+note: Made up: a business coach, a brand selling skincare and an artist.
+:::
+
+## Write your pillars
+
+:::recall Who your buyers are, from your avatar
+from: offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want
+questions: 1, 2, 3, 16
+empty: You have not filled in your avatar yet. Their stage and their weekly frustration help you write each pillar.
+:::
+
+:::template Content pillar
+You have [real achievement this buyer already has], but [the challenge they still face].
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: What should you use an AI assistant playing your avatar for?
+- Writing your hooks and scripts
+- * Finding objections and phrases to save to your avatar
+- Deciding your price
+why: Your avatar tells you what to say. Hooks and scripts come from proven references.
+:::
+
+:::quiz Quick check
+q: Why does a content pillar lead with an achievement?
+- It makes the post longer
+- * It shows you see the buyer as capable, not as a beginner
+- Achievements get more likes
+why: The achievement makes them feel seen. The challenge after it is the gap your offer closes.
 :::
 
 :::action Do this now

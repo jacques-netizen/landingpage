@@ -24,7 +24,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This membership teaches one thing: how to get attention and customers from short-form content, on your own, without guessing. Every module gives you something to do the same day. You read a lesson, you fill in the worksheet or template, and you take the action at the end. Reading without doing will not move your numbers."
+                "text": "This membership teaches one thing: how to get attention and customers from short-form content, on your own, without guessing. Each lesson gives you something to do the same day: read, fill in the worksheet or template, take the action at the end. Reading without doing will not move your numbers."
               }
             ]
           },
@@ -32,7 +32,22 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The work is built around one idea: the Attention Engine. Think of it as everything that has to happen for a piece of content to exist and reach people. It has five parts, which we call pillars, and it sits on one foundation."
+                "text": "The work is built around the Attention Engine: everything that has to happen for a piece of content to exist and reach people. It has five parts, called pillars, and it sits on one foundation."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "The Attention Engine",
+            "shape": "stack",
+            "items": [
+              {
+                "label": "The five pillars",
+                "caption": "Ideation, formats, scripting, production, post-production"
+              },
+              {
+                "label": "Your brand",
+                "caption": "The foundation: your mission, your enemy, your challenges"
               }
             ]
           },
@@ -49,7 +64,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Before any pillar, there is your brand. Your brand is what people say about you when you are not in the room. It is the reputation and the things people link to your name."
+                "text": "Your brand is what people say about you when you are not in the room: your reputation, and the things people link to your name."
               }
             ]
           },
@@ -57,7 +72,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Content alone does not build trust. Anyone can copy your format, your hook or your tips. Nobody can copy who you are, what you have been through and what you are fighting for. That is why trust is built on a brand story: your mission, your enemy (the way things are now, which you are against) and the challenges you have overcome. If you skip this part, you can still get views, but people will have no reason to remember you or to buy from you."
+                "text": "Content alone does not build trust. Anyone can copy your format, your hook or your tips. Nobody can copy who you are, what you have been through and what you are fighting for. That is why trust is built on a brand story: your mission, your enemy (the way things are now, which you are against) and the challenges you have overcome."
               }
             ]
           },
@@ -65,7 +80,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "So the brand comes first. The Identity and brand story module and the Offer and avatar module are the ground the rest is built on."
+                "text": "Skip this and you can still get views, but people will have no reason to remember you or buy from you. So the brand comes first. The Identity and brand story module and the Offer and avatar module are the ground the rest is built on."
               }
             ]
           },
@@ -79,61 +94,45 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Each pillar feeds the next. A good idea in the wrong format will flop. A good script that is never recorded does nothing. A great video you never study teaches you nothing. The engine only runs when all five work."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Each pillar feeds the next",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Ideation.",
-                  "bold": true
-                },
-                {
-                  "text": " Finding ideas that are already proven to work, so you are not guessing. The research method you will learn is called Steal like a Surgeon: you study why a piece of content worked, not just what it looked like, and you keep only what matters."
-                }
-              ],
-              [
-                {
-                  "text": "Formats.",
-                  "bold": true
-                },
-                {
-                  "text": " Choosing the shape a piece of content takes, based on what is working for people like you and in nearby niches."
-                }
-              ],
-              [
-                {
-                  "text": "Scripting.",
-                  "bold": true
-                },
-                {
-                  "text": " Turning a proven reference into your own script: the hook, the body and the call to action."
-                }
-              ],
-              [
-                {
-                  "text": "Production.",
-                  "bold": true
-                },
-                {
-                  "text": " Recording. Being on camera, your energy, and getting a lot recorded in little time."
-                }
-              ],
-              [
-                {
-                  "text": "Post-production.",
-                  "bold": true
-                },
-                {
-                  "text": " Editing, posting, and reading your numbers so the next piece is better than the last."
-                }
-              ]
+              {
+                "label": "Ideation",
+                "caption": "Find ideas already proven to work, with Steal like a Surgeon"
+              },
+              {
+                "label": "Formats",
+                "caption": "Choose the shape, from what works for people like you and in nearby niches"
+              },
+              {
+                "label": "Scripting",
+                "caption": "Turn a proven reference into your own hook, body and call to action"
+              },
+              {
+                "label": "Production",
+                "caption": "Record: being on camera, your energy, a lot recorded in little time"
+              },
+              {
+                "label": "Post-production",
+                "caption": "Edit, post and read your numbers so the next piece is better"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Each pillar feeds the next. A good idea in the wrong format will flop. A good script that is never recorded does nothing. A great video that you never study teaches you nothing. The engine only runs when all five parts are working."
+                "text": "Steal like a Surgeon means you study why a piece of content worked, not just what it looked like, and keep only what matters."
               }
             ]
           },
@@ -150,7 +149,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You will also see a Campaigns page on this platform. Clipping is when a group of people post short clips of your content on their own pages and get paid for the views they bring. It is a way to spread content that already works. It is not a way to build a brand. The last lesson of this module explains when it makes sense for you."
+                "text": "You will also see a Campaigns page on this platform. Clipping is when a group of people post short clips of your content on their own pages and get paid for the views they bring. It spreads content that already works. It does not build a brand. The last lesson of this module explains when it makes sense for you."
               }
             ]
           },
@@ -167,66 +166,51 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Go in this order. Each step uses what you made in the step before."
+                "text": "Each step uses what you made in the step before."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Work through it in this order",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Start here",
-                  "bold": true
-                },
-                {
-                  "text": " (this module). Set your effort level and your 120 day plan."
-                }
-              ],
-              [
-                {
-                  "text": "Identity and brand story.",
-                  "bold": true
-                },
-                {
-                  "text": " Write your mission, your enemy, your challenges, your values and your reasons. This is what makes people trust you."
-                }
-              ],
-              [
-                {
-                  "text": "Offer and avatar.",
-                  "bold": true
-                },
-                {
-                  "text": " Write down exactly what you sell and exactly who you are talking to. Every later choice, from which platform to use to what your scripts say, is read off this."
-                }
-              ],
-              [
-                {
-                  "text": "The five pillar modules,",
-                  "bold": true
-                },
-                {
-                  "text": " in order: ideation, formats, scripting, production, post-production."
-                }
-              ],
-              [
-                {
-                  "text": "Everything after that,",
-                  "bold": true
-                },
-                {
-                  "text": " in the order it appears in your module list."
-                }
-              ]
+              {
+                "label": "Start here",
+                "caption": "Set your effort level and your 120 day plan"
+              },
+              {
+                "label": "Identity and brand story",
+                "caption": "Mission, enemy, challenges, values and reasons: what makes people trust you"
+              },
+              {
+                "label": "Offer and avatar",
+                "caption": "Exactly what you sell and exactly who you talk to; every later choice is read off this"
+              },
+              {
+                "label": "The five pillar modules",
+                "caption": "Ideation, formats, scripting, production, post-production"
+              },
+              {
+                "label": "Everything after that",
+                "caption": "In the order of your module list"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "You do not need to finish one module perfectly before you start the next. Your brand story and your avatar will keep changing as you learn more about yourself and your buyers. What matters is that you have a first version of each before you start making content, so your content is about something."
+                "text": "You do not need to finish a module perfectly before the next. Your brand story and avatar will keep changing as you learn about yourself and your buyers. What matters is a first version of each before you start making content, so your content is about something."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Before you move on"
               }
             ]
           },
@@ -269,6 +253,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "before-you-move-on",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What sits under the five pillars as their foundation?",
+            "options": [
+              "Clipping",
+              "Your brand",
+              "Your editing"
+            ],
+            "answer": 1,
+            "why": "Trust is built on a brand story: your mission, your enemy and your challenges. The five pillars are built on top of it."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Do you need to finish each module perfectly before starting the next?",
+            "options": [
+              "Yes, or your content will not work",
+              "No, but have a first version of your brand story and avatar before you start making content",
+              "No, you can skip the brand modules"
+            ],
+            "answer": 1,
+            "why": "Your brand story and avatar keep changing as you learn. A first version is enough to make your content about something."
           },
           {
             "type": "asset",
@@ -315,7 +332,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most people who say content does not work for them have posted a handful of times, on three platforms, with videos they spent days polishing. Then they stopped. The problem was never the content. It was not enough attempts in one place."
+                "text": "Most people who say content does not work for them posted a handful of times, on three platforms, with videos they spent days polishing. Then they stopped. The problem was never the content. It was not enough attempts in one place."
               }
             ]
           },
@@ -323,7 +340,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This lesson gives you three rules for effort. They are the baseline. Doing less than this and expecting results is like going to the gym twice and judging your body."
+                "text": "Here are three rules for effort. They are the baseline. Doing less and expecting results is like going to the gym twice and judging your body."
               }
             ]
           },
@@ -340,7 +357,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The Rule of 100 is a minimum level of activity. For content, that means about 100 posts a month. That is roughly three posts a day."
+                "text": "The Rule of 100 is a minimum level of activity. For content, that is about 100 posts a month, roughly three a day."
               }
             ]
           },
@@ -348,7 +365,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Why so many? Because you do not know in advance which posts will work. Nobody does. Each post is a test. The more tests you run, the faster you find out what your audience wants, and the faster you improve. Volume is how you learn."
+                "text": "Why so many? Nobody knows in advance which posts will work. Each post is a test. The more tests you run, the faster you learn what your audience wants and the faster you improve. Volume is how you learn."
               }
             ]
           },
@@ -356,7 +373,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The same rule works for other parts of a business, for example 100 outreach messages a day. The number is a floor, not a goal you hope to reach one day."
+                "text": "The same rule works elsewhere in a business, for example 100 outreach messages a day. The number is a floor, not a goal you hope to reach one day."
               }
             ]
           },
@@ -373,7 +390,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Pick one platform and stay on it. Do not spread yourself across four apps at once. Each platform has its own habits, and learning one well is hard enough."
+                "text": "Pick one platform and stay on it. Each platform has its own habits, and learning one well is hard enough."
               }
             ]
           },
@@ -381,15 +398,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Which platform? The one your ideal customer spends time on. You will work this out in the Offer and avatar module. Until then, choose the one you think your buyers use most."
+                "text": "Pick the one your ideal customer spends time on. You will work this out in the Offer and avatar module. Until then, choose the one you think your buyers use most."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "When to add a second platform",
+            "shape": "flow",
+            "items": [
               {
-                "text": "Stay on that one platform until your posts regularly reach somewhere around 10,000 to 30,000 views. Then, and only then, add a second one."
+                "label": "One platform",
+                "caption": "The one your buyers use most"
+              },
+              {
+                "label": "Post until",
+                "caption": "Your posts regularly reach about 10,000 to 30,000 views"
+              },
+              {
+                "label": "Then add a second",
+                "caption": "Only then"
               }
             ]
           },
@@ -406,7 +434,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Make lots of simple, low-cost content before you make anything expensive. A phone is enough. You do not need a studio, a film crew or a big editing budget to start."
+                "text": "Make lots of simple, low-cost content before anything expensive. A phone is enough. No studio, film crew or big editing budget needed."
               }
             ]
           },
@@ -414,7 +442,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Expensive production does not make an unproven idea work. Success earns you high-end production, not the other way round. Once you know which ideas and formats work for you, it can make sense to spend more on them. Before that, money spent on production is money spent guessing."
+                "text": "Expensive production does not make an unproven idea work. Success earns you high-end production, not the other way round. Once you know which ideas and formats work for you, spending more on them can make sense. Before that, money on production is money spent guessing."
               }
             ]
           },
@@ -431,7 +459,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Platforms care about one thing more than anything else: whether people keep viewing your video. A new video is first shown to a small test group. If fewer than half of them stay past the first three seconds, the platform stops pushing it. Likes matter less than people staying."
+                "text": "Platforms care most about whether people keep viewing. A new video is first shown to a small test group. If fewer than half stay past the first three seconds, the platform stops pushing it. Likes matter less than people staying."
               }
             ]
           },
@@ -439,7 +467,51 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "That means a simple video with a strong opening will beat a beautiful video with a slow one. And you only learn how to make strong openings by making many of them."
+                "text": "So a simple video with a strong opening beats a beautiful video with a slow one. And you only learn to make strong openings by making many of them."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Two ways to spend the same month"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "A made-up example: two coaches, one month",
+            "shape": "compare",
+            "left": "Person A",
+            "right": "Person B",
+            "rows": [
+              {
+                "left": "Four polished videos with hired help",
+                "right": "Records on a phone, posts about three times a day"
+              },
+              {
+                "left": "Posted on four platforms",
+                "right": "Posted on one platform"
+              },
+              {
+                "left": "Four data points, spread across four places",
+                "right": "Around 100 data points in one place"
+              },
+              {
+                "left": "No idea which part worked",
+                "right": "Sees which openings kept people, which topics got comments and which posts did nothing"
+              }
+            ],
+            "note": "Made up to show the difference. Both are coaches. Person B starts month two with real answers."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your effort baseline"
               }
             ]
           },
@@ -484,35 +556,49 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 5
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "Two ways to spend the same month",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "This is a made-up example to show the difference."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Person A is a coach. They spend the month making four polished videos with hired help, and post them on four platforms. At the end of the month they have four data points, spread across four places, and no idea which part worked."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Person B is also a coach. They record on their phone and post about three times a day on one platform. At the end of the month they have around 100 data points in one place. They can see which openings kept people, which topics got comments and which posts did nothing. Their second month starts with real answers."
-                  }
-                ]
+                "text": "Check yourself"
               }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does the Rule of 100 mean for content?",
+            "options": [
+              "100 views on every post",
+              "About 100 posts a month, roughly three a day",
+              "100 followers before you post daily"
+            ],
+            "answer": 1,
+            "why": "The Rule of 100 is a minimum level of activity. For content, that is about 100 posts a month."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When should you add a second platform?",
+            "options": [
+              "After your first month",
+              "When your posts regularly reach about 10,000 to 30,000 views",
+              "As soon as you have recorded 100 videos"
+            ],
+            "answer": 1,
+            "why": "Stay on one platform until your posts regularly reach that range. Then, and only then, add a second."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why does a simple video with a strong opening beat a beautiful one with a slow opening?",
+            "options": [
+              "If fewer than half stay past three seconds, the platform stops pushing the video",
+              "Platforms prefer videos shot on phones",
+              "Likes matter more than people staying"
+            ],
+            "answer": 0,
+            "why": "A new video goes to a small test group first. If fewer than half stay past the first three seconds, it stops being pushed."
           },
           {
             "type": "asset",
@@ -559,9 +645,37 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Content results come slowly at first and then faster. If you judge yourself week by week, you will quit in the slow part. So you commit to a fixed period instead: 120 days. That is long enough to post a lot, learn from it and see real change."
+                "text": "Content results come slowly at first and then faster. Judge yourself week by week and you will quit in the slow part. So commit to a fixed period instead: 120 days. Long enough to post a lot, learn from it and see real change."
               }
             ]
+          },
+          {
+            "type": "diagram",
+            "title": "Your 120 days",
+            "shape": "timeline",
+            "items": [
+              {
+                "label": "Month 1",
+                "caption": "About 100 posts, then write down both numbers",
+                "weight": 1
+              },
+              {
+                "label": "Month 2",
+                "caption": "About 100 posts, then write down both numbers",
+                "weight": 1
+              },
+              {
+                "label": "Month 3",
+                "caption": "About 100 posts, then write down both numbers",
+                "weight": 1
+              },
+              {
+                "label": "Month 4",
+                "caption": "About 100 posts, then write down both numbers",
+                "weight": 1
+              }
+            ],
+            "note": "About 400 posts over the 120 days. Do not change the plan in the middle because one month was slow."
           },
           {
             "type": "heading",
@@ -576,7 +690,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "For your 120 days, track two numbers. Only two."
+                "text": "Track two numbers. Only two."
               }
             ]
           },
@@ -590,7 +704,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " How many posts you actually published. This is the number you control fully. If this number is low, nothing else matters yet."
+                  "text": " How many posts you actually published. You control this fully. If it is low, nothing else matters yet."
                 }
               ],
               [
@@ -599,7 +713,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " How many views all your posts got in the month. This tells you whether the work is reaching people."
+                  "text": " How many views all your posts got in the month. It tells you whether the work is reaching people."
                 }
               ]
             ]
@@ -608,7 +722,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Why these two? Posts made measures your effort. Monthly views measures the result of that effort. When posts are high and views are low, your ideas, openings or formats need work, and the pillar modules will help. When posts are low, the fix is simple: post more."
+                "text": "Posts made measures your effort. Monthly views measures its result."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "What the two numbers tell you",
+            "shape": "compare",
+            "left": "When this is true",
+            "right": "Do this",
+            "rows": [
+              {
+                "left": "Posts made is low",
+                "right": "Post more. The fix is simple."
+              },
+              {
+                "left": "Posts made is high, monthly views is low",
+                "right": "Work on your ideas, openings or formats. The pillar modules help."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Not a goal: the three second number"
               }
             ]
           },
@@ -616,7 +756,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You will also see other numbers on each video, such as how many people stayed past the first three seconds. Those are useful for improving one video. They are not your goals for the 120 days. Keep your goals to posts made and monthly views."
+                "text": "Each video also shows other numbers, such as how many people stayed past the first three seconds. Those help you improve one video. They are not your goals for the 120 days. Keep your goals to posts made and monthly views."
               }
             ]
           },
@@ -663,6 +803,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "Each month, write down both numbers. Do not change the plan in the middle because one month was slow."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Fill in your plan"
+              }
             ]
           },
           {
@@ -763,7 +912,55 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A plan only works if each week looks roughly the same. Use this checklist every week. Every item on it comes from a later module, so if something on the list does not make sense yet, it will once you get there."
+                "text": "A plan only works if each week looks roughly the same. Every part of this rhythm comes from a later module, so if something does not make sense yet, it will once you get there."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "One week, every week",
+            "shape": "cycle",
+            "items": [
+              {
+                "label": "Research",
+                "caption": "New references, in your niche and nearby niches"
+              },
+              {
+                "label": "Study",
+                "caption": "At least one reference closely: hook, body, call to action"
+              },
+              {
+                "label": "Script",
+                "caption": "Scripts for the coming week from those references"
+              },
+              {
+                "label": "Record",
+                "caption": "In batches, on your phone"
+              },
+              {
+                "label": "Post and check",
+                "caption": "About 25 posts on your one platform, then each video's numbers"
+              },
+              {
+                "label": "Trial reels",
+                "caption": "Your best videos again, with one small change"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your weekly checklist"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Go through this every week."
               }
             ]
           },
@@ -833,6 +1030,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which two numbers are your goals for the 120 days?",
+            "options": [
+              "Followers and likes",
+              "Posts made and monthly views",
+              "Monthly views and how many stayed past three seconds"
+            ],
+            "answer": 1,
+            "why": "Posts made measures your effort and monthly views measures its result. The three second number helps you improve one video, but it is not a goal."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your posts made are high but your monthly views are low. What needs work?",
+            "options": [
+              "Your ideas, openings or formats",
+              "Nothing, just wait",
+              "The number of platforms you post on"
+            ],
+            "answer": 0,
+            "why": "When posts are high and views are low, your ideas, openings or formats need work, and the pillar modules help with that."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -894,7 +1124,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "In a clipping campaign, many people, called clippers, take short pieces of your content and post them on their own pages. They are paid for the views their clips get, from a budget you set. You pay for results, not for a fixed number of clips."
+                "text": "Clippers take short pieces of your content and post them on their own pages. They are paid for the views their clips get, from a budget you set. You pay for results, not for a fixed number of clips."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "How a clipping campaign works",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Your content",
+                "caption": "What you already post"
+              },
+              {
+                "label": "Clippers",
+                "caption": "Post short pieces of it on their own pages"
+              },
+              {
+                "label": "Views",
+                "caption": "Paid for from a budget you set"
               }
             ]
           },
@@ -902,7 +1151,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "It is a way to spread your content far wider than your own account can. The Running a clipping campaign module explains exactly how campaigns work, what they cost and how to run one well."
+                "text": "It spreads your content far wider than your own account can. The Running a clipping campaign module explains how campaigns work, what they cost and how to run one well."
               }
             ]
           },
@@ -927,7 +1176,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Think of your brand as a car and clipping as a bigger engine. A bigger engine in a car with no wheels goes nowhere. If people find your clips, go to your profile and find nothing that makes them care, the attention is wasted. They leave and forget you."
+                "text": "Think of your brand as a car and clipping as a bigger engine. A bigger engine in a car with no wheels goes nowhere. If people find your clips, go to your profile and find nothing that makes them care, they leave and forget you."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "When clipping makes sense"
               }
             ]
           },
@@ -935,39 +1193,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "So clipping makes sense only when two things are already true:"
+                "text": "Clipping makes sense only when two things are true: your content is working, and your brand is working. If either is missing, spend your time on the modules first. Your money will go much further later."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Your content is working.",
-                  "bold": true
-                },
-                {
-                  "text": " Your own posts are getting views on your one platform, and you know which kinds of posts do best."
-                }
-              ],
-              [
-                {
-                  "text": "Your brand is working.",
-                  "bold": true
-                },
-                {
-                  "text": " When someone lands on your profile, they can see who you are, what you stand for and what you sell. Your brand story and your offer are clear."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "When clipping makes sense, and when it is wasted",
+            "shape": "compare",
+            "left": "Makes sense",
+            "right": "Wasted",
+            "rows": [
               {
-                "text": "If either one is missing, spend your time on the modules first. Your money will go much further later."
+                "left": "Your own posts get views on your one platform",
+                "right": "Your own posts are not getting views yet"
+              },
+              {
+                "left": "You know which kinds of posts do best",
+                "right": "You do not know what works for you yet"
+              },
+              {
+                "left": "Your profile shows who you are, what you stand for and what you sell",
+                "right": "People land on your profile and find nothing that makes them care"
+              },
+              {
+                "left": "Your brand story and your offer are clear",
+                "right": "You have no clear brand story or offer"
               }
             ]
           },
@@ -984,7 +1235,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Views are not the goal of a clipping campaign. They are the means. The reason to run one is what happens in your business during and after it. Before you start, decide what you will measure. For a brand that might be sign-ups and sales. For an artist it might be listeners and other people using their sound. For a coach it might be calls booked. Write it down before the campaign starts, so you can compare."
+                "text": "Views are the means, not the goal. The reason to run a campaign is what happens in your business during and after it. Decide what you will measure before you start: for a brand, sign-ups and sales; for an artist, listeners and other people using their sound; for a coach, calls booked. Write it down before the campaign starts, so you can compare."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Am I ready?"
               }
             ]
           },
@@ -1042,9 +1302,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If you ticked every box, read the Running a clipping campaign module, then use the Campaigns page. If you did not, that is normal at the start. Come back to this checklist at the end of your 120 days."
+                "text": "Ticked every box? Read the Running a clipping campaign module, then use the Campaigns page. If not, that is normal at the start. Come back to this checklist at the end of your 120 days."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does clipping do?",
+            "options": [
+              "It builds your brand",
+              "It makes your content better",
+              "It makes more people see what you already have"
+            ],
+            "answer": 2,
+            "why": "Clipping is distribution. It spreads what already works but does not make it any better."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why decide what you will measure before a campaign starts?",
+            "options": [
+              "So you can count the views",
+              "So you can compare what happens in your business during and after it",
+              "So the clippers know what to post"
+            ],
+            "answer": 1,
+            "why": "Views are the means, not the goal. Writing your business numbers down first lets you see what the campaign changed."
           },
           {
             "type": "asset",
@@ -1099,7 +1392,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most people who struggle with content think their problem is reach. They want more views. But many of them already get views and still do not sell. Their real problem is trust. People see them, then scroll on, because nothing tells them who this person is or why they should care."
+                "text": "Most people who struggle with content think their problem is reach. But many already get views and still do not sell. Their real problem is trust. People see them and scroll on, because nothing tells them who this person is or why they should care."
               }
             ]
           },
@@ -1116,7 +1409,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your brand is what people say about you when you are not in the room. It is your reputation, and all the things people link with your name. Everybody has one, whether they built it on purpose or not."
+                "text": "Your brand is what people say about you when you are not in the room: your reputation, and everything people link with your name. Everybody has one, built on purpose or not."
               }
             ]
           },
@@ -1124,7 +1417,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If you never show who you are, people fill the gap themselves, often with the wrong thing. If you only ever post tips or products, people link you with tips or products. And tips and products can be copied."
+                "text": "If you never show who you are, people fill the gap themselves, often with the wrong thing. If you only post tips or products, people link you with tips or products. And those can be copied."
               }
             ]
           },
@@ -1141,7 +1434,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Imagine two people selling a course on the same skill. Both post useful tips. A third person can copy those tips, copy the format, get the same views and sell the same thing. There is nothing to stop them."
+                "text": "Imagine two people selling a course on the same skill, both posting useful tips. A third person can copy the tips and the format, get the same views and sell the same thing."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "What can be copied, and what cannot",
+            "shape": "compare",
+            "left": "Anyone can copy",
+            "right": "Nobody can copy",
+            "rows": [
+              {
+                "left": "Your tips",
+                "right": "What you have been through"
+              },
+              {
+                "left": "Your format",
+                "right": "What you are fighting for"
+              },
+              {
+                "left": "Your product",
+                "right": "Why you do it"
               }
             ]
           },
@@ -1149,7 +1463,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "What nobody can copy is you: what you have been through, what you are fighting for and why. That is the part people attach to. When people know your story and see themselves in it, they stop comparing you on price and features. They follow you because of who you are."
+                "text": "That right-hand side is what people attach to. When they know your story and see themselves in it, they stop comparing you on price and features. They follow you because of who you are."
               }
             ]
           },
@@ -1171,14 +1485,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Trick versus love",
+            "shape": "compare",
+            "left": "The trick",
+            "right": "Love",
+            "rows": [
               {
-                "text": "The trick",
-                "bold": true
+                "left": "Paying for attention without building any connection",
+                "right": "Earning real fans by showing who you are"
               },
               {
-                "text": " is paying for attention without building any connection. Paying ads, influencers or shows to borrow their audience. You get attention, but it is rented. People see you, but they do not love you. When the money stops, so does the attention."
+                "left": "Paying ads, influencers or shows to borrow their audience",
+                "right": "People who know your story follow because they want to"
+              },
+              {
+                "left": "People see you, but they do not love you",
+                "right": "People relate to you"
+              },
+              {
+                "left": "Rented: when the money stops, so does the attention",
+                "right": "It keeps working for you, and it grows"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The story test"
               }
             ]
           },
@@ -1186,11 +1522,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Love",
-                "bold": true
-              },
-              {
-                "text": " is earning real fans by showing who you are. People who know your story and relate to it follow you because they want to. That attention keeps working for you, and it grows."
+                "text": "Think of someone whose work you love. You can probably tell their story: where they started, what they went through, what they stand for."
               }
             ]
           },
@@ -1198,7 +1530,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Here is a simple test. Think of someone whose work you love. You can probably tell their story: where they started, what they went through, what they stand for. Now ask yourself: if someone asked one of your followers to tell your story, could they? If the answer is no, your followers have no reason to relate to you. That is the gap this module closes."
+                "text": "Now: if someone asked one of your followers to tell your story, could they? If not, your followers have no reason to relate to you. That is the gap this module closes."
               }
             ]
           },
@@ -1215,57 +1547,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Trust is not something you can do directly. It is what happens when four things are in place:"
+                "text": "Trust is not something you can do directly. It is what happens when four things are in place. You need all four. This module gives you the first two and the tools for the other two."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Relatability:",
-                  "bold": true
-                },
-                {
-                  "text": " people see themselves in you."
-                }
-              ],
-              [
-                {
-                  "text": "Likability:",
-                  "bold": true
-                },
-                {
-                  "text": " people enjoy you and want to spend time with you."
-                }
-              ],
-              [
-                {
-                  "text": "Credibility:",
-                  "bold": true
-                },
-                {
-                  "text": " people believe you can do what you say."
-                }
-              ],
-              [
-                {
-                  "text": "Authority:",
-                  "bold": true
-                },
-                {
-                  "text": " people see you as someone who leads in your field."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "The four parts of trust",
+            "shape": "compare",
+            "left": "Your story builds",
+            "right": "Your proof and the useful content you give away build",
+            "rows": [
               {
-                "text": "Your story builds relatability and likability. Your proof and the useful content you give away build credibility and authority. You need all four. This module gives you the first two and the tools for the other two."
+                "left": "Relatability: people see themselves in you",
+                "right": "Credibility: people believe you can do what you say"
+              },
+              {
+                "left": "Likability: people enjoy you and want to spend time with you",
+                "right": "Authority: people see you as someone who leads in your field"
               }
             ]
           },
@@ -1282,7 +1581,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People want a guide who has already got where they want to go, or who has faced the same challenges they face now. You would not hire a fitness coach who is out of shape, or a dentist with bad teeth. Your story is how you show you are the right person to get someone from where they are to where they want to be."
+                "text": "People want a guide who has already got where they want to go, or who faces the same challenges they face now. You would not hire a fitness coach who is out of shape, or a dentist with bad teeth. Your story shows you are the right person to get someone from where they are to where they want to be."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Trust check"
               }
             ]
           },
@@ -1325,6 +1633,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "trust-check",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is the difference between the trick and love?",
+            "options": [
+              "The trick is free, love costs money",
+              "The trick pays for attention without connection, love earns real fans by showing who you are",
+              "They are two names for the same thing"
+            ],
+            "answer": 1,
+            "why": "Paid attention is rented and stops when the money stops. Fans who know your story keep following and it grows."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which parts of trust does your story build?",
+            "options": [
+              "Credibility and authority",
+              "Relatability and likability",
+              "Only authority"
+            ],
+            "answer": 1,
+            "why": "Your story builds relatability and likability. Your proof and the useful content you give away build credibility and authority."
           },
           {
             "type": "asset",
@@ -1376,15 +1717,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "The three parts"
-              }
-            ]
-          },
-          {
             "type": "list",
             "ordered": true,
             "items": [
@@ -1394,7 +1726,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Your purpose. What you are trying to change, and for whom. It is bigger than your sales targets."
+                  "text": " Your purpose: what you are trying to change, and for whom. Bigger than your sales targets."
                 }
               ],
               [
@@ -1403,7 +1735,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " The status quo you are fighting against. This is not a person. It is a way things are done, a belief, or a problem that keeps people stuck."
+                  "text": " The status quo you fight. Not a person: a way things are done, a belief, or a problem that keeps people stuck."
                 }
               ],
               [
@@ -1412,7 +1744,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " The obstacles you have overcome. These show your character."
+                  "text": " The obstacles you have overcome. They show your character."
                 }
               ]
             ]
@@ -1421,7 +1753,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you have all three, you are a leader taking people from where they are now to where they want to be, against something that stands in their way."
+                "text": "With all three, you are a leader taking people from where they are to where they want to be, against something that stands in their way."
               }
             ]
           },
@@ -1438,7 +1770,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A story about a challenge you overcame does something a claim cannot. If you say \"I am hard-working\", nobody believes you. If you tell the story of what you did when things went wrong, people decide for themselves that you are hard-working. And what people decide for themselves sticks. It hits even harder when other people tell your story for you."
+                "text": "A story about a challenge you overcame does something a claim cannot."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "A claim versus a story",
+            "shape": "compare",
+            "left": "A claim",
+            "right": "A story",
+            "rows": [
+              {
+                "left": "\"I am hard-working.\"",
+                "right": "What you did when things went wrong"
+              },
+              {
+                "left": "Nobody believes it",
+                "right": "People decide for themselves that you are hard-working"
+              },
+              {
+                "left": "You told them",
+                "right": "What people decide for themselves sticks"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "It hits even harder when other people tell your story for you."
               }
             ]
           },
@@ -1455,40 +1816,31 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You have lived through hundreds of events. If you share all of them with no shape, nobody can follow. That is not a story, it is a pile of facts."
+                "text": "You have lived through hundreds of events. Shared with no shape, they are a pile of facts, not a story. A story is two choices."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "A story is two choices:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "From a pile of facts to a story",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Which facts you put weight on.",
-                  "bold": true
-                },
-                {
-                  "text": " Pick the few challenges and moments that explain who you are today. Leave out the rest. This gives your story focus."
-                }
-              ],
-              [
-                {
-                  "text": "The order you put them in.",
-                  "bold": true
-                },
-                {
-                  "text": " Line them up so they lead somewhere. This gives your story direction, so people feel it is going somewhere they want to follow."
-                }
-              ]
+              {
+                "label": "Everything that happened",
+                "caption": "Hundreds of events, no shape"
+              },
+              {
+                "label": "Choose the facts",
+                "caption": "The few challenges and moments that explain who you are today. This gives focus."
+              },
+              {
+                "label": "Choose the order",
+                "caption": "Line them up so they lead somewhere. This gives direction."
+              },
+              {
+                "label": "Your story",
+                "caption": "People feel it is going somewhere they want to follow"
+              }
             ]
           },
           {
@@ -1504,32 +1856,38 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your enemy is usually one of two things:"
+                "text": "Your enemy is usually one of two shapes."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "One wrong way of seeing things",
-                  "bold": true
-                },
-                {
-                  "text": " that you are against. For example, the belief that you need a big budget before you can start."
-                }
-              ],
-              [
-                {
-                  "text": "Two opposite extremes,",
-                  "bold": true
-                },
-                {
-                  "text": " both wrong, with your way as the path between them. For example, one side says you must make perfect, polished videos, the other says just talk to the camera with no plan. Your way sits between them."
-                }
-              ]
+            "type": "diagram",
+            "title": "The two shapes of an enemy",
+            "shape": "compare",
+            "left": "One wrong view",
+            "right": "Two extremes",
+            "rows": [
+              {
+                "left": "One way of seeing things that you are against",
+                "right": "Two opposite extremes, both wrong"
+              },
+              {
+                "left": "For example, the belief that you need a big budget before you can start",
+                "right": "For example, perfect polished videos on one side, talking to camera with no plan on the other"
+              },
+              {
+                "left": "Your way is against it",
+                "right": "Your way is the path between them"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your brand story"
+              }
             ]
           },
           {
@@ -1598,6 +1956,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A made-up brand story"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "example",
             "title": "A hypothetical brand story",
@@ -1627,6 +1994,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 ]
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which of these can be your enemy?",
+            "options": [
+              "A competitor you do not like",
+              "A belief or a way things are done that keeps people stuck",
+              "Anyone who disagrees with you"
+            ],
+            "answer": 1,
+            "why": "Your enemy is the status quo you fight. It is not a person."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why tell the story of a challenge instead of saying \"I am hard-working\"?",
+            "options": [
+              "Stories are shorter",
+              "People decide for themselves that you are hard-working, and that sticks",
+              "Claims are not allowed on most platforms"
+            ],
+            "answer": 1,
+            "why": "Nobody believes a claim. When people draw the conclusion from your story themselves, it sticks."
           },
           {
             "type": "asset",
@@ -1673,59 +2073,62 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Anyone can ask an AI tool for a nice mission statement. That gives you words with nothing under them. The Why Cascade is how you add depth: you keep asking why, and you turn the answers into things you can show in your content."
+                "text": "Anyone can ask an AI tool for a nice mission statement. That gives you words with nothing under them. The Why Cascade adds depth: you keep asking why, and turn the answers into things you can show in your content."
               }
             ]
+          },
+          {
+            "type": "diagram",
+            "title": "The Why Cascade",
+            "shape": "stack",
+            "items": [
+              {
+                "label": "Capstone mission",
+                "caption": "The biggest thing you want to achieve, beyond views, leads, sales and clients"
+              },
+              {
+                "label": "Daughter missions",
+                "caption": "At most two supporting goals: the ways you will get there"
+              },
+              {
+                "label": "Core values",
+                "caption": "Revealed by the big challenges you have overcome"
+              },
+              {
+                "label": "Core reasons",
+                "caption": "Revealed by costly choices you made at a crossroads"
+              }
+            ],
+            "note": "Your content and your business are vehicles for the capstone mission."
           },
           {
             "type": "heading",
             "level": 2,
             "text": [
               {
-                "text": "The four levels"
+                "text": "Where values and reasons come from"
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Capstone mission.",
-                  "bold": true
-                },
-                {
-                  "text": " The biggest thing you want to achieve, above and beyond views, leads, sales and clients. Your content and your business are vehicles for it."
-                }
-              ],
-              [
-                {
-                  "text": "Daughter missions.",
-                  "bold": true
-                },
-                {
-                  "text": " At most two. These are the supporting goals that serve the capstone mission: the ways you will get there."
-                }
-              ],
-              [
-                {
-                  "text": "Core values.",
-                  "bold": true
-                },
-                {
-                  "text": " These are revealed by the big challenges you have overcome. Ask: why was I able to overcome this? The answer is a value."
-                }
-              ],
-              [
-                {
-                  "text": "Core reasons.",
-                  "bold": true
-                },
-                {
-                  "text": " These are revealed by costly choices you made at a crossroads, where you had to choose one road and something real was at stake. Ask: why did I choose this and not the other option? The answer is a reason."
-                }
-              ]
+            "type": "diagram",
+            "title": "Values and reasons",
+            "shape": "compare",
+            "left": "Core values",
+            "right": "Core reasons",
+            "rows": [
+              {
+                "left": "Come from big challenges you overcame",
+                "right": "Come from costly choices at a crossroads"
+              },
+              {
+                "left": "Ask: why was I able to overcome this?",
+                "right": "Ask: why did I choose this and not the other option?"
+              },
+              {
+                "left": "Only challenges that clearly shaped who you are today",
+                "right": "Only choices where something real was at stake"
+              }
             ]
           },
           {
@@ -1741,7 +2144,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People use the word \"values\" loosely, often to mean little more than what they like. Here a value means something exact: the thing that let you get through the hardest moments that made you who you are. That is why it is believable. You have proof of it from your own life."
+                "text": "People use \"values\" loosely, often to mean little more than what they like. Here a value means the thing that let you get through the hardest moments that made you who you are. That is why it is believable: you have proof of it from your own life."
               }
             ]
           },
@@ -1749,8 +2152,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Not every challenge counts. Many had no lasting effect on you. Pick the ones that clearly shaped the person you are today."
+                "text": "Not every challenge counts. Many had no lasting effect on you. Pick the ones that clearly shaped you."
               }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "You already listed your challenges in your brand story."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your challenges, from your brand story",
+            "from": "identity-and-brand-story/your-brand-story-mission-enemy-challenges/brand-story",
+            "empty": "You have not filled in your brand story yet. Your challenges there are where your values come from.",
+            "questions": [
+              5,
+              6,
+              7
             ]
           },
           {
@@ -1766,7 +2188,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A choice only reveals something about you when it cost you something. Choosing the safe job when it was easy says little. Turning down something real to follow your mission says a lot. The why behind that choice is a core reason, and it explains to people why you do what you do."
+                "text": "A choice only reveals something when it cost you something. Choosing the safe job when it was easy says little. Turning down something real to follow your mission says a lot. The why behind that choice is a core reason, and it explains to people why you do what you do."
               }
             ]
           },
@@ -1783,7 +2205,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your values and reasons are what you reflect back in your stories. Without them, people have no way to like you or relate to you. They are the start of Bond, Binge, Buy: people first bond with you, then they binge your content, then they buy. Bonding needs something real to bond with."
+                "text": "Your values and reasons are what you reflect back in your stories. Without them, people have no way to like you or relate to you. They are the start of Bond, Binge, Buy. Bonding needs something real to bond with."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Bond, Binge, Buy",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Bond",
+                "caption": "People bond with you through your values and reasons"
+              },
+              {
+                "label": "Binge",
+                "caption": "They binge your content"
+              },
+              {
+                "label": "Buy",
+                "caption": "Then they buy"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Fill in your Why Cascade"
               }
             ]
           },
@@ -1878,43 +2328,70 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 15
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "A hypothetical Why Cascade",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "This is made up to show how the levels connect."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "A fitness coach. Capstone mission: help parents stay strong enough to keep up with their kids into old age. Daughter missions: build a business that funds free sessions in their town, and build an audience large enough to change how parents think about their own health."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Challenge: came back from a serious injury that doctors said would end their training. Why they got through it: patience, one small step a day. Core value: patience."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Costly choice: left a well-paid office job, with a family to support, to coach full time. Why: they had seen their own parent lose the ability to play with grandchildren and did not want that for anyone else. Core reason: no parent should have to sit on the sidelines."
-                  }
-                ]
+                "text": "A made-up Why Cascade"
               }
             ]
+          },
+          {
+            "type": "diagram",
+            "title": "A made-up Why Cascade for a fitness coach",
+            "shape": "stack",
+            "items": [
+              {
+                "label": "Capstone mission",
+                "caption": "Help parents stay strong enough to keep up with their kids into old age"
+              },
+              {
+                "label": "Daughter missions",
+                "caption": "A business that funds free sessions in their town, and an audience large enough to change how parents think about their own health"
+              },
+              {
+                "label": "Core value: patience",
+                "caption": "Came back from a serious injury that doctors said would end their training, one small step a day"
+              },
+              {
+                "label": "Core reason: no parent should have to sit on the sidelines",
+                "caption": "Left a well-paid office job, with a family to support, after seeing their own parent lose the ability to play with grandchildren"
+              }
+            ],
+            "note": "Made up to show how the levels connect."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Where does a core value come from in the Why Cascade?",
+            "options": [
+              "From what you like",
+              "From asking why you were able to overcome a big challenge",
+              "From an AI tool's mission statement"
+            ],
+            "answer": 1,
+            "why": "A value here is what let you get through the hardest moments that made you who you are, so you have proof of it."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which choice reveals a core reason?",
+            "options": [
+              "Taking the safe job when it was easy",
+              "Turning down something real to follow your mission",
+              "Any choice you made last week"
+            ],
+            "answer": 1,
+            "why": "A choice only reveals something about you when it cost you something."
           },
           {
             "type": "asset",
@@ -1961,7 +2438,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most markets are crowded. People have heard every claim (\"I help you get more clients\"), every secret method and every big result before. Leading with those no longer cuts through. Identity-led messaging does."
+                "text": "Most markets are crowded. People have heard every claim (\"I help you get more clients\"), every secret method and every big result. Leading with those no longer cuts through. Identity-led messaging does."
               }
             ]
           },
@@ -1978,7 +2455,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Think of your message as a spear. The tip is what you lead with. It has to be sharp enough to get in. Your method and your proof still matter, but they sit behind the tip and give it force. A tip with no force will not fly. Force with no tip will not get in. You need both, and you need the right one at the front."
+                "text": "Think of your message as a spear. The tip is what you lead with, and it has to be sharp enough to get in. Your method and proof sit behind the tip and give it force. A tip with no force will not fly. Force with no tip will not get in. You need both, with the right one at the front."
               }
             ]
           },
@@ -1986,7 +2463,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you lead with only claims, only a method or only results, you sound like everyone else. When you lead with identity, you stand out."
+                "text": "Lead with only claims, a method or results, and you sound like everyone else. Lead with identity, and you stand out."
               }
             ]
           },
@@ -2003,57 +2480,38 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Here is the idea underneath:"
+                "text": "A person's reality comes from their actions. Their actions come from their beliefs. Their beliefs make up who they are."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "What a person's reality is built on",
+            "shape": "stack",
             "items": [
-              [
-                {
-                  "text": "A person's "
-                },
-                {
-                  "text": "reality",
-                  "bold": true
-                },
-                {
-                  "text": " right now comes from the actions they take every day."
-                }
-              ],
-              [
-                {
-                  "text": "Their "
-                },
-                {
-                  "text": "actions",
-                  "bold": true
-                },
-                {
-                  "text": " come from what they believe."
-                }
-              ],
-              [
-                {
-                  "text": "Their "
-                },
-                {
-                  "text": "beliefs",
-                  "bold": true
-                },
-                {
-                  "text": " make up who they are: their identity."
-                }
-              ]
+              {
+                "label": "Reality",
+                "caption": "Where they are right now"
+              },
+              {
+                "label": "Actions",
+                "caption": "What they do every day, which creates that reality"
+              },
+              {
+                "label": "Beliefs",
+                "caption": "What they believe, which drives those actions"
+              },
+              {
+                "label": "Identity",
+                "caption": "Who they are, made up of those beliefs"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "So to get someone from their current reality to the reality they want, they need new actions. To take new actions, they need new beliefs. And new beliefs and new actions make them a different person."
+                "text": "So to reach the reality they want, they need new actions. New actions need new beliefs. And new beliefs and new actions make them a different person."
               }
             ]
           },
@@ -2067,52 +2525,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Identity-led messaging",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Current identity.",
-                  "bold": true
-                },
-                {
-                  "text": " Who they are right now. Label it so sharply that they think: that is exactly how I see myself, I just never had the words."
-                }
-              ],
-              [
-                {
-                  "text": "New beliefs.",
-                  "bold": true
-                },
-                {
-                  "text": " What they need to believe instead."
-                }
-              ],
-              [
-                {
-                  "text": "New actions.",
-                  "bold": true
-                },
-                {
-                  "text": " What they will do once they believe it."
-                }
-              ],
-              [
-                {
-                  "text": "Desired reality.",
-                  "bold": true
-                },
-                {
-                  "text": " The outcome they already want."
-                }
-              ]
+              {
+                "label": "Current identity",
+                "caption": "Who they are now, labelled so sharply they think \"that is exactly me, I just never had the words\""
+              },
+              {
+                "label": "New beliefs",
+                "caption": "What they need to believe instead"
+              },
+              {
+                "label": "New actions",
+                "caption": "What they will do once they believe it"
+              },
+              {
+                "label": "Desired reality",
+                "caption": "The outcome they already want"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "You never create the desire. People already want the outcome. You cannot make someone want something. You can only channel what they already want. What you offer them is a new identity that makes that outcome reachable."
+                "text": "You never create the desire. You cannot make someone want something. You can only channel what they already want. What you offer is a new identity that makes that outcome reachable."
               }
             ]
           },
@@ -2129,7 +2568,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your message also says who you are. Lead with your own identity, your story and your mission, and let proof and method support it. That is what makes people trust that you are the person to take them on this change."
+                "text": "Your message also says who you are. Lead with your own identity, your story and your mission, and let proof and method support it. That is what makes people trust you to take them through this change."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your message"
               }
             ]
           },
@@ -2225,6 +2673,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 6
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A made-up message"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "example",
             "title": "A hypothetical identity-led message",
@@ -2280,6 +2737,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is the right order of the four parts?",
+            "options": [
+              "Desired reality, new actions, new beliefs, current identity",
+              "Current identity, new beliefs, new actions, desired reality",
+              "New beliefs, current identity, desired reality, new actions"
+            ],
+            "answer": 1,
+            "why": "You name who they are now, then the beliefs and actions that change, then the outcome they already want."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does your message do with the outcome people want?",
+            "options": [
+              "Creates a new desire in them",
+              "Channels the desire they already have",
+              "Ignores it and talks about your method"
+            ],
+            "answer": 1,
+            "why": "You cannot make someone want something. You offer a new identity that makes the outcome they already want reachable."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -2324,7 +2814,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Big wins and big challenges from the past make you credible. But they can also make you look finished, far ahead of your audience. What makes people relate to you is what is happening now. That is the messy middle."
+                "text": "Big wins and challenges from the past make you credible. But they can also make you look finished, far ahead of your audience. What makes people relate to you is what is happening now. That is the messy middle."
               }
             ]
           },
@@ -2341,15 +2831,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The messy middle is your current, everyday life while you build: the challenges you face this week, the sacrifices you are making, the things that are not working yet."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Showing it does two things."
+                "text": "The messy middle is your current, everyday life while you build: this week's challenges, the sacrifices you are making, the things that are not working yet. Showing it does two things."
               }
             ]
           },
@@ -2363,7 +2845,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " You are asking your audience to change. When they see you changing too, they know you practise what you preach."
+                  "text": " You ask your audience to change. When they see you changing too, they know you practise what you preach."
                 }
               ],
               [
@@ -2372,16 +2854,37 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Content only about business reaches only business owners. Content about what building costs you, such as time with family, friends, hobbies or rest, reaches anyone who works hard for something. Students, parents building a side business and athletes all know what sacrifice feels like."
+                  "text": " Anyone who works hard for something knows what sacrifice feels like."
                 }
               ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Who your content reaches",
+            "shape": "compare",
+            "left": "Content only about business",
+            "right": "Content about what building costs you",
+            "rows": [
+              {
+                "left": "About your business",
+                "right": "About the time with family, friends, hobbies or rest you give up"
+              },
+              {
+                "left": "Reaches only business owners",
+                "right": "Reaches anyone who works hard for something"
+              },
+              {
+                "left": "Business owners relate",
+                "right": "Students, parents building a side business and athletes relate too"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "A single honest paragraph about what you give up can turn into weeks of post ideas, because every sacrifice is its own topic. To turn these moments into posts, see the messy middle lesson in the Formats module."
+                "text": "One honest paragraph about what you give up can turn into weeks of post ideas, because every sacrifice is its own topic. To turn these moments into posts, see the messy middle lesson in the Formats module."
               }
             ]
           },
@@ -2398,7 +2901,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Content that everyone agrees with is content nobody remembers. When you share honest views that some people disagree with, you push some people away and pull others closer. The people who share your view will feel you speak for them. And those people make the best customers, because they already see the world the way you do."
+                "text": "Content everyone agrees with is content nobody remembers. Honest views some people disagree with push some away and pull others closer. The people who share your view feel you speak for them, and they make the best customers, because they already see the world the way you do."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Honest, not borrowed"
               }
             ]
           },
@@ -2406,15 +2918,37 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The key word is honest. A view only works if you really hold it. Asking an AI tool for \"ten controversial things to say\" gives you opinions you do not believe, and people can tell. Your honest views come from your own life: your challenges, your choices and your values. They are a window into you."
+                "text": "The key word is honest. A view only works if you really hold it."
               }
             ]
           },
           {
-            "type": "paragraph",
+            "type": "diagram",
+            "title": "Where your views come from",
+            "shape": "compare",
+            "left": "Borrowed",
+            "right": "Honest",
+            "rows": [
+              {
+                "left": "Asking an AI tool for ten controversial things to say",
+                "right": "Your own challenges, choices and values"
+              },
+              {
+                "left": "Opinions you do not believe, and people can tell",
+                "right": "Views you would defend, about things your audience cares about"
+              },
+              {
+                "left": "Trying to shock people",
+                "right": "Showing where you stand"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "Hold views you would defend, about things your audience cares about. You are not trying to shock people. You are trying to show where you stand."
+                "text": "Find your messy middle and your views"
               }
             ]
           },
@@ -2479,6 +3013,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 9
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Before you post an honest view"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "checklist",
             "title": "Before you post an honest view",
@@ -2517,6 +3060,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "before-you-post-an-honest-view",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why show your messy middle and not only your past wins?",
+            "options": [
+              "Past wins are not allowed in content",
+              "Current struggles make people relate to you, while past wins alone can make you look finished",
+              "It is easier to film"
+            ],
+            "answer": 1,
+            "why": "Big past wins make you credible but can put you far ahead of your audience. What is happening now is what people relate to."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Where should your polarising views come from?",
+            "options": [
+              "A list of controversial topics",
+              "Your own life: your challenges, choices and values",
+              "Whatever is trending this week"
+            ],
+            "answer": 1,
+            "why": "A view only works if you really hold it. People can tell when you do not."
           },
           {
             "type": "asset",
@@ -2563,7 +3139,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People decide in seconds whether to keep listening. An authority line is a short statement of your real proof, joined to who you are. You can use it in your profile, at the start of posts and when you introduce yourself."
+                "text": "People decide in seconds whether to keep listening. An authority line is a short statement of your real proof, joined to who you are. Use it in your profile, at the start of posts and when you introduce yourself."
               }
             ]
           },
@@ -2573,14 +3149,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "What goes into it"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "A strong authority line has two parts:"
               }
             ]
           },
@@ -2603,7 +3171,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Something true about you that makes the proof more striking or more human. Often this is a challenge or something else you were doing at the same time."
+                  "text": " Something true about you that makes the proof more striking or more human. Often a challenge, or something else you were doing at the same time."
                 }
               ]
             ]
@@ -2612,9 +3180,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The two together are stronger than either alone. Proof on its own sounds like everyone else. Identity on its own gives people no reason to believe you can help them. \"All while\" is a useful bridge: here is the result, all while this was also true about my life."
+                "text": "Proof alone sounds like everyone else. Identity alone gives people no reason to believe you can help. Together they are stronger. \"All while\" is a useful bridge: here is the result, all while this was also true about my life."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Weak and strong"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Made-up authority lines, weak and strong",
+            "shape": "compare",
+            "left": "Weak",
+            "right": "Strong",
+            "rows": [
+              {
+                "left": "Proof alone: \"I have shot product photos for 40 small brands.\"",
+                "right": "\"I have shot product photos for 40 small brands, all while working night shifts as a nurse.\""
+              },
+              {
+                "left": "Identity alone: \"I work full time in a shop and I love maths.\"",
+                "right": "\"I have helped 30 students pass their maths exams, all while working full time in a shop.\""
+              }
+            ],
+            "note": "Made up, a photographer and a maths tutor, to show the shape. The strong lines join proof and identity with \"all while\"."
           },
           {
             "type": "heading",
@@ -2629,7 +3224,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every word in your authority line must be true and something you can show. Never round up, never borrow someone else's result and never hint at clients you did not work with. One false claim will cost you more trust than a modest true one ever could. If your proof is small right now, use it anyway. Small and true beats big and doubtful."
+                "text": "Every word must be true and something you can show. Never round up, never borrow someone else's result, never hint at clients you did not work with. One false claim costs you more trust than a modest true one ever could. If your proof is small, use it anyway. Small and true beats big and doubtful."
               }
             ]
           },
@@ -2637,7 +3232,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If you have no client results yet, use what you do have: what you have built, what you have done, how long you have done it, or a result you got for yourself."
+                "text": "No client results yet? Use what you have: what you have built, what you have done, how long you have done it, or a result you got for yourself."
               }
             ]
           },
@@ -2651,10 +3246,62 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              [
+                {
+                  "text": "Profile bio:",
+                  "bold": true
+                },
+                {
+                  "text": " your strongest version, where people decide whether to follow you."
+                }
+              ],
+              [
+                {
+                  "text": "Start of teaching posts:",
+                  "bold": true
+                },
+                {
+                  "text": " a spoken version, so people know why to listen."
+                }
+              ]
+            ]
+          },
+          {
             "type": "paragraph",
             "text": [
               {
-                "text": "Put your strongest version in your profile bio, where people decide whether to follow you. Use a spoken version at the start of posts where you teach something, so people know why to listen. Keep the line the same everywhere for a while, so people start to link it with you. Update it as soon as you have a bigger real result."
+                "text": "Keep the line the same everywhere for a while, so people link it with you. Update it as soon as you have a bigger real result."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "You can draw the identity half from the challenges in your Why Cascade."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your challenges, from the Why Cascade",
+            "from": "identity-and-brand-story/the-why-cascade/why-cascade",
+            "empty": "You have not filled in your Why Cascade yet. Its challenges often make the identity half of your authority line.",
+            "questions": [
+              4,
+              6,
+              8
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your authority line"
               }
             ]
           },
@@ -2763,6 +3410,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 9
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "More made-up lines"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "example",
             "title": "Hypothetical authority lines",
@@ -2792,6 +3448,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 ]
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What two parts make a strong authority line?",
+            "options": [
+              "A big number and a bold promise",
+              "Real proof and something true about who you are",
+              "Your job title and your follower count"
+            ],
+            "answer": 1,
+            "why": "Proof alone sounds like everyone else and identity alone gives no reason to believe you. Together they are stronger."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your proof is small right now. What do you do?",
+            "options": [
+              "Round it up so it sounds better",
+              "Wait until you have a bigger result",
+              "Use it anyway, because small and true beats big and doubtful"
+            ],
+            "answer": 2,
+            "why": "One false claim costs more trust than a modest true one. Update the line as soon as you have a bigger real result."
           },
           {
             "type": "asset",
@@ -2846,7 +3535,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Everything you do later reads off two things: what you sell and who you sell it to. Which platform you pick, which references you study, what your scripts say and how you handle a sales conversation all come from here. If your offer is vague, all of that will be vague too."
+                "text": "Everything later reads off two things: what you sell and who you sell it to. Your platform, your references, your scripts and your sales conversations all come from here. A vague offer makes all of that vague too."
               }
             ]
           },
@@ -2854,7 +3543,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This module is a link through the whole membership, not a gate. You can start making content before every answer here is perfect. But the more of it you fill in, the sharper everything else gets."
+                "text": "This module is a link through the whole membership, not a gate. You can start making content before every answer is perfect. But the more you fill in, the sharper everything else gets."
               }
             ]
           },
@@ -2871,39 +3560,54 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your offer is the one thing you sell, written so a stranger gets it in a sentence. It has four parts:"
+                "text": "Your offer is the one thing you sell, written so a stranger gets it in a sentence. It has four parts: who it is for, what they get, how it is delivered and what it costs."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Who it is for.",
-                  "bold": true
-                }
-              ],
-              [
-                {
-                  "text": "What they get.",
-                  "bold": true
-                }
-              ],
-              [
-                {
-                  "text": "How it is delivered.",
-                  "bold": true
-                }
-              ],
-              [
-                {
-                  "text": "What it costs.",
-                  "bold": true
-                }
-              ]
-            ]
+            "type": "asset",
+            "kind": "template",
+            "title": "Offer in one sentence",
+            "body": [
+              {
+                "type": "paragraph",
+                "text": [
+                  {
+                    "text": "I help "
+                  },
+                  {
+                    "text": "who it is for",
+                    "blank": 0
+                  },
+                  {
+                    "text": " get "
+                  },
+                  {
+                    "text": "what they get",
+                    "blank": 1
+                  },
+                  {
+                    "text": " through "
+                  },
+                  {
+                    "text": "how it is delivered",
+                    "blank": 2
+                  },
+                  {
+                    "text": ", for "
+                  },
+                  {
+                    "text": "what it costs",
+                    "blank": 3
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              }
+            ],
+            "slug": "offer-in-one-sentence",
+            "fields": 4
           },
           {
             "type": "heading",
@@ -2960,15 +3664,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Sell the highest-priced version first. Do your first few for free or close to free, to get proof. Proof is what every later sale runs on."
+                "text": "Do not start with the cheap version and hope to move up."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Start at the top",
+            "shape": "flow",
+            "items": [
               {
-                "text": "Do not start with the cheap version and hope to move up. The cheaper versions come later, for the people who cannot afford the top one."
+                "label": "Your first few",
+                "caption": "Free or close to free, to get proof"
+              },
+              {
+                "label": "The highest-priced version",
+                "caption": "Sell it first. Proof is what every later sale runs on."
+              },
+              {
+                "label": "The cheaper versions",
+                "caption": "Later, for people who cannot afford the top one"
               }
             ]
           },
@@ -2985,54 +3700,18 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The offer questionnaire below is long on purpose, and it is split over this lesson and the next two. Answer in plain language. Be specific, use numbers and be honest. Where you can, use the exact words your clients use. If an answer changes for different kinds of clients, write down each version."
+                "text": "The offer questionnaire is long on purpose, and it is split over this lesson and the next two. Answer in plain language. Be specific, use numbers and be honest. Where you can, use your clients' exact words. If an answer changes for different kinds of clients, write down each version."
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "template",
-            "title": "Offer in one sentence",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "I help "
-                  },
-                  {
-                    "text": "who it is for",
-                    "blank": 0
-                  },
-                  {
-                    "text": " get "
-                  },
-                  {
-                    "text": "what they get",
-                    "blank": 1
-                  },
-                  {
-                    "text": " through "
-                  },
-                  {
-                    "text": "how it is delivered",
-                    "blank": 2
-                  },
-                  {
-                    "text": ", for "
-                  },
-                  {
-                    "text": "what it costs",
-                    "blank": 3
-                  },
-                  {
-                    "text": "."
-                  }
-                ]
+                "text": "Part 1 of the questionnaire"
               }
-            ],
-            "slug": "offer-in-one-sentence",
-            "fields": 4
+            ]
           },
           {
             "type": "asset",
@@ -3225,6 +3904,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 35
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which version of your offer do you sell first?",
+            "options": [
+              "The cheapest, so more people can say yes",
+              "The highest-priced, with your first few free or close to free to get proof",
+              "All three at once"
+            ],
+            "answer": 1,
+            "why": "Proof is what every later sale runs on. The cheaper versions come later, for people who cannot afford the top one."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What are the four parts of your offer in one sentence?",
+            "options": [
+              "Who it is for, what they get, how it is delivered, what it costs",
+              "Your name, your story, your price, your guarantee",
+              "The problem, the platform, the price, the deadline"
+            ],
+            "answer": 0,
+            "why": "Those four parts let a stranger understand what you sell in one sentence."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -3269,7 +3981,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your mechanism is how your offer produces results. People need to understand it well enough to believe it will work for them. But a mechanism on its own is easy to copy and easy to ignore. It becomes powerful when you set it against the way people do things now: the old way versus the new way."
+                "text": "Your mechanism is how your offer produces results. People need to understand it well enough to believe it will work for them. But a mechanism on its own is easy to copy and easy to ignore. It becomes powerful when you set it against the way people do things now."
               }
             ]
           },
@@ -3286,7 +3998,37 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every buyer is stuck at an obstacle. They want to get from where they are to where they want to be, but something is in the way. If there were nothing in the way, they would already be there."
+                "text": "Every buyer is stuck at an obstacle between where they are and where they want to be. If nothing were in the way, they would already be there."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Old way versus new way",
+            "shape": "compare",
+            "left": "The old way",
+            "right": "The new way",
+            "rows": [
+              {
+                "left": "The habits and beliefs most people in their position follow",
+                "right": "Your offer"
+              },
+              {
+                "left": "Keeps them stuck at the obstacle",
+                "right": "Gets them past it"
+              },
+              {
+                "left": "Costs them every day they keep doing it",
+                "right": "Backed by proof: your mechanism, your stories, your results"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "How to write it out"
               }
             ]
           },
@@ -3294,64 +4036,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "They are stuck because they are using the old way: the habits and beliefs most people in their position follow. Your offer is the new way. It gets them past the obstacle."
+                "text": "The pain lives in the gap between where they are and where they want to be."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "When you write it out, you:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Five moves, in order",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "State the old belief clearly,",
-                  "bold": true
-                },
-                {
-                  "text": " the way your buyer would say it."
-                }
-              ],
-              [
-                {
-                  "text": "Point out what is wrong with it.",
-                  "bold": true
-                }
-              ],
-              [
-                {
-                  "text": "Describe the frustration",
-                  "bold": true
-                },
-                {
-                  "text": " of pushing against the obstacle with the old way. The pain lives in the gap between where they are and where they want to be."
-                }
-              ],
-              [
-                {
-                  "text": "Show what the old way is costing them,",
-                  "bold": true
-                },
-                {
-                  "text": " every day they keep doing it."
-                }
-              ],
-              [
-                {
-                  "text": "Bring in the new belief,",
-                  "bold": true
-                },
-                {
-                  "text": " and back it with proof: your mechanism, your stories, your results."
-                }
-              ]
+              {
+                "label": "State the old belief",
+                "caption": "Clearly, the way your buyer would say it"
+              },
+              {
+                "label": "Point out what is wrong with it"
+              },
+              {
+                "label": "Describe the frustration",
+                "caption": "Of pushing against the obstacle with the old way"
+              },
+              {
+                "label": "Show what it costs",
+                "caption": "Every day they keep doing it"
+              },
+              {
+                "label": "Bring in the new belief",
+                "caption": "Backed by proof: your mechanism, your stories, your results"
+              }
             ]
           },
           {
@@ -3367,39 +4079,54 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your old way can take one of two shapes:"
+                "text": "Your old way takes one of two shapes: one wrong view that your new way is against, or two opposite extremes, both wrong, with your new way as the path between them. Your enemy from your brand story is the old way."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "One wrong view,",
-                  "bold": true
-                },
-                {
-                  "text": " and your new way is against it."
-                }
-              ],
-              [
-                {
-                  "text": "Two opposite extremes,",
-                  "bold": true
-                },
-                {
-                  "text": " both wrong, and your new way is the path between them."
-                }
-              ]
+            "type": "recall",
+            "title": "Your enemy, from your brand story",
+            "from": "identity-and-brand-story/your-brand-story-mission-enemy-challenges/brand-story",
+            "empty": "You have not filled in your brand story yet. Your enemy there is the old way here.",
+            "questions": [
+              2,
+              3,
+              4
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "This connects to the enemy you wrote in your brand story. Your enemy is the old way."
+                "text": "Both shapes, made up"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Made-up examples of both shapes",
+            "shape": "compare",
+            "left": "The old way",
+            "right": "The new way",
+            "rows": [
+              {
+                "left": "Do the books once a year when tax is due",
+                "right": "Ten minutes a week, so you always know where your money is"
+              },
+              {
+                "left": "Every video must be perfectly produced, or just talk to the camera with no plan",
+                "right": "Simple phone videos, built on references that are already proven to work"
+              }
+            ],
+            "note": "Made up. Row one is one wrong view, for an accountant who serves small shops. Row two is two extremes, for a content coach."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your old way and new way"
               }
             ]
           },
@@ -3531,33 +4258,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "Hypothetical old way versus new way",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "These are made up to show the two shapes."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "One wrong view, for an accountant who serves small shops: the old way is \"do the books once a year when tax is due\". The new way is \"ten minutes a week, so you always know where your money is\"."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Two extremes, for a content coach: one extreme says \"every video must be perfectly produced\", the other says \"just talk to the camera with no plan\". The new way sits between them: simple phone videos, built on references that are already proven to work."
-                  }
-                ]
+                "text": "Part 2 of the questionnaire"
               }
             ]
           },
@@ -3707,6 +4412,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 26
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why are your buyers stuck?",
+            "options": [
+              "They do not want the outcome enough",
+              "They are using the old way: the habits and beliefs most people in their position follow",
+              "They have not found the right platform"
+            ],
+            "answer": 1,
+            "why": "The old way keeps them at the obstacle. Your offer is the new way that gets them past it."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When does a mechanism become powerful?",
+            "options": [
+              "When it has a clever name",
+              "When you set it against the old way",
+              "When you keep it secret"
+            ],
+            "answer": 1,
+            "why": "On its own a mechanism is easy to copy and easy to ignore. Set against the old way, it shows why your way beats what people do now."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -3751,7 +4489,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People do not buy because you tell them you are good. They buy because they see proof and because their doubts are answered before they say them. This lesson collects both, and pins down the one idea you want people to remember about you."
+                "text": "People do not buy because you tell them you are good. They buy because they see proof and their doubts are answered before they say them. This lesson collects both, and pins down the one idea you want people to remember about you."
               }
             ]
           },
@@ -3768,7 +4506,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Proof is any real result you can show. Case studies, client quotes, numbers, screenshots. A case study is strongest when it shows the full arc: where the client started, what you did, what changed and how long it took."
+                "text": "Proof is any real result you can show: case studies, client quotes, numbers, screenshots. A case study is strongest when it shows the full arc."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "The full arc of a case study",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Where the client started"
+              },
+              {
+                "label": "What you did"
+              },
+              {
+                "label": "What changed"
+              },
+              {
+                "label": "How long it took"
               }
             ]
           },
@@ -3776,15 +4533,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Only use quotes with permission. Tag each quote to the pain it solved or the result it describes, so you know where to use it."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Write down your proof gaps too. If you have no proof for a promise you make, either get that proof or stop making the promise."
+                "text": "Only use quotes with permission. Tag each to the pain it solved or the result it describes, so you know where to use it. Write down your proof gaps too: if you have no proof for a promise, get the proof or stop making the promise."
               }
             ]
           },
@@ -3801,15 +4550,30 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every buyer has doubts. Most of them come up again and again. Behind every objection is a fear. If you answer only the words of the objection and not the fear behind it, the doubt stays."
+                "text": "Every buyer has doubts, and most come up again and again. Behind every objection is a fear. Answer only the words and not the fear, and the doubt stays."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "From objection to answer",
+            "shape": "flow",
+            "items": [
               {
-                "text": "Write down the objections you hear most, the fear behind each, and a short answer backed by proof. Then think about what you can say early, in your content and your conversations, so the objection never comes up at all."
+                "label": "The objection",
+                "caption": "The words you hear most"
+              },
+              {
+                "label": "The fear behind it",
+                "caption": "What they are really worried about"
+              },
+              {
+                "label": "A short answer",
+                "caption": "Backed by proof"
+              },
+              {
+                "label": "Say it early",
+                "caption": "In your content and conversations, so it never comes up"
               }
             ]
           },
@@ -3818,7 +4582,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Positioning"
+                "text": "Positioning, before and after"
               }
             ]
           },
@@ -3831,19 +4595,19 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "Before and after"
-              }
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
               {
                 "text": "The clearest way to show your offer is the change it creates. Describe the before and the after so vividly that a buyer sees their own life in it. Use their words, not yours."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Part 3 of the questionnaire"
               }
             ]
           },
@@ -4013,6 +4777,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 30
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Proof check"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "checklist",
             "title": "Proof check",
@@ -4051,6 +4824,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "proof-check",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why answer the fear behind an objection, not just its words?",
+            "options": [
+              "Because the words do not matter",
+              "If you answer only the words, the doubt stays",
+              "Because fears are easier to answer"
+            ],
+            "answer": 1,
+            "why": "Behind every objection is a fear. Answer the fear, backed by proof, and the doubt goes."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You make a promise you have no proof for. What do you do?",
+            "options": [
+              "Keep making it and hope nobody asks",
+              "Get that proof, or stop making the promise",
+              "Use a result from someone else in your field"
+            ],
+            "answer": 1,
+            "why": "Write down your proof gaps. Either fill them or drop the promise."
           },
           {
             "type": "asset",
@@ -4097,15 +4903,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your avatar is the one person you are talking to in every post, every message and every call. Not a demographic like \"women aged 25 to 40\". A person: what they complain about, what they want, what they believe, what words they use and where they spend time online."
+                "text": "Your avatar is the one person you are talking to in every post, every message and every call."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "A demographic versus a person",
+            "shape": "compare",
+            "left": "A demographic",
+            "right": "A person",
+            "rows": [
               {
-                "text": "When you write for everyone, nobody feels spoken to. When you write for one person, the people like that person feel you are reading their mind."
+                "left": "\"Women aged 25 to 40\"",
+                "right": "What they complain about, what they want and what they believe"
+              },
+              {
+                "left": "A group of statistics",
+                "right": "The words they use and where they spend time online"
+              },
+              {
+                "left": "Written for everyone, so nobody feels spoken to",
+                "right": "Written for one, so people like them feel you are reading their mind"
               }
             ]
           },
@@ -4122,7 +4941,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You can have more than one avatar if you sell to more than one kind of buyer. Each one gets its own full profile. Do not blend them into one."
+                "text": "If you sell to more than one kind of buyer, you can have more than one avatar. Each gets its own full profile. Do not blend them into one."
               }
             ]
           },
@@ -4139,7 +4958,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Just as you have an ideal buyer, you have the opposite: the people you do not want to work with. Write them down too. Knowing who you are not for makes your content sharper and saves you time in sales conversations."
+                "text": "You also have the opposite of your ideal buyer: the people you do not want to work with. Write them down too. Knowing who you are not for makes your content sharper and saves you time in sales conversations."
               }
             ]
           },
@@ -4156,8 +4975,18 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your avatar decides where you post. The platform they spend their time on is the one you pick. This is the one platform you focus on in your 120 day plan."
+                "text": "The platform your avatar spends their time on is the one you pick. It is the one platform in your 120 day plan."
               }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your platform, from your 120 day plan",
+            "from": "start-here/your-120-day-plan/your-120-day-plan",
+            "empty": "You have not filled in your 120 day plan yet. Check your platform there once you know your avatar.",
+            "questions": [
+              2,
+              3
             ]
           },
           {
@@ -4173,7 +5002,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The avatar questionnaire is split over this lesson and the next. Answer from real conversations where you can. If you have had sales calls or messages with buyers, look back at them for their exact words. Where you are guessing, mark it as a guess, and replace it with real answers as you have more conversations."
+                "text": "The avatar questionnaire is split over this lesson and the next. Answer from real conversations where you can: look back at sales calls or messages with buyers for their exact words. Where you are guessing, mark it as a guess, and replace it with real answers as you have more conversations."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Part 1 of the avatar questionnaire"
               }
             ]
           },
@@ -4338,6 +5176,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 29
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The person you do not want"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "worksheet",
             "title": "The person you do not want",
@@ -4371,6 +5218,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "the-person-you-do-not-want",
             "fields": 4
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which of these is an avatar?",
+            "options": [
+              "Women aged 25 to 40",
+              "One person: what they complain about, want and believe, the words they use and where they spend time online",
+              "Everyone who might buy from you"
+            ],
+            "answer": 1,
+            "why": "An avatar is one person, not a demographic. Write for one person and people like them feel you are reading their mind."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You sell to two very different kinds of buyer. What do you do?",
+            "options": [
+              "Blend them into one avatar",
+              "Give each its own full avatar",
+              "Pick one and ignore the other"
+            ],
+            "answer": 1,
+            "why": "You can have more than one avatar. Each gets its own full profile."
           },
           {
             "type": "asset",
@@ -4422,7 +5302,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Knowing what your avatar wants is not enough. You also need to know what they believe, how they decide, and the exact words they use. That is what lets your content sound like it was written by one of them."
+                "text": "Knowing what your avatar wants is not enough. You also need what they believe, how they decide and the exact words they use. That is what makes your content sound like one of them wrote it."
               }
             ]
           },
@@ -4456,7 +5336,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Write down the words your avatar uses to describe their problems, their goals, success and failure. Use those words in your hooks and scripts. People stop scrolling when they hear their own words."
+                "text": "Write down the words your avatar uses for their problems, their goals, success and failure. Use those words in your hooks and scripts. People stop scrolling when they hear their own words."
               }
             ]
           },
@@ -4473,7 +5353,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You can give each avatar a colour: red, yellow, green or blue. The colour is a simple label for how this person comes across with other people, so you can pick the right tone for your content and your conversations."
+                "text": "You can give each avatar a colour: red, yellow, green or blue. It is a simple label for how this person comes across with others, so you can pick the right tone for your content and conversations."
               }
             ]
           },
@@ -4481,89 +5361,50 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The colours rest on two personality traits that research links to how people behave with others:"
+                "text": "The colours rest on two personality traits that research links to how people behave with others: how outgoing they are (talkative, assertive, energetic at one end, quiet and reserved at the other) and how warm they are (warm and cooperative at one end, blunt and competitive at the other)."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "How outgoing they are.",
-                  "bold": true
-                },
-                {
-                  "text": " Talkative, assertive, energetic people are at one end. Quiet, reserved people are at the other."
-                }
-              ],
-              [
-                {
-                  "text": "How warm they are.",
-                  "bold": true
-                },
-                {
-                  "text": " Warm, cooperative people are at one end. Blunt, competitive people are at the other."
-                }
-              ]
+            "type": "diagram",
+            "title": "The four colours",
+            "shape": "compare",
+            "left": "Outgoing, assertive",
+            "right": "Quieter, reserved",
+            "rows": [
+              {
+                "left": "Yellow: outgoing and warm",
+                "right": "Green: warm, and quieter"
+              },
+              {
+                "left": "Red: assertive, and more blunt than warm",
+                "right": "Blue: reserved, and not especially warm"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "An estimate, not a test"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Where your avatar sits on those two gives the colour:"
+                "text": "The colour is your label, not a personality test. Studies have found that messages matched to a person's personality traits tend to persuade them more, so it is a useful guide for your tone. But it is an estimate. Place your avatar from their own words in real sales calls and messages, not from your guesses. If you are not sure, note two colours and decide once you have more conversations."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Yellow:",
-                  "bold": true
-                },
-                {
-                  "text": " outgoing and warm."
-                }
-              ],
-              [
-                {
-                  "text": "Red:",
-                  "bold": true
-                },
-                {
-                  "text": " assertive, and more blunt than warm."
-                }
-              ],
-              [
-                {
-                  "text": "Green:",
-                  "bold": true
-                },
-                {
-                  "text": " warm, and quieter."
-                }
-              ],
-              [
-                {
-                  "text": "Blue:",
-                  "bold": true
-                },
-                {
-                  "text": " reserved, and not especially warm."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "The colour is your label, not a personality test. Studies have found that messages matched to a person's personality traits tend to persuade them more, so the colour is a useful guide for your tone. But it is an estimate. The best way to place your avatar is from their own words in real sales calls and messages, not from your guesses. If you are not sure, note two colours and decide once you have more conversations."
+                "text": "Part 2 of the avatar questionnaire"
               }
             ]
           },
@@ -4768,6 +5609,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 37
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your avatar's colour"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "worksheet",
             "title": "Your avatar's colour",
@@ -4806,6 +5656,51 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "your-avatars-colour",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why use your avatar's exact words in your hooks and scripts?",
+            "options": [
+              "They are shorter than yours",
+              "People stop scrolling when they hear their own words",
+              "Platforms reward certain words"
+            ],
+            "answer": 1,
+            "why": "Their own words make your content sound like one of them wrote it."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your avatar is warm and quieter. Which colour fits?",
+            "options": [
+              "Yellow",
+              "Red",
+              "Green"
+            ],
+            "answer": 2,
+            "why": "Yellow is outgoing and warm, red is assertive and more blunt than warm, green is warm and quieter, blue is reserved and not especially warm."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is the best way to place your avatar's colour?",
+            "options": [
+              "Your own guess",
+              "Their own words in real sales calls and messages",
+              "An online personality test"
+            ],
+            "answer": 1,
+            "why": "The colour is an estimate. Real conversations place it better than guesses. If unsure, note two colours."
           },
           {
             "type": "asset",
@@ -4869,35 +5764,72 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "After every sales call or message thread with a buyer:"
+                "text": "Do this after every sales call or message thread with a buyer."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "After every conversation",
+            "shape": "cycle",
             "items": [
-              [
-                {
-                  "text": "Save the transcript or the messages."
-                }
-              ],
-              [
-                {
-                  "text": "Pull out the language they used, their pains, their desires, their objections and anything that hints at their colour."
-                }
-              ],
-              [
-                {
-                  "text": "Update your avatar with anything new."
-                }
-              ],
-              [
-                {
-                  "text": "Write down what changed and the date, so you can see how your avatar moves over time."
-                }
-              ]
+              {
+                "label": "Save it",
+                "caption": "The transcript or the messages"
+              },
+              {
+                "label": "Pull out",
+                "caption": "Their language, pains, desires, objections and hints at their colour"
+              },
+              {
+                "label": "Update",
+                "caption": "Your avatar, with anything new"
+              },
+              {
+                "label": "Note it",
+                "caption": "What changed and the date, so you see how your avatar moves"
+              }
             ]
+          },
+          {
+            "type": "asset",
+            "kind": "checklist",
+            "title": "After every sales conversation",
+            "body": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  [
+                    {
+                      "text": "I saved the transcript or messages"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "I pulled out new words, pains, desires and objections"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "I updated my avatar"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "I noted what changed and the date"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "I checked whether my avatar's colour still fits"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "slug": "after-every-sales-conversation",
+            "fields": 5
           },
           {
             "type": "heading",
@@ -4917,10 +5849,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "chat",
+            "title": "A made-up session with your avatar",
+            "messages": [
               {
-                "text": "Do not use it to write your hooks or scripts. Those come from proven references, which you will learn in the ideation and scripting modules. Your avatar tells you what to say. References tell you how to shape it."
+                "from": "you",
+                "text": "You are a made-up owner of a small yoga studio. Here is my avatar and two real conversations. What would stop you from buying an offer like mine?"
+              },
+              {
+                "from": "ai",
+                "text": "I have paid for marketing help before and nothing changed. I am scared of wasting money again.",
+                "note": "An objection and the fear behind it. Save both to your avatar."
+              },
+              {
+                "from": "you",
+                "text": "What do you want, in your own words?"
+              },
+              {
+                "from": "ai",
+                "text": "I just want my evening classes full without spending every night on my phone.",
+                "note": "Their exact words. Save the phrase to your avatar."
+              },
+              {
+                "from": "you",
+                "text": "What did the last person who tried to sell to you get wrong?"
+              },
+              {
+                "from": "ai",
+                "text": "They kept talking about followers. I do not care about followers. I care about people on the mats."
               }
             ]
           },
@@ -4929,7 +5885,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Content pillars: achievement, but challenge"
+                "text": "Hooks come from references"
               }
             ]
           },
@@ -4937,7 +5893,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your content pillars are the main situations your content speaks to. Write one for each kind of buyer who can pay you. Write each pillar as \"achievement, but challenge\": first a real achievement the buyer already has, then the challenge they still face."
+                "text": "Do not use the assistant to write your hooks or scripts. Those come from proven references, which you will learn in the ideation and scripting modules. Your avatar tells you what to say. References tell you how to shape it."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Have your avatar ready"
               }
             ]
           },
@@ -4945,7 +5910,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Why this shape? Leading with an achievement shows you see them as capable, not as a beginner. The challenge is the gap your offer closes. Together they make the buyer feel seen."
+                "text": "Paste these into the template below."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your avatar, part 1, from this module",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled this in yet. The assistant needs it to answer as your avatar."
+          },
+          {
+            "type": "recall",
+            "title": "Your avatar, part 2, from this module",
+            "from": "offer-and-avatar/how-your-avatar-thinks-and-talks/avatar-questionnaire-part-2-how-they-think-and-talk",
+            "empty": "You have not filled this in yet. It gives the assistant your avatar's beliefs and exact words."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The template"
               }
             ]
           },
@@ -4999,6 +5985,74 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 5
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Content pillars: achievement, but challenge"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Your content pillars are the main situations your content speaks to. Write one for each kind of buyer who can pay you, as \"achievement, but challenge\": first a real achievement the buyer already has, then the challenge they still face."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Leading with an achievement shows you see them as capable, not as a beginner. The challenge is the gap your offer closes. Together they make the buyer feel seen."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Made-up content pillars",
+            "shape": "compare",
+            "left": "You have",
+            "right": "But",
+            "rows": [
+              {
+                "left": "A business that pays the bills",
+                "right": "You are still the one doing everything"
+              },
+              {
+                "left": "A product your customers love",
+                "right": "Nobody new is finding it"
+              },
+              {
+                "left": "A loyal group of fans at your shows",
+                "right": "Online nobody knows who you are"
+              }
+            ],
+            "note": "Made up: a business coach, a brand selling skincare and an artist."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your pillars"
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Who your buyers are, from your avatar",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled in your avatar yet. Their stage and their weekly frustration help you write each pillar.",
+            "questions": [
+              0,
+              1,
+              2,
+              15
+            ]
+          },
+          {
             "type": "asset",
             "kind": "template",
             "title": "Content pillar",
@@ -5030,83 +6084,37 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 2
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "Hypothetical content pillars",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "These are made up to show the shape."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "For a business coach: \"You have built a business that pays the bills, but you are still the one doing everything.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "For a brand selling skincare: \"You have a product your customers love, but nobody new is finding it.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "For an artist: \"You have a loyal group of fans at your shows, but online nobody knows who you are.\""
-                  }
-                ]
+                "text": "Check yourself"
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "checklist",
-            "title": "After every sales conversation",
-            "body": [
-              {
-                "type": "list",
-                "ordered": false,
-                "items": [
-                  [
-                    {
-                      "text": "I saved the transcript or messages"
-                    }
-                  ],
-                  [
-                    {
-                      "text": "I pulled out new words, pains, desires and objections"
-                    }
-                  ],
-                  [
-                    {
-                      "text": "I updated my avatar"
-                    }
-                  ],
-                  [
-                    {
-                      "text": "I noted what changed and the date"
-                    }
-                  ],
-                  [
-                    {
-                      "text": "I checked whether my avatar's colour still fits"
-                    }
-                  ]
-                ]
-              }
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What should you use an AI assistant playing your avatar for?",
+            "options": [
+              "Writing your hooks and scripts",
+              "Finding objections and phrases to save to your avatar",
+              "Deciding your price"
             ],
-            "slug": "after-every-sales-conversation",
-            "fields": 5
+            "answer": 1,
+            "why": "Your avatar tells you what to say. Hooks and scripts come from proven references."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why does a content pillar lead with an achievement?",
+            "options": [
+              "It makes the post longer",
+              "It shows you see the buyer as capable, not as a beginner",
+              "Achievements get more likes"
+            ],
+            "answer": 1,
+            "why": "The achievement makes them feel seen. The challenge after it is the gap your offer closes."
           },
           {
             "type": "asset",
@@ -5161,7 +6169,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most people who struggle with content sit down and try to think of something clever. They have never studied what makes a video work, they do not post often, and yet they expect a new idea from their own head to reach a million people. That is like someone who has never trained walking onto a pro football pitch and expecting to keep up. The people who win at content have studied it for years. You do not have that time, so you borrow their research."
+                "text": "Most people who struggle with content try to think of something clever. They have never studied what makes a video work, yet expect an idea from their own head to reach a million people. That is like walking onto a pro football pitch without ever training. The people who win at content have studied it for years. You borrow their research."
               }
             ]
           },
@@ -5176,7 +6184,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "bold": true
               },
               {
-                "text": ". You find a video that already worked, you study it closely, and you remake it with yourself, your story and your offer inside it."
+                "text": ". You find a video that already worked, study it closely, and remake it with yourself, your story and your offer inside it."
               }
             ]
           },
@@ -5198,27 +6206,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Never copying.",
-                  "bold": true
-                },
-                {
-                  "text": " Some people feel that using a proven format is cheating, so they only post their own ideas. Their friends say it is good, and it gets no reach. This often comes from school, where copying was always wrong."
-                }
-              ],
-              [
-                {
-                  "text": "Copying blindly.",
-                  "bold": true
-                },
-                {
-                  "text": " Other people copy the surface of a video (the words, the hook line) without asking why it worked. The video looks the same and still fails, because they copied the wrong part."
-                }
-              ]
+            "type": "diagram",
+            "title": "The two extremes",
+            "shape": "compare",
+            "left": "Never copying",
+            "right": "Copying blindly",
+            "rows": [
+              {
+                "left": "Feels a proven format is cheating",
+                "right": "Copies the surface: the words, the hook line"
+              },
+              {
+                "left": "Only posts their own ideas",
+                "right": "Never asks why the video worked"
+              },
+              {
+                "left": "Friends say it is good, and it gets no reach",
+                "right": "The video looks the same and still fails"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Never copying often comes from school, where copying was always wrong."
+              }
             ]
           },
           {
@@ -5234,7 +6247,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A surgeon is precise. A surgeon knows exactly what to cut and what to keep. When you Steal like a Surgeon, you are not just copying a format or a hook template. You go under the surface and ask: "
+                "text": "A surgeon knows exactly what to cut and what to keep. You do not just copy a format or a hook template. You ask: "
               },
               {
                 "text": "why did this topic, in this format, work for this audience?",
@@ -5264,7 +6277,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Two people can post the same format and each reach millions of viewers without the same people seeing both. Your version and the original rarely meet."
+                  "text": " Two people can post the same format and each reach millions without the same people seeing both."
                 }
               ],
               [
@@ -5273,7 +6286,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Someone else tested the idea. The views prove the format works. Your job is to carry it."
+                  "text": " Someone else tested the idea. The views prove the format works."
                 }
               ],
               [
@@ -5282,7 +6295,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Your face, your story, your offer and your words go into the frame. Over time, after studying many videos this way, your own ideas get far better too, because you know from practice what works."
+                  "text": " Your face, story, offer and words go into the frame. After studying many videos this way, your own ideas get far better too."
                 }
               ]
             ]
@@ -5297,38 +6310,68 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Steal like a Surgeon, step by step",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Research in two groups: your direct competitors, and other niches."
-                }
-              ],
-              [
-                {
-                  "text": "Pick the outliers: videos that did far better than the account normally does."
-                }
-              ],
-              [
-                {
-                  "text": "Check if you can actually remake it."
-                }
-              ],
-              [
-                {
-                  "text": "Save it to your reference bank, then turn your content pillars into ideas from that bank."
-                }
-              ]
+              {
+                "label": "Research in two groups",
+                "caption": "Your direct competitors, and other niches"
+              },
+              {
+                "label": "Pick the outliers",
+                "caption": "Videos that did far better than the account normally does"
+              },
+              {
+                "label": "Check you can remake it",
+                "caption": "Can you get what made it work?"
+              },
+              {
+                "label": "Save it and match it to a pillar",
+                "caption": "Your reference bank becomes your ideas"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "The rest of this module walks through each step. The Formats module covers picking formats, and the Scripting module covers turning a reference into your own script."
+                "text": "The Formats module covers picking formats. The Scripting module covers turning a reference into your own script."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does stealing like a surgeon mean?",
+            "options": [
+              "Copying the words and hook line of a video exactly",
+              "Only posting your own ideas so nothing is copied",
+              "Finding out why a video worked for its audience, then remaking it with yourself inside it"
+            ],
+            "answer": 2,
+            "why": "A surgeon knows what to cut and what to keep. You study why the topic, in that format, worked for that audience, and keep that reason."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why is it fair to remake a format someone else proved?",
+            "options": [
+              "The platforms are so big that your version and the original rarely reach the same people",
+              "Nobody checks where a format came from",
+              "Only big accounts can make original content"
+            ],
+            "answer": 0,
+            "why": "Two people can post the same format and each reach millions without the same people seeing both."
           },
           {
             "type": "asset",
@@ -5375,7 +6418,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Research comes before any filming. If you skip it, you are guessing. You split your research into two groups, because each group gives you something different."
+                "text": "Research comes before any filming. Skip it and you are guessing. Each of the two groups gives you something different."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "The two research groups",
+            "shape": "compare",
+            "left": "Direct competitors",
+            "right": "Adjacent and other niches",
+            "rows": [
+              {
+                "left": "Accounts in your own niche",
+                "right": "Accounts outside your niche"
+              },
+              {
+                "left": "Speak to the same kind of person you want to reach",
+                "right": "Formats that work there can be moved into yours"
+              },
+              {
+                "left": "Roughly 0 to 200K followers, the smaller the better",
+                "right": "Honestly the best source"
+              },
+              {
+                "left": "Proves the video did the work, not the account size",
+                "right": "Fewer people in your niche have seen it, so yours feels fresh"
               }
             ]
           },
@@ -5392,36 +6460,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "These are accounts in your own niche, speaking to the same kind of person you want to reach."
+                "text": "A big account gets views partly because it is big. If a page with a few thousand followers gets a million views and lots of comments, the video did the work. That format is very likely to work for you too, even from scratch."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Look at accounts with roughly "
-                },
-                {
-                  "text": "0 to 200K followers",
-                  "bold": true
-                },
-                {
-                  "text": ". The smaller, the better."
-                }
-              ],
-              [
-                {
-                  "text": "Why small? A big account gets views partly because it is big. A small account that gets huge views proves the video itself did the work. If a page with a few thousand followers gets a video with a million views and lots of comments, that format is very likely to work for you too, even if you start from scratch."
-                }
-              ],
-              [
-                {
-                  "text": "A good place to start is the accounts your ideal customer already follows and trusts. If you have filled in your avatar, look at where they spend time online."
-                }
-              ]
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Start with the accounts your ideal customer already follows and trusts."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Where your avatar spends time, from Offer and avatar",
+            "from": "offer-and-avatar/how-your-avatar-thinks-and-talks/avatar-questionnaire-part-2-how-they-think-and-talk",
+            "empty": "You have not filled this in yet. It tells you which accounts to study first.",
+            "questions": [
+              6,
+              7
             ]
           },
           {
@@ -5434,25 +6492,12 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "This group is honestly the best source. A format that works in another niche can often be moved into yours."
-              }
-            ]
-          },
-          {
             "type": "list",
             "ordered": false,
             "items": [
               [
                 {
                   "text": "A fitness coach can take a format from a cooking page. A software founder can take one from a travel creator. A clothing brand can take one from a comedy page."
-                }
-              ],
-              [
-                {
-                  "text": "Fewer people in your niche have seen it, so your version feels fresh. You are giving a proven video a breath of fresh air."
                 }
               ],
               [
@@ -5475,7 +6520,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The platform learns from what you do. You can use that."
+                "text": "The platform learns from what you do. Use that."
               }
             ]
           },
@@ -5513,7 +6558,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Judge with views and engagement together"
+                "text": "Judge, then save"
               }
             ]
           },
@@ -5521,7 +6566,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Do not judge a video by views alone. Look at likes, comments and shares next to the views. A video where people are talking in the comments shows the topic hit something real."
+                "text": "Do not judge a video by views alone. Look at likes, comments and shares next to the views. People talking in the comments shows the topic hit something real."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Save every candidate to your References collection right away. Do not stop to analyse it. You sort the collection in the next two lessons."
               }
             ]
           },
@@ -5530,17 +6583,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Save everything first, sort later"
+                "text": "Check yourself"
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "When you see a candidate, save it to your References collection right away. Do not stop to analyse it in the moment. The collection comes before the remakes. In the next two lessons you will sort the collection: which videos are real outliers, and which ones you can actually remake."
-              }
-            ]
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why look at small accounts in your niche?",
+            "options": [
+              "They are easier to message",
+              "When a small account gets huge views, the video itself did the work",
+              "Big accounts hide their numbers"
+            ],
+            "answer": 1,
+            "why": "A big account gets views partly because it is big. A small account with a hit proves the format works."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which research group does this module call honestly the best source?",
+            "options": [
+              "Direct competitors with over 200K followers",
+              "Adjacent and other niches",
+              "Your own old posts"
+            ],
+            "answer": 1,
+            "why": "A format that works in another niche can often be moved into yours, and fewer people in your niche have seen it."
           },
           {
             "type": "asset",
@@ -5592,7 +6661,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Not every video with good numbers is worth copying. You are looking for "
+                "text": "You are looking for "
               },
               {
                 "text": "outliers",
@@ -5639,7 +6708,81 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " If most of their videos get a few thousand views and one got far more, that one is the outlier. Something in it worked."
+                  "text": " If most get a few thousand views and one got far more, something in that one worked."
+                }
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Here is a made-up picture of one account's recent videos. Most sit in one range. One stands far above it."
+              }
+            ]
+          },
+          {
+            "type": "chart",
+            "title": "One account's recent videos",
+            "shape": "bars",
+            "points": [
+              4,
+              3,
+              5,
+              3,
+              4,
+              62,
+              4,
+              3
+            ],
+            "labels": [
+              "Video 1",
+              "Video 2",
+              "Video 3",
+              "Video 4",
+              "Video 5",
+              "Video 6",
+              "Video 7",
+              "Video 8"
+            ],
+            "mark": {
+              "label": "Video 6",
+              "index": 5,
+              "caption": "The outlier: far above this account's normal range"
+            },
+            "note": "A made-up account, to show the shape you are looking for."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "How to check quickly"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              [
+                {
+                  "text": "Open the account's profile and look at the view counts across recent videos."
+                }
+              ],
+              [
+                {
+                  "text": "Find the normal range for that account."
+                }
+              ],
+              [
+                {
+                  "text": "Mark any video far above that range."
+                }
+              ],
+              [
+                {
+                  "text": "Open it and read the comments. Are people reacting to the topic, asking questions, tagging friends? Good sign."
                 }
               ]
             ]
@@ -5657,42 +6800,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "How to check quickly"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Open the account's profile and look at the view counts across their recent videos."
-                }
-              ],
-              [
-                {
-                  "text": "Find the normal range for that account."
-                }
-              ],
-              [
-                {
-                  "text": "Mark any video that is far above that range."
-                }
-              ],
-              [
-                {
-                  "text": "Open it and read the comments. Are people reacting to the topic, asking questions, tagging friends? That is a good sign."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "Then check how far you can replicate it"
+                "text": "Then check you can replicate it"
               }
             ]
           },
@@ -5700,41 +6808,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A great video is useless to you if you cannot make your version. Ask what made it work and whether you have access to that."
+                "text": "A great video is useless if you cannot make your version. Ask what made it work, and whether you have access to that."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "If the hook is a shot from a helicopter, most people cannot copy that."
-                }
-              ],
-              [
-                {
-                  "text": "If the video depends on a famous guest, a rare location or an expensive set, you probably cannot either."
-                }
-              ],
-              [
-                {
-                  "text": "If it is one person talking to a phone, text on screen, or footage anyone can film, you can."
-                }
-              ],
-              [
-                {
-                  "text": "If you make content with AI tools, there are almost no limits on what you can recreate."
-                }
-              ]
+            "type": "diagram",
+            "title": "What you can copy",
+            "shape": "compare",
+            "left": "Most people cannot copy",
+            "right": "Anyone can copy",
+            "rows": [
+              {
+                "left": "A hook shot from a helicopter",
+                "right": "One person talking to a phone"
+              },
+              {
+                "left": "A famous guest",
+                "right": "Text on screen"
+              },
+              {
+                "left": "A rare location or an expensive set",
+                "right": "Footage anyone can film"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "If the part that made it work is something you cannot get, drop it. If you can get close enough with a phone and what you have, keep it."
+                "text": "If you make content with AI tools, there are almost no limits. If the part that made it work is out of reach, drop it. If you can get close enough with a phone and what you have, keep it."
               }
             ]
           },
@@ -5751,7 +6854,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Last question: would you be comfortable posting this with your face and your name on it? Does it fit your brand and the people you want to attract? If not, leave it, no matter how well it did."
+                "text": "Would you be comfortable posting this with your face and your name on it? Does it fit your brand and the people you want to attract? If not, leave it, no matter how well it did."
               }
             ]
           },
@@ -5821,6 +6924,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "An account's videos usually get a few thousand views, and one got far more. What is that one?",
+            "options": [
+              "A lucky post to ignore",
+              "An outlier: something in it worked",
+              "Proof the account is big"
+            ],
+            "answer": 1,
+            "why": "An outlier did far better than the account usually does, which tells you the format worked."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A video's hook is a shot from a helicopter. What do you do?",
+            "options": [
+              "Keep it, because the views prove it works",
+              "Drop it if the part that made it work is something you cannot get",
+              "Copy only the caption"
+            ],
+            "answer": 1,
+            "why": "A great video is useless to you if you cannot make your version. Keep it only if you can get close enough with what you have."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -5870,7 +7006,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A saved collection on a platform is a pile. A reference bank is a list you can work through. When you sit down to film, you should never have to think about what to make. You open the bank and take the next one."
+                "text": "A saved collection is a pile. A reference bank is a list you work through. When you sit down to film, you open the bank and take the next one."
               }
             ]
           },
@@ -5887,7 +7023,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every reference gets a number in the order you add it (01, 02, 03). For each one you record what you need to remake it later without guessing. You do not write your own script here yet. You only record what is in the original."
+                "text": "Every reference gets a number in the order you add it (01, 02, 03). For each one, record what you need to remake it later without guessing. Do not write your own script yet. Only record what is in the original."
               }
             ]
           },
@@ -5895,7 +7031,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You can keep the bank in a spreadsheet, a notes app or a document. The tool does not matter. What matters is that every reference has the same fields, filled in the same way."
+                "text": "Keep it in a spreadsheet, a notes app or a document. The tool does not matter. Every reference has the same fields, filled in the same way."
               }
             ]
           },
@@ -6059,6 +7195,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "diagram",
+            "title": "The status of every reference",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Saved"
+              },
+              {
+                "label": "Broken down"
+              },
+              {
+                "label": "Scripted"
+              },
+              {
+                "label": "Filmed"
+              },
+              {
+                "label": "Posted"
+              }
+            ]
+          },
+          {
             "type": "list",
             "ordered": false,
             "items": [
@@ -6068,7 +7226,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Always take the lowest number that is not filmed yet. It stops you from cherry-picking the easy ones forever."
+                  "text": " Always take the lowest number not filmed yet. It stops you cherry-picking the easy ones forever."
                 }
               ],
               [
@@ -6077,7 +7235,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " At a glance you see what is waiting to be broken down, what is scripted and what is filmed."
+                  "text": " At a glance you see what is waiting."
                 }
               ],
               [
@@ -6086,16 +7244,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Views change over time. Writing them down when you save shows you why it made the cut."
+                  "text": " Views change. Writing them down shows why it made the cut."
                 }
               ],
               [
                 {
-                  "text": "Note when you cannot check something.",
+                  "text": "Never guess a number.",
                   "bold": true
                 },
                 {
-                  "text": " If you cannot see the views, write \"not visible\". Never guess a number."
+                  "text": " If you cannot see it, write \"not visible\"."
                 }
               ],
               [
@@ -6104,7 +7262,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " You will go back to the original many times when you break it down and when you film."
+                  "text": " You go back to it when you break it down and when you film."
                 }
               ]
             ]
@@ -6122,9 +7280,30 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Once a reference is scripted, add a short note on how to film it: where to stand, how close the camera is, how many cuts, where the text sits on screen and what you hold. Write it in plain words you could hand to someone else. If the original does not show something, write \"not visible in the original\" instead of making it up."
+                "text": "Once a reference is scripted, add a short note on how to film it: where to stand, how close the camera is, how many cuts, where the text sits and what you hold. Use plain words you could hand to someone else. If the original does not show something, write \"not visible in the original\" instead of making it up."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which reference do you film next?",
+            "options": [
+              "The easiest one in the bank",
+              "The lowest number that is not filmed yet",
+              "The newest one you saved"
+            ],
+            "answer": 1,
+            "why": "Taking the lowest number in order stops you from cherry-picking the easy ones forever."
           },
           {
             "type": "asset",
@@ -6176,7 +7355,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The best references often come from outside your niche. But a cooking video does not become a sales video by swapping one word. You have to understand the reason it worked, keep that reason, and change the subject around it."
+                "text": "A cooking video does not become a sales video by swapping one word. Understand why it worked, keep that reason, and change the subject around it."
               }
             ]
           },
@@ -6193,7 +7372,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Before you change anything, write down the mechanism: what is it about this video that keeps people watching? Common answers look like this:"
+                "text": "First write down the mechanism: what keeps people watching? Common answers:"
               }
             ]
           },
@@ -6213,7 +7392,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "A challenge with a running count, so viewers want to see the next number."
+                  "text": "A challenge with a running count, so viewers want the next number."
                 }
               ],
               [
@@ -6246,27 +7425,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Replication.",
-                  "bold": true
-                },
-                {
-                  "text": " Take a proven video, yours or someone else's, and remake it with one thing deliberately changed. The format won once. Let it win again under your name."
-                }
-              ],
-              [
-                {
-                  "text": "Reframing.",
-                  "bold": true
-                },
-                {
-                  "text": " Take one of your own videos that already performed and switch the topic while keeping the format. New subject, proven container."
-                }
-              ]
+            "type": "diagram",
+            "title": "Replication and reframing",
+            "shape": "compare",
+            "left": "Replication",
+            "right": "Reframing",
+            "rows": [
+              {
+                "left": "A proven video, yours or someone else's",
+                "right": "One of your own videos that already performed"
+              },
+              {
+                "left": "Remade with one thing deliberately changed",
+                "right": "The topic switched, the format kept"
+              },
+              {
+                "left": "The format won once, let it win again under your name",
+                "right": "New subject, proven container"
+              }
             ]
           },
           {
@@ -6289,17 +7465,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Write its beats in order (what happens first, second, third)."
+                  "text": "Write its beats in order."
                 }
               ],
               [
                 {
-                  "text": "For each beat, ask: what is the same moment in my world? Who is the person in my version? What is the equivalent problem, number or reveal?"
+                  "text": "For each beat, ask: what is the same moment in my world? Who is the person? What is the equivalent problem, number or reveal?"
                 }
               ],
               [
                 {
-                  "text": "Keep the beat order and the hook frame. Change only the parts that belong to the original's niche."
+                  "text": "Keep the beat order and the hook frame. Change only what belongs to the original's niche."
                 }
               ],
               [
@@ -6310,57 +7486,56 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "asset",
-            "kind": "example",
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A made-up example"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "This example is invented to show the steps. A made-up cooking page runs a public challenge with a running count. Viewers come back for the next number."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
             "title": "Translating a format: a made-up example",
-            "body": [
+            "shape": "compare",
+            "left": "A made-up cooking page",
+            "right": "Translated for a bookkeeping firm founder",
+            "rows": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "This example is invented to show the steps. It is not a real video."
-                  }
-                ]
+                "left": "\"I cooked 100 meals for under five dollars each.\"",
+                "right": "\"I'm calling 100 small business owners to ask what they hate most about their books.\""
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "The original (a made-up cooking page): a home cook says \"I cooked 100 meals for under five dollars each. I'm on meal 23.\" Then a quick montage of the meals so far, one that went wrong, one that people loved, and an ending line: \"77 to go.\""
-                  }
-                ]
+                "left": "\"I'm on meal 23.\"",
+                "right": "\"I'm on call 23.\""
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "The mechanism: a public challenge with a running count. Viewers come back to see the next number and whether the person keeps going."
-                  }
-                ]
+                "left": "A quick montage: a meal that went wrong",
+                "right": "Short clips: the call that hung up"
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "The beats: the challenge stated as a number, where they are now, a failure, a win, how many are left."
-                  }
-                ]
+                "left": "A meal people loved",
+                "right": "The answer that surprised them"
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Translated for a bookkeeping firm founder: \"I'm calling 100 small business owners to ask what they hate most about their books. I'm on call 23.\" Then short clips: the call that hung up, the answer that surprised them, and \"77 to go.\""
-                  }
-                ]
-              },
+                "left": "\"77 to go.\"",
+                "right": "\"77 to go.\""
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "What stayed: the challenge as a number, the running count, the failure and the win, the countdown ending. What changed: the activity, the people, the niche words."
-                  }
-                ]
+                "text": "What stayed: the challenge as a number, the running count, the failure and the win, the countdown ending. What changed: the activity, the people, the niche words."
               }
             ]
           },
@@ -6383,7 +7558,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " The order is often the mechanism. Keep it."
+                  "text": " The order is often the mechanism."
                 }
               ],
               [
@@ -6401,10 +7576,43 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Every word from the original's world should be swapped for one from yours."
+                  "text": " Swap every word from the original's world for one from yours."
                 }
               ]
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When you translate a format from another niche, what do you keep?",
+            "options": [
+              "The topic",
+              "The niche words",
+              "The mechanism, the beat order and the hook frame"
+            ],
+            "answer": 2,
+            "why": "The mechanism is what you keep. The topic and the words from the original's world are what you change."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is reframing?",
+            "options": [
+              "Taking one of your own videos that already performed and switching the topic while keeping the format",
+              "Copying someone else's video word for word",
+              "Filming a new idea in a new format"
+            ],
+            "answer": 0,
+            "why": "Reframing puts a new subject in a proven container: your own format that already worked."
           },
           {
             "type": "asset",
@@ -6473,7 +7681,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A content pillar is one group of people who can pay you, described as a situation: a real achievement they have reached, followed by the challenge they now face. Leading with the achievement matters. It shows them you understand where they are, not just what hurts. Without a clear achievement the line is weak."
+                "text": "A content pillar is one group of people who can pay you, described as a situation: a real achievement they have reached, then the challenge they now face. Leading with the achievement shows you understand where they are, not just what hurts. Without a clear achievement the line is weak."
               }
             ]
           },
@@ -6493,7 +7701,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "For example, for founders: \"You raised a million in funding, but now you have to sell.\" The achievement comes first, then the challenge."
+                "text": "For founders: \"You raised a million in funding, but now you have to sell.\""
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Write your pillars"
               }
             ]
           },
@@ -6503,6 +7720,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               {
                 "text": "Write one pillar for each group that can pay you. If you already wrote pillars in the Offer and avatar module, use those here."
               }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Who you serve, from Offer and avatar",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled this in yet. Knowing who you serve makes your pillars much easier to write.",
+            "questions": [
+              0,
+              1,
+              2
             ]
           },
           {
@@ -6570,7 +7798,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Ask: which pillar does this mechanism fit best? A running-count challenge might fit a group that is trying to grow. A \"what most people think, but\" contrast might fit a group stuck on a wrong belief."
+                  "text": "Ask: which pillar does this mechanism fit best? A running-count challenge might fit a group trying to grow. A \"what most people think, but\" contrast might fit a group stuck on a wrong belief."
                 }
               ],
               [
@@ -6604,6 +7832,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "Research is not a one-time job. Your bank should always hold more ideas than you can film."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Your research week",
+            "shape": "cycle",
+            "items": [
+              {
+                "label": "Scroll both groups",
+                "caption": "Save every candidate"
+              },
+              {
+                "label": "Sort the same day",
+                "caption": "Outlier checklist, then into the bank"
+              },
+              {
+                "label": "Match to a pillar",
+                "caption": "Every new reference gets one"
+              },
+              {
+                "label": "Review at the end of the week",
+                "caption": "Your own best posts go into the bank too"
               }
             ]
           },
@@ -6748,6 +7999,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 4
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which pillar line leads the right way?",
+            "options": [
+              "\"You have to sell, but you raised a million in funding.\"",
+              "\"You raised a million in funding, but now you have to sell.\"",
+              "\"Selling is hard for everyone.\""
+            ],
+            "answer": 1,
+            "why": "A pillar leads with a real achievement, then the challenge it brings."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "One reference fits two of your pillars. What do you do?",
+            "options": [
+              "Pick the better pillar and drop the other",
+              "Write a separate idea line for each pillar",
+              "Save it for later"
+            ],
+            "answer": 1,
+            "why": "One reference can serve more than one pillar. Make a separate line for each."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -6805,88 +8089,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When short-form content was new, a list of facts was enough. \"Five tips for better sleep\" got views and won trust. Then everyone did it. So people added the reason: \"five tips and why they work\". Now that is everywhere too. As a market gets more crowded, the floor rises like water. Anything below it stops working. Facts alone are under the water. Facts plus explanation are going under as well."
+                "text": "When short-form content was new, a list of facts was enough. \"Five tips for better sleep\" got views and won trust. Then everyone did it. So people added the reason: \"five tips and why they work\". Now that is everywhere too. As a market gets more crowded, the floor rises like water, and anything below it stops working."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Two kinds of content stay above the water: "
-              },
-              {
-                "text": "stories",
-                "bold": true
-              },
-              {
-                "text": " and "
-              },
-              {
-                "text": "application",
-                "bold": true
-              },
-              {
-                "text": "."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "Stories"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Stories build relatability and likability. They answer the question \"who is this person, and do I like them?\""
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Stories include:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "The rising floor",
+            "shape": "stack",
             "items": [
-              [
-                {
-                  "text": "Your values, and the moments that showed you what they are."
-                }
-              ],
-              [
-                {
-                  "text": "Your reasons: the costly choices you made and why."
-                }
-              ],
-              [
-                {
-                  "text": "Your mission, and what you are fighting against."
-                }
-              ],
-              [
-                {
-                  "text": "The everyday challenges of what you are building right now (more on this in the messy middle lesson)."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
               {
-                "text": "Stories are not a polished biography. They are real moments told plainly."
+                "label": "Stories and application",
+                "caption": "Still above the water"
+              },
+              {
+                "label": "Facts plus explanation",
+                "caption": "Going under"
+              },
+              {
+                "label": "Facts alone",
+                "caption": "Under the water"
               }
             ]
           },
@@ -6895,7 +8117,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Application content"
+                "text": "The two kinds that stay above"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Stories and application content",
+            "shape": "compare",
+            "left": "Stories",
+            "right": "Application",
+            "rows": [
+              {
+                "left": "Build relatability and likability",
+                "right": "Build authority and credibility"
+              },
+              {
+                "left": "Your values, and the moments that showed you them",
+                "right": "Case studies: where it started, what you did, what happened"
+              },
+              {
+                "left": "Your reasons: the costly choices you made and why",
+                "right": "Breakdowns: something real, and why it worked or failed"
+              },
+              {
+                "left": "Your mission, and what you fight against",
+                "right": "\"What I would do for X\": the plan, as if you had the job"
+              },
+              {
+                "left": "The everyday challenges of what you build now",
+                "right": "Scenarios: \"If I had to make three more sales by Friday...\""
               }
             ]
           },
@@ -6903,7 +8154,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Application content builds authority and credibility. It does not tell people you are an expert. It shows it. The rule is "
+                "text": "Stories answer \"who is this person, and do I like them?\" They are not a polished biography, just real moments told plainly. Application does not tell people you are an expert. It shows it: "
               },
               {
                 "text": "show, do not tell",
@@ -6912,56 +8163,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               {
                 "text": "."
               }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Application content includes:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Case studies.",
-                  "bold": true
-                },
-                {
-                  "text": " A real result you got, broken down: where it started, what you did, what happened."
-                }
-              ],
-              [
-                {
-                  "text": "Breakdowns.",
-                  "bold": true
-                },
-                {
-                  "text": " Taking something real (a campaign, a post, a process) and showing why it worked or failed."
-                }
-              ],
-              [
-                {
-                  "text": "\"What I would do for X\".",
-                  "bold": true
-                },
-                {
-                  "text": " \"If I were hired by a dentist to fill their calendar next month, this is exactly what I would post.\" You show the plan as if you had the job."
-                }
-              ],
-              [
-                {
-                  "text": "Scenarios.",
-                  "bold": true
-                },
-                {
-                  "text": " \"If I had to make three more sales by Friday, these are the exact pieces of content I would post.\""
-                }
-              ]
             ]
           },
           {
@@ -6974,34 +8175,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Same subject, two videos",
+            "shape": "compare",
+            "left": "Explanation",
+            "right": "Application",
+            "rows": [
               {
-                "text": "Compare two videos on the same subject."
+                "left": "\"Here are the reasons most content plans fail.\"",
+                "right": "\"If I were running content for a local gym, here is next week's plan, day by day.\""
+              },
+              {
+                "left": "Viewers wonder if you are an expert",
+                "right": "The video itself is the proof"
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Explanation: \"Here are the reasons most content plans fail.\""
-                }
-              ],
-              [
-                {
-                  "text": "Application: \"If I were running content for a local gym, here is next week's plan, day by day.\""
-                }
-              ]
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
               {
-                "text": "The second one proves you know what you are doing. Nobody could lay out a real plan without real skill. Viewers do not have to wonder if you are an expert, because the video itself is the proof. And you do not need permission or a client to make it. You can show what you would do for anyone."
+                "text": "Nobody could lay out a real plan without real skill. And you need no permission or client to make it. You can show what you would do for anyone."
               }
             ]
           },
@@ -7018,7 +8212,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every idea starts with a choice: is this a story or application? Then you pick a format for it (the lesson on formats you can repeat covers that). Ask:"
+                "text": "Every idea starts with a choice: story or application? Then you pick a format for it (the lesson on formats you can repeat covers that). Ask:"
               }
             ]
           },
@@ -7041,6 +8235,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "Am I about to state facts or reasons with nothing applied? Turn it into a \"what I would do for X\", a breakdown or a case study instead."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Turn your advice into application"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "For question 5, your values from the Why Cascade are a good place to start."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your values and reasons, from Identity and brand story",
+            "from": "identity-and-brand-story/the-why-cascade/why-cascade",
+            "empty": "You have not filled this in yet. Your values and reasons are where your story posts come from.",
+            "questions": [
+              5,
+              7,
+              9,
+              11,
+              13
             ]
           },
           {
@@ -7082,6 +8306,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "turn-facts-into-application",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You want people to trust that you can get them a result. What do you make?",
+            "options": [
+              "A story about your values",
+              "A list of facts and why they work",
+              "Application content, such as a case study or a \"what I would do for X\""
+            ],
+            "answer": 2,
+            "why": "Application builds authority and credibility. It shows you can do it instead of telling people."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why do facts plus explanation stop working?",
+            "options": [
+              "Everyone does them now, and the floor in a crowded market keeps rising",
+              "Platforms block posts with lists",
+              "Viewers only watch stories"
+            ],
+            "answer": 0,
+            "why": "As a market gets crowded, the floor rises like water. Facts alone are under it, and facts plus explanation are going under too."
           },
           {
             "type": "asset",
@@ -7128,45 +8385,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People do not buy from a stranger after one video. Content does three jobs, in this order: "
-              },
-              {
-                "text": "Bond, Binge, Buy.",
-                "bold": true
+                "text": "People do not buy from a stranger after one video. Content does three jobs, in this order."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Bond, Binge, Buy",
+            "shape": "funnel",
             "items": [
-              [
-                {
-                  "text": "Bond.",
-                  "bold": true
-                },
-                {
-                  "text": " Stories make people relate to you and like you. This is the top of the funnel. Without a bond, nobody cares enough to look further."
-                }
-              ],
-              [
-                {
-                  "text": "Binge.",
-                  "bold": true
-                },
-                {
-                  "text": " Once they like you, they go to your profile and consume more. Here application content builds credibility and authority. It shifts what they believe about their problem and about you."
-                }
-              ],
-              [
-                {
-                  "text": "Buy.",
-                  "bold": true
-                },
-                {
-                  "text": " When they believe you can get them the result, they act. They comment, send a message, apply or book."
-                }
-              ]
+              {
+                "label": "Bond",
+                "caption": "Stories make people relate to you and like you. The top of the funnel."
+              },
+              {
+                "label": "Binge",
+                "caption": "They go to your profile and consume more. Application shifts what they believe."
+              },
+              {
+                "label": "Buy",
+                "caption": "They believe you can get them the result. They comment, message, apply or book."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Without a bond, nobody cares enough to look further."
+              }
             ]
           },
           {
@@ -7179,11 +8426,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "If you only post stories, you get a fan club that never buys. If you only post application, you get people who respect you but do not feel close to you. And if you post content that asks for the sale to strangers, it fails, because nobody has bonded or binged yet."
-              }
+            "type": "list",
+            "ordered": false,
+            "items": [
+              [
+                {
+                  "text": "Only stories: a fan club that never buys."
+                }
+              ],
+              [
+                {
+                  "text": "Only application: people who respect you but do not feel close to you."
+                }
+              ],
+              [
+                {
+                  "text": "Asking strangers for the sale: it fails, because nobody has bonded or binged yet."
+                }
+              ]
             ]
           },
           {
@@ -7278,35 +8538,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Your mix, by account",
+            "shape": "compare",
+            "left": "New or low engagement account",
+            "right": "Established account",
+            "rows": [
               {
-                "text": "The right balance depends on the state of your account."
+                "left": "About 80% attraction, 20% trust",
+                "right": "About 80% trust, 20% attraction"
+              },
+              {
+                "left": "Roughly five attraction posts, then one trust post",
+                "right": "Roughly five trust posts, then one attraction post"
+              },
+              {
+                "left": "No audience yet to nurture, so build attention first",
+                "right": "The attraction post pulls new people in to binge your trust content"
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "New or low engagement account:",
-                  "bold": true
-                },
-                {
-                  "text": " about 80% attraction content and 20% trust content. Roughly five attraction posts, then one trust post. There is no audience yet to nurture, so build attention first."
-                }
-              ],
-              [
-                {
-                  "text": "Established account:",
-                  "bold": true
-                },
-                {
-                  "text": " about 80% trust content and 20% attraction content. Roughly five trust posts, then one attraction post. The attraction post pulls new people onto your profile, and they binge your trust content."
-                }
-              ]
             ]
           },
           {
@@ -7330,7 +8579,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A post that asks for the sale only works on people who already trust you. Shown to strangers, it does not just fail. It teaches the platform not to show your next post. Keep buy content rare, and only add it once people have been bonding and bingeing for a while."
+                "text": "A post that asks for the sale only works on people who already trust you. Shown to strangers, it does not just fail. It teaches the platform not to show your next post. Keep buy content rare, and add it only once people have been bonding and bingeing for a while."
               }
             ]
           },
@@ -7347,7 +8596,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most accounts post one kind of thing. Some have plenty of trust and attention and nothing that asks for the next step. Others ask for the sale and have nothing that builds trust. The fix is to find the missing stage and add it into the rotation, without dropping what already works."
+                "text": "Most accounts post one kind of thing. Some build trust and attention and never ask for the next step. Others ask for the sale with nothing that builds trust. Find the missing stage and add it into the rotation, without dropping what already works."
               }
             ]
           },
@@ -7407,6 +8656,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 8
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your account is new and gets little engagement. What mix do you post?",
+            "options": [
+              "About 80% trust content, 20% attraction",
+              "About 80% attraction content, 20% trust",
+              "Mostly posts that ask for the sale"
+            ],
+            "answer": 1,
+            "why": "A new account has no audience to nurture yet, so you build attention first."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What happens when you show a selling post to strangers?",
+            "options": [
+              "They follow you to learn more",
+              "It fails, and it teaches the platform not to show your next post",
+              "Nothing, it just gets fewer views"
+            ],
+            "answer": 1,
+            "why": "A post that asks for the sale only works on people who already trust you."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -7461,12 +8743,12 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "If you give away everything, viewers start to think your work is easy. If it is easy, why pay for it?"
+                  "text": "Give away everything, and viewers start to think your work is easy. If it is easy, why pay?"
                 }
               ],
               [
                 {
-                  "text": "Some viewers use your free advice, get a result, and then wait for your next free post instead of buying. You are delaying them from working with you."
+                  "text": "Some viewers use your free advice, get a result, then wait for your next free post instead of buying. You delay them from working with you."
                 }
               ]
             ]
@@ -7475,7 +8757,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "But you still have to give enough that people believe you have real value. The answer is to be deliberate about what you give."
+                "text": "But you still have to give enough that people believe you have real value. So be deliberate about what you give."
               }
             ]
           },
@@ -7489,61 +8771,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Free and paid",
+            "shape": "compare",
+            "left": "Give away free",
+            "right": "What people pay for",
+            "rows": [
               {
-                "text": "Any topic you teach has four parts:"
+                "left": "What to do",
+                "right": "How to do it, step by step"
+              },
+              {
+                "left": "Why it works and why it matters",
+                "right": "Now: the doing itself, someone or something that carries it out"
+              },
+              {
+                "left": "Gives clarity and conviction",
+                "right": "Is the implementation"
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "What",
-                  "bold": true
-                },
-                {
-                  "text": " to do."
-                }
-              ],
-              [
-                {
-                  "text": "Why",
-                  "bold": true
-                },
-                {
-                  "text": " it works and why it matters."
-                }
-              ],
-              [
-                {
-                  "text": "How",
-                  "bold": true
-                },
-                {
-                  "text": " to do it, step by step."
-                }
-              ],
-              [
-                {
-                  "text": "Now",
-                  "bold": true
-                },
-                {
-                  "text": ", the doing itself: someone or something that carries it out."
-                }
-              ]
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
-              {
-                "text": "The what and why give people clarity and conviction. The how and now are the implementation. "
-              },
               {
                 "text": "Give away the what and why. The how and now are what people pay for.",
                 "bold": true
@@ -7563,39 +8813,45 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Think about everything that stands between your buyer and the result they want. List those obstacles, then rank them from smallest to biggest."
+                "text": "List everything between your buyer and the result they want. Rank it from smallest to biggest, then split the list in half."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "The smaller half:",
-                  "bold": true
-                },
-                {
-                  "text": " give everything away for free. The what, the why, the how and even a tool or guide that does it for them. Viewers can point at your content and say \"this person gave me so much for free\". It proves you know your stuff. Because you chose the smaller obstacles, solving them is not enough to get the full result."
-                }
-              ],
-              [
-                {
-                  "text": "The bigger half:",
-                  "bold": true
-                },
-                {
-                  "text": " give only the what and the why. People get clear on what needs to happen and convinced that it works. The step by step and the doing are your paid offer."
-                }
-              ]
+            "type": "diagram",
+            "title": "The two halves",
+            "shape": "compare",
+            "left": "The smaller half",
+            "right": "The bigger half",
+            "rows": [
+              {
+                "left": "Give it all free: the what, the why, the how, even a tool or guide",
+                "right": "Give only the what and the why"
+              },
+              {
+                "left": "It proves you know your stuff",
+                "right": "People get clear and convinced it works"
+              },
+              {
+                "left": "Solving these is not enough for the full result",
+                "right": "The step by step and the doing are your paid offer"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "As viewers solve the small obstacles with your free content, they push harder against the big ones. They feel the gap more, and they want help with the rest."
+                "text": "As viewers solve the small obstacles with your free content, they push harder against the big ones. They feel the gap more, and want help with the rest."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Map your free and paid"
               }
             ]
           },
@@ -7659,20 +8915,54 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "A post on a small obstacle: \"Here is the exact checklist I use to fix [small problem]. Do these five things today.\""
-                }
-              ],
-              [
-                {
-                  "text": "A post on a big obstacle: \"Most people fail at [big problem] because they do X. What actually works is Y, and here is why.\" No step by step."
-                }
-              ]
+            "type": "diagram",
+            "title": "Two posts",
+            "shape": "compare",
+            "left": "A small obstacle",
+            "right": "A big obstacle",
+            "rows": [
+              {
+                "left": "\"Here is the exact checklist I use to fix [small problem]. Do these five things today.\"",
+                "right": "\"Most people fail at [big problem] because they do X. What actually works is Y, and here is why.\""
+              },
+              {
+                "left": "The full how, given away",
+                "right": "No step by step"
+              }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "For one of the biggest obstacles your buyer faces, what do you give away free?",
+            "options": [
+              "The what and the why only",
+              "The what, why and how",
+              "Nothing at all"
+            ],
+            "answer": 0,
+            "why": "For the bigger half you give clarity and conviction. The how and now are what people pay for."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why give the smaller obstacles away completely?",
+            "options": [
+              "So people never need to buy",
+              "It proves you know your stuff, and solving them is still not enough for the full result",
+              "Small obstacles are not worth charging for"
+            ],
+            "answer": 1,
+            "why": "Free solutions to small obstacles show your value, and viewers then feel the gap of the big ones more."
           },
           {
             "type": "asset",
@@ -7719,7 +9009,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "In the Identity and brand story module you learned what the messy middle is and why it builds trust. This lesson turns it into a format: a post you can make again and again. Not the win at the end, and not a lesson from ten years ago. The middle, while it is still messy."
+                "text": "In the Identity and brand story module you learned what the messy middle is and why it builds trust. This lesson turns it into a format you can make again and again. Not the win at the end, and not a lesson from ten years ago. The middle, while it is still messy."
               }
             ]
           },
@@ -7767,6 +9057,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "recall",
+            "title": "Your messy middle, from Identity and brand story",
+            "from": "identity-and-brand-story/the-messy-middle-and-honest-views/messy-middle-and-honest-views",
+            "empty": "You have not filled this in yet. Your answers there are ready-made messy middle moments.",
+            "questions": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
             "type": "heading",
             "level": 2,
             "text": [
@@ -7779,7 +9080,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Lead with something real you have achieved or are doing, then the cost. For example, the shape can be: \"I [what I am building], and I [the sacrifice it costs me].\""
+                "text": "Lead with something real you have achieved or are doing, then the cost: \"I [what I am building], and I [the sacrifice it costs me].\""
               }
             ]
           },
@@ -7787,9 +9088,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Keep it plain. Do not exaggerate the struggle and do not turn it into a pitch. Tell it the way you would tell a friend."
+                "text": "Keep it plain. Do not exaggerate the struggle and do not turn it into a pitch. Tell it the way you would tell a friend. Here is a made-up example."
               }
             ]
+          },
+          {
+            "type": "script",
+            "title": "A made-up messy middle post from a skincare brand founder",
+            "lines": [
+              {
+                "part": "hook",
+                "text": "I'm building a skincare brand, and I haven't had a free Saturday in months.",
+                "note": "What I am building, then the sacrifice"
+              },
+              {
+                "part": "body",
+                "text": "Tonight I skipped a friend's birthday dinner to pack orders.",
+                "note": "A choice a normal person would not make"
+              },
+              {
+                "part": "body",
+                "text": "The label printer broke at midnight, so I wrote every label by hand.",
+                "note": "A day that went wrong, and what I did next"
+              },
+              {
+                "part": "cta",
+                "text": "Follow along if you're building something too."
+              }
+            ],
+            "caption": "Made up to show the shape. Plain, true to you, no pitch."
           },
           {
             "type": "heading",
@@ -7854,6 +9181,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 6
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which opening fits the messy middle shape?",
+            "options": [
+              "\"Ten years ago I learned a big lesson.\"",
+              "\"I'm opening my second shop, and I gave up my weekends for it.\"",
+              "\"Here is how I got everything I wanted.\""
+            ],
+            "answer": 1,
+            "why": "Lead with something real you are doing, then the cost. Not the win at the end, and not a lesson from long ago."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "In Bond, Binge, Buy, what job does a messy middle post do?",
+            "options": [
+              "Bond",
+              "Binge",
+              "Buy"
+            ],
+            "answer": 0,
+            "why": "A messy middle post is a story post, and stories do the bonding."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -7898,7 +9258,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You get good at content by posting a lot. That only works if your formats are cheap and quick to make. An expensive, polished video that nobody has proven will work is a risk. If you have a bad month, the paid production is the first thing you cut, and then you post nothing."
+                "text": "You get good at content by posting a lot. That only works if your formats are cheap and quick to make. An expensive video nobody has proven is a risk. In a bad month the paid production is the first thing you cut, and then you post nothing."
               }
             ]
           },
@@ -7981,14 +9341,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "These formats are easy to film again and again:"
-              }
-            ]
-          },
-          {
             "type": "list",
             "ordered": false,
             "items": [
@@ -8042,7 +9394,43 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Do not use the same format week after week without meaning to. Test formats until winners appear. Then use the winners again and again until they stop working. If your views stall, look at whether every recent post uses the same format, background and outfit. If they do, rest your best formats for a week and run some others, then come back to your winners with new locations, new outfits and new hooks."
+                "text": "Do not use the same format week after week without meaning to."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Test, then rinse",
+            "shape": "cycle",
+            "items": [
+              {
+                "label": "Test formats",
+                "caption": "Until winners appear"
+              },
+              {
+                "label": "Use the winners",
+                "caption": "Again and again, until they stop working"
+              },
+              {
+                "label": "Views stall?",
+                "caption": "Same format, background and outfit every post?"
+              },
+              {
+                "label": "Rest your best formats for a week",
+                "caption": "Run some others"
+              },
+              {
+                "label": "Come back to your winners",
+                "caption": "New locations, new outfits, new hooks"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Pick your formats"
               }
             ]
           },
@@ -8157,6 +9545,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 7
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When should you pay for better production?",
+            "options": [
+              "Before you start, so your first videos look good",
+              "Only on formats you have already proven",
+              "Never"
+            ],
+            "answer": 1,
+            "why": "Success earns better production. Expensive production does not earn success."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your views stall and every recent post uses the same format, background and outfit. What do you do?",
+            "options": [
+              "Stop posting for a month",
+              "Rest your best formats for a week, run others, then come back with new locations, outfits and hooks",
+              "Buy better equipment"
+            ],
+            "answer": 1,
+            "why": "Use winners until they stop working, rest them, then bring them back fresh."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -8198,15 +9619,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
         ],
         "blocks": [
           {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "The 7-11-4 rule"
-              }
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
               {
@@ -8231,7 +9643,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "bold": true
               },
               {
-                "text": ", before they trust you enough to buy."
+                "text": ", before they trust you enough to buy. This is the 7-11-4 rule."
               }
             ]
           },
@@ -8286,7 +9698,30 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Use your ratio from the Bond, Binge, Buy lesson, your three test formats, and the ideas in your reference bank. Plan the whole week before it starts. Write hooks for each attraction post before any filming."
+                "text": "Plan the whole week before it starts."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Planning your week",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Your ratio",
+                "caption": "From the Bond, Binge, Buy lesson"
+              },
+              {
+                "label": "Your three test formats",
+                "caption": "From the format picker"
+              },
+              {
+                "label": "Your ideas",
+                "caption": "From your reference bank"
+              },
+              {
+                "label": "Your hooks",
+                "caption": "Written for each attraction post, before any filming"
               }
             ]
           },
@@ -8702,6 +10137,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "weekly-content-mix",
             "fields": 48
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does the 7-11-4 rule say a buyer needs before they trust you enough to buy?",
+            "options": [
+              "About seven hours with you, across eleven touchpoints, on four channels",
+              "Seven posts, eleven comments and four messages",
+              "Seven days, eleven videos and four calls"
+            ],
+            "answer": 0,
+            "why": "That is the 7-11-4 rule: seven hours, eleven touchpoints, four channels."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you pick your main short-form platform?",
+            "options": [
+              "The one with the most users",
+              "The one where the people you want to reach actually spend their time",
+              "Whichever you enjoy most"
+            ],
+            "answer": 1,
+            "why": "Pick the platform your people use, and master it before you add another."
           },
           {
             "type": "asset",
@@ -11382,7 +12850,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most people who want to post content wait. They wait for a camera, a studio, lights, an editor, a better room. Weeks go by and nothing is posted. The rule in this module is the opposite: prioritise high-volume, low-cost content, for example content shot on a phone, over expensive productions that have not proven anything yet. Success earns high-end production. It never works the other way round."
+                "text": "Most people who want to post content wait for a camera, a studio, lights, an editor. Weeks go by and nothing is posted. The rule here is the opposite: prioritise high-volume, low-cost content, for example content shot on a phone, over expensive productions that have not proven anything yet. Success earns high-end production. Never the other way round."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Why many beats expensive"
               }
             ]
           },
@@ -11390,7 +12867,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The reason is simple. You do not know yet which of your videos will work. The only way to find out is to post a lot of them and read what happens (the Post-production, trial reels and analytics module shows you how). A video you spent a whole day and a lot of money on teaches you exactly as much as a video you recorded on your phone in ten minutes: one result. Ten phone videos teach you ten times more."
+                "text": "You do not know yet which of your videos will work. The only way to find out is to post a lot of them and read what happens (the Post-production, trial reels and analytics module shows you how)."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "One expensive video or ten phone videos",
+            "shape": "compare",
+            "left": "One expensive video",
+            "right": "Ten phone videos",
+            "rows": [
+              {
+                "left": "A whole day and a lot of money",
+                "right": "About ten minutes each, on your phone"
+              },
+              {
+                "left": "One result to learn from",
+                "right": "Ten results to learn from"
               }
             ]
           },
@@ -11404,42 +12898,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "The simple setup and the premium setup",
+            "shape": "compare",
+            "left": "The simple setup",
+            "right": "The premium setup",
+            "rows": [
               {
-                "text": "There are two broad ways to produce content, and you choose based on who you are and what you want."
+                "left": "Your phone, talking to the camera",
+                "right": "A dedicated space or studio"
+              },
+              {
+                "left": "Sometimes a green screen format, in front of a picture or post you talk about",
+                "right": "Lights, key lights, a camera"
+              },
+              {
+                "left": "Low effort and fast",
+                "right": "For a premium look, or something like a weekly vlog"
+              },
+              {
+                "left": "Enough for most people to start",
+                "right": "Only once your content is already working"
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "The simple setup.",
-                  "bold": true
-                },
-                {
-                  "text": " You take out your phone and talk to the camera. Sometimes you use a green screen format, where you stand in front of a picture or a post you are talking about. Low effort, fast, and enough for most people to start."
-                }
-              ],
-              [
-                {
-                  "text": "The premium setup.",
-                  "bold": true
-                },
-                {
-                  "text": " A dedicated space or studio, lights, key lights, a camera. Some people want this because they want a premium look, or because they want to make something like a weekly vlog."
-                }
-              ]
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
               {
-                "text": "Start with the simple setup. Move to the premium one only once your content is already working and you know what you are making more of. If one day you build a studio, it should be a \"one click\" studio: everything set up so you can walk in, press record and go."
+                "text": "Start with the simple setup. Move up only when you know what you are making more of. If one day you build a studio, make it a \"one click\" studio: walk in, press record, go."
               }
             ]
           },
@@ -11456,7 +12943,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "There is a difference between someone who films themselves once a week and calls it content, and someone who lives a life worth filming and posts what comes out of it. The first will always be tired. The second will never run out."
+                "text": "Someone who films themselves once a week and calls it content will always be tired. Someone who lives a life worth filming and posts what comes out of it will never run out."
               }
             ]
           },
@@ -11464,7 +12951,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "In practice that means your phone is your camera, and it is always with you. Client calls, working sessions, training, walks, meals: any of these can be content. Always be recording. You will not post most of it, but when a week goes badly you will have footage ready (the Batch your recording lesson shows how to use it)."
+                "text": "So your phone is your camera, and it is always with you. Client calls, working sessions, training, walks, meals: any of these can be content. Always be recording. You will not post most of it, but when a week goes badly you will have footage ready (the Batch your recording lesson shows how to use it)."
               }
             ]
           },
@@ -11481,8 +12968,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "What is on screen should fit the person you want to reach, the one person you picture in every post (your avatar from earlier modules). Before you record, check that your words, your clothes, your background, your music and your energy fit that person. Ask yourself whether the video will attract them or push them away. A video that is neither for them nor against them does nothing."
+                "text": "What is on screen should fit the one person you picture in every post, your avatar from earlier modules. Before you record, check your words, clothes, background, music and energy against that person. Will the video attract them or push them away? A video that is neither for them nor against them does nothing."
               }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your avatar, from Offer and avatar",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled this in yet. It tells you who every video is for.",
+            "questions": [
+              0,
+              5,
+              6,
+              7
             ]
           },
           {
@@ -11524,9 +13023,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "That is all. Nothing on this list costs money you have not already spent."
+                "text": "Nothing on this list costs money you have not already spent."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When should you move from your phone to a studio setup?",
+            "options": [
+              "Before you start, so your first videos look premium",
+              "Once your content is already working and you know what you are making more of",
+              "As soon as one video does well"
+            ],
+            "answer": 1,
+            "why": "Success earns high-end production. Start simple and move up only once you know what works."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why do ten phone videos beat one expensive video at the start?",
+            "options": [
+              "Phone videos always get more views",
+              "Each video is one result, so ten videos teach you ten times more",
+              "Platforms prefer videos shot on a phone"
+            ],
+            "answer": 1,
+            "why": "You do not know yet which videos will work. Every posted video is one result to learn from."
           },
           {
             "type": "asset",
@@ -11578,7 +13110,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every time you record, you make decisions: where to stand, how close the camera is, where the text will go, what is behind you. If you make those decisions from scratch every time, recording takes far longer than it should. Make them once, write them down, and repeat them."
+                "text": "Every time you record, you decide where to stand, how close the camera is, where the text goes, what is behind you. Decide from scratch every time and recording takes far too long. Decide once, write it down, repeat."
               }
             ]
           },
@@ -11595,7 +13127,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you remake a video that already worked, you write a short shot description for it. It is plain text that says:"
+                "text": "When you remake a video that already worked, write a short shot description for it. It says:"
               }
             ]
           },
@@ -11634,7 +13166,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You copy this from the reference video. The hook of the reference is copied almost exactly as it is, and that includes its visual cues and on-screen text, not only its words. So the shot description is how you make sure the first seconds of your video look like the first seconds of the one that worked."
+                "text": "You copy it from the reference. The hook is copied almost exactly, visual cues and on-screen text included, not only its words. The shot description makes sure your first seconds look like the first seconds of the one that worked."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Lay it out by time"
               }
             ]
           },
@@ -11642,24 +13183,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A useful way to lay it out is by time. For each part of the video, write what happens in the original and what you will film:"
+                "text": "For each part of the video, write what happens in the original and what you will film, including big and small text on screen. Here is a made-up example: a bakery owner remaking a video from a café owner in another city."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "0 to 3 seconds: what happens in the original, and the big and small text on screen. Then what you film, and your big and small text."
-                }
-              ],
-              [
-                {
-                  "text": "The next part: the same again, until the end of the video."
-                }
-              ]
+            "type": "diagram",
+            "title": "A made-up shot description for a remake",
+            "shape": "compare",
+            "left": "The original",
+            "right": "Mine",
+            "rows": [
+              {
+                "left": "0 to 3 seconds. She holds a tray up to the camera. Big text \"Why I stopped selling this\", small text \"it was our best seller\"",
+                "right": "0 to 3 seconds. I hold up a tray of our sourdough. Big text \"Why I stopped selling this\", small text \"it was our best seller\""
+              },
+              {
+                "left": "3 to 15 seconds. She puts the tray down and talks straight to camera at the counter",
+                "right": "3 to 15 seconds. Same, at our counter, phone on the shelf behind the till at chest height"
+              },
+              {
+                "left": "15 seconds to end. Cut to her writing on the menu board, caption at the bottom",
+                "right": "15 seconds to end. Cut to me writing on our board, caption at the bottom"
+              }
             ]
           },
           {
@@ -11675,7 +13221,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your standing setup is the version of this you use when you are not copying a specific shot. Write it down once:"
+                "text": "This is what you use when you are not copying a specific shot. Write it down once:"
               }
             ]
           },
@@ -11731,56 +13277,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Repeating a setup saves time. Repeating it forever can hurt you. If an account uses the same talking-head format, the same background and the same shirt in every post for weeks, the viewer has nothing new to see and the account can stop growing."
+                "text": "Repeating a setup forever can hurt you. Same talking-head format, same background, same shirt for weeks, and the viewer has nothing new to see. The account can stop growing. When your numbers flatten out:"
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "When your numbers flatten out:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Two weeks to shake up a flat account",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "List every format you have used and rank them by views per post and engagement."
-                }
-              ],
-              [
-                {
-                  "text": "Take your top three formats out for a week."
-                }
-              ],
-              [
-                {
-                  "text": "Run three formats from the bottom of your list that week, on purpose."
-                }
-              ],
-              [
-                {
-                  "text": "In the second week, bring back your top three, but with new locations, new clothes and new hooks."
-                }
-              ],
-              [
-                {
-                  "text": "Write down which mix of format and topic worked. Those go back into your normal rotation."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
               {
-                "text": "The algorithm sees something new. Your audience still sees the same person."
+                "label": "Rank your formats",
+                "caption": "List every format you have used, by views per post and engagement"
+              },
+              {
+                "label": "Week one",
+                "caption": "Take your top three out and run three from the bottom of your list on purpose"
+              },
+              {
+                "label": "Week two",
+                "caption": "Bring the top three back with new locations, new clothes and new hooks"
+              },
+              {
+                "label": "Write it down",
+                "caption": "The mix of format and topic that worked goes back into your rotation"
               }
-            ]
+            ],
+            "note": "The algorithm sees something new. Your audience still sees the same person."
           },
           {
             "type": "heading",
@@ -11795,48 +13318,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The first frame matters. If your hook is losing people in the first seconds, one fix is to make the first frame visually unusual: a new location, an unusual angle, a prop. The thumb has to hesitate before it scrolls."
+                "text": "If your hook loses people in the first seconds, one fix is a visually unusual first frame: a new location, an unusual angle, a prop. The thumb has to hesitate before it scrolls."
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "A shot description for a remake",
-            "body": [
+            "type": "heading",
+            "level": 2,
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Business: a bakery owner remaking a reference video from a café owner in another city."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "0 to 3 seconds. Original: she holds a tray up to the camera, big text \"Why I stopped selling this\", small text \"it was our best seller\". Mine: I hold up a tray of our sourdough, big text \"Why I stopped selling this\", small text \"it was our best seller\"."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "3 to 15 seconds. Original: she puts the tray down and talks straight to camera at the counter. Mine: same, at our counter, phone on the shelf behind the till at chest height."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "15 seconds to end. Original: cut to her writing on the menu board, caption at the bottom. Mine: cut to me writing on our board, caption at the bottom."
-                  }
-                ]
+                "text": "Check yourself"
               }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Where does your shot description for a remake come from?",
+            "options": [
+              "Your own idea of what looks good",
+              "The reference video, so your first seconds look like the ones that worked",
+              "Your standing setup, always"
+            ],
+            "answer": 1,
+            "why": "The hook is copied almost exactly, visual cues and on-screen text included. The shot description is how you copy them."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your numbers have gone flat. What do you do with your top three formats?",
+            "options": [
+              "Post them more often",
+              "Take them out for a week, then bring them back with new locations, clothes and hooks",
+              "Drop them for good"
+            ],
+            "answer": 1,
+            "why": "A week of formats from the bottom of your list gives the algorithm something new. Then the top three return, refreshed."
           },
           {
             "type": "asset",
@@ -11883,7 +13400,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Two problems stop most people from posting. The first is energy: on camera they sound flat, monotone, a bit dead, even though they are lively in real life. The second is time: they start recording, do retake after retake, watch it back, think they look robotic, and record again. An hour later they have one video of about a minute and no wish to ever record again."
+                "text": "Two problems stop most people. On camera they sound flat, even though they are lively in real life. And they do retake after retake until, an hour later, they have one video of about a minute and no wish to record again."
               }
             ]
           },
@@ -11891,7 +13408,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Both problems have the same cause. The person is trying to get it perfect instead of getting it done. This lesson fixes both."
+                "text": "Both have the same cause: trying to get it perfect instead of getting it done."
               }
             ]
           },
@@ -11908,7 +13425,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you remake a video that worked, watch the original first. Study three things before you film: the hook, the pacing, and where the energy lifts. The energy in a good video is not the same from start to finish. It rises at certain moments, usually at the hook and at the points that make you want to keep watching. Mark those moments in your script so you know where to push."
+                "text": "Before you film a remake, watch the original and study three things: the hook, the pacing, and where the energy lifts. Energy is not the same from start to finish. It rises at certain moments, usually at the hook and at the points that make you want to keep watching. Mark those moments in your script so you know where to push."
               }
             ]
           },
@@ -11925,7 +13442,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your avatar is the one person you talk to in every post, every DM and every call. When you record, talk to that person, not to \"everyone\". Say it the way you would say it to them if they were sitting across from you. This is what makes your words sound like you and not like a script."
+                "text": "Talk to your avatar, the one person you talk to in every post, DM and call, not to \"everyone\". Say it the way you would if they sat across from you. That is what makes your words sound like you and not like a script."
               }
             ]
           },
@@ -11942,39 +13459,82 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Some people like to script every word. Others do not. Both are fine."
+                "text": "Both are fine."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Scripted word for word.",
-                  "bold": true
-                },
-                {
-                  "text": " If you script, a teleprompter helps: the text scrolls in front of you at a speed you set, so you can look at the camera while you read."
-                }
-              ],
-              [
-                {
-                  "text": "Structured.",
-                  "bold": true
-                },
-                {
-                  "text": " If reading makes you sound stiff, keep only the structure: the hook, the beats of the body in order, and the call to action. Know the hook exactly, then say the rest in your own words."
-                }
-              ]
+            "type": "diagram",
+            "title": "Two ways to use a script",
+            "shape": "compare",
+            "left": "Word for word",
+            "right": "Structure only",
+            "rows": [
+              {
+                "left": "You script every word",
+                "right": "You keep the hook, the beats of the body in order and the call to action"
+              },
+              {
+                "left": "A teleprompter scrolls the text at a speed you set",
+                "right": "You know the hook exactly, then say the rest in your own words"
+              },
+              {
+                "left": "You look at the camera while you read",
+                "right": "For when reading makes you sound stiff"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Either way, the hook is the part you protect. It is copied almost exactly from the reference, because it is the most important part of the video."
+                "text": "Either way, protect the hook. It is copied almost exactly from the reference, because it is the most important part of the video."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Perfect versus posted"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "If you want to post every day, or several times a day, you cannot spend 45 minutes on each video. You have a business to run."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Chasing the perfect take versus moving on",
+            "shape": "compare",
+            "left": "Chasing the perfect take",
+            "right": "Moving on",
+            "rows": [
+              {
+                "left": "Retake after retake",
+                "right": "Record the whole video once, without stopping"
+              },
+              {
+                "left": "Stop at every slip and start again",
+                "right": "Say a wrong line again straight away and keep going"
+              },
+              {
+                "left": "Watch it back again and again",
+                "right": "Watch it back once"
+              },
+              {
+                "left": "Redo it because you look robotic",
+                "right": "Fix only what is really broken"
+              },
+              {
+                "left": "An hour for a one-minute video",
+                "right": "Move on to the next video"
               }
             ]
           },
@@ -11984,14 +13544,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "Stop chasing the perfect take"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "A one-minute video should not take an hour. If you want to post every day, or several times a day, you cannot spend 45 minutes on each one. You have a business to run."
               }
             ]
           },
@@ -12030,7 +13582,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The aim is not a perfect video. The aim is a good video that gets posted, so you can see what the audience does with it."
+                "text": "The aim is not a perfect video. It is a good video that gets posted, so you can see what the audience does with it."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Before you press record"
               }
             ]
           },
@@ -12078,6 +13639,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "before-you-press-record",
             "fields": 6
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You stumble on one line halfway through a take. What do you do?",
+            "options": [
+              "Stop and start the whole video again",
+              "Say the line again straight away and keep going",
+              "Leave it in and post it as it is"
+            ],
+            "answer": 1,
+            "why": "The mistake gets cut in editing. Recording once, start to finish, is what keeps a one-minute video from taking an hour."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Reading word for word makes you sound stiff. What can you do instead?",
+            "options": [
+              "Skip the hook and get straight to the point",
+              "Keep only the structure: know the hook exactly, then say the rest in your own words",
+              "Read faster"
+            ],
+            "answer": 1,
+            "why": "The structure is the hook, the beats in order and the call to action. The hook is the part you protect."
           },
           {
             "type": "asset",
@@ -12134,15 +13728,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Volume matters. The Rule of 100 is a baseline for effort, for example 100 posts a month: a minimum level of activity needed to get meaningful results. You will not reach anything close to that if every video is planned, written and recorded on the day you post it. You need a weekly rhythm."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "The cadence can flex by platform and season. The structure cannot."
+                "text": "The Rule of 100 is a baseline for effort, for example 100 posts a month: a minimum level of activity needed to get meaningful results. You will not get close if every video is planned, written and recorded on the day you post it. You need a weekly rhythm. The cadence can flex by platform and season. The structure cannot."
               }
             ]
           },
@@ -12156,54 +13742,82 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "Your week",
+            "shape": "cycle",
             "items": [
-              [
-                {
-                  "text": "Planning day.",
-                  "bold": true
-                },
-                {
-                  "text": " Plan the week's posts. Pull the videos you will remake from your saved list and your list of past winners. Write the hook for every video before any filming begins. Do not reuse last week's format without a clear reason."
-                }
-              ],
-              [
-                {
-                  "text": "Production days.",
-                  "bold": true
-                },
-                {
-                  "text": " Record. Do your planned videos in focused sessions in your standing setup, one after the other, so you only set up once. Between sessions, keep capturing everyday footage: calls, working sessions, walks. Always be recording."
-                }
-              ],
-              [
-                {
-                  "text": "Editing.",
-                  "bold": true
-                },
-                {
-                  "text": " Edit every day, not in one big pile at the end of the week. When footage is fresh, post it the same day."
-                }
-              ],
-              [
-                {
-                  "text": "Review day.",
-                  "bold": true
-                },
-                {
-                  "text": " Look at the week's top three posts. They go on your list to remake next week. Look at the weak ones and ask why: was it the hook, the topic, the format, the timing or the audience? (The Post-production, trial reels and analytics module covers this in detail.)"
-                }
-              ],
-              [
-                {
-                  "text": "Planning ritual.",
-                  "bold": true
-                },
-                {
-                  "text": " Close next week's content plan before the week starts."
-                }
-              ]
+              {
+                "label": "Planning day",
+                "caption": "Pull remakes from your saved list and past winners, and write every hook before filming"
+              },
+              {
+                "label": "Production days",
+                "caption": "Record in focused sessions, and keep capturing everyday footage"
+              },
+              {
+                "label": "Editing",
+                "caption": "Every day, and post fresh footage the same day"
+              },
+              {
+                "label": "Review day",
+                "caption": "Your top three posts go on next week's remake list"
+              },
+              {
+                "label": "Planning ritual",
+                "caption": "Close next week's plan before the week starts"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Do not reuse last week's format without a clear reason. On review day, ask why the weak posts were weak: the hook, the topic, the format, the timing or the audience? (The Post-production, trial reels and analytics module covers this in detail.)"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "One recording session"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Record your planned videos one after the other in your standing setup, so you only set up once."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "A recording session, from setup to done",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Set up once",
+                "caption": "Your standing setup, phone charged"
+              },
+              {
+                "label": "Record each video once",
+                "caption": "Start to finish, before any retakes"
+              },
+              {
+                "label": "Watch back once",
+                "caption": "Fix only what is really broken"
+              },
+              {
+                "label": "Next video",
+                "caption": "Down your list, in order"
+              },
+              {
+                "label": "Send it off",
+                "caption": "Name every file, send the footage to editing the same day"
+              }
             ]
           },
           {
@@ -12219,7 +13833,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Some weeks, other work eats everything. By the end of the week nothing is filmed and nothing is posted. The temptation is to skip the week and restart on Monday. Do not."
+                "text": "Some weeks other work eats everything, and nothing is filmed or posted. Do not skip the week and restart on Monday."
               }
             ]
           },
@@ -12239,19 +13853,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Make at least one post from that footage. It does not need to be perfect. Showing up is not optional."
+                  "text": "Make at least one post from it. It does not need to be perfect. Showing up is not optional."
                 }
               ],
               [
                 {
-                  "text": "Still do your planning for next week."
+                  "text": "Still plan next week."
                 }
               ],
               [
                 {
-                  "text": "Look at what caused the lost week. If the same thing keeps eating your content time, protect that time in your calendar."
+                  "text": "If the same thing keeps eating your content time, protect that time in your calendar."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Plan your week"
+              }
             ]
           },
           {
@@ -12536,6 +14159,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 27
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "On recording day"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "checklist",
             "title": "Recording day checklist",
@@ -12601,6 +14233,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "It is Friday and nothing was filmed or posted this week. What do you do?",
+            "options": [
+              "Skip the week and restart fresh on Monday",
+              "Make at least one post from footage you captured in earlier weeks, and still plan next week",
+              "Film a whole week of videos tonight"
+            ],
+            "answer": 1,
+            "why": "Starting again after silence is harder than not stopping. There is almost always an unposted clip."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When do you write the hook for each video in the week?",
+            "options": [
+              "On planning day, before any filming begins",
+              "On the day you record it",
+              "After you edit it"
+            ],
+            "answer": 0,
+            "why": "Every hook is written out on planning day, so production days are only for recording."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -12658,7 +14323,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Editing is where many people lose their week. They try to make every video look like a film. You do not need that to start. If your editing is done in a simple phone app such as Instagram's Edits app, that is fine. What matters is that the video keeps people watching, and that you post it."
+                "text": "Many people lose their week trying to make every video look like a film. A simple phone app such as Instagram's Edits app is fine. What matters is that the video keeps people watching, and that you post it."
               }
             ]
           },
@@ -12675,41 +14340,38 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you remake a video that already worked, the reference tells you how to edit it. You studied it in three parts: hook, body and call to action."
+                "text": "When you remake a video that already worked, the reference tells you how to edit it, part by part."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "What to copy in each part",
+            "shape": "timeline",
             "items": [
-              [
-                {
-                  "text": "The hook",
-                  "bold": true
-                },
-                {
-                  "text": " is copied almost exactly: the visual cues, the text on screen, the caption, everything. Put your big text and small text where the original put theirs, at the same moments."
-                }
-              ],
-              [
-                {
-                  "text": "The body",
-                  "bold": true
-                },
-                {
-                  "text": " decides whether people keep watching. What holds them is the storytelling cadence and the sense that something is coming. Match the reference's pacing: where it cuts, how long each shot stays on screen, where the energy lifts."
-                }
-              ],
-              [
-                {
-                  "text": "The call to action",
-                  "bold": true
-                },
-                {
-                  "text": " does the same job as the reference's. If the original asks for a comment, yours asks for a comment too."
-                }
-              ]
+              {
+                "label": "Hook",
+                "caption": "Copied almost exactly: visuals, text on screen, caption, all at the same moments",
+                "weight": 1
+              },
+              {
+                "label": "Body",
+                "caption": "Match the pacing: where it cuts, how long each shot stays, where the energy lifts",
+                "weight": 4
+              },
+              {
+                "label": "Call to action",
+                "caption": "Does the same job as the reference's",
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Put your big text and small text where the original put theirs. The body decides whether people keep watching, through storytelling cadence and the sense that something is coming. If the original asks for a comment, yours does too."
+              }
             ]
           },
           {
@@ -12718,14 +14380,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "Clean cuts"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "A few basics cover most short videos:"
               }
             ]
           },
@@ -12759,7 +14413,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Premium touches such as colour-graded footage are for people who want a premium look and have the time or an editor for it. They are not needed to start. Remember the rule from the Production module: success earns high-end production."
+                "text": "Premium touches such as colour-graded footage are for people who want a premium look and have the time or an editor for it. Success earns high-end production."
               }
             ]
           },
@@ -12793,7 +14447,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Run every video through a short check before it goes out. The discipline is not in asking the questions. It is in holding a video back when an answer is no or unclear. Most accounts post too much average content."
+                "text": "The discipline is not in asking the questions. It is in holding a video back when an answer is no or unclear. Most accounts post too much average content."
               }
             ]
           },
@@ -12848,6 +14502,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 7
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What tells you where to cut and where to put your text when you edit a remake?",
+            "options": [
+              "Your own taste",
+              "The reference video",
+              "Whatever the editing app suggests"
+            ],
+            "answer": 1,
+            "why": "The reference already worked. Copy its hook almost exactly and match its pacing and text placement."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "One answer on the \"Before you post\" checklist is unclear. What do you do?",
+            "options": [
+              "Post it anyway, volume matters more",
+              "Hold the video back until the answer is yes",
+              "Post it and fix it later"
+            ],
+            "answer": 1,
+            "why": "The discipline is in holding a video back when an answer is no or unclear."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -12897,7 +14584,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "An editor saves you time. That time only comes back if the editor knows exactly what you want. A vague message like \"make it look good\" gets you a video in the editor's style, not the style of the video that already worked. A clear brief gets you something you can post."
+                "text": "An editor saves you time only if they know exactly what you want."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "A vague brief versus a clear one",
+            "shape": "compare",
+            "left": "Vague",
+            "right": "Clear",
+            "rows": [
+              {
+                "left": "\"Make it look good\"",
+                "right": "A brief with the reference, the shot description, both scripts and the text on screen"
+              },
+              {
+                "left": "Comes back in the editor's style",
+                "right": "Comes back in the style of the video that already worked"
+              },
+              {
+                "left": "Feedback like \"I don't like it\"",
+                "right": "Feedback against the reference: \"the text in the first three seconds should be bigger, like the original\""
               }
             ]
           },
@@ -12930,15 +14638,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If your editing is already simple and fast and the videos perform, you do not need one yet. Paying someone to do what you already do well is spinning your wheels."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "If you hire an editor, you pay them directly. Pick one whose work you have seen and who can turn videos around fast enough for you to post daily."
+                "text": "If your editing is simple and fast and the videos perform, you do not need one yet. Paying someone to do what you already do well is spinning your wheels. If you hire one, you pay them directly. Pick one whose work you have seen and who is fast enough for you to post daily."
               }
             ]
           },
@@ -12947,15 +14647,43 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "What to hand over"
+                "text": "Handing work over"
               }
             ]
           },
           {
-            "type": "paragraph",
+            "type": "diagram",
+            "title": "From your footage to a video you can post",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "One shared place",
+                "caption": "A section per video, everything in it"
+              },
+              {
+                "label": "The brief",
+                "caption": "Watch the original first, then edit"
+              },
+              {
+                "label": "The edit comes back",
+                "caption": "In the format and size the platform needs"
+              },
+              {
+                "label": "You check it",
+                "caption": "Against the \"Before you post\" checklist"
+              },
+              {
+                "label": "Feedback",
+                "caption": "Against the reference, never on taste"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "Give your editor one place per video where everything sits together. A shared document, a shared folder or a page with one section per video all work. For every video, it holds:"
+                "text": "What goes in each video's section"
               }
             ]
           },
@@ -12975,22 +14703,22 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "The link to the original reference video, so the editor can watch it."
+                  "text": "The link to the original reference video."
                 }
               ],
               [
                 {
-                  "text": "The shot description: where you stand, framing, cuts, props, where the text sits, laid out by time (0 to 3 seconds, and so on)."
+                  "text": "The shot description, laid out by time."
                 }
               ],
               [
                 {
-                  "text": "The original script and your script, with the words you changed highlighted."
+                  "text": "The original script and your script, with changed words highlighted."
                 }
               ],
               [
                 {
-                  "text": "The text on screen, big and small, with the moment each one appears."
+                  "text": "The text on screen, big and small, with the moment each appears."
                 }
               ],
               [
@@ -13037,19 +14765,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 {
                   "text": "Say what may be different: only the parts specific to you."
                 }
-              ],
-              [
-                {
-                  "text": "Ask for the file back in the format and size the platform needs."
-                }
               ]
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "When the edit comes back, check it against the \"Before you post\" checklist in the Editing basics lesson. Give feedback against the reference: \"the text in the first three seconds should be bigger, like the original\", not \"I don't like it\"."
+                "text": "The brief to copy"
               }
             ]
           },
@@ -13306,6 +15030,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 27
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your editing is simple and fast, and your videos perform. Do you need an editor?",
+            "options": [
+              "Not yet",
+              "Yes, every account needs one",
+              "Yes, but only for the hook"
+            ],
+            "answer": 0,
+            "why": "You get an editor when you record more than you can edit every day, or want a premium finish you cannot do in a phone app."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "The first edit comes back and the text looks wrong. What feedback do you give?",
+            "options": [
+              "\"I don't like it\"",
+              "\"Make it pop more\"",
+              "\"The text in the first three seconds should be bigger, like the original\""
+            ],
+            "answer": 2,
+            "why": "Give feedback against the reference, so the editor knows exactly what to change."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -13350,7 +15107,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Posting is where the work becomes results. Two rules come first. Post on one platform until your posts regularly reach roughly 10,000 to 30,000 views, then expand. And post often: the Rule of 100 sets a baseline for effort, for example 100 posts a month. A good rhythm to start is one reel a day on your main feed."
+                "text": "Two rules first. Post on one platform until your posts regularly reach roughly 10,000 to 30,000 views, then expand. And post often: the Rule of 100 sets a baseline, for example 100 posts a month. Start with one reel a day on your main feed."
               }
             ]
           },
@@ -13372,40 +15129,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "You try it as a trial. You change one thing. You try again."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "The change is small on purpose. Examples:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "The trial reel loop",
+            "shape": "cycle",
             "items": [
-              [
-                {
-                  "text": "the colour of the caption text,"
-                }
-              ],
-              [
-                {
-                  "text": "where the caption sits on screen,"
-                }
-              ],
-              [
-                {
-                  "text": "the timing of the sound."
-                }
-              ]
+              {
+                "label": "Keep the hook",
+                "caption": "Start from a video that already worked"
+              },
+              {
+                "label": "Change one small thing",
+                "caption": "Caption colour, caption placement or sound timing"
+              },
+              {
+                "label": "Post again",
+                "caption": "As a trial reel"
+              },
+              {
+                "label": "Read the numbers",
+                "caption": "Write them in your trial reel log"
+              }
             ]
           },
           {
@@ -13429,7 +15172,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A video that already did well has already proven its hook and its topic. You are not guessing any more. Trial reels let you squeeze more out of that proof with almost no extra work: no new script, no new recording day. You can think of a trial reel as a very small version of a clipping campaign, where the same content gets more chances to be seen."
+                "text": "A video that already did well has proven its hook and its topic, so you are not guessing. Trial reels squeeze more out of that proof with no new script and no new recording day. Think of one as a very small clipping campaign: the same content gets more chances to be seen."
               }
             ]
           },
@@ -13446,7 +15189,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When a trial reel does clearly better than your normal, post it on your main feed too. Your followers see it and give it another push. Set the bar based on your own numbers, not someone else's: a view count well above what your posts usually get. Let the trial run until it slows down, then move it."
+                "text": "When a trial reel does clearly better than your normal, post it on your main feed too, where your followers give it another push. Set the bar from your own numbers, not someone else's: a view count well above what your posts usually get. Let the trial run until it slows down, then move it."
               }
             ]
           },
@@ -13480,7 +15223,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Write down what you changed and what happened in the trial reel log below."
+                  "text": "Write down what you changed and what happened in the trial reel log."
                 }
               ],
               [
@@ -13493,6 +15236,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "When a trial clearly beats your normal, post it on your main feed."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Keep a log"
+              }
             ]
           },
           {
@@ -13678,6 +15430,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 16
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is a trial reel?",
+            "options": [
+              "A new idea you film to test",
+              "One of your best videos, posted again with one small change",
+              "An old video posted again with no changes"
+            ],
+            "answer": 1,
+            "why": "Trial reels are not new filming. They take a video that already worked and change one small thing."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You change the caption colour, the caption placement and the sound timing in one trial, and it does better. What is the problem?",
+            "options": [
+              "You do not know which change did it",
+              "Trial reels only allow caption changes",
+              "Nothing, three changes are better than one"
+            ],
+            "answer": 0,
+            "why": "Change one thing at a time, so you know what made the difference."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -13722,15 +15507,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every chart in your analytics tells a story. The mistake is to look only at views and likes and decide how you feel. Algorithms care about retention more than likes. A new video is first shown to a small test audience. If fewer than half of them watch past the first 3 seconds, the platform stops pushing it."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "So there is one number you read first on every video."
+                "text": "Every chart in your analytics tells a story. Do not just look at views and likes and decide how you feel. Algorithms care about retention more than likes. A new video is first shown to a small test audience. If fewer than half of them watch past the first 3 seconds, the platform stops pushing it. So you read that number first."
               }
             ]
           },
@@ -13747,7 +15524,76 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Open the video's analytics and find how many viewers were still watching at 3 seconds. The question is simple: did at least half of them stay past 3 seconds?"
+                "text": "Find how many viewers were still watching at 3 seconds. Did at least half stay? Both charts are made-up pictures, not real results."
+              }
+            ]
+          },
+          {
+            "type": "chart",
+            "title": "A made-up video that passes",
+            "shape": "retention",
+            "points": [
+              100,
+              80,
+              66,
+              58,
+              51,
+              45,
+              40,
+              36
+            ],
+            "labels": [
+              "0s",
+              "1s",
+              "2s",
+              "3s",
+              "5s",
+              "10s",
+              "20s",
+              "30s"
+            ],
+            "mark": {
+              "label": "3s",
+              "index": 3,
+              "caption": "More than half are still watching. The opening works."
+            }
+          },
+          {
+            "type": "chart",
+            "title": "A made-up video that misses",
+            "shape": "retention",
+            "points": [
+              100,
+              62,
+              44,
+              34,
+              27,
+              21,
+              17,
+              14
+            ],
+            "labels": [
+              "0s",
+              "1s",
+              "2s",
+              "3s",
+              "5s",
+              "10s",
+              "20s",
+              "30s"
+            ],
+            "mark": {
+              "label": "3s",
+              "index": 3,
+              "caption": "Fewer than half are left. The platform stops pushing it."
+            }
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A number for one video"
               }
             ]
           },
@@ -13755,7 +15601,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This is a number for reading one video. It is not a goal for your whole account. Your goals for the period are in the 120 day tracker lesson."
+                "text": "This number is for reading one video, not a goal for your account. Your goals are in the 120 day tracker lesson."
               }
             ]
           },
@@ -13765,14 +15611,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "When a video misses it"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "If fewer than half stayed past 3 seconds:"
               }
             ]
           },
@@ -13820,7 +15658,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If at least half stayed, the opening works. Now read the rest of the story:"
+                "text": "The opening works. Now read the rest of the story:"
               }
             ]
           },
@@ -13834,7 +15672,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " If they drop off in the middle, the body lost them. Look at the pacing and whether the video still made people want to see what comes next."
+                  "text": " If they drop off in the middle, the body lost them. Look at the pacing and whether people still wanted to see what comes next."
                 }
               ],
               [
@@ -13848,7 +15686,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "What happened on the business side.",
+                  "text": "The business side.",
                   "bold": true
                 },
                 {
@@ -13856,6 +15694,36 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 }
               ]
             ]
+          },
+          {
+            "type": "chart",
+            "title": "A made-up video that loses people in the middle",
+            "shape": "retention",
+            "points": [
+              100,
+              81,
+              68,
+              60,
+              55,
+              50,
+              21,
+              15
+            ],
+            "labels": [
+              "0s",
+              "1s",
+              "2s",
+              "3s",
+              "5s",
+              "10s",
+              "20s",
+              "30s"
+            ],
+            "mark": {
+              "label": "20s",
+              "index": 6,
+              "caption": "The opening held, then the line falls in the middle. The body lost them."
+            }
           },
           {
             "type": "heading",
@@ -13870,24 +15738,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You are posting a lot: reels, trial reels, stories. Which one brings how many followers? Which one brings sign-ups? Are you looking at data and changing things based on it, or are you guessing? Keep a simple record of every post so you can point at a number and say \"this went down, so I will change that\"."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "The weekly review"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Once a week, look across all your posts:"
+                "text": "Which posts bring followers? Which bring sign-ups? Keep a simple record of every post, so you can point at a number and say \"this went down, so I will change that\". Once a week:"
               }
             ]
           },
@@ -13910,6 +15761,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "Use what you found in next week's plan."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Read every video this way"
+              }
             ]
           },
           {
@@ -13963,6 +15823,51 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 7
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is the first number you read on a video's analytics?",
+            "options": [
+              "How many likes it got",
+              "Whether at least half of viewers stayed past 3 seconds",
+              "How many views it got in total"
+            ],
+            "answer": 1,
+            "why": "A new video is first shown to a small test audience. If fewer than half watch past 3 seconds, the platform stops pushing it."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Fewer than half of viewers stayed past 3 seconds. What do you do?",
+            "options": [
+              "Delete the video and film a new one",
+              "Keep the hook, change one small thing and post it again as a trial reel",
+              "Change the hook and everything else"
+            ],
+            "answer": 1,
+            "why": "Keep the hook, change one small thing, post again, read the number again, and keep going."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Most viewers stay past 3 seconds, then many leave in the middle. What lost them?",
+            "options": [
+              "The hook",
+              "The body",
+              "The caption"
+            ],
+            "answer": 1,
+            "why": "The opening worked. A drop in the middle means the body lost them, so look at the pacing."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -14012,7 +15917,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Content takes time to work. If you judge it after two weeks, you will quit right before it starts to pay off. So set your goals for a 120 day period, roughly four months, and judge yourself on that."
+                "text": "Content takes time to work. Judge it after two weeks and you will quit right before it pays off. So set goals for a 120 day period, roughly four months, and judge yourself on that."
               }
             ]
           },
@@ -14069,7 +15974,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Posts made comes first because it drives everything else. You cannot get views on posts you did not make. Use the Rule of 100 as your baseline, for example 100 posts a month, and set your own target from there."
+                "text": "Posts made comes first: you cannot get views on posts you did not make. Use the Rule of 100 as your baseline, for example 100 posts a month, and set your own target from there."
               }
             ]
           },
@@ -14088,24 +15993,46 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "Write your posts made target per month. Count reels and trial reels on your one platform. If you already filled in the 120 day plan in the Start here module, carry those numbers over."
+                  "text": "Write your posts made target per month. Count reels and trial reels on your one platform."
                 }
               ],
               [
                 {
-                  "text": "Write where your monthly views are today. That is your starting point."
+                  "text": "Write your monthly views today. That is your starting point."
                 }
               ],
               [
                 {
-                  "text": "Write the monthly views you are aiming for by the end of the 120 days."
+                  "text": "Write the monthly views you aim for by the end of the 120 days."
                 }
               ],
               [
                 {
-                  "text": "Remember the expansion rule: stay on one platform until your posts regularly reach roughly 10,000 to 30,000 views. Only then add another."
+                  "text": "Stay on one platform until your posts regularly reach roughly 10,000 to 30,000 views."
                 }
               ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Filled in the 120 day plan in Start here? Carry those numbers over."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your 120 day plan, from Start here",
+            "from": "start-here/your-120-day-plan/your-120-day-plan",
+            "empty": "You have not filled this in yet. You can set your numbers here instead.",
+            "questions": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7
             ]
           },
           {
@@ -14121,7 +16048,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every week, fill in your posts made. At the end of every month, fill in your monthly views. Look at both together:"
+                "text": "Fill in posts made every week and monthly views at the end of every month. The chart is a made-up picture, not a result."
+              }
+            ]
+          },
+          {
+            "type": "chart",
+            "title": "Monthly views over a made-up 120 days",
+            "shape": "bars",
+            "points": [
+              6000,
+              11000,
+              17000,
+              26000
+            ],
+            "labels": [
+              "Month 1",
+              "Month 2",
+              "Month 3",
+              "Month 4"
+            ],
+            "note": "Posts made on target and views going up: keep going."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Reading both numbers"
               }
             ]
           },
@@ -14150,7 +16104,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Track the business side next to it, such as sign-ups and sales, so you can see what your views turn into."
+                "text": "Track sign-ups and sales next to it, to see what your views turn into."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your tracker"
               }
             ]
           },
@@ -14616,6 +16579,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 47
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which two numbers are your KPIs for the 120 days?",
+            "options": [
+              "Likes and followers",
+              "Posts made and monthly views",
+              "Half past 3 seconds and monthly views"
+            ],
+            "answer": 1,
+            "why": "Posts made and monthly views are the two KPIs. Half past 3 seconds is how you read a single video."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your posts made is below target and your views are flat. What do you fix first?",
+            "options": [
+              "Posts made, using your batch plan",
+              "Your hooks",
+              "Your profile"
+            ],
+            "answer": 0,
+            "why": "Posts made drives everything else. You cannot get views on posts you did not make."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -14668,7 +16664,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Think about what happens when one of your videos does well. Someone watches it, likes it, and taps your name. Now they are on your profile. In about three seconds they decide whether to follow you. If the profile is empty, vague or confusing, they leave, and the view you worked for is wasted."
+                "text": "Someone watches one of your videos and taps your name. In about three seconds on your profile they decide whether to follow. If it is empty, vague or confusing, they leave, and the view you worked for is wasted."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "From a video to your one link",
+            "shape": "funnel",
+            "items": [
+              {
+                "label": "Watches your video",
+                "caption": "Then taps your name"
+              },
+              {
+                "label": "Visits your profile",
+                "caption": "Decides in about three seconds"
+              },
+              {
+                "label": "Follows",
+                "caption": "The profile made it clear and believable"
+              },
+              {
+                "label": "Clicks your one link",
+                "caption": "To your opt-in page"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A shop with bare shelves"
               }
             ]
           },
@@ -14676,15 +16704,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "That is why your profile is a storefront. A shop can have the best ad in the street, but if people walk in and the shelves are bare and nobody can tell what is for sale, they walk out. Profile visits only turn into followers and leads when the profile is a clear storefront. An unoptimised profile wastes traffic, however good your content is."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Before you post more, the profile has to be right. This is the same on Instagram, on LinkedIn and on TikTok."
+                "text": "A shop can have the best ad in the street, but if people walk in and nobody can tell what is for sale, they walk out. Profile visits only turn into followers and leads when the profile is a clear storefront. An unoptimised profile wastes traffic, however good your content is. Before you post more, get the profile right, on Instagram, LinkedIn and TikTok alike."
               }
             ]
           },
@@ -14701,79 +16721,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "In those first seconds a visitor is asking three questions:"
+                "text": "In those first seconds a visitor asks three questions. Every part of your profile answers one of them."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Who is this, and are they for someone like me?"
-                }
-              ],
-              [
-                {
-                  "text": "Can I trust them? Is there proof?"
-                }
-              ],
-              [
-                {
-                  "text": "What do I do next?"
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Three questions and what answers them",
+            "shape": "compare",
+            "left": "The visitor asks",
+            "right": "What answers it",
+            "rows": [
               {
-                "text": "Every part of your profile answers one of those questions:"
+                "left": "Who is this, and are they for someone like me?",
+                "right": "Your photo, your name, and your bio saying who it is for"
+              },
+              {
+                "left": "Can I trust them? Is there proof?",
+                "right": "Your bio, your pinned posts and your highlights"
+              },
+              {
+                "left": "What do I do next?",
+                "right": "Your one link and your call to action"
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Your photo and name",
-                  "bold": true
-                },
-                {
-                  "text": " answer \"who is this\"."
-                }
-              ],
-              [
-                {
-                  "text": "Your bio",
-                  "bold": true
-                },
-                {
-                  "text": " answers \"who is this for\" and \"why should I believe them\"."
-                }
-              ],
-              [
-                {
-                  "text": "Your pinned posts and highlights",
-                  "bold": true
-                },
-                {
-                  "text": " give the proof."
-                }
-              ],
-              [
-                {
-                  "text": "Your one link and your call to action",
-                  "bold": true
-                },
-                {
-                  "text": " answer \"what do I do next\"."
-                }
-              ]
             ]
           },
           {
@@ -14797,7 +16767,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Many people put a free guide in their bio and think the job is done. But a new visitor does not want your free guide yet, because they do not know what it is worth. They look for something that shows you are the real thing: your best videos, your results, people you have helped. If the feed looks empty, or shows only a couple of pinned posts and nothing that proves anything, they have no reason to follow and no reason to click."
+                "text": "Many people put a free guide in their bio and think the job is done. But a new visitor does not know what it is worth yet. They look for proof you are the real thing: your best videos, your results, people you have helped. An empty feed gives them no reason to follow or click."
               }
             ]
           },
@@ -14814,14 +16784,6 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You can check how well your profile works with one simple number."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
                 "text": "Follow rate = new followers ÷ profile visits.",
                 "bold": true
               }
@@ -14831,23 +16793,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your profile visits are in your account's insights. Count how many new followers you got in the same period. Then divide."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "For example, if 200 people visited your profile this week and 40 of them followed, your follow rate is 40 ÷ 200 = 20%."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "How to read it:"
+                "text": "Your profile visits are in your account's insights. Count your new followers in the same period, then divide. For example, if 200 people visited your profile this week and 40 of them followed, your follow rate is 40 ÷ 200 = 20%."
               }
             ]
           },
@@ -14888,7 +16834,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Check it before you change your profile, and again a week or two after, so you can see whether your changes helped."
+                "text": "Check it before you change your profile, and again a week or two after."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your storefront today"
               }
             ]
           },
@@ -14938,6 +16893,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 6
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "300 people visited your profile this week and 60 followed. What is your follow rate, and what does it say?",
+            "options": [
+              "60%, a very good profile",
+              "20%, working, with room to improve",
+              "5%, the profile needs work"
+            ],
+            "answer": 1,
+            "why": "Follow rate is new followers divided by profile visits: 60 ÷ 300 = 20%. Between 10% and 30% is working, with room to improve."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your bio has a free guide link, but your feed looks empty. Why do visitors still leave?",
+            "options": [
+              "The link is in the wrong place",
+              "They do not know you yet, so they look for proof first and find none",
+              "Free guides never work"
+            ],
+            "answer": 1,
+            "why": "A new visitor looks for proof that you are the real thing before they want your free guide."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -14982,17 +16970,31 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your bio is a few lines of text, and most people waste them. They write \"I help X do Y\" and stop. That tells a visitor what you sell, but not why they should care or why they should believe you."
+                "text": "Most people write \"I help X do Y\" and stop. That says what you sell, not why anyone should care or believe you. A stronger bio leads with identity, then proof, then what to do."
               }
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "A stronger bio leads with identity. It speaks to who the visitor is, or wants to be, and who you are. Then it backs that up with proof and credibility. Then it tells them what to do."
+                "text": "Before: a weak bio"
               }
             ]
+          },
+          {
+            "type": "profile",
+            "title": "A made-up profile, before",
+            "platform": "instagram",
+            "name": "Personal trainer",
+            "handle": "trainer.online.coaching",
+            "bio": [
+              "Personal trainer",
+              "I help people get fit"
+            ],
+            "link": "example.com/links",
+            "callout": "It says what is sold, and nothing about who it is for, why to believe it, or what to do next."
           },
           {
             "type": "heading",
@@ -15022,7 +17024,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Your name, or your name plus a few words on what you do, so the right person recognises themselves when they see you in search or comments."
+                  "text": " Your name, or your name plus a few words on what you do, so the right person recognises themselves in search or comments."
                 }
               ]
             ]
@@ -15040,7 +17042,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Build the bio from these parts. You do not need all of them in every bio; you have limited space."
+                "text": "Space is limited, so not every bio needs every part."
               }
             ]
           },
@@ -15063,7 +17065,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " A short line that gives people a reason to take you seriously. A pattern that works: \"At [age], while [the hard thing you are doing], I [what you achieved].\""
+                  "text": " A reason to take you seriously. A pattern that works: \"At [age], while [the hard thing you are doing], I [what you achieved].\""
                 }
               ],
               [
@@ -15072,7 +17074,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Names of clients, brands or results you can show. Order them to show your range: start with the biggest or most recognisable name, then add names from different kinds of businesses. That way a visitor sees your method works for many types of people, not only one niche."
+                  "text": " Clients, brands or results you can show. Biggest or most recognisable name first, then names from different kinds of businesses, so a visitor sees your method works for many types of people."
                 }
               ],
               [
@@ -15090,7 +17092,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " It goes to your opt-in page. One link, one next step."
+                  "text": " To your opt-in page. One link, one next step."
                 }
               ]
             ]
@@ -15099,7 +17101,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This same credibility line is useful in your videos too. Said straight after the hook, it gives people a reason to keep listening."
+                "text": "Said straight after the hook in your videos, the credibility line gives people a reason to keep listening."
               }
             ]
           },
@@ -15108,56 +17110,68 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "A worked example"
+                "text": "Your raw material"
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "example",
-            "title": "A bio for a hypothetical personal trainer",
-            "body": [
+            "type": "paragraph",
+            "text": [
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Business: a personal trainer who coaches busy parents online."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Name field: [their name], Coach for busy parents"
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Bio:\nBusy parent. Still the strongest version of me.\nAt 38, with three kids and a full-time job, I got into the best shape of my life.\nCoached parents in nursing, teaching and tech.\nCheck the link in my bio."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Link: the opt-in page for a free 20 minute home workout plan."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Why it works: the first line speaks to who the visitor is and wants to be. The second gives a reason to believe. The third shows range across different jobs. The fourth says exactly what to do, and the link only goes one place."
-                  }
-                ]
+                "text": "Your earlier answers hold your identity line and your proof."
               }
             ]
+          },
+          {
+            "type": "recall",
+            "title": "Who your avatar is and wants to be, from Offer and avatar",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled this in yet. It tells you who your identity line speaks to.",
+            "questions": [
+              6,
+              7
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your best results, from Offer and avatar",
+            "from": "offer-and-avatar/proof-objections-and-positioning/offer-questionnaire-part-3-proof-and-positioning",
+            "empty": "You have not filled this in yet. Your real results are the proof in your bio.",
+            "questions": [
+              0
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "After: the same profile, fixed"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "The same made-up personal trainer, who coaches busy parents online. The link goes to an opt-in page for a free 20 minute home workout plan."
+              }
+            ]
+          },
+          {
+            "type": "profile",
+            "title": "A made-up profile, after",
+            "platform": "instagram",
+            "name": "Coach for busy parents",
+            "handle": "trainer.online.coaching",
+            "bio": [
+              "Busy parent. Still the strongest version of me.",
+              "At 38, with three kids and a full-time job, I got into the best shape of my life.",
+              "Coached parents in nursing, teaching and tech.",
+              "Check the link in my bio."
+            ],
+            "link": "example.com/home-workout",
+            "callout": "Identity first, then a reason to believe, then range across different jobs, then one plain next step to one link."
           },
           {
             "type": "heading",
@@ -15193,6 +17207,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 }
               ]
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What should the first line of your bio lead with?",
+            "options": [
+              "\"I help [people] do [thing]\"",
+              "Identity: who the visitor is or wants to be, or who you are in a way they relate to",
+              "Your list of links"
+            ],
+            "answer": 1,
+            "why": "\"I help X do Y\" says what you sell, not why anyone should care. Lead with identity."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you order the proof in your bio?",
+            "options": [
+              "Alphabetically",
+              "Biggest or most recognisable name first, then names from different kinds of businesses",
+              "All from one niche, so it looks focused"
+            ],
+            "answer": 1,
+            "why": "Range shows a visitor that your method works for many types of people, not only one niche."
           },
           {
             "type": "asset",
@@ -15244,7 +17291,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your bio makes a claim. Everything under it has to back that claim up. A visitor who is not sure yet scrolls down. What they find there decides whether they follow."
+                "text": "Your bio makes a claim. Everything under it has to back that claim up. A visitor who is not sure yet scrolls down, and what they find decides whether they follow."
               }
             ]
           },
@@ -15261,15 +17308,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Pin your best performing videos to the top of your profile. A visitor might not open a single video, but they will see the view counts on your pinned posts, and that alone tells them other people are watching you."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Pick pinned posts that do two jobs at once:"
+                "text": "Pin your best performing videos. A visitor might not open one, but the view counts alone tell them other people are watching you. Pick pinned posts that do two jobs:"
               }
             ]
           },
@@ -15294,7 +17333,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Do not hide your best work"
+                "text": "Show your best, archive the rest"
               }
             ]
           },
@@ -15302,7 +17341,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Some people keep their best videos off their main feed to keep the grid looking neat. Do not. If your reels perform well, put them where visitors can see them. A grid that looks empty tells a visitor there is nothing here."
+                "text": "Some people keep their best videos off their main feed to keep the grid neat. Do not. A grid that looks empty tells a visitor there is nothing here. The goal is a feed that looks full of proof and clearly about one thing."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "What stays visible and what goes",
+            "shape": "compare",
+            "left": "Keep it where visitors see it",
+            "right": "Archive it",
+            "rows": [
+              {
+                "left": "Your best performing reels, on the main feed",
+                "right": "Off-message posts"
+              },
+              {
+                "left": "Pinned videos that show views and what you do",
+                "right": "Old posts that work against you"
+              },
+              {
+                "left": "Proof highlights",
+                "right": "Weak posts"
               }
             ]
           },
@@ -15310,15 +17370,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "At the same time, take away what works against you. Posts that are off-message, old or weak can be archived, so that what is left is focused on your best work. The goal is a feed that looks full of proof and clearly about one thing."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Some profiles also cut the number of accounts they follow, because a low following count reads as a signal of authority. This is optional and a small detail next to everything else on this page."
+                "text": "Some profiles also cut the number of accounts they follow, because a low following count reads as a signal of authority. This is optional and a small detail next to everything else."
               }
             ]
           },
@@ -15349,7 +17401,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Turn each client's result into a short case study told in about six stories: where they started, what you did, what changed. Give each client their own highlight."
+                  "text": " A short case study in about six stories. Give each client their own highlight."
                 }
               ],
               [
@@ -15358,16 +17410,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " A story sequence that shows you doing the work, so visitors can see what working with you looks like."
+                  "text": " A story sequence that shows you doing the work, so visitors see what working with you looks like."
                 }
               ]
             ]
           },
           {
+            "type": "diagram",
+            "title": "One client result as a highlight",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Where they started"
+              },
+              {
+                "label": "What you did"
+              },
+              {
+                "label": "What changed"
+              }
+            ],
+            "note": "About six stories in all, one highlight per client."
+          },
+          {
             "type": "paragraph",
             "text": [
               {
-                "text": "If you do not have client results yet, start with the second kind and add client highlights as results come in."
+                "text": "No client results yet? Start with you at work and add client highlights as results come in."
               }
             ]
           },
@@ -15385,6 +17454,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "If your feed is all one type of post, add carousels. A visitor who does not want to watch a video might swipe through a carousel."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Clean up your feed"
               }
             ]
           },
@@ -15444,6 +17522,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 8
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which videos should you pin?",
+            "options": [
+              "Your newest ones",
+              "Ones that performed well and show what you do or who you help",
+              "Ones that look neat together on the grid"
+            ],
+            "answer": 1,
+            "why": "Pinned posts do two jobs: visible numbers and a clear picture of what you do."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You have no client results yet. What highlight do you start with?",
+            "options": [
+              "None until you have results",
+              "A story sequence of you at work",
+              "A highlight of your free guide"
+            ],
+            "answer": 1,
+            "why": "Start with you at work, and add one highlight per client result as results come in."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -15493,7 +17604,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The principles are the same everywhere: who you are, who it is for, proof, one next step. Each platform just gives you different fields to put them in. Set up the platform you chose first. Only set up a second one when the first is working."
+                "text": "The principles are the same everywhere: who you are, who it is for, proof, one next step. Only the fields differ. Set up the platform you chose first, and a second one only when the first is working."
               }
             ]
           },
@@ -15507,182 +17618,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Name field:",
-                  "bold": true
-                },
-                {
-                  "text": " your name, plus a few words on what you do if there is room."
-                }
-              ],
-              [
-                {
-                  "text": "Bio:",
-                  "bold": true
-                },
-                {
-                  "text": " identity line, credibility line, proof, call to action (\"Check the link in my bio\")."
-                }
-              ],
-              [
-                {
-                  "text": "Link:",
-                  "bold": true
-                },
-                {
-                  "text": " one link, to your opt-in page."
-                }
-              ],
-              [
-                {
-                  "text": "Pinned posts:",
-                  "bold": true
-                },
-                {
-                  "text": " your best performing videos that also show what you do."
-                }
-              ],
-              [
-                {
-                  "text": "Highlights:",
-                  "bold": true
-                },
-                {
-                  "text": " one per client result, plus one of you at work."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "LinkedIn"
-              }
-            ]
-          },
-          {
             "type": "paragraph",
             "text": [
               {
-                "text": "On LinkedIn the profile is the storefront too. The fields are different: headline, photo, banner, About and Featured. Posts are text and video."
+                "text": "Everything from the last two lessons goes in: the bio line by line, one link to your opt-in page, pinned videos that also show what you do, and highlights for each client result plus one of you at work."
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Headline:",
-                  "bold": true
-                },
-                {
-                  "text": " \"[Your role] @ [Your business]\"."
-                }
-              ],
-              [
-                {
-                  "text": "Photo:",
-                  "bold": true
-                },
-                {
-                  "text": " a professional headshot with a friendly expression."
-                }
-              ],
-              [
-                {
-                  "text": "Banner:",
-                  "bold": true
-                },
-                {
-                  "text": " a branded banner for your business."
-                }
-              ],
-              [
-                {
-                  "text": "About:",
-                  "bold": true
-                },
-                {
-                  "text": " two to three paragraphs about helping [the person you serve] with [the outcome you deliver]. Start with identity, then proof, then the next step."
-                }
-              ],
-              [
-                {
-                  "text": "Experience:",
-                  "bold": true
-                },
-                {
-                  "text": " your current role at your business listed first."
-                }
-              ],
-              [
-                {
-                  "text": "Featured:",
-                  "bold": true
-                },
-                {
-                  "text": " your best performing posts and your opt-in page, so the one next step is easy to find."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "TikTok"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Photo and name:",
-                  "bold": true
-                },
-                {
-                  "text": " a clear photo of your face and your name, plus a few words on what you do if there is room."
-                }
-              ],
-              [
-                {
-                  "text": "Bio:",
-                  "bold": true
-                },
-                {
-                  "text": " the same parts as Instagram, shorter: identity line, one proof line, call to action."
-                }
-              ],
-              [
-                {
-                  "text": "Link:",
-                  "bold": true
-                },
-                {
-                  "text": " one link to your opt-in page, if your account has the link option."
-                }
-              ],
-              [
-                {
-                  "text": "Pinned videos:",
-                  "bold": true
-                },
-                {
-                  "text": " your best performing videos."
-                }
-              ]
             ]
           },
           {
@@ -15812,6 +17752,111 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 16
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "LinkedIn"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "On LinkedIn the fields are headline, photo, banner, About and Featured. Posts are text and video."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              [
+                {
+                  "text": "Headline:",
+                  "bold": true
+                },
+                {
+                  "text": " \"[Your role] @ [Your business]\"."
+                }
+              ],
+              [
+                {
+                  "text": "Photo:",
+                  "bold": true
+                },
+                {
+                  "text": " a professional headshot with a friendly expression."
+                }
+              ],
+              [
+                {
+                  "text": "Banner:",
+                  "bold": true
+                },
+                {
+                  "text": " a branded banner for your business."
+                }
+              ],
+              [
+                {
+                  "text": "About:",
+                  "bold": true
+                },
+                {
+                  "text": " two to three paragraphs about helping [the person you serve] with [the outcome you deliver]. Identity, then proof, then the next step."
+                }
+              ],
+              [
+                {
+                  "text": "Experience:",
+                  "bold": true
+                },
+                {
+                  "text": " your current role at your business listed first."
+                }
+              ],
+              [
+                {
+                  "text": "Featured:",
+                  "bold": true
+                },
+                {
+                  "text": " your best performing posts and your opt-in page, so the one next step is easy to find."
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "A LinkedIn example"
+              }
+            ]
+          },
+          {
+            "type": "profile",
+            "title": "A made-up LinkedIn profile",
+            "platform": "linkedin",
+            "name": "Bookkeeper for shop owners",
+            "handle": "shopfront-books",
+            "bio": [
+              "Founder @ Shopfront Books",
+              "For small shop owners who want month end to stop being a surprise.",
+              "Clients in bakeries, salons and hardware shops.",
+              "My free one-page bill plan is in Featured."
+            ],
+            "highlights": [
+              "Best performing post",
+              "Second best post",
+              "Free one-page bill plan"
+            ],
+            "callout": "The headline is role @ business, and Featured holds the best posts and the opt-in page."
+          },
+          {
             "type": "asset",
             "kind": "template",
             "title": "LinkedIn profile",
@@ -15903,6 +17948,80 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 11
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "TikTok"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              [
+                {
+                  "text": "Photo and name:",
+                  "bold": true
+                },
+                {
+                  "text": " a clear photo of your face and your name, plus a few words on what you do if there is room."
+                }
+              ],
+              [
+                {
+                  "text": "Bio:",
+                  "bold": true
+                },
+                {
+                  "text": " the same parts as Instagram, shorter: identity line, one proof line, call to action."
+                }
+              ],
+              [
+                {
+                  "text": "Link:",
+                  "bold": true
+                },
+                {
+                  "text": " one link to your opt-in page, if your account has the link option."
+                }
+              ],
+              [
+                {
+                  "text": "Pinned videos:",
+                  "bold": true
+                },
+                {
+                  "text": " your best performing videos."
+                }
+              ]
+            ]
+          },
+          {
+            "type": "profile",
+            "title": "A made-up TikTok profile",
+            "platform": "tiktok",
+            "name": "Language tutor for busy adults",
+            "handle": "words.that.stay",
+            "bio": [
+              "For adults who keep forgetting new words.",
+              "Tutored nurses, drivers and students.",
+              "Check the link in my bio."
+            ],
+            "link": "example.com/sentence-list",
+            "callout": "Shorter than Instagram: identity, one proof line, the call to action and one link."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The TikTok bio to copy"
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "template",
             "title": "TikTok bio",
@@ -15971,6 +18090,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "tiktok-bio",
             "fields": 8
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Audit your profile"
+              }
+            ]
           },
           {
             "type": "asset",
@@ -16053,6 +18181,67 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 13
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Measure again"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "In one to two weeks, work out your follow rate again and compare it with your number from the first lesson."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your follow rate before the changes",
+            "from": "profile-as-a-storefront/why-your-profile-is-a-storefront/your-storefront-today",
+            "empty": "You have not filled this in yet. Work out your follow rate now, so you have a number to compare against.",
+            "questions": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "On LinkedIn, where does your opt-in page go so the next step is easy to find?",
+            "options": [
+              "In the banner",
+              "In Featured, next to your best performing posts",
+              "In every post"
+            ],
+            "answer": 1,
+            "why": "Featured holds your best performing posts and your opt-in page."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When do you set up a second platform?",
+            "options": [
+              "Straight away, so you reach more people",
+              "Only when the first one is working",
+              "Never"
+            ],
+            "answer": 1,
+            "why": "Set up the platform you chose first. Add a second one only when the first is working."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -16110,17 +18299,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Views on their own do not pay you. Someone watches your video, likes it and scrolls on. Unless you give them a clear next step, that attention is gone. The three-page funnel is that next step: one page to capture the lead, one page to book the call, and one page that gets them ready for it."
+                "text": "Views on their own do not pay you. Without a clear next step, the attention is gone. The three-page funnel is that next step."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "The three-page funnel",
+            "shape": "flow",
+            "items": [
               {
-                "text": "The first page is also a filter. If someone will not give you their email for a free guide, they are not going to pay you later. So the funnel does two jobs at once: it collects leads, and it shows you who is serious."
+                "label": "Opt-in page",
+                "caption": "Captures the lead with a free guide"
+              },
+              {
+                "label": "Thank-you and booking page",
+                "caption": "Lets them book the call"
+              },
+              {
+                "label": "Booked page",
+                "caption": "Gets them ready for it"
               }
-            ]
+            ],
+            "note": "The first page is also a filter. Someone who will not give you their email for a free guide will not pay you later."
           },
           {
             "type": "heading",
@@ -16145,17 +18346,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "Offer one thing of instant value. A guide, a breakdown or a short training that solves one real problem for the people you want to reach."
+                  "text": "Offer one thing of instant value: a guide, a breakdown or a short training that solves one real problem for the people you want to reach."
                 }
               ],
               [
                 {
-                  "text": "Make the headline sell that guide, and make it match what your content promises. If your posts talk about getting more customers from short videos, the guide is about exactly that. A mismatch makes people leave."
+                  "text": "Make the headline sell that guide and match what your content promises. A mismatch makes people leave."
                 }
               ],
               [
                 {
-                  "text": "Keep the form short. Two steps on one screen: first name and last name, then email and phone number (WhatsApp works well). No qualifying questions. Extra steps add friction and people drop off."
+                  "text": "Keep the form to two steps on one screen: first and last name, then email and phone number (WhatsApp works well). No qualifying questions. Extra steps add friction and people drop off."
                 }
               ],
               [
@@ -16165,7 +18366,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Under the form, show proof: real results, real reviews from real people who agreed in writing to be quoted. Never write reviews yourself."
+                  "text": "Under the form, show real results and real reviews from people who agreed in writing to be quoted. Never write reviews yourself."
                 }
               ]
             ]
@@ -16191,7 +18392,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Right after they sign up, they land here. The guide goes to their email, so this page does not need to hand it over again."
+                "text": "They land here right after they sign up. The guide goes to their email, so this page does not hand it over again."
               }
             ]
           },
@@ -16201,22 +18402,22 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "A short video from you at the top: thank them and tell them what happens next."
+                  "text": "A short video from you at the top: thank them and say what happens next."
                 }
               ],
               [
                 {
-                  "text": "A \"Book a call\" button and your booking calendar right under it."
+                  "text": "A \"Book a call\" button with your booking calendar right under it."
                 }
               ],
               [
                 {
-                  "text": "Reviews and a video testimonial if you have one."
+                  "text": "Reviews, and a video testimonial if you have one."
                 }
               ],
               [
                 {
-                  "text": "Short answers to the questions people ask before they buy. Put these here, not on the opt-in page, because people only ask buying questions when they are close to buying."
+                  "text": "Short answers to the questions people ask before they buy. They go here, not on the opt-in page, because people only ask buying questions when they are close to buying."
                 }
               ],
               [
@@ -16273,7 +18474,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Only keep the \"we will call you shortly\" line if you will really do it. If you promise a call and nobody calls, they stop taking you seriously from the first minute."
+                "text": "Only promise the call if you will really make it. If nobody calls, they stop taking you seriously from the first minute."
               }
             ]
           },
@@ -16290,7 +18491,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your list of sign-ups holds names, emails and phone numbers. Never post it in a shared chat, a screenshot or a public file. Check it every morning and work every new lead the same day."
+                "text": "Your sign-ups list holds names, emails and phone numbers. Never post it in a shared chat, a screenshot or a public file. Check it every morning and work every new lead the same day."
               }
             ]
           },
@@ -16355,6 +18556,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 9
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What does the form on your opt-in page ask for?",
+            "options": [
+              "Name, email, phone number and a few qualifying questions",
+              "Name, email and phone number, nothing more",
+              "Only an email"
+            ],
+            "answer": 1,
+            "why": "Keep the form to two short steps. Extra questions add friction and people drop off."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Where do the answers to buying questions go?",
+            "options": [
+              "On the opt-in page, so everyone sees them",
+              "On the thank-you and booking page, and again on the booked page",
+              "Nowhere, you save them for the call"
+            ],
+            "answer": 1,
+            "why": "People only ask buying questions when they are close to buying, which is after they sign up."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -16399,7 +18633,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Warm outreach means messaging people who have already touched your content: they followed you, liked a post, viewed a story, commented, or messaged you first. They already know who you are, so they reply far more often than strangers."
+                "text": "Warm outreach means messaging people who have already touched your content: they followed you, liked a post, viewed a story, commented, or messaged you first. They know who you are, so they reply far more often than strangers."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Why the opener matters"
               }
             ]
           },
@@ -16407,7 +18650,40 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The opener decides whether they answer. A generic message gets ignored because people can tell it went to a hundred others. A message that mentions something real from their profile shows a human is behind it, and that builds trust from the first line."
+                "text": "The opener decides whether they answer. A generic message gets ignored, because people can tell it went to a hundred others. A real detail from their profile shows a human is behind it."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Sounding scripted versus sounding human",
+            "shape": "compare",
+            "left": "Sounds scripted",
+            "right": "Sounds human",
+            "rows": [
+              {
+                "left": "The same message sent to everyone",
+                "right": "Something real from their profile"
+              },
+              {
+                "left": "A long block of text",
+                "right": "One or two short sentences"
+              },
+              {
+                "left": "I actually have something for you",
+                "right": "I might have something that can help"
+              },
+              {
+                "left": "Here are some resources, a PDF",
+                "right": "Here is a guide, or a breakdown"
+              },
+              {
+                "left": "Book a free consult or a free strategy session",
+                "right": "Hop on a quick call so I can show you"
+              },
+              {
+                "left": "A booking link early on",
+                "right": "The link only after they agree to a call"
               }
             ]
           },
@@ -16424,7 +18700,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Spend a moment on their profile. Look at their bio, their posts and what they are working on. This does two things. You find something specific and real to mention, and you can see whether they are worth messaging at all. If there is no business, brand or project behind the profile, skip them."
+                "text": "Look at their bio, their posts and what they are working on. You find something real to mention, and you see whether they are worth messaging. No business, brand or project behind the profile? Skip them."
               }
             ]
           },
@@ -16438,20 +18714,12 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Every opener has two parts:"
-              }
-            ]
-          },
-          {
             "type": "list",
             "ordered": true,
             "items": [
               [
                 {
-                  "text": "A personal line about something you actually saw. A post, a launch, a product, a project, a detail in their content."
+                  "text": "A personal line about something you actually saw: a post, a launch, a product, a project, a detail in their content."
                 }
               ],
               [
@@ -16465,7 +18733,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Then keep it short. One or two sentences."
+                "text": "Keep it to one or two sentences."
+              }
+            ]
+          },
+          {
+            "type": "chat",
+            "title": "A made-up opener and reply",
+            "messages": [
+              {
+                "from": "you",
+                "text": "Hey [name], saw you just launched your new candle line. When does it go out to stores?",
+                "note": "A personal line about something real, then one easy question"
+              },
+              {
+                "from": "them",
+                "text": "Thank you! Next month, still sorting out the shop page."
+              },
+              {
+                "from": "you",
+                "text": "That's exciting. Quick question, do you follow me for the content or because you're growing the brand?",
+                "note": "Acknowledge their answer, then your two-door question"
               }
             ]
           },
@@ -16482,7 +18770,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Only the opener changes depending on how they found you. Everything after it is the same conversation, which you will learn in the DM setting lesson."
+                "text": "Only the opener changes with how they found you. Everything after it is the same conversation, taught in the DM setting lesson."
               }
             ]
           },
@@ -16492,27 +18780,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "They messaged you first. This is the warmest lead. If they asked something specific, answer it in one line first, then ask your question."
+                  "text": "Messaged you first: the warmest lead. Answer anything they asked in one line, then ask your question."
                 }
               ],
               [
                 {
-                  "text": "They commented a keyword to get a resource. Thank them, tell them it is ready, and ask one question so you send the right version."
+                  "text": "Commented a keyword: thank them, say it is ready, ask one question so you send the right version."
                 }
               ],
               [
                 {
-                  "text": "They followed you. Thank them for the follow, mention something real from their profile, and ask your question."
+                  "text": "Followed you: thank them, mention something real from their profile, ask your question."
                 }
               ],
               [
                 {
-                  "text": "They liked a post or viewed a story. Mention the post, thank them, ask your question."
+                  "text": "Liked a post or viewed a story: mention the post, thank them, ask your question."
                 }
               ],
               [
                 {
-                  "text": "They left a normal comment. React to what they actually said in one line, then ask your question."
+                  "text": "Left a normal comment: react to what they said in one line, then ask your question."
                 }
               ]
             ]
@@ -16552,22 +18840,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Never drop a booking link in a cold or early conversation. The link comes after they have agreed to a call."
-                }
-              ],
-              [
-                {
-                  "text": "Say \"I might have something that can help\", not \"I actually have\"."
-                }
-              ],
-              [
-                {
-                  "text": "Say \"guide\" or \"breakdown\", not \"resources\" or \"PDF\"."
-                }
-              ],
-              [
-                {
-                  "text": "Say \"hop on a quick call so I can show you\", not \"free consult\" or \"free strategy session\"."
+                  "text": "Never drop a booking link in a cold or early conversation."
                 }
               ]
             ]
@@ -16585,7 +18858,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A two-door question helps you sort people early. It asks whether they are here for one thing or another, for example whether they follow you for your personal content or because they are growing a business. Write your own version for the people you serve. If they pick the door that does not fit, thank them, keep it warm, and do not push for a call."
+                "text": "A two-door question sorts people early. It asks whether they are here for one thing or another, for example whether they follow you for your personal content or because they are growing a business. Write your own version for the people you serve. If they pick the door that does not fit, thank them, keep it warm, and do not push for a call."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your openers"
               }
             ]
           },
@@ -16773,6 +19055,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 18
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What two parts does every opener have?",
+            "options": [
+              "A compliment and your booking link",
+              "A personal line about something you actually saw, and one easy question",
+              "Your offer and your price"
+            ],
+            "answer": 1,
+            "why": "The personal line shows a human is behind the message. The easy question gets them talking about what they are building."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Someone picks the door of your two-door question that does not fit. What do you do?",
+            "options": [
+              "Push for a call anyway",
+              "Stop replying",
+              "Thank them, keep it warm, and do not push for a call"
+            ],
+            "answer": 2,
+            "why": "The two-door question sorts people early. The ones who do not fit still get a warm reply, just no call."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -16822,10 +19137,41 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "diagram",
+            "title": "The LinkedIn sequence",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Like one of their posts"
+              },
+              {
+                "label": "Connection request with no note",
+                "caption": "About an hour later"
+              },
+              {
+                "label": "Voice note",
+                "caption": "Once they accept"
+              },
+              {
+                "label": "Text follow-up with value",
+                "caption": "A couple of days later"
+              },
+              {
+                "label": "Light, no-pressure message",
+                "caption": "About five days later"
+              },
+              {
+                "label": "Final message with something new",
+                "caption": "About a week later"
+              }
+            ],
+            "note": "If they do not accept, leave it there."
+          },
+          {
             "type": "paragraph",
             "text": [
               {
-                "text": "The method is simple. Send a connection request with no note. When they accept, send a voice note. Then follow up by text. A blank request looks normal and gets accepted. A voice note proves a real person is on the other side, which is exactly what a sea of copy-paste messages lacks."
+                "text": "A blank request looks normal and gets accepted. A voice note proves a real person is on the other side, which is exactly what a sea of copy-paste messages lacks."
               }
             ]
           },
@@ -16867,7 +19213,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "An About section of two or three short paragraphs about who you help and what result you get them."
+                  "text": "An About section of two or three short paragraphs on who you help and what result you get them."
                 }
               ],
               [
@@ -16895,7 +19241,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Go after decision makers who already spend money on what you sell. You are not convincing people to start spending. You are reaching people who already have a budget for it."
+                "text": "Go after decision makers who already spend money on what you sell. You are not convincing people to start spending."
               }
             ]
           },
@@ -16910,7 +19256,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Pick seniority levels that make decisions (manager, head, director and above) and leave out entry level."
+                  "text": "Pick seniority levels that make decisions (manager, head, director and above). Leave out entry level."
                 }
               ],
               [
@@ -16943,56 +19289,23 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Step 3: the sequence"
+                "text": "Step 3: the voice note and the follow-ups"
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Like one of their posts."
-                }
-              ],
-              [
-                {
-                  "text": "About an hour later, send a connection request with no note. Never add a connection note."
-                }
-              ],
-              [
-                {
-                  "text": "If they do not accept, leave it there."
-                }
-              ],
-              [
-                {
-                  "text": "Once they accept, send a short voice note. Say their name, mention something real you saw on their profile, say in one line who you are and who you help, and ask if they are open to you sending something useful."
-                }
-              ],
-              [
-                {
-                  "text": "A couple of days later, send a text follow-up that gives value: a short breakdown of how people like them are getting the result you help with."
-                }
-              ],
-              [
-                {
-                  "text": "About five days later, a light, no-pressure message to stay in touch."
-                }
-              ],
-              [
-                {
-                  "text": "About a week later, a final message with something new: a fresh result, a case study, or an update that fits what they do."
-                }
-              ]
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Every follow-up carries something useful. Never send \"just checking in\"."
+                "text": "Never add a connection note. Once they accept, send a short voice note: say their name, mention something real you saw on their profile, say in one line who you are and who you help, and ask if they are open to you sending something useful."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Every follow-up after it carries something useful: first a short breakdown of how people like them get the result you help with, last a fresh result, a case study or an update that fits what they do. Never send \"just checking in\"."
               }
             ]
           },
@@ -17001,146 +19314,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Step 4: warm up slowly"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "New accounts get restricted if they go too fast. Build up over three weeks."
-              }
-            ]
-          },
-          {
-            "type": "table",
-            "head": [
-              [
-                {
-                  "text": "Period"
-                }
-              ],
-              [
-                {
-                  "text": "Connection requests"
-                }
-              ],
-              [
-                {
-                  "text": "Messages"
-                }
-              ]
-            ],
-            "rows": [
-              [
-                [
-                  {
-                    "text": "Days 1 and 2"
-                  }
-                ],
-                [
-                  {
-                    "text": "10 a day"
-                  }
-                ],
-                [
-                  {
-                    "text": "10 a day"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Days 3 to 5"
-                  }
-                ],
-                [
-                  {
-                    "text": "15 a day"
-                  }
-                ],
-                [
-                  {
-                    "text": "15 a day"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Week 2"
-                  }
-                ],
-                [
-                  {
-                    "text": "20 a day"
-                  }
-                ],
-                [
-                  {
-                    "text": "25 a day"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Week 3 onward"
-                  }
-                ],
-                [
-                  {
-                    "text": "25 to 32 a day"
-                  }
-                ],
-                [
-                  {
-                    "text": "30 to 34 a day"
-                  }
-                ]
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Send requests Tuesday to Thursday during business hours where you can. If LinkedIn warns you or restricts you, stop at once, lower your numbers and wait 48 to 72 hours before you start again."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "Step 5: track two numbers in week one"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Acceptance rate. Aim for above 40 percent. If it is lower, check your list and your profile."
-                }
-              ],
-              [
-                {
-                  "text": "Replies. A low reply rate is normal at the start. Do not rewrite your messages after two days."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Every reply becomes a conversation you run with the DM setting method in the next lesson, and it goes in your tracker the same day."
+                "text": "Your voice note and follow-ups"
               }
             ]
           },
@@ -17319,6 +19493,199 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 19
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Step 4: warm up slowly"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "New accounts get restricted if they go too fast. Build up over three weeks."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "head": [
+              [
+                {
+                  "text": "Period"
+                }
+              ],
+              [
+                {
+                  "text": "Connection requests"
+                }
+              ],
+              [
+                {
+                  "text": "Messages"
+                }
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  {
+                    "text": "Days 1 and 2"
+                  }
+                ],
+                [
+                  {
+                    "text": "10 a day"
+                  }
+                ],
+                [
+                  {
+                    "text": "10 a day"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Days 3 to 5"
+                  }
+                ],
+                [
+                  {
+                    "text": "15 a day"
+                  }
+                ],
+                [
+                  {
+                    "text": "15 a day"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Week 2"
+                  }
+                ],
+                [
+                  {
+                    "text": "20 a day"
+                  }
+                ],
+                [
+                  {
+                    "text": "25 a day"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Week 3 onward"
+                  }
+                ],
+                [
+                  {
+                    "text": "25 to 32 a day"
+                  }
+                ],
+                [
+                  {
+                    "text": "30 to 34 a day"
+                  }
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Send requests Tuesday to Thursday during business hours where you can. If LinkedIn warns you or restricts you, stop at once, lower your numbers and wait 48 to 72 hours before you start again."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Step 5: track two numbers in week one"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              [
+                {
+                  "text": "Acceptance rate. Aim for above 40 percent. If it is lower, check your list and your profile."
+                }
+              ],
+              [
+                {
+                  "text": "Replies. A low reply rate is normal at the start. Do not rewrite your messages after two days."
+                }
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Every reply becomes a conversation you run with the DM setting method in the next lesson, and it goes in your tracker the same day."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What note goes with your connection request?",
+            "options": [
+              "A short pitch of what you do",
+              "A friendly line about their profile",
+              "No note at all"
+            ],
+            "answer": 2,
+            "why": "Never add a connection note. A blank request looks normal and gets accepted. The personal touch comes in the voice note, once they accept."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "LinkedIn warns you about your activity. What do you do?",
+            "options": [
+              "Keep going at the same pace",
+              "Stop at once, lower your numbers and wait 48 to 72 hours",
+              "Send more messages to make up for lost time"
+            ],
+            "answer": 1,
+            "why": "New accounts get restricted if they go too fast. Stop, lower your numbers and wait before starting again."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your acceptance rate is below 40 percent. What do you check?",
+            "options": [
+              "Your list and your profile",
+              "Your voice note",
+              "Your text follow-ups"
+            ],
+            "answer": 0,
+            "why": "The acceptance rate depends on who you send requests to and what they see when they look at you."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -17363,7 +19730,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "In the DMs your job is not to solve their problem. Your job is to get them on a call with you. Think of the front desk at a doctor's office: you do not tell the person booking your appointment every symptom. Long chats full of questions kill booking rates. Short, human conversations that stick to three things book calls."
+                "text": "In the DMs your job is not to solve their problem. It is to get them on a call. Think of the front desk at a doctor's office: you do not tell the person booking your appointment every symptom. Long chats full of questions kill booking rates. Short, human ones that stick to three things book calls."
               }
             ]
           },
@@ -17377,31 +19744,83 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Three questions, three jobs",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "Their goal. What do they want to achieve, for example in the next three months?"
-                }
-              ],
-              [
-                {
-                  "text": "Their challenge. What is holding that back right now?"
-                }
-              ],
-              [
-                {
-                  "text": "What they tried before. What have they already done about it?"
-                }
-              ]
+              {
+                "label": "Their goal",
+                "caption": "What they want to achieve, for example in the next three months. Tells you whether you can help."
+              },
+              {
+                "label": "Their challenge",
+                "caption": "What is holding that back right now. Tells you what to talk about on the call."
+              },
+              {
+                "label": "What they tried before",
+                "caption": "What they already did about it. Tells you how aware they are."
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Each one does a job. The goal tells you whether you can help. The challenge tells you what to talk about on the call. What they tried tells you how aware they are: whether they only know they have a problem, or already know the kind of fix they want."
+                "text": "Aware means whether they only know they have a problem, or already know the kind of fix they want."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "What it looks like"
+              }
+            ]
+          },
+          {
+            "type": "chat",
+            "title": "A made-up DM, from opener to call",
+            "messages": [
+              {
+                "from": "you",
+                "text": "Hey [name], saw you just opened a second location for the bakery. How's the first week going?"
+              },
+              {
+                "from": "them",
+                "text": "Busy, thank you! Trying to get more people through the door."
+              },
+              {
+                "from": "you",
+                "text": "Love that. What's the goal when it comes to growing the bakery in the next 3 months?",
+                "note": "1. Their goal"
+              },
+              {
+                "from": "them",
+                "text": "Double our weekday orders."
+              },
+              {
+                "from": "you",
+                "text": "Makes sense. What's holding that back right now?",
+                "note": "2. Their challenge"
+              },
+              {
+                "from": "them",
+                "text": "Nobody outside our street knows we exist."
+              },
+              {
+                "from": "you",
+                "text": "Got you. What have you tried so far?",
+                "note": "3. What they tried before"
+              },
+              {
+                "from": "them",
+                "text": "Flyers and a few posts. Not much changed."
+              },
+              {
+                "from": "you",
+                "text": "Okay, I might have something that can help you out there. Let's hop on a quick call so I can show you how I'd fix the weekday orders for the bakery. Does Tuesday at 2 or Wednesday at 11 work better for you?"
               }
             ]
           },
@@ -17418,15 +19837,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Questions should build on their answers. If they tell you something is too expensive, do not ask why it did not work. They never said it did not work. Ask about what they actually said. A scripted next question, sent without reading their answer, breaks trust and confuses people."
+                "text": "Questions build on their answers. A scripted next question, sent without reading their answer, breaks trust and confuses people."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "Scripted versus listening",
+            "shape": "compare",
+            "left": "Scripted",
+            "right": "Listening",
+            "rows": [
               {
-                "text": "Acknowledge each answer before the next question. A short \"makes sense\" or \"got you\" shows you read it."
+                "left": "They say it was too expensive. You ask why it did not work.",
+                "right": "They say it was too expensive. You ask about what they actually said."
+              },
+              {
+                "left": "The next question, sent without reading the answer",
+                "right": "A question that builds on their answer"
+              },
+              {
+                "left": "Straight on to the next question",
+                "right": "A short \"makes sense\" or \"got you\" first"
               }
             ]
           },
@@ -17443,7 +19875,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Do not ask \"what is your budget?\". Whether someone pays depends on how much value they see, not only on the cash they have today. Ask about their business or work instead. This gives you the same picture without making them guarded."
+                "text": "Do not ask \"what is your budget?\". Whether someone pays depends on the value they see, not only on their cash today. Ask about their business or work instead. Same picture, and they stay open."
               }
             ]
           },
@@ -17476,7 +19908,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "As soon as you have the three answers, stop asking. Bridge with one line and offer two times."
+                "text": "As soon as you have the three answers, stop asking."
               }
             ]
           },
@@ -17486,7 +19918,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "\"I might have something that can help you out there.\""
+                  "text": "Bridge with one line: \"I might have something that can help you out there.\""
                 }
               ],
               [
@@ -17527,7 +19959,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If someone cannot say what they tried, they usually know they have a problem but not what the fix looks like. Do not push them onto a call yet. Get their number or email and send them one piece of content that explains the solution to their problem. Book the call after they have seen it."
+                "text": "They usually know they have a problem but not what the fix looks like. Do not push them onto a call yet. Get their number or email and send them one piece of content that explains the solution to their problem. Book the call after they have seen it."
               }
             ]
           },
@@ -17554,6 +19986,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "They work for the business but do not decide: ask who makes the call on the budget and get that person on it."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your DM flow"
+              }
             ]
           },
           {
@@ -17677,6 +20118,51 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 10
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you find out whether a lead can pay?",
+            "options": [
+              "Ask about their business or work, such as their team size or monthly marketing spend",
+              "Ask \"what is your budget?\" early on",
+              "Wait for them to bring up money"
+            ],
+            "answer": 0,
+            "why": "Asking about budget makes people guarded. Questions about their business give you the same picture."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You have their goal, challenge and what they tried. What next?",
+            "options": [
+              "Ask a few more questions to be sure",
+              "Stop asking, bridge in one line and offer two times",
+              "Ask \"when are you free?\""
+            ],
+            "answer": 1,
+            "why": "Three answers are all you need. Offer two time options, never an open \"when are you free?\"."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A lead cannot say what they have tried. What do you do?",
+            "options": [
+              "Push them onto a call straight away",
+              "Send one piece of content that explains the fix, then book the call after they have seen it",
+              "Mark them as lost"
+            ],
+            "answer": 1,
+            "why": "They know they have a problem but not what the fix looks like. Show them first, then book."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -17721,7 +20207,30 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "People who book and then hear nothing do not show up. People who arrive with unanswered questions do not buy, and the call turns into a lesson instead of a decision. The pre-call process fixes both. Every question a lead has should be answered before the main call, so the call is spent deciding, not explaining."
+                "text": "People who book and hear nothing do not show up. People who arrive with unanswered questions do not buy. Answer every question before the main call, so it is spent deciding, not explaining."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "From booking to call",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Call as fast as you can",
+                "caption": "The same hour the booking comes in"
+              },
+              {
+                "label": "The short qualifying call",
+                "caption": "5 to 15 minutes"
+              },
+              {
+                "label": "What they see before the call",
+                "caption": "One thing at a time"
+              },
+              {
+                "label": "Reminders",
+                "caption": "Four of them, plus a morning call"
               }
             ]
           },
@@ -17738,7 +20247,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The moment a booking comes in, call them, as fast as you can, the same hour. A WhatsApp call works, and people often pick up when you call over iMessage. Frame it around them: you call first so the main call can be tailored to them."
+                "text": "The moment a booking comes in, call them, as fast as you can, the same hour. WhatsApp works, and people often pick up over iMessage. Frame it around them: you call first so the main call can be tailored to them."
               }
             ]
           },
@@ -17755,7 +20264,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This call takes 5 to 15 minutes and decides whether the main call stays on the calendar."
+                "text": "This call decides whether the main call stays on the calendar."
               }
             ]
           },
@@ -17785,7 +20294,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Check the basics for your offer. For a product business, for example: is it live and selling, not just an idea, and roughly what does it make a month? Ask about the business, not the budget."
+                  "text": "Check the basics for your offer, for example whether a product is live and selling and roughly what it makes a month. Ask about the business, not the budget."
                 }
               ],
               [
@@ -17805,7 +20314,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Confirm the call and tell them you will send some useful things before it."
+                  "text": "Confirm the call and say you will send some useful things before it."
                 }
               ]
             ]
@@ -17814,7 +20323,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If they do not fit, cancel politely and keep the relationship warm. If they do not answer, send a voice note that refers back to your DM conversation."
+                "text": "No fit? Cancel politely and keep the relationship warm. No answer? Send a voice note that refers back to your DM conversation."
               }
             ]
           },
@@ -17831,7 +20340,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Open a chat with them right after the qualifying call: WhatsApp, or iMessage in the US. Spread these over the time before the call. Never send them all at once."
+                "text": "Open a chat right after the qualifying call: WhatsApp, or iMessage in the US. Spread these over the time before the call, never all at once."
               }
             ]
           },
@@ -17841,7 +20350,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "An intro voice or video note of 30 to 60 seconds. Say back their goal and their problem in their words. Tell them you will message on the morning of the call to make sure they have the right link. End with a simple choice: \"Do you want to start with a PDF or a video?\""
+                  "text": "An intro voice or video note of 30 to 60 seconds. Say back their goal and problem in their words, and that you will message on the morning of the call with the right link. End with a simple choice: \"Do you want to start with a PDF or a video?\""
                 }
               ],
               [
@@ -17851,7 +20360,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "How you work: only the parts that fit what they want. Ask: \"Which part fits what you're working on?\""
+                  "text": "How you work, only the parts that fit what they want. Ask: \"Which part fits what you're working on?\""
                 }
               ],
               [
@@ -17867,10 +20376,31 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "Rules for every message: when they reply, acknowledge what they said first. One thing per message. End with an open question, never a yes or no. Send the next thing only after they reply."
+                "text": "How each message works"
+              }
+            ]
+          },
+          {
+            "type": "chat",
+            "title": "A made-up exchange before the call",
+            "messages": [
+              {
+                "from": "you",
+                "text": "Here's a short note on who I am and why I do this work. What stands out to you most?",
+                "note": "One thing per message, ending with an open question"
+              },
+              {
+                "from": "them",
+                "text": "The part about why you started."
+              },
+              {
+                "from": "you",
+                "text": "Love that. Next, here's how I work, only the parts that fit your goal. Which part fits what you're working on?",
+                "note": "Acknowledge what they said first, then send the next thing"
               }
             ]
           },
@@ -17878,7 +20408,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Good things to have ready: a simple explanation of how your offer works, a roadmap personalised to their goal that shows the steps but not how each is done, and a short video of about two minutes where you walk them through it. Keep it short, because busy people will not sit through more. Every message, note and video also adds to the 7-11-4 rule: seven hours, eleven touchpoints, four channels."
+                "text": "Send the next thing only after they reply. Never end on a yes or no question."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Have ready: a simple explanation of how your offer works, a roadmap personalised to their goal that shows the steps but not how each is done, and a walkthrough video of about two minutes. Busy people will not sit through more. Every message, note and video also adds to the 7-11-4 rule: seven hours, eleven touchpoints, four channels."
               }
             ]
           },
@@ -17892,10 +20430,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "diagram",
+            "title": "Reminders before the call",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "The day before"
+              },
+              {
+                "label": "The morning of the call",
+                "caption": "Call to confirm the time and resend the link"
+              },
+              {
+                "label": "About 3 hours before"
+              },
+              {
+                "label": "30 to 60 minutes before"
+              }
+            ]
+          },
+          {
             "type": "paragraph",
             "text": [
               {
-                "text": "Message them the day before, on the morning of the call, about 3 hours before, and 30 to 60 minutes before. On the morning, call them to confirm the time and resend the link. If they do not answer, try again a little later, and try every channel you have until you reach them."
+                "text": "If they do not answer the morning call, try again a little later, and try every channel you have until you reach them."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Before every call"
               }
             ]
           },
@@ -17970,6 +20537,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 11
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "On the qualifying call, how do you ask about timing?",
+            "options": [
+              "\"Is there a deadline?\"",
+              "Ask what the deadline or event is",
+              "You do not ask about timing"
+            ],
+            "answer": 1,
+            "why": "Ask what the deadline or event is. Do not ask whether there is one."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you send the pieces before the call?",
+            "options": [
+              "All at once, so they have everything",
+              "One at a time, sending the next only after they reply",
+              "Only on the morning of the call"
+            ],
+            "answer": 1,
+            "why": "One thing per message, spread over the time before the call. Acknowledge their reply, then send the next thing."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -18014,7 +20614,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most conversations do not end in a booked call the first time. The follow-up decides whether they come back. \"Are you still interested?\" gives them nothing and makes you look like you are chasing. A follow-up that brings value, like a case study, a short walkthrough or a fresh result, gives them a reason to reply and shows you are the one with news."
+                "text": "Most conversations do not end in a booked call the first time. The follow-up decides whether they come back."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Chasing versus leading with value",
+            "shape": "compare",
+            "left": "Chasing",
+            "right": "Leading with value",
+            "rows": [
+              {
+                "left": "\"Are you still interested?\"",
+                "right": "A case study"
+              },
+              {
+                "left": "\"Just checking in\"",
+                "right": "A short walkthrough"
+              },
+              {
+                "left": "Gives them nothing",
+                "right": "Gives them a reason to reply"
+              },
+              {
+                "left": "You look like you are chasing",
+                "right": "You are the one with news"
               }
             ]
           },
@@ -18028,32 +20653,22 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Send something that fits where the lead is:"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
+            "type": "diagram",
+            "title": "What to send, by what they know",
+            "shape": "flow",
             "items": [
-              [
-                {
-                  "text": "They do not see the problem yet: send something that teaches the basics, like your guide."
-                }
-              ],
-              [
-                {
-                  "text": "They know the problem but not the fix: send something that explains the fix to their exact problem."
-                }
-              ],
-              [
-                {
-                  "text": "They know the fix but not you: send proof that you can deliver it, like a case study from a similar market."
-                }
-              ]
+              {
+                "label": "They do not see the problem yet",
+                "caption": "Something that teaches the basics, like your guide"
+              },
+              {
+                "label": "They know the problem but not the fix",
+                "caption": "Something that explains the fix to their exact problem"
+              },
+              {
+                "label": "They know the fix but not you",
+                "caption": "Proof you can deliver it, like a case study from a similar market"
+              }
             ]
           },
           {
@@ -18119,180 +20734,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "The tracker"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Every conversation gets a row in a simple spreadsheet the same day it starts. Update it after every message. Without it you cannot see where people drop off, and you cannot fix what you cannot see."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Count only messages that move a conversation forward or close it out. Likes, reactions and \"just checking in\" do not count."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "Your weekly numbers"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "These are stage targets to compare your tracker against:"
-              }
-            ]
-          },
-          {
-            "type": "table",
-            "head": [
-              [
-                {
-                  "text": "Stage"
-                }
-              ],
-              [
-                {
-                  "text": "How to work it out"
-                }
-              ],
-              [
-                {
-                  "text": "Target"
-                }
-              ]
-            ],
-            "rows": [
-              [
-                [
-                  {
-                    "text": "First DM to first reply"
-                  }
-                ],
-                [
-                  {
-                    "text": "First replies divided by first DMs sent"
-                  }
-                ],
-                [
-                  {
-                    "text": "30%"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "First reply to real conversation"
-                  }
-                ],
-                [
-                  {
-                    "text": "Real conversations divided by first replies"
-                  }
-                ],
-                [
-                  {
-                    "text": "50%"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Real conversation to call offered"
-                  }
-                ],
-                [
-                  {
-                    "text": "Calls offered divided by real conversations"
-                  }
-                ],
-                [
-                  {
-                    "text": "50%"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Call offered to call booked"
-                  }
-                ],
-                [
-                  {
-                    "text": "Calls booked divided by calls offered"
-                  }
-                ],
-                [
-                  {
-                    "text": "50%"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Call booked to passes the qualifying call"
-                  }
-                ],
-                [
-                  {
-                    "text": "Qualified calls divided by calls booked"
-                  }
-                ],
-                [
-                  {
-                    "text": "80%"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Show rate"
-                  }
-                ],
-                [
-                  {
-                    "text": "Shows divided by qualified calls"
-                  }
-                ],
-                [
-                  {
-                    "text": "80%"
-                  }
-                ]
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "A real conversation means the lead shared a goal, a problem or a launch. Fix the number highest up the list first. Everything below it improves on its own."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Volume matters too. Use the Rule of 100 as your baseline: about 100 outreach messages a day. If you are booking calls but nobody is buying, that points to how you qualify in the DMs and the pre-call, not to how many messages you send."
+                "text": "Your follow-ups"
               }
             ]
           },
@@ -18459,6 +20901,31 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 15
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The tracker"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Every conversation gets a row in a simple spreadsheet the same day it starts. Update it after every message. Without it you cannot see where people drop off, so you cannot fix it."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Count only messages that move a conversation forward or close it out. Likes, reactions and \"just checking in\" do not count."
+              }
+            ]
+          },
+          {
             "type": "asset",
             "kind": "template",
             "title": "DM tracker columns",
@@ -18547,6 +21014,208 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 0
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your weekly numbers"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Compare your tracker against these stage targets:"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "head": [
+              [
+                {
+                  "text": "Stage"
+                }
+              ],
+              [
+                {
+                  "text": "How to work it out"
+                }
+              ],
+              [
+                {
+                  "text": "Target"
+                }
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  {
+                    "text": "First DM to first reply"
+                  }
+                ],
+                [
+                  {
+                    "text": "First replies divided by first DMs sent"
+                  }
+                ],
+                [
+                  {
+                    "text": "30%"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "First reply to real conversation"
+                  }
+                ],
+                [
+                  {
+                    "text": "Real conversations divided by first replies"
+                  }
+                ],
+                [
+                  {
+                    "text": "50%"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Real conversation to call offered"
+                  }
+                ],
+                [
+                  {
+                    "text": "Calls offered divided by real conversations"
+                  }
+                ],
+                [
+                  {
+                    "text": "50%"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Call offered to call booked"
+                  }
+                ],
+                [
+                  {
+                    "text": "Calls booked divided by calls offered"
+                  }
+                ],
+                [
+                  {
+                    "text": "50%"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Call booked to passes the qualifying call"
+                  }
+                ],
+                [
+                  {
+                    "text": "Qualified calls divided by calls booked"
+                  }
+                ],
+                [
+                  {
+                    "text": "80%"
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "text": "Show rate"
+                  }
+                ],
+                [
+                  {
+                    "text": "Shows divided by qualified calls"
+                  }
+                ],
+                [
+                  {
+                    "text": "80%"
+                  }
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "A real conversation means the lead shared a goal, a problem or a launch. Fix the number highest up the list first. Everything below it improves on its own."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Volume matters too. Use the Rule of 100 as your baseline: about 100 outreach messages a day. If you are booking calls but nobody is buying, look at how you qualify in the DMs and the pre-call, not at how many messages you send."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A conversation has had no activity for 14 days. What do you do?",
+            "options": [
+              "Send \"are you still interested?\"",
+              "Delete it from your tracker",
+              "Send one message with something new, and mark it lost if they do not reply"
+            ],
+            "answer": 2,
+            "why": "Every follow-up brings something new. If they still do not reply, mark it lost."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Several stage numbers are below target. Which do you fix first?",
+            "options": [
+              "The show rate, because it is closest to the money",
+              "The one highest up the list",
+              "All of them at once"
+            ],
+            "answer": 1,
+            "why": "Fix the number highest up the list first. Everything below it improves on its own."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "You are booking calls but nobody is buying. What does that point to?",
+            "options": [
+              "Sending too few messages",
+              "How you qualify in the DMs and the pre-call",
+              "Your opt-in page"
+            ],
+            "answer": 1,
+            "why": "When calls are booked but nobody buys, the volume is not the problem. Look at how you qualify."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -18599,15 +21268,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If you want to run a clipping campaign, start by knowing exactly what you are buying. Clipping means a group of people, called clippers, take your content, cut it into short clips and post those clips on their own pages. You pay them from a set budget, at a fixed rate for every 1,000 views their clips get."
+                "text": "If you want to run a clipping campaign, start by knowing exactly what you are buying. Clippers take your content, cut it into short clips and post them on their own pages. You pay them from a set budget, at a fixed rate for every 1,000 views their clips get."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "How a clipping campaign runs",
+            "shape": "flow",
+            "items": [
               {
-                "text": "It is a bounty model. You pay for performance, not for a fixed number of clips. A clip that gets no views costs you nothing. A clip that takes off earns its clipper more, so every clipper has a reason to make clips that people actually watch."
+                "label": "Set the budget and the rate",
+                "caption": "Rate per 1,000 views, cap per video, minimum views"
+              },
+              {
+                "label": "Write the brief",
+                "caption": "The footage, the moments, the rules"
+              },
+              {
+                "label": "Clippers post",
+                "caption": "Clips of your content on their own pages"
+              },
+              {
+                "label": "Review",
+                "caption": "Every submission checked by hand"
+              },
+              {
+                "label": "Pay out",
+                "caption": "After the final check, until the budget is used"
               }
             ]
           },
@@ -18641,34 +21329,45 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Why paying per view beats the other options"
+                "text": "Paying per view, not per clip"
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Paying per clip means you pay the same for a clip that flops as for one that flies."
-                }
-              ],
-              [
-                {
-                  "text": "Ads look like ads, and they get expensive."
-                }
-              ],
-              [
-                {
-                  "text": "One influencer post is a flat fee with no promise of results."
-                }
-              ],
-              [
-                {
-                  "text": "Many real pages beat one big post. Your content does not need to be perfect. It needs to be everywhere."
-                }
-              ]
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "It is a bounty model: you pay for performance, not for a fixed number of clips."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Paying per clip versus paying per 1,000 views",
+            "shape": "compare",
+            "left": "Paying per clip",
+            "right": "Paying per 1,000 views",
+            "rows": [
+              {
+                "left": "The same price for a clip that flops as for one that flies",
+                "right": "A clip that gets no views costs you nothing"
+              },
+              {
+                "left": "You pay for a fixed number of clips",
+                "right": "You pay for performance"
+              },
+              {
+                "left": "The clipper is paid either way",
+                "right": "A clip that takes off earns its clipper more, so they make clips people watch"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "The other options fall short too. Ads look like ads, and they get expensive. One influencer post is a flat fee with no promise of results. Many real pages beat one big post. Your content does not need to be perfect. It needs to be everywhere."
+              }
             ]
           },
           {
@@ -18684,7 +21383,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Clipping is a way to distribute content. It is not a way to build a brand. It multiplies what is already there, so it only pays off when your content and your brand are already working."
+                "text": "Clipping is a way to distribute content, not a way to build a brand. It multiplies what is already there, so it only pays off when your content and your brand are already working."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Run one, or hold off",
+            "shape": "compare",
+            "left": "Run one when",
+            "right": "Hold off when",
+            "rows": [
+              {
+                "left": "People who find you have somewhere to go: a clear profile, an opt-in page, an offer",
+                "right": "There is no active brand behind the content. People look you up, find nothing, and the attention is gone."
+              },
+              {
+                "left": "You know what you want the attention to turn into: sign-ups, sales, listeners",
+                "right": "You have no way to capture the people who come looking"
               }
             ]
           },
@@ -18692,53 +21408,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Run one when:"
+                "text": "Your own content should also already hold attention, so the clips have strong moments to work with."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "People who find you have somewhere to go: a clear profile, an opt-in page, an offer."
-                }
-              ],
-              [
-                {
-                  "text": "Your own content already holds attention, so the clips have strong moments to work with."
-                }
-              ],
-              [
-                {
-                  "text": "You know what you want the attention to turn into: sign-ups, sales, listeners."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "Hold off when:"
+                "text": "Are you ready?"
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "There is no active brand behind the content. People see the clips, look you up, find nothing, and the attention is gone."
-                }
-              ],
-              [
-                {
-                  "text": "You have no way to capture the people who come looking."
-                }
-              ]
             ]
           },
           {
@@ -18780,6 +21460,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "am-i-ready-for-a-clipping-campaign",
             "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A clipper's clip gets no views. What does it cost you?",
+            "options": [
+              "The rate for one clip",
+              "Nothing",
+              "Your cap per video"
+            ],
+            "answer": 1,
+            "why": "You pay per 1,000 views, not per clip. A clip that gets no views costs you nothing."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your profile is weak and your bio link goes nowhere. Should you run a campaign now?",
+            "options": [
+              "Yes, the clips will build the brand for you",
+              "No, fix them first, because the attention would be wasted",
+              "Yes, if the budget is big enough"
+            ],
+            "answer": 1,
+            "why": "Clipping distributes content. It does not build a brand. Without somewhere to go, people look you up, find nothing, and the attention is gone."
           },
           {
             "type": "asset",
@@ -18826,7 +21539,30 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The numbers you set decide who joins your campaign and how far your money goes. Set them too low and good clippers skip you. Set no cap and a single clip can eat the whole budget. These four settings come first, before any brief."
+                "text": "The numbers you set decide who joins and how far your money goes. Too low and good clippers skip you. No cap and one clip can eat the whole budget. Set these four before any brief."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "The four settings",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "The budget",
+                "caption": "$1,000 to $2,000 is a proof of concept, real results start from about $10,000"
+              },
+              {
+                "label": "The rate per 1,000 views",
+                "caption": "$1 to $5, start around $2 to $2.50"
+              },
+              {
+                "label": "The cap per video",
+                "caption": "Usually $250 to $500"
+              },
+              {
+                "label": "The minimum views before a post earns",
+                "caption": "For example 10,000 views"
               }
             ]
           },
@@ -18843,31 +21579,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Be honest about what your budget can do."
+                "text": "Be honest about what your budget can do. A proof of concept shows you whether the idea works. It will not make you famous."
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "A budget of $1,000 to $2,000 is a proof of concept. It shows you whether the idea works. It will not make you famous."
-                }
-              ],
-              [
-                {
-                  "text": "Real results start from about $10,000."
-                }
-              ]
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "A campaign has no end date. It runs until the whole budget has been paid out to clippers. Load the full budget at the start. Clippers who find a format that works for your content build momentum, and if you pause the campaign halfway, that momentum dies and they lose interest."
+                "text": "A campaign has no end date. It runs until the whole budget is paid out to clippers. Load the full budget at the start. Clippers who find a format that works build momentum. Pause halfway and that momentum dies, and they lose interest."
               }
             ]
           },
@@ -18884,15 +21604,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Clippers are paid $1 to $5 for every 1,000 views, depending on how well known you already are. The less known you are, the more you need to pay to make your content worth their time."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Lead with a rate that feels like an incentive, around $2 to $2.50, rather than the cheapest rate you can get away with. A slightly higher rate early brings in better clippers."
+                "text": "The rate depends on how well known you already are. The less known you are, the more you pay to make your content worth their time. Lead with a rate that feels like an incentive, not the cheapest you can get away with. A slightly higher rate early brings in better clippers."
               }
             ]
           },
@@ -18909,7 +21621,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Set the most one video can earn. A cap of $250 to $500 per video is normal. The cap spreads your budget across many clips and many pages instead of one lucky post."
+                "text": "The cap is the most one video can earn. It spreads your budget across many clips and many pages instead of one lucky post."
               }
             ]
           },
@@ -18926,7 +21638,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Set a view count a post must reach before it gets paid, for example 10,000 views. This keeps the campaign efficient: you are not reviewing and paying out on hundreds of posts that never got going. It is an efficiency rule only. Checking for fake views is a separate job, covered in the review lesson."
+                "text": "A post must reach this view count before it gets paid, so you are not reviewing and paying out on hundreds of posts that never got going. It is an efficiency rule only. Checking for fake views is a separate job, covered in the review lesson."
               }
             ]
           },
@@ -18943,7 +21655,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Any view number you work out is an estimate, never a promise. And views are not sales. Write down at the start what you actually want to happen in your business, so you can measure it later."
+                "text": "Any view number you work out is an estimate, never a promise. And views are not sales. Write down at the start what you want to happen in your business, so you can measure it later."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Work out your numbers"
               }
             ]
           },
@@ -19008,6 +21729,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 9
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Why load the full budget at the start?",
+            "options": [
+              "So clippers can be paid straight away",
+              "Pausing halfway kills the momentum clippers build, and they lose interest",
+              "Because the platform asks for it"
+            ],
+            "answer": 1,
+            "why": "Clippers who find a format that works build momentum. A campaign runs until the whole budget is paid out."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is the minimum view count before a post earns for?",
+            "options": [
+              "Catching fake views",
+              "Efficiency, so you are not reviewing and paying out on posts that never got going",
+              "Making clippers work harder"
+            ],
+            "answer": 1,
+            "why": "It is an efficiency rule only. Checking for fake views is a separate job."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -19052,7 +21806,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Clippers can only be as good as what you give them. A vague brief gets random clips. A clear brief with the right source footage and the right moments picked out gets clips that sound like you and push the result you want."
+                "text": "Clippers can only be as good as what you give them."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "A vague brief versus a clear one",
+            "shape": "compare",
+            "left": "Vague brief",
+            "right": "Clear brief",
+            "rows": [
+              {
+                "left": "No source footage picked",
+                "right": "The right source footage, linked"
+              },
+              {
+                "left": "The moments left to the clippers",
+                "right": "Your best moments picked out"
+              },
+              {
+                "left": "Random clips",
+                "right": "Clips that sound like you and push the result you want"
               }
             ]
           },
@@ -19086,7 +21861,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Do not leave it all to the clippers. Before launch, go through your footage and pick the moments and angles you want clipped most. Put them in the brief. Clippers still bring their own style and their own hooks, but they start from your best material."
+                "text": "Go through your footage and pick the moments and angles you want clipped most. Put them in the brief. Clippers still bring their own style and hooks, but they start from your best material."
               }
             ]
           },
@@ -19120,7 +21895,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Required sound, if you want clips to use a specific sound or track."
+                  "text": "Required sound, if you want a specific sound or track."
                 }
               ],
               [
@@ -19154,7 +21929,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Keep it short and plain. Clippers read many briefs. The clearer yours is, the faster they get to work."
+                "text": "Keep it short and plain. Clippers read many briefs. The clearer yours is, the faster they start."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your brief"
               }
             ]
           },
@@ -19349,6 +22133,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 14
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Which source content gives clippers the most to work with?",
+            "options": [
+              "A long podcast or interview",
+              "A single 30 second video",
+              "A photo carousel"
+            ],
+            "answer": 0,
+            "why": "Long content holds many short moments. A single 30 second video gives clippers almost nothing."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How long do clippers have to submit a post?",
+            "options": [
+              "A week",
+              "24 hours after posting it",
+              "Until the end of the campaign"
+            ],
+            "answer": 1,
+            "why": "The submission rule in your brief: every post within 24 hours of posting it, with the link."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -19393,7 +22210,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "You do not need your own network to run a campaign. There are three ways to find clippers. Use one, or all three. The brief, the rate, the cap, the checks and the payout rules stay the same wherever the clippers come from."
+                "text": "You do not need your own network. There are three ways to find clippers: use one, or all three. The brief, rate, cap, checks and payout rules stay the same wherever they come from."
               }
             ]
           },
@@ -19427,7 +22244,44 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Find pages in your niche that post short clips and already get views. Send one short message asking if they run paid promotions. If they say yes, explain the model: they get paid per 1,000 views on what they post. If they are in, send them the brief, the rate, the cap and the submission rule."
+                "text": "Find pages in your niche that post short clips and already get views. Send one short message asking if they run paid promotions. If they say yes, explain the model. If they are in, send the brief and the terms."
+              }
+            ]
+          },
+          {
+            "type": "chat",
+            "title": "A made-up message to a page",
+            "messages": [
+              {
+                "from": "you",
+                "text": "Hey [name], do you run paid promotions?"
+              },
+              {
+                "from": "them",
+                "text": "Yeah, we do. What did you have in mind?"
+              },
+              {
+                "from": "you",
+                "text": "Nice. I'm running a campaign for my coffee brand and it's paid per view, not per post. You post clips from my content on your page and get $2 for every 1,000 views, up to $250 per video, once a post passes 10,000 views. Would you be down?",
+                "note": "Explain the model: paid per 1,000 views on what they post"
+              },
+              {
+                "from": "them",
+                "text": "Sounds good, send it over."
+              },
+              {
+                "from": "you",
+                "text": "Great. Here's the brief with the footage and the rules. Submit each post within 24 hours of posting it, with the link. Payouts go out after the final check at the end of the campaign.",
+                "note": "The same brief and terms as every other clipper"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "When pages push back"
               }
             ]
           },
@@ -19435,7 +22289,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Some pages will push back. They may think the rate is too low, not want to be paid after posting, or not trust you yet. Be clear and patient, and lead with your brief and your terms in writing. Two options can help with bigger pages:"
+                "text": "Some think the rate is too low, do not want to be paid after posting, or do not trust you yet. Be clear and patient, and lead with your brief and your terms in writing. Two options can help with bigger pages:"
               }
             ]
           },
@@ -19473,10 +22327,24 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
-            "text": [
+            "type": "diagram",
+            "title": "From clipping communities to your own network",
+            "shape": "flow",
+            "items": [
               {
-                "text": "Clippers gather in clipping Discord servers. Join them and post your campaign there. Once you have a few clippers working with you, open your own Discord so your clippers talk in one place, and post every new brief there. Over time this becomes your own network."
+                "label": "Join clipping Discord servers",
+                "caption": "Where clippers gather"
+              },
+              {
+                "label": "Post your campaign there"
+              },
+              {
+                "label": "Open your own Discord",
+                "caption": "Once a few clippers work with you"
+              },
+              {
+                "label": "Post every new brief there",
+                "caption": "Over time, your own network"
               }
             ]
           },
@@ -19484,7 +22352,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your own server also makes the campaign easier to run. Questions get answered once for everyone, new angles reach every clipper at the same moment, and the clippers who did well last time are already there when you launch the next campaign."
+                "text": "Your own server makes the campaign easier to run. Questions get answered once for everyone, new angles reach every clipper at the same moment, and the clippers who did well last time are already there for the next campaign."
               }
             ]
           },
@@ -19599,6 +22467,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 6
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "What is your first message to a page in your niche?",
+            "options": [
+              "Your full brief and rates",
+              "One short question: do you run paid promotions?",
+              "A request to join your Discord"
+            ],
+            "answer": 1,
+            "why": "Ask first. Explain the pay per view model only once they say yes."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A big page will not work on pay after posting. What can you offer?",
+            "options": [
+              "Part of the money upfront for a set block of views, if your budget allows, with the same review rules",
+              "Full payment upfront with no review",
+              "Nothing, you move on"
+            ],
+            "answer": 0,
+            "why": "Paying part upfront for a set block of views can help with bigger pages. Only if your budget allows it, and the review rules stay the same for everyone."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -19643,60 +22544,52 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Paying per view only works if the views are real. Some people buy fake views to earn more. If you pay for those, you are paying for nothing, and the clippers who did honest work see it. Careful review protects your money and your best clippers."
+                "text": "Paying per view only works if the views are real. Some people buy fake views to earn more. Pay for those and you pay for nothing, and the clippers who did honest work see it. Careful review protects your money and your best clippers."
               }
             ]
+          },
+          {
+            "type": "diagram",
+            "title": "The review routine, for every post",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Submitted",
+                "caption": "Within 24 hours of posting"
+              },
+              {
+                "label": "Checked by hand",
+                "caption": "Do the likes, comments and shares look like real people?"
+              },
+              {
+                "label": "Analytics screenshot",
+                "caption": "Asked for when something looks off"
+              },
+              {
+                "label": "Brief followed",
+                "caption": "Footage, sound, hashtags, tags, caption, nothing off limits"
+              },
+              {
+                "label": "Approved or rejected",
+                "caption": "Rejected videos kept off your results"
+              }
+            ],
+            "note": "Anyone who bots views is removed for good. No second chance."
           },
           {
             "type": "heading",
             "level": 2,
             "text": [
               {
-                "text": "The review routine"
+                "text": "Every day, not every week"
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": true,
-            "items": [
-              [
-                {
-                  "text": "Clippers submit every post within 24 hours of posting it."
-                }
-              ],
-              [
-                {
-                  "text": "Check each submission by hand. Open the post and look at the engagement: do the likes, comments and shares look like real people watching?"
-                }
-              ],
-              [
-                {
-                  "text": "When something looks off, ask the clipper for an analytics screenshot of the post."
-                }
-              ],
-              [
-                {
-                  "text": "Approve or reject. Keep rejected videos off your results."
-                }
-              ],
-              [
-                {
-                  "text": "Anyone who bots views is removed for good. No second chance."
-                }
-              ],
-              [
-                {
-                  "text": "Check the post follows the brief: the right footage, sound, hashtags, tags and caption, and nothing off limits."
-                }
-              ]
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Do this every day while the campaign runs. If submissions pile up for a week, you end up rushing the checks, and rushed checks are how fake views get paid."
+                "text": "Check new submissions every day while the campaign runs. If they pile up for a week, you end up rushing the checks, and rushed checks are how fake views get paid."
               }
             ]
           },
@@ -19726,10 +22619,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "When the end check is done:"
+                "text": "When the end check is done"
               }
             ]
           },
@@ -19762,6 +22656,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "text": "Write down the clippers you would invite again."
                 }
               ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Review every post"
+              }
             ]
           },
           {
@@ -19840,6 +22743,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "fields": 12
           },
           {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A clip goes up and gets strong views on day one. When do you pay for it?",
+            "options": [
+              "That day, to keep the clipper happy",
+              "Halfway through the campaign",
+              "Only after the full check at the end of the campaign"
+            ],
+            "answer": 2,
+            "why": "The end check is your last chance to catch fake views and posts that were taken down."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you work out a clipper's total?",
+            "options": [
+              "Number of clips times your rate",
+              "Approved views divided by 1,000, times your rate, with each video capped",
+              "All views divided by 1,000, times your rate"
+            ],
+            "answer": 1,
+            "why": "Only approved posts that reached your minimum views count, at your rate, up to your cap."
+          },
+          {
             "type": "asset",
             "kind": "action",
             "title": "Do this now",
@@ -19884,7 +22820,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Views are the easy number. They tell you the clips were seen. They do not tell you whether the campaign did anything for you. The reason to track beyond views is to see what happened on the business side during and after the campaign."
+                "text": "Views are the easy number. They tell you the clips were seen, not whether the campaign did anything for you. Track beyond views to see what happened on the business side during and after the campaign."
               }
             ]
           },
@@ -19952,7 +22888,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "How many submissions come in during the first 24 to 48 hours."
+                  "text": "Submissions in the first 24 to 48 hours."
                 }
               ],
               [
@@ -19987,10 +22923,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ]
           },
           {
+            "type": "diagram",
+            "title": "Once a week, while it runs",
+            "shape": "cycle",
+            "items": [
+              {
+                "label": "Update your results log",
+                "caption": "Every approved video and its numbers, rejected ones left off"
+              },
+              {
+                "label": "Read the business result",
+                "caption": "Against where it started"
+              },
+              {
+                "label": "Answer two questions",
+                "caption": "How is the campaign going? What did I do this week?"
+              },
+              {
+                "label": "Change one thing if it stalls",
+                "caption": "Or nothing, if it is working"
+              }
+            ]
+          },
+          {
             "type": "paragraph",
             "text": [
               {
-                "text": "Once a week, sit down with your results log and answer two questions: how is the campaign going, and what did you do this week? Keep one place that shows every approved video and its numbers, with rejected videos left off, so the numbers you read are the real ones."
+                "text": "Keep one place for every approved video and its numbers, so the numbers you read are the real ones."
               }
             ]
           },
@@ -20051,6 +23010,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "When the budget is fully paid out, write a short final report. Compare the business numbers to where they started and to the result you wanted at the start, not only the views."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Your results log"
               }
             ]
           },
@@ -20363,6 +23331,39 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             ],
             "slug": "results-log",
             "fields": 31
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Results have stalled. What do you do?",
+            "options": [
+              "Raise the rate, write a new brief, recruit pages and add budget, all at once",
+              "Try one change at a time, such as raising the rate or giving clippers new angles",
+              "Stop the campaign and start again"
+            ],
+            "answer": 1,
+            "why": "Try the fixes one at a time: raise the rate, new angles and a new brief, new pages, or more budget behind the clips that perform."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "In your final report, what do you compare?",
+            "options": [
+              "Your business numbers against where they started and the result you wanted",
+              "Only the total views",
+              "Your views against other campaigns"
+            ],
+            "answer": 0,
+            "why": "Views tell you the clips were seen. The business numbers tell you what the campaign did for you."
           },
           {
             "type": "asset",

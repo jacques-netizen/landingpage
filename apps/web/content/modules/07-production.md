@@ -8,28 +8,49 @@ summary: You can record content on your phone with one repeatable setup, sound n
 # Start on your phone
 > You learn why cheap, fast and frequent beats expensive and slow, and you set up to record today with what you already own.
 
-Most people who want to post content wait. They wait for a camera, a studio, lights, an editor, a better room. Weeks go by and nothing is posted. The rule in this module is the opposite: prioritise high-volume, low-cost content, for example content shot on a phone, over expensive productions that have not proven anything yet. Success earns high-end production. It never works the other way round.
+Most people who want to post content wait for a camera, a studio, lights, an editor. Weeks go by and nothing is posted. The rule here is the opposite: prioritise high-volume, low-cost content, for example content shot on a phone, over expensive productions that have not proven anything yet. Success earns high-end production. Never the other way round.
 
-The reason is simple. You do not know yet which of your videos will work. The only way to find out is to post a lot of them and read what happens (the Post-production, trial reels and analytics module shows you how). A video you spent a whole day and a lot of money on teaches you exactly as much as a video you recorded on your phone in ten minutes: one result. Ten phone videos teach you ten times more.
+## Why many beats expensive
+
+You do not know yet which of your videos will work. The only way to find out is to post a lot of them and read what happens (the Post-production, trial reels and analytics module shows you how).
+
+:::diagram One expensive video or ten phone videos
+type: compare
+left: One expensive video
+right: Ten phone videos
+- A whole day and a lot of money :: About ten minutes each, on your phone
+- One result to learn from :: Ten results to learn from
+:::
 
 ## Two ways to record
 
-There are two broad ways to produce content, and you choose based on who you are and what you want.
+:::diagram The simple setup and the premium setup
+type: compare
+left: The simple setup
+right: The premium setup
+- Your phone, talking to the camera :: A dedicated space or studio
+- Sometimes a green screen format, in front of a picture or post you talk about :: Lights, key lights, a camera
+- Low effort and fast :: For a premium look, or something like a weekly vlog
+- Enough for most people to start :: Only once your content is already working
+:::
 
-- **The simple setup.** You take out your phone and talk to the camera. Sometimes you use a green screen format, where you stand in front of a picture or a post you are talking about. Low effort, fast, and enough for most people to start.
-- **The premium setup.** A dedicated space or studio, lights, key lights, a camera. Some people want this because they want a premium look, or because they want to make something like a weekly vlog.
-
-Start with the simple setup. Move to the premium one only once your content is already working and you know what you are making more of. If one day you build a studio, it should be a "one click" studio: everything set up so you can walk in, press record and go.
+Start with the simple setup. Move up only when you know what you are making more of. If one day you build a studio, make it a "one click" studio: walk in, press record, go.
 
 ## Keep the camera close
 
-There is a difference between someone who films themselves once a week and calls it content, and someone who lives a life worth filming and posts what comes out of it. The first will always be tired. The second will never run out.
+Someone who films themselves once a week and calls it content will always be tired. Someone who lives a life worth filming and posts what comes out of it will never run out.
 
-In practice that means your phone is your camera, and it is always with you. Client calls, working sessions, training, walks, meals: any of these can be content. Always be recording. You will not post most of it, but when a week goes badly you will have footage ready (the Batch your recording lesson shows how to use it).
+So your phone is your camera, and it is always with you. Client calls, working sessions, training, walks, meals: any of these can be content. Always be recording. You will not post most of it, but when a week goes badly you will have footage ready (the Batch your recording lesson shows how to use it).
 
 ## What your audience should see
 
-What is on screen should fit the person you want to reach, the one person you picture in every post (your avatar from earlier modules). Before you record, check that your words, your clothes, your background, your music and your energy fit that person. Ask yourself whether the video will attract them or push them away. A video that is neither for them nor against them does nothing.
+What is on screen should fit the one person you picture in every post, your avatar from earlier modules. Before you record, check your words, clothes, background, music and energy against that person. Will the video attract them or push them away? A video that is neither for them nor against them does nothing.
+
+:::recall Your avatar, from Offer and avatar
+from: offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want
+questions: 1, 6, 7, 8
+empty: You have not filled this in yet. It tells you who every video is for.
+:::
 
 ## What you need to start
 
@@ -38,7 +59,25 @@ What is on screen should fit the person you want to reach, the one person you pi
 - The script or the points you are going to say (see the Energy on camera, and recording from a script lesson).
 - The reference video you are remaking, if you are using one (from your research with Steal like a Surgeon).
 
-That is all. Nothing on this list costs money you have not already spent.
+Nothing on this list costs money you have not already spent.
+
+## Check yourself
+
+:::quiz Quick check
+q: When should you move from your phone to a studio setup?
+- Before you start, so your first videos look premium
+- * Once your content is already working and you know what you are making more of
+- As soon as one video does well
+why: Success earns high-end production. Start simple and move up only once you know what works.
+:::
+
+:::quiz Quick check
+q: Why do ten phone videos beat one expensive video at the start?
+- Phone videos always get more views
+- * Each video is one result, so ten videos teach you ten times more
+- Platforms prefer videos shot on a phone
+why: You do not know yet which videos will work. Every posted video is one result to learn from.
+:::
 
 :::action Do this now
 1. Pick the setup you will use for the next 30 days: the simple setup, unless you already have a working studio.
@@ -50,11 +89,11 @@ That is all. Nothing on this list costs money you have not already spent.
 # One setup you can repeat
 > You set up a recording spot and a shot plan once, so every recording day starts in minutes instead of an hour.
 
-Every time you record, you make decisions: where to stand, how close the camera is, where the text will go, what is behind you. If you make those decisions from scratch every time, recording takes far longer than it should. Make them once, write them down, and repeat them.
+Every time you record, you decide where to stand, how close the camera is, where the text goes, what is behind you. Decide from scratch every time and recording takes far too long. Decide once, write it down, repeat.
 
 ## Write a shot description
 
-When you remake a video that already worked, you write a short shot description for it. It is plain text that says:
+When you remake a video that already worked, write a short shot description for it. It says:
 
 - where you stand or sit,
 - how you are framed (how much of you the camera sees),
@@ -62,16 +101,24 @@ When you remake a video that already worked, you write a short shot description 
 - any props,
 - where the text on screen sits.
 
-You copy this from the reference video. The hook of the reference is copied almost exactly as it is, and that includes its visual cues and on-screen text, not only its words. So the shot description is how you make sure the first seconds of your video look like the first seconds of the one that worked.
+You copy it from the reference. The hook is copied almost exactly, visual cues and on-screen text included, not only its words. The shot description makes sure your first seconds look like the first seconds of the one that worked.
 
-A useful way to lay it out is by time. For each part of the video, write what happens in the original and what you will film:
+## Lay it out by time
 
-- 0 to 3 seconds: what happens in the original, and the big and small text on screen. Then what you film, and your big and small text.
-- The next part: the same again, until the end of the video.
+For each part of the video, write what happens in the original and what you will film, including big and small text on screen. Here is a made-up example: a bakery owner remaking a video from a café owner in another city.
+
+:::diagram A made-up shot description for a remake
+type: compare
+left: The original
+right: Mine
+- 0 to 3 seconds. She holds a tray up to the camera. Big text "Why I stopped selling this", small text "it was our best seller" :: 0 to 3 seconds. I hold up a tray of our sourdough. Big text "Why I stopped selling this", small text "it was our best seller"
+- 3 to 15 seconds. She puts the tray down and talks straight to camera at the counter :: 3 to 15 seconds. Same, at our counter, phone on the shelf behind the till at chest height
+- 15 seconds to end. Cut to her writing on the menu board, caption at the bottom :: 15 seconds to end. Cut to me writing on our board, caption at the bottom
+:::
 
 ## Your standing setup
 
-Your standing setup is the version of this you use when you are not copying a specific shot. Write it down once:
+This is what you use when you are not copying a specific shot. Write it down once:
 
 1. Where you record (the spot you chose in the Start on your phone lesson).
 2. Where the phone goes and how far away it is.
@@ -83,30 +130,37 @@ Then use it every time, so you only think about what you are saying.
 
 ## When to change the setup
 
-Repeating a setup saves time. Repeating it forever can hurt you. If an account uses the same talking-head format, the same background and the same shirt in every post for weeks, the viewer has nothing new to see and the account can stop growing.
+Repeating a setup forever can hurt you. Same talking-head format, same background, same shirt for weeks, and the viewer has nothing new to see. The account can stop growing. When your numbers flatten out:
 
-When your numbers flatten out:
-
-1. List every format you have used and rank them by views per post and engagement.
-2. Take your top three formats out for a week.
-3. Run three formats from the bottom of your list that week, on purpose.
-4. In the second week, bring back your top three, but with new locations, new clothes and new hooks.
-5. Write down which mix of format and topic worked. Those go back into your normal rotation.
-
-The algorithm sees something new. Your audience still sees the same person.
+:::diagram Two weeks to shake up a flat account
+type: flow
+- Rank your formats :: List every format you have used, by views per post and engagement
+- Week one :: Take your top three out and run three from the bottom of your list on purpose
+- Week two :: Bring the top three back with new locations, new clothes and new hooks
+- Write it down :: The mix of format and topic that worked goes back into your rotation
+note: The algorithm sees something new. Your audience still sees the same person.
+:::
 
 ## The first frame
 
-The first frame matters. If your hook is losing people in the first seconds, one fix is to make the first frame visually unusual: a new location, an unusual angle, a prop. The thumb has to hesitate before it scrolls.
+If your hook loses people in the first seconds, one fix is a visually unusual first frame: a new location, an unusual angle, a prop. The thumb has to hesitate before it scrolls.
 
-:::example A shot description for a remake
-Business: a bakery owner remaking a reference video from a café owner in another city.
+## Check yourself
 
-0 to 3 seconds. Original: she holds a tray up to the camera, big text "Why I stopped selling this", small text "it was our best seller". Mine: I hold up a tray of our sourdough, big text "Why I stopped selling this", small text "it was our best seller".
+:::quiz Quick check
+q: Where does your shot description for a remake come from?
+- Your own idea of what looks good
+- * The reference video, so your first seconds look like the ones that worked
+- Your standing setup, always
+why: The hook is copied almost exactly, visual cues and on-screen text included. The shot description is how you copy them.
+:::
 
-3 to 15 seconds. Original: she puts the tray down and talks straight to camera at the counter. Mine: same, at our counter, phone on the shelf behind the till at chest height.
-
-15 seconds to end. Original: cut to her writing on the menu board, caption at the bottom. Mine: cut to me writing on our board, caption at the bottom.
+:::quiz Quick check
+q: Your numbers have gone flat. What do you do with your top three formats?
+- Post them more often
+- * Take them out for a week, then bring them back with new locations, clothes and hooks
+- Drop them for good
+why: A week of formats from the bottom of your list gives the algorithm something new. Then the top three return, refreshed.
 :::
 
 :::action Do this now
@@ -118,30 +172,49 @@ Business: a bakery owner remaking a reference video from a café owner in anothe
 # Energy on camera, and recording from a script
 > You record with energy, without sounding read, and without spending an hour on one short video.
 
-Two problems stop most people from posting. The first is energy: on camera they sound flat, monotone, a bit dead, even though they are lively in real life. The second is time: they start recording, do retake after retake, watch it back, think they look robotic, and record again. An hour later they have one video of about a minute and no wish to ever record again.
+Two problems stop most people. On camera they sound flat, even though they are lively in real life. And they do retake after retake until, an hour later, they have one video of about a minute and no wish to record again.
 
-Both problems have the same cause. The person is trying to get it perfect instead of getting it done. This lesson fixes both.
+Both have the same cause: trying to get it perfect instead of getting it done.
 
 ## Study where the energy lifts
 
-When you remake a video that worked, watch the original first. Study three things before you film: the hook, the pacing, and where the energy lifts. The energy in a good video is not the same from start to finish. It rises at certain moments, usually at the hook and at the points that make you want to keep watching. Mark those moments in your script so you know where to push.
+Before you film a remake, watch the original and study three things: the hook, the pacing, and where the energy lifts. Energy is not the same from start to finish. It rises at certain moments, usually at the hook and at the points that make you want to keep watching. Mark those moments in your script so you know where to push.
 
 ## Talk to one person
 
-Your avatar is the one person you talk to in every post, every DM and every call. When you record, talk to that person, not to "everyone". Say it the way you would say it to them if they were sitting across from you. This is what makes your words sound like you and not like a script.
+Talk to your avatar, the one person you talk to in every post, DM and call, not to "everyone". Say it the way you would if they sat across from you. That is what makes your words sound like you and not like a script.
 
 ## Word for word, or the points only
 
-Some people like to script every word. Others do not. Both are fine.
+Both are fine.
 
-- **Scripted word for word.** If you script, a teleprompter helps: the text scrolls in front of you at a speed you set, so you can look at the camera while you read.
-- **Structured.** If reading makes you sound stiff, keep only the structure: the hook, the beats of the body in order, and the call to action. Know the hook exactly, then say the rest in your own words.
+:::diagram Two ways to use a script
+type: compare
+left: Word for word
+right: Structure only
+- You script every word :: You keep the hook, the beats of the body in order and the call to action
+- A teleprompter scrolls the text at a speed you set :: You know the hook exactly, then say the rest in your own words
+- You look at the camera while you read :: For when reading makes you sound stiff
+:::
 
-Either way, the hook is the part you protect. It is copied almost exactly from the reference, because it is the most important part of the video.
+Either way, protect the hook. It is copied almost exactly from the reference, because it is the most important part of the video.
+
+## Perfect versus posted
+
+If you want to post every day, or several times a day, you cannot spend 45 minutes on each video. You have a business to run.
+
+:::diagram Chasing the perfect take versus moving on
+type: compare
+left: Chasing the perfect take
+right: Moving on
+- Retake after retake :: Record the whole video once, without stopping
+- Stop at every slip and start again :: Say a wrong line again straight away and keep going
+- Watch it back again and again :: Watch it back once
+- Redo it because you look robotic :: Fix only what is really broken
+- An hour for a one-minute video :: Move on to the next video
+:::
 
 ## Stop chasing the perfect take
-
-A one-minute video should not take an hour. If you want to post every day, or several times a day, you cannot spend 45 minutes on each one. You have a business to run.
 
 1. Record the whole video once, start to finish, without stopping.
 2. If one line goes wrong, say it again straight away and keep going. The mistake gets cut in editing.
@@ -149,7 +222,9 @@ A one-minute video should not take an hour. If you want to post every day, or se
 4. Fix only what is really broken: a wrong word, a missing beat, energy that dropped at the hook. Then record that part again.
 5. Move on to the next video.
 
-The aim is not a perfect video. The aim is a good video that gets posted, so you can see what the audience does with it.
+The aim is not a perfect video. It is a good video that gets posted, so you can see what the audience does with it.
+
+## Before you press record
 
 :::checklist Before you press record
 - I know the hook word for word.
@@ -158,6 +233,24 @@ The aim is not a perfect video. The aim is a good video that gets posted, so you
 - I have marked where the energy should lift.
 - I know who I am talking to.
 - I have watched the reference once more, if I am remaking one.
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: You stumble on one line halfway through a take. What do you do?
+- Stop and start the whole video again
+- * Say the line again straight away and keep going
+- Leave it in and post it as it is
+why: The mistake gets cut in editing. Recording once, start to finish, is what keeps a one-minute video from taking an hour.
+:::
+
+:::quiz Quick check
+q: Reading word for word makes you sound stiff. What can you do instead?
+- Skip the hook and get straight to the point
+- * Keep only the structure: know the hook exactly, then say the rest in your own words
+- Read faster
+why: The structure is the hook, the beats in order and the call to action. The hook is the part you protect.
 :::
 
 :::action Do this now
@@ -171,27 +264,45 @@ The aim is not a perfect video. The aim is a good video that gets posted, so you
 # Batch your recording
 > You plan a week of content so recording happens in a few focused sessions, and a bad week never means a week without posts.
 
-Volume matters. The Rule of 100 is a baseline for effort, for example 100 posts a month: a minimum level of activity needed to get meaningful results. You will not reach anything close to that if every video is planned, written and recorded on the day you post it. You need a weekly rhythm.
-
-The cadence can flex by platform and season. The structure cannot.
+The Rule of 100 is a baseline for effort, for example 100 posts a month: a minimum level of activity needed to get meaningful results. You will not get close if every video is planned, written and recorded on the day you post it. You need a weekly rhythm. The cadence can flex by platform and season. The structure cannot.
 
 ## The weekly rhythm
 
-- **Planning day.** Plan the week's posts. Pull the videos you will remake from your saved list and your list of past winners. Write the hook for every video before any filming begins. Do not reuse last week's format without a clear reason.
-- **Production days.** Record. Do your planned videos in focused sessions in your standing setup, one after the other, so you only set up once. Between sessions, keep capturing everyday footage: calls, working sessions, walks. Always be recording.
-- **Editing.** Edit every day, not in one big pile at the end of the week. When footage is fresh, post it the same day.
-- **Review day.** Look at the week's top three posts. They go on your list to remake next week. Look at the weak ones and ask why: was it the hook, the topic, the format, the timing or the audience? (The Post-production, trial reels and analytics module covers this in detail.)
-- **Planning ritual.** Close next week's content plan before the week starts.
+:::diagram Your week
+type: cycle
+- Planning day :: Pull remakes from your saved list and past winners, and write every hook before filming
+- Production days :: Record in focused sessions, and keep capturing everyday footage
+- Editing :: Every day, and post fresh footage the same day
+- Review day :: Your top three posts go on next week's remake list
+- Planning ritual :: Close next week's plan before the week starts
+:::
+
+Do not reuse last week's format without a clear reason. On review day, ask why the weak posts were weak: the hook, the topic, the format, the timing or the audience? (The Post-production, trial reels and analytics module covers this in detail.)
+
+## One recording session
+
+Record your planned videos one after the other in your standing setup, so you only set up once.
+
+:::diagram A recording session, from setup to done
+type: flow
+- Set up once :: Your standing setup, phone charged
+- Record each video once :: Start to finish, before any retakes
+- Watch back once :: Fix only what is really broken
+- Next video :: Down your list, in order
+- Send it off :: Name every file, send the footage to editing the same day
+:::
 
 ## When the week gets away from you
 
-Some weeks, other work eats everything. By the end of the week nothing is filmed and nothing is posted. The temptation is to skip the week and restart on Monday. Do not.
+Some weeks other work eats everything, and nothing is filmed or posted. Do not skip the week and restart on Monday.
 
 1. Do not skip. Starting again after silence is harder than not stopping.
 2. Go to the footage you captured in earlier weeks. There is almost always an unposted clip.
-3. Make at least one post from that footage. It does not need to be perfect. Showing up is not optional.
-4. Still do your planning for next week.
-5. Look at what caused the lost week. If the same thing keeps eating your content time, protect that time in your calendar.
+3. Make at least one post from it. It does not need to be perfect. Showing up is not optional.
+4. Still plan next week.
+5. If the same thing keeps eating your content time, protect that time in your calendar.
+
+## Plan your week
 
 :::template Weekly batch plan
 Week of: [date]
@@ -221,6 +332,8 @@ Review day: [day]
 Next week's plan closed by: [day]
 :::
 
+## On recording day
+
 :::checklist Recording day checklist
 - Phone charged.
 - Recording spot set up the way my standing setup says.
@@ -232,6 +345,24 @@ Next week's plan closed by: [day]
 - Each video recorded once start to finish before any retakes.
 - Every file named or noted so I know which video it is.
 - Footage sent to editing (or to my editor) the same day.
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: It is Friday and nothing was filmed or posted this week. What do you do?
+- Skip the week and restart fresh on Monday
+- * Make at least one post from footage you captured in earlier weeks, and still plan next week
+- Film a whole week of videos tonight
+why: Starting again after silence is harder than not stopping. There is almost always an unposted clip.
+:::
+
+:::quiz Quick check
+q: When do you write the hook for each video in the week?
+- * On planning day, before any filming begins
+- On the day you record it
+- After you edit it
+why: Every hook is written out on planning day, so production days are only for recording.
 :::
 
 :::action Do this now

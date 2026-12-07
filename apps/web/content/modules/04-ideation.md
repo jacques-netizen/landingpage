@@ -8,35 +8,64 @@ summary: You can find videos that already worked, pick the ones worth copying, a
 # Why you steal instead of invent
 > You learn the one idea this whole module rests on: Steal like a Surgeon.
 
-Most people who struggle with content sit down and try to think of something clever. They have never studied what makes a video work, they do not post often, and yet they expect a new idea from their own head to reach a million people. That is like someone who has never trained walking onto a pro football pitch and expecting to keep up. The people who win at content have studied it for years. You do not have that time, so you borrow their research.
+Most people who struggle with content try to think of something clever. They have never studied what makes a video work, yet expect an idea from their own head to reach a million people. That is like walking onto a pro football pitch without ever training. The people who win at content have studied it for years. You borrow their research.
 
-The method is called **Steal like a Surgeon**. You find a video that already worked, you study it closely, and you remake it with yourself, your story and your offer inside it.
+The method is called **Steal like a Surgeon**. You find a video that already worked, study it closely, and remake it with yourself, your story and your offer inside it.
 
 ## Two ways to get this wrong
 
 There are two extremes, and the method sits between them.
 
-- **Never copying.** Some people feel that using a proven format is cheating, so they only post their own ideas. Their friends say it is good, and it gets no reach. This often comes from school, where copying was always wrong.
-- **Copying blindly.** Other people copy the surface of a video (the words, the hook line) without asking why it worked. The video looks the same and still fails, because they copied the wrong part.
+:::diagram The two extremes
+type: compare
+left: Never copying
+right: Copying blindly
+- Feels a proven format is cheating :: Copies the surface: the words, the hook line
+- Only posts their own ideas :: Never asks why the video worked
+- Friends say it is good, and it gets no reach :: The video looks the same and still fails
+:::
+
+Never copying often comes from school, where copying was always wrong.
 
 ## Why a surgeon
 
-A surgeon is precise. A surgeon knows exactly what to cut and what to keep. When you Steal like a Surgeon, you are not just copying a format or a hook template. You go under the surface and ask: **why did this topic, in this format, work for this audience?** Then you ask what that reason means for your audience and your format.
+A surgeon knows exactly what to cut and what to keep. You do not just copy a format or a hook template. You ask: **why did this topic, in this format, work for this audience?** Then you ask what that reason means for your audience and your format.
 
 ## Why it is fair and why it works
 
-- **The platforms are huge.** Two people can post the same format and each reach millions of viewers without the same people seeing both. Your version and the original rarely meet.
-- **The research is already done.** Someone else tested the idea. The views prove the format works. Your job is to carry it.
-- **You still sound like you.** Your face, your story, your offer and your words go into the frame. Over time, after studying many videos this way, your own ideas get far better too, because you know from practice what works.
+- **The platforms are huge.** Two people can post the same format and each reach millions without the same people seeing both.
+- **The research is already done.** Someone else tested the idea. The views prove the format works.
+- **You still sound like you.** Your face, story, offer and words go into the frame. After studying many videos this way, your own ideas get far better too.
 
 ## The four steps of this module
 
-1. Research in two groups: your direct competitors, and other niches.
-2. Pick the outliers: videos that did far better than the account normally does.
-3. Check if you can actually remake it.
-4. Save it to your reference bank, then turn your content pillars into ideas from that bank.
+:::diagram Steal like a Surgeon, step by step
+type: flow
+- Research in two groups :: Your direct competitors, and other niches
+- Pick the outliers :: Videos that did far better than the account normally does
+- Check you can remake it :: Can you get what made it work?
+- Save it and match it to a pillar :: Your reference bank becomes your ideas
+:::
 
-The rest of this module walks through each step. The Formats module covers picking formats, and the Scripting module covers turning a reference into your own script.
+The Formats module covers picking formats. The Scripting module covers turning a reference into your own script.
+
+## Check yourself
+
+:::quiz Quick check
+q: What does stealing like a surgeon mean?
+- Copying the words and hook line of a video exactly
+- Only posting your own ideas so nothing is copied
+- * Finding out why a video worked for its audience, then remaking it with yourself inside it
+why: A surgeon knows what to cut and what to keep. You study why the topic, in that format, worked for that audience, and keep that reason.
+:::
+
+:::quiz Quick check
+q: Why is it fair to remake a format someone else proved?
+- * The platforms are so big that your version and the original rarely reach the same people
+- Nobody checks where a format came from
+- Only big accounts can make original content
+why: Two people can post the same format and each reach millions without the same people seeing both.
+:::
 
 :::action Do this now
 1. Write down, in one sentence, why you have not been posting more. Be honest.
@@ -47,27 +76,38 @@ The rest of this module walks through each step. The Formats module covers picki
 # Research in two groups
 > You set up your feed and your search so proven videos come to you every day.
 
-Research comes before any filming. If you skip it, you are guessing. You split your research into two groups, because each group gives you something different.
+Research comes before any filming. Skip it and you are guessing. Each of the two groups gives you something different.
+
+:::diagram The two research groups
+type: compare
+left: Direct competitors
+right: Adjacent and other niches
+- Accounts in your own niche :: Accounts outside your niche
+- Speak to the same kind of person you want to reach :: Formats that work there can be moved into yours
+- Roughly 0 to 200K followers, the smaller the better :: Honestly the best source
+- Proves the video did the work, not the account size :: Fewer people in your niche have seen it, so yours feels fresh
+:::
 
 ## Group one: direct competitors
 
-These are accounts in your own niche, speaking to the same kind of person you want to reach.
+A big account gets views partly because it is big. If a page with a few thousand followers gets a million views and lots of comments, the video did the work. That format is very likely to work for you too, even from scratch.
 
-- Look at accounts with roughly **0 to 200K followers**. The smaller, the better.
-- Why small? A big account gets views partly because it is big. A small account that gets huge views proves the video itself did the work. If a page with a few thousand followers gets a video with a million views and lots of comments, that format is very likely to work for you too, even if you start from scratch.
-- A good place to start is the accounts your ideal customer already follows and trusts. If you have filled in your avatar, look at where they spend time online.
+Start with the accounts your ideal customer already follows and trusts.
+
+:::recall Where your avatar spends time, from Offer and avatar
+from: offer-and-avatar/how-your-avatar-thinks-and-talks/avatar-questionnaire-part-2-how-they-think-and-talk
+questions: 7, 8
+empty: You have not filled this in yet. It tells you which accounts to study first.
+:::
 
 ## Group two: adjacent and other niches
 
-This group is honestly the best source. A format that works in another niche can often be moved into yours.
-
 - A fitness coach can take a format from a cooking page. A software founder can take one from a travel creator. A clothing brand can take one from a comedy page.
-- Fewer people in your niche have seen it, so your version feels fresh. You are giving a proven video a breath of fresh air.
 - Only take from content you genuinely like and that fits your brand. If it would feel fake for you to post, leave it.
 
 ## Train your feed
 
-The platform learns from what you do. You can use that.
+The platform learns from what you do. Use that.
 
 1. For a few days, actively look for the kind of content you want to make, in both groups.
 2. Save, like and comment on the videos you want more of. Skip past the rest.
@@ -75,13 +115,29 @@ The platform learns from what you do. You can use that.
 
 One day of focused scrolling this way can give you more ideas than you can film.
 
-## Judge with views and engagement together
+## Judge, then save
 
-Do not judge a video by views alone. Look at likes, comments and shares next to the views. A video where people are talking in the comments shows the topic hit something real.
+Do not judge a video by views alone. Look at likes, comments and shares next to the views. People talking in the comments shows the topic hit something real.
 
-## Save everything first, sort later
+Save every candidate to your References collection right away. Do not stop to analyse it. You sort the collection in the next two lessons.
 
-When you see a candidate, save it to your References collection right away. Do not stop to analyse it in the moment. The collection comes before the remakes. In the next two lessons you will sort the collection: which videos are real outliers, and which ones you can actually remake.
+## Check yourself
+
+:::quiz Quick check
+q: Why look at small accounts in your niche?
+- They are easier to message
+- * When a small account gets huge views, the video itself did the work
+- Big accounts hide their numbers
+why: A big account gets views partly because it is big. A small account with a hit proves the format works.
+:::
+
+:::quiz Quick check
+q: Which research group does this module call honestly the best source?
+- Direct competitors with over 200K followers
+- * Adjacent and other niches
+- Your own old posts
+why: A format that works in another niche can often be moved into yours, and fewer people in your niche have seen it.
+:::
 
 :::action Do this now
 1. List five accounts in your niche with under 200K followers. Write their handles down.
@@ -93,38 +149,52 @@ When you see a candidate, save it to your References collection right away. Do n
 # Spot the outlier and check you can remake it
 > You learn to tell a real winning format from a lucky post, and to drop the ones you cannot copy.
 
-Not every video with good numbers is worth copying. You are looking for **outliers**: videos that did far better than that account usually does. An outlier tells you the format worked, not just that the account is big.
+You are looking for **outliers**: videos that did far better than that account usually does. An outlier tells you the format worked, not just that the account is big.
 
 ## What makes an outlier
 
 A video is an outlier when its performance is far above two things:
 
 1. **The account's size.** A page with a few thousand followers getting hundreds of thousands of views.
-2. **The account's other videos.** If most of their videos get a few thousand views and one got far more, that one is the outlier. Something in it worked.
+2. **The account's other videos.** If most get a few thousand views and one got far more, something in that one worked.
 
-Look at likes, views and engagement together. One number alone can fool you.
+Here is a made-up picture of one account's recent videos. Most sit in one range. One stands far above it.
+
+:::chart One account's recent videos
+type: bars
+points: 4, 3, 5, 3, 4, 62, 4, 3
+labels: Video 1, Video 2, Video 3, Video 4, Video 5, Video 6, Video 7, Video 8
+mark: Video 6 :: The outlier: far above this account's normal range
+note: A made-up account, to show the shape you are looking for.
+:::
 
 ## How to check quickly
 
-1. Open the account's profile and look at the view counts across their recent videos.
+1. Open the account's profile and look at the view counts across recent videos.
 2. Find the normal range for that account.
-3. Mark any video that is far above that range.
-4. Open it and read the comments. Are people reacting to the topic, asking questions, tagging friends? That is a good sign.
+3. Mark any video far above that range.
+4. Open it and read the comments. Are people reacting to the topic, asking questions, tagging friends? Good sign.
 
-## Then check how far you can replicate it
+Look at likes, views and engagement together. One number alone can fool you.
 
-A great video is useless to you if you cannot make your version. Ask what made it work and whether you have access to that.
+## Then check you can replicate it
 
-- If the hook is a shot from a helicopter, most people cannot copy that.
-- If the video depends on a famous guest, a rare location or an expensive set, you probably cannot either.
-- If it is one person talking to a phone, text on screen, or footage anyone can film, you can.
-- If you make content with AI tools, there are almost no limits on what you can recreate.
+A great video is useless if you cannot make your version. Ask what made it work, and whether you have access to that.
 
-If the part that made it work is something you cannot get, drop it. If you can get close enough with a phone and what you have, keep it.
+:::diagram What you can copy
+type: compare
+left: Most people cannot copy
+right: Anyone can copy
+- A hook shot from a helicopter :: One person talking to a phone
+- A famous guest :: Text on screen
+- A rare location or an expensive set :: Footage anyone can film
+:::
+
+If you make content with AI tools, there are almost no limits. If the part that made it work is out of reach, drop it. If you can get close enough with a phone and what you have, keep it.
 
 ## Check it fits you
 
-Last question: would you be comfortable posting this with your face and your name on it? Does it fit your brand and the people you want to attract? If not, leave it, no matter how well it did.
+Would you be comfortable posting this with your face and your name on it? Does it fit your brand and the people you want to attract? If not, leave it, no matter how well it did.
 
 :::checklist Outlier checklist
 - The account has roughly 0 to 200K followers, or the video is from another niche I can translate from
@@ -139,6 +209,24 @@ Last question: would you be comfortable posting this with your face and your nam
 - I would be comfortable posting my version with my name on it
 :::
 
+## Check yourself
+
+:::quiz Quick check
+q: An account's videos usually get a few thousand views, and one got far more. What is that one?
+- A lucky post to ignore
+- * An outlier: something in it worked
+- Proof the account is big
+why: An outlier did far better than the account usually does, which tells you the format worked.
+:::
+
+:::quiz Quick check
+q: A video's hook is a shot from a helicopter. What do you do?
+- Keep it, because the views prove it works
+- * Drop it if the part that made it work is something you cannot get
+- Copy only the caption
+why: A great video is useless to you if you cannot make your version. Keep it only if you can get close enough with what you have.
+:::
+
 :::action Do this now
 1. Go through the ten or more videos in your References collection.
 2. Run each one through the outlier checklist.
@@ -149,13 +237,13 @@ Last question: would you be comfortable posting this with your face and your nam
 # Build your reference bank
 > You turn a messy saved collection into a numbered list of ideas you can film one by one.
 
-A saved collection on a platform is a pile. A reference bank is a list you can work through. When you sit down to film, you should never have to think about what to make. You open the bank and take the next one.
+A saved collection is a pile. A reference bank is a list you work through. When you sit down to film, you open the bank and take the next one.
 
 ## What goes in the bank
 
-Every reference gets a number in the order you add it (01, 02, 03). For each one you record what you need to remake it later without guessing. You do not write your own script here yet. You only record what is in the original.
+Every reference gets a number in the order you add it (01, 02, 03). For each one, record what you need to remake it later without guessing. Do not write your own script yet. Only record what is in the original.
 
-You can keep the bank in a spreadsheet, a notes app or a document. The tool does not matter. What matters is that every reference has the same fields, filled in the same way.
+Keep it in a spreadsheet, a notes app or a document. The tool does not matter. Every reference has the same fields, filled in the same way.
 
 :::template Reference bank: one row per reference
 - Number: [01]
@@ -177,15 +265,34 @@ You can keep the bank in a spreadsheet, a notes app or a document. The tool does
 
 ## How to keep it useful
 
-- **Numbers in order.** Always take the lowest number that is not filmed yet. It stops you from cherry-picking the easy ones forever.
-- **Status for every row.** At a glance you see what is waiting to be broken down, what is scripted and what is filmed.
-- **Record the numbers when you save.** Views change over time. Writing them down when you save shows you why it made the cut.
-- **Note when you cannot check something.** If you cannot see the views, write "not visible". Never guess a number.
-- **Keep the original link.** You will go back to the original many times when you break it down and when you film.
+:::diagram The status of every reference
+type: flow
+- Saved
+- Broken down
+- Scripted
+- Filmed
+- Posted
+:::
+
+- **Numbers in order.** Always take the lowest number not filmed yet. It stops you cherry-picking the easy ones forever.
+- **Status for every row.** At a glance you see what is waiting.
+- **Record the numbers when you save.** Views change. Writing them down shows why it made the cut.
+- **Never guess a number.** If you cannot see it, write "not visible".
+- **Keep the original link.** You go back to it when you break it down and when you film.
 
 ## Add a shot note before filming
 
-Once a reference is scripted, add a short note on how to film it: where to stand, how close the camera is, how many cuts, where the text sits on screen and what you hold. Write it in plain words you could hand to someone else. If the original does not show something, write "not visible in the original" instead of making it up.
+Once a reference is scripted, add a short note on how to film it: where to stand, how close the camera is, how many cuts, where the text sits and what you hold. Use plain words you could hand to someone else. If the original does not show something, write "not visible in the original" instead of making it up.
+
+## Check yourself
+
+:::quiz Quick check
+q: Which reference do you film next?
+- The easiest one in the bank
+- * The lowest number that is not filmed yet
+- The newest one you saved
+why: Taking the lowest number in order stops you from cherry-picking the easy ones forever.
+:::
 
 :::action Do this now
 1. Copy the reference bank template into a spreadsheet or document.
@@ -197,15 +304,15 @@ Once a reference is scripted, add a short note on how to film it: where to stand
 # Translate a format from another niche
 > You learn to move a winning format from someone else's world into yours without losing what made it work.
 
-The best references often come from outside your niche. But a cooking video does not become a sales video by swapping one word. You have to understand the reason it worked, keep that reason, and change the subject around it.
+A cooking video does not become a sales video by swapping one word. Understand why it worked, keep that reason, and change the subject around it.
 
 ## Steal the reason, not the surface
 
-Before you change anything, write down the mechanism: what is it about this video that keeps people watching? Common answers look like this:
+First write down the mechanism: what keeps people watching? Common answers:
 
 - A question at the start that the viewer needs answered.
 - A contrast: what most people think, then what is actually true.
-- A challenge with a running count, so viewers want to see the next number.
+- A challenge with a running count, so viewers want the next number.
 - A familiar situation that makes viewers say "that is me".
 - A reveal saved for the end.
 
@@ -213,36 +320,63 @@ The mechanism is what you keep. The topic is what you change.
 
 ## Two ways to remake
 
-- **Replication.** Take a proven video, yours or someone else's, and remake it with one thing deliberately changed. The format won once. Let it win again under your name.
-- **Reframing.** Take one of your own videos that already performed and switch the topic while keeping the format. New subject, proven container.
+:::diagram Replication and reframing
+type: compare
+left: Replication
+right: Reframing
+- A proven video, yours or someone else's :: One of your own videos that already performed
+- Remade with one thing deliberately changed :: The topic switched, the format kept
+- The format won once, let it win again under your name :: New subject, proven container
+:::
 
 ## How to translate, step by step
 
 1. Write the original's mechanism in one sentence.
-2. Write its beats in order (what happens first, second, third).
-3. For each beat, ask: what is the same moment in my world? Who is the person in my version? What is the equivalent problem, number or reveal?
-4. Keep the beat order and the hook frame. Change only the parts that belong to the original's niche.
+2. Write its beats in order.
+3. For each beat, ask: what is the same moment in my world? Who is the person? What is the equivalent problem, number or reveal?
+4. Keep the beat order and the hook frame. Change only what belongs to the original's niche.
 5. Read your version out loud. If the mechanism is gone, you changed too much.
 
-:::example Translating a format: a made-up example
-This example is invented to show the steps. It is not a real video.
+## A made-up example
 
-The original (a made-up cooking page): a home cook says "I cooked 100 meals for under five dollars each. I'm on meal 23." Then a quick montage of the meals so far, one that went wrong, one that people loved, and an ending line: "77 to go."
+This example is invented to show the steps. A made-up cooking page runs a public challenge with a running count. Viewers come back for the next number.
 
-The mechanism: a public challenge with a running count. Viewers come back to see the next number and whether the person keeps going.
-
-The beats: the challenge stated as a number, where they are now, a failure, a win, how many are left.
-
-Translated for a bookkeeping firm founder: "I'm calling 100 small business owners to ask what they hate most about their books. I'm on call 23." Then short clips: the call that hung up, the answer that surprised them, and "77 to go."
+:::diagram Translating a format: a made-up example
+type: compare
+left: A made-up cooking page
+right: Translated for a bookkeeping firm founder
+- "I cooked 100 meals for under five dollars each." :: "I'm calling 100 small business owners to ask what they hate most about their books."
+- "I'm on meal 23." :: "I'm on call 23."
+- A quick montage: a meal that went wrong :: Short clips: the call that hung up
+- A meal people loved :: The answer that surprised them
+- "77 to go." :: "77 to go."
+:::
 
 What stayed: the challenge as a number, the running count, the failure and the win, the countdown ending. What changed: the activity, the people, the niche words.
-:::
 
 ## Mistakes to avoid
 
-- **Changing the beat order.** The order is often the mechanism. Keep it.
+- **Changing the beat order.** The order is often the mechanism.
 - **Adding your whole life story.** If the original is 20 seconds, yours is around 20 seconds.
-- **Keeping niche words that make no sense in yours.** Every word from the original's world should be swapped for one from yours.
+- **Keeping niche words that make no sense in yours.** Swap every word from the original's world for one from yours.
+
+## Check yourself
+
+:::quiz Quick check
+q: When you translate a format from another niche, what do you keep?
+- The topic
+- The niche words
+- * The mechanism, the beat order and the hook frame
+why: The mechanism is what you keep. The topic and the words from the original's world are what you change.
+:::
+
+:::quiz Quick check
+q: What is reframing?
+- * Taking one of your own videos that already performed and switching the topic while keeping the format
+- Copying someone else's video word for word
+- Filming a new idea in a new format
+why: Reframing puts a new subject in a proven container: your own format that already worked.
+:::
 
 :::action Do this now
 1. Pick one reference from another niche in your bank.
@@ -258,13 +392,21 @@ A reference bank tells you how to make a video. Your content pillars tell you wh
 
 ## Pillars as "achievement, but challenge"
 
-A content pillar is one group of people who can pay you, described as a situation: a real achievement they have reached, followed by the challenge they now face. Leading with the achievement matters. It shows them you understand where they are, not just what hurts. Without a clear achievement the line is weak.
+A content pillar is one group of people who can pay you, described as a situation: a real achievement they have reached, then the challenge they now face. Leading with the achievement shows you understand where they are, not just what hurts. Without a clear achievement the line is weak.
 
 The shape is: **[real achievement], but [the challenge they now face].**
 
-For example, for founders: "You raised a million in funding, but now you have to sell." The achievement comes first, then the challenge.
+For founders: "You raised a million in funding, but now you have to sell."
+
+## Write your pillars
 
 Write one pillar for each group that can pay you. If you already wrote pillars in the Offer and avatar module, use those here.
+
+:::recall Who you serve, from Offer and avatar
+from: offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want
+questions: 1, 2, 3
+empty: You have not filled this in yet. Knowing who you serve makes your pillars much easier to write.
+:::
 
 :::worksheet Write your pillars
 1. Who are the groups of people who can actually pay you? List each one.
@@ -278,7 +420,7 @@ Write one pillar for each group that can pay you. If you already wrote pillars i
 ## From pillar to idea
 
 1. Take a reference from your bank.
-2. Ask: which pillar does this mechanism fit best? A running-count challenge might fit a group that is trying to grow. A "what most people think, but" contrast might fit a group stuck on a wrong belief.
+2. Ask: which pillar does this mechanism fit best? A running-count challenge might fit a group trying to grow. A "what most people think, but" contrast might fit a group stuck on a wrong belief.
 3. Write the idea in one line: "[reference number] for [pillar]: [what my version is about]".
 4. Fill in the "which of my pillars it fits" field in your bank.
 5. One reference can serve more than one pillar. Make a separate line for each.
@@ -286,6 +428,14 @@ Write one pillar for each group that can pay you. If you already wrote pillars i
 ## The weekly research routine
 
 Research is not a one-time job. Your bank should always hold more ideas than you can film.
+
+:::diagram Your research week
+type: cycle
+- Scroll both groups :: Save every candidate
+- Sort the same day :: Outlier checklist, then into the bank
+- Match to a pillar :: Every new reference gets one
+- Review at the end of the week :: Your own best posts go into the bank too
+:::
 
 :::template Weekly research routine
 Research day: [day of the week]
@@ -309,6 +459,24 @@ End of the week, review:
 - Note which of your own posts did best this week and why.
 - Add your own best posts to the bank as references for reframing.
 - Check the bank holds at least one week of ideas for every pillar: [yes / no]. If no, add another research block.
+:::
+
+## Check yourself
+
+:::quiz Quick check
+q: Which pillar line leads the right way?
+- "You have to sell, but you raised a million in funding."
+- * "You raised a million in funding, but now you have to sell."
+- "Selling is hard for everyone."
+why: A pillar leads with a real achievement, then the challenge it brings.
+:::
+
+:::quiz Quick check
+q: One reference fits two of your pillars. What do you do?
+- Pick the better pillar and drop the other
+- * Write a separate idea line for each pillar
+- Save it for later
+why: One reference can serve more than one pillar. Make a separate line for each.
 :::
 
 :::action Do this now
