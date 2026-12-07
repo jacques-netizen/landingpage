@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-07
 
+- Sign-in no longer crashes when the email service refuses; the page says why · Requested by: owner · Made by: Claude Code session …oZc8T8 · 0de1383
 - Add a calls calendar where members say if they are joining · Requested by: owner · Made by: Claude Code session …KjXFrY · e970c1f
 - Let staff add a member by email when they have no account yet · Requested by: owner · Made by: Claude Code session …KjXFrY · 9165390
 - Convert the other ten modules to steps with diagrams, examples and quick checks · Requested by: owner · Made by: Claude Code session …KjXFrY · d20c30e
