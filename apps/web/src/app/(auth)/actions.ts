@@ -16,7 +16,7 @@ import {
   sendSignInCode,
   trustThisDevice,
 } from '@/server/devices'
-import { escapeHtml, sendEmail } from '@/server/email'
+import { EmailSendError, escapeHtml, recentEmailFailure, sendEmail } from '@/server/email'
 import {
   hashPassword,
   normaliseUsername,
@@ -182,18 +182,43 @@ async function emailLink(
     // Do not reveal whether an address has an account. Tell the owner of the inbox instead.
     const { name } = brand()
     const signUpUrl = `${env().APP_URL}/sign-up`
-    await sendEmail({
-      to: email,
-      subject: `Sign in to ${name}`,
-      text: `Someone asked to sign in to ${name} with this address, but there is no account for it yet. To create one, go to ${signUpUrl}\n\nIf this was not you, you can ignore this email.`,
-      html: `<p style="font:15px/1.5 Archivo,Arial,sans-serif;color:#1A1510">Someone asked to sign in to ${escapeHtml(name)} with this address, but there is no account for it yet.</p><p><a href="${escapeHtml(signUpUrl)}">Create an account</a></p><p style="font:13px Archivo,Arial,sans-serif;color:#6E675C">If this was not you, you can ignore this email.</p>`,
-    })
+    const failed = await trySend(() =>
+      sendEmail({
+        to: email,
+        subject: `Sign in to ${name}`,
+        text: `Someone asked to sign in to ${name} with this address, but there is no account for it yet. To create one, go to ${signUpUrl}\n\nIf this was not you, you can ignore this email.`,
+        html: `<p style="font:15px/1.5 Archivo,Arial,sans-serif;color:#1A1510">Someone asked to sign in to ${escapeHtml(name)} with this address, but there is no account for it yet.</p><p><a href="${escapeHtml(signUpUrl)}">Create an account</a></p><p style="font:13px Archivo,Arial,sans-serif;color:#6E675C">If this was not you, you can ignore this email.</p>`,
+      }),
+    )
+    if (failed) return { error: failed, ...keep }
     redirect('/check-email')
   }
 
   // Called without a redirect so the person always lands on our check-email page.
-  await signIn('email', { email, redirectTo: next, redirect: false })
+  const failed = await trySend(async () => {
+    // Auth.js can also report a failed send as an error address instead of throwing.
+    const url: unknown = await signIn('email', { email, redirectTo: next, redirect: false })
+    if (typeof url === 'string' && /[?&]error=/.test(url)) throw new Error(`sign-in returned ${url}`)
+  })
+  if (failed) return { error: failed, ...keep }
   redirect('/check-email')
+}
+
+/**
+ * Sends an email and returns a message for the page if the provider refused (2026-12-07: the sign-in
+ * pages crashed with "This page couldn't load" when the email provider failed). The provider's reason
+ * is shown so staff can see what to fix, for example a daily sending limit.
+ */
+async function trySend(send: () => Promise<unknown>): Promise<string | null> {
+  try {
+    await send()
+    return null
+  } catch (e) {
+    const cause = e instanceof Error && e.cause instanceof Error ? e.cause : e
+    const reason = cause instanceof EmailSendError ? cause.reason || `error ${cause.status}` : recentEmailFailure()
+    console.error(JSON.stringify({ level: 'error', msg: 'sign-in email failed', err: String(e), cause: String(cause) }))
+    return `We could not send the email right now${reason ? ` (the email service said: ${reason.slice(0, 140)})` : ''}. Try again in a few minutes.`
+  }
 }
 
 export type CodeFormState = { error?: string; sent?: boolean }

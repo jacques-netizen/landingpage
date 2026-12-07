@@ -17,6 +17,16 @@ export type Email = {
 }
 export type SendEmail = (email: Email) => Promise<void>
 
+/** The email provider refused to send (2026-12-07: sign-in crashed when it did; now the page says why). */
+export class EmailSendError extends Error {
+  constructor(
+    readonly status: number,
+    readonly reason: string,
+  ) {
+    super(`Email provider returned ${status}${reason ? `: ${reason}` : ''}`)
+  }
+}
+
 // Without EMAIL_API_KEY, development writes emails to this file instead of sending them, and so
 // does a production build run with EMAIL_DEV_OUTBOX=1 (CI end to end tests only). The tests read
 // magic links from it. A real production deploy without a key fails loudly instead.
@@ -40,6 +50,13 @@ export function withFooter(email: Email): Email {
     text: `${email.text}\n\n--\n${who}${prefsText}`,
     html: `${email.html}<hr style="border:0;border-top:1px solid #E0D6C6;margin:32px 0 16px"><p style="font:13px Archivo,Arial,sans-serif;color:#6E675C">${escapeHtml(who)}</p>${prefsHtml}`,
   }
+}
+
+let lastFailure: { reason: string; at: number } | null = null
+
+/** The provider's reason for the last refused email in the past minute, for pages whose library hides it. */
+export function recentEmailFailure() {
+  return lastFailure && Date.now() - lastFailure.at < 60_000 ? lastFailure.reason : null
 }
 
 export const sendEmail: SendEmail = async (input) => {
@@ -73,5 +90,17 @@ export const sendEmail: SendEmail = async (input) => {
         : {}),
     }),
   })
-  if (!res.ok) throw new Error(`Email provider returned ${res.status}`)
+  if (!res.ok) {
+    // The provider's own reason (for example a daily sending limit), for the logs and the sign-in page.
+    let reason = ''
+    try {
+      const j = (await res.json()) as { message?: string; name?: string }
+      reason = j.message ?? j.name ?? ''
+    } catch {
+      // Not JSON: the status is enough.
+    }
+    console.error(JSON.stringify({ level: 'error', msg: 'email send failed', status: res.status, reason }))
+    lastFailure = { reason: reason || `error ${res.status}`, at: Date.now() }
+    throw new EmailSendError(res.status, reason)
+  }
 }
