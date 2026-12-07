@@ -6,7 +6,7 @@ import type { ThemeName } from '@/designed/themes'
 // themed page, the glass frame and the left column menu, with the member menu in it. No server-only
 // imports, so error screens (client components) can draw it too; pages use <MemberFrame> from frame.tsx,
 // which reads the theme cookie.
-export type MemberSection = 'home' | 'modules' | 'campaigns' | 'coaching'
+export type MemberSection = 'home' | 'modules' | 'campaigns' | 'calls' | 'coaching'
 
 type Item = readonly [MemberSection | 'earn' | 'profile', string, string]
 
@@ -14,6 +14,7 @@ const MAIN: Item[] = [
   ['home', 'Home', '/member'],
   ['modules', 'Modules', '/member/modules'],
   ['campaigns', 'Campaigns', '/member/campaigns'],
+  ['calls', 'Calls', '/member/calls'],
   ['coaching', 'Coaching', '/member/coaching'],
 ]
 const OTHER: Item[] = [

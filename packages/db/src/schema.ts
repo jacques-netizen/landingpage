@@ -1237,6 +1237,49 @@ export const memberAnswers = pgTable(
   ],
 )
 
+// Group calls for members (owner, 2026-12-07: "a calendar in the platform" instead of emailed invites).
+// Staff add a call; members see it on /member/calls and say whether they are joining. Cancelling is soft
+// (cancelled_at), so members see it was cancelled. The time is stored in UTC; staff enter it in a zone.
+export const MEMBER_CALL_RSVP_STATUSES = ['going', 'not_going'] as const
+
+export const memberCalls = pgTable(
+  'member_calls',
+  {
+    id: id(),
+    title: text('title').notNull(),
+    description: text('description').notNull().default(''),
+    startsAt: tz('starts_at').notNull(),
+    durationMinutes: integer('duration_minutes').notNull().default(60),
+    joinUrl: text('join_url'),
+    createdBy: uuid('created_by').references(() => users.id, { onDelete: 'set null' }),
+    cancelledAt: tz('cancelled_at'),
+    ...timestamps,
+  },
+  (t) => [
+    index('member_calls_starts').on(t.startsAt),
+    check('member_calls_duration_check', sql`duration_minutes between 5 and 600`),
+  ],
+)
+
+// One row per member who answered: going or not going. Changed until the call starts.
+export const memberCallRsvps = pgTable(
+  'member_call_rsvps',
+  {
+    callId: uuid('call_id')
+      .notNull()
+      .references(() => memberCalls.id, { onDelete: 'cascade' }),
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    status: text('status').notNull(),
+    updatedAt: tz('updated_at').notNull().defaultNow(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.callId, t.userId] }),
+    check('member_call_rsvps_status_check', inList('status', MEMBER_CALL_RSVP_STATUSES)),
+  ],
+)
+
 // A campaign a member asked for. self_serve: the member pays the budget and staff approve it before it
 // goes live. large: an application for the done-for-you team, no payment here.
 export const MEMBER_CAMPAIGN_KINDS = ['self_serve', 'large'] as const

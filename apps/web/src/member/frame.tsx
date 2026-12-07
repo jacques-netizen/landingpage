@@ -4,7 +4,7 @@ import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { MemberFrameView, type MemberSection } from './frame-view'
 
 // The member area's frame. Contract used by every page under /member:
-//   <MemberFrame active="home" | "modules" | "campaigns" | "coaching">{children}</MemberFrame>
+//   <MemberFrame active="home" | "modules" | "campaigns" | "calls" | "coaching">{children}</MemberFrame>
 // The same glass frame and menu style as the app (AppFrame), with the member menu. It reads the app's
 // theme cookie itself, so pages only pass the section. Client components (error screens) use
 // MemberFrameView from ./frame-view with the theme read from document.cookie.

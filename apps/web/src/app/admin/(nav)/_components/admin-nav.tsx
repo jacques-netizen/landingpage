@@ -20,6 +20,7 @@ const I = {
   settings:
     'M10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4',
   audit: 'M5 3h7l3 3v11H5zM8 9h5M8 12h5',
+  calls: 'M4 5h12v11H4zM4 8.5h12M7.5 3v3.5M12.5 3v3.5',
 }
 
 const SECTIONS: { title?: string; links: [string, string, keyof typeof I][] }[] = [
@@ -37,6 +38,7 @@ const SECTIONS: { title?: string; links: [string, string, keyof typeof I][] }[] 
       ['Clients', '/admin/clients', 'clients'],
       ['Members', '/admin/members', 'creators'],
       ['Member campaigns', '/admin/member-campaigns', 'campaigns'],
+      ['Member calls', '/admin/calls', 'calls'],
       ['Ledger', '/admin/ledger', 'ledger'],
       ['Payouts', '/admin/payouts', 'payouts'],
       ['Credit a user', '/admin/credits', 'ledger'],

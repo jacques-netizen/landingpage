@@ -35,6 +35,13 @@ export default async function CoachingPage() {
             Coaching is not part of the membership. You can add it at any time. Talk to the team to find out which
             option fits you.
           </p>
+          <p className="mt-3 mb-0 max-w-[560px] text-[15px] leading-[1.6] text-[var(--t-muted)]">
+            Group calls are on the{' '}
+            <a href="/member/calls" className="font-semibold text-[var(--t-text)] underline-offset-4 hover:underline">
+              Calls page
+            </a>
+            .
+          </p>
         </header>
 
         <ul className="mt-14 mb-0 max-w-[820px] list-none p-0">

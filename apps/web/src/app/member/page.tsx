@@ -5,6 +5,8 @@ import { MemberFrame } from '@/member/frame'
 import { memberHome } from '@/member/home-data'
 import { priceLabel, requestStatus } from '@/member/progress'
 import { requireMember } from '@/server/member'
+import { nextMemberCall } from '@/server/member-calls'
+import { CallTime } from './calls/calendar'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = { title: "Member home | Maison d'Élites", robots: { index: false, follow: false } }
@@ -20,7 +22,11 @@ const sectionTitle = 'm-0 font-serif text-[30px] leading-[1.1] font-normal max-s
 // campaign request. Not in the mockups; built in the app screens' style with the mockups' serif.
 export default async function MemberHomePage() {
   const { viewer } = await requireMember('/member')
-  const [{ progress, latest }, settings] = await Promise.all([memberHome(viewer.id), getSettings(db())])
+  const [{ progress, latest }, settings, call] = await Promise.all([
+    memberHome(viewer.id),
+    getSettings(db()),
+    nextMemberCall(db(), viewer.id),
+  ])
   const name = viewer.name?.trim() || null
   const pct = progress.totalLessons ? Math.floor((progress.doneLessons * 100) / progress.totalLessons) : 0
 
@@ -126,6 +132,34 @@ export default async function MemberHomePage() {
             ))}
           </ul>
         </nav>
+
+        <section aria-labelledby="next-call" className="mt-16 max-w-[820px]">
+          <h2 id="next-call" className={sectionTitle}>
+            Next group call
+          </h2>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-0 border-t border-solid border-[var(--t-hair)] pt-6">
+            {call ? (
+              <div className="min-w-0">
+                <p className="m-0 text-[16px] font-semibold break-words">{call.title}</p>
+                <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-[var(--t-muted)]">
+                  <CallTime iso={call.startsAt.toISOString()} />
+                  {call.mine === 'going' ? (
+                    <StatusDot tone="good">You are joining</StatusDot>
+                  ) : call.mine === 'not_going' ? (
+                    <StatusDot tone="off">You cannot make it</StatusDot>
+                  ) : (
+                    <StatusDot tone="wait">Say if you are joining</StatusDot>
+                  )}
+                </div>
+              </div>
+            ) : (
+              <p className="m-0 text-[15px] text-[var(--t-muted)]">No calls are planned right now.</p>
+            )}
+            <a href={call ? `/member/calls#call-${call.id}` : '/member/calls'} className={quietLink}>
+              See the calls <span aria-hidden>→</span>
+            </a>
+          </div>
+        </section>
 
         <section aria-labelledby="latest" className="mt-16 max-w-[820px]">
           <h2 id="latest" className={sectionTitle}>
