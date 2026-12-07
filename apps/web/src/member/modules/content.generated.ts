@@ -266,7 +266,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "before-you-move-on",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -477,7 +479,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "effort-baseline",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -742,7 +746,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "your-120-day-plan",
+            "fields": 14
           },
           {
             "type": "heading",
@@ -822,7 +828,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "weekly-rhythm",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -1026,7 +1034,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "am-i-ready-for-a-clipping-campaign",
+            "fields": 7
           },
           {
             "type": "paragraph",
@@ -1312,7 +1322,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "trust-check",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -1581,7 +1593,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "brand-story",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -1859,7 +1873,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "why-cascade",
+            "fields": 15
           },
           {
             "type": "asset",
@@ -2126,7 +2142,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Current identity: You [what they do now, in words they would use about themselves], when you really wanted to [what they set out to do]."
+                    "text": "Current identity: You "
+                  },
+                  {
+                    "text": "what they do now, in words they would use about themselves",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", when you really wanted to "
+                  },
+                  {
+                    "text": "what they set out to do",
+                    "blank": 1
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2134,7 +2164,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "The belief keeping you there: [the old belief they hold]."
+                    "text": "The belief keeping you there: "
+                  },
+                  {
+                    "text": "the old belief they hold",
+                    "blank": 2
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2142,7 +2179,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "New belief: [what they need to believe instead]."
+                    "text": "New belief: "
+                  },
+                  {
+                    "text": "what they need to believe instead",
+                    "blank": 3
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2150,7 +2194,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "New actions: Once you believe that, you [the new actions they take]."
+                    "text": "New actions: Once you believe that, you "
+                  },
+                  {
+                    "text": "the new actions they take",
+                    "blank": 4
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2158,11 +2209,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Desired reality: And that is how you [the outcome they already want]."
+                    "text": "Desired reality: And that is how you "
+                  },
+                  {
+                    "text": "the outcome they already want",
+                    "blank": 5
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "identity-led-message",
+            "fields": 6
           },
           {
             "type": "asset",
@@ -2414,7 +2474,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "messy-middle-and-honest-views",
+            "fields": 9
           },
           {
             "type": "asset",
@@ -2452,7 +2514,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "before-you-post-an-honest-view",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -2603,7 +2667,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Version 1: I have [real result, with a number] for [type of client or a name you may share], all while [true thing about you that makes it striking]."
+                    "text": "Version 1: I have "
+                  },
+                  {
+                    "text": "real result, with a number",
+                    "blank": 0
+                  },
+                  {
+                    "text": " for "
+                  },
+                  {
+                    "text": "type of client or a name you may share",
+                    "blank": 1
+                  },
+                  {
+                    "text": ", all while "
+                  },
+                  {
+                    "text": "true thing about you that makes it striking",
+                    "blank": 2
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2611,7 +2696,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Version 2: [Real result, with a number] in [time it took]. I did it while [true challenge or situation]."
+                    "text": "Version 2: "
+                  },
+                  {
+                    "text": "Real result, with a number",
+                    "blank": 3
+                  },
+                  {
+                    "text": " in "
+                  },
+                  {
+                    "text": "time it took",
+                    "blank": 4
+                  },
+                  {
+                    "text": ". I did it while "
+                  },
+                  {
+                    "text": "true challenge or situation",
+                    "blank": 5
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2619,7 +2725,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Version 3, if you have no client results yet: I have spent [time] doing [what you do], and in that time I have [what you built or achieved for yourself]."
+                    "text": "Version 3, if you have no client results yet: I have spent "
+                  },
+                  {
+                    "text": "time",
+                    "blank": 6
+                  },
+                  {
+                    "text": " doing "
+                  },
+                  {
+                    "text": "what you do",
+                    "blank": 7
+                  },
+                  {
+                    "text": ", and in that time I have "
+                  },
+                  {
+                    "text": "what you built or achieved for yourself",
+                    "blank": 8
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -2631,7 +2758,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "authority-line",
+            "fields": 9
           },
           {
             "type": "asset",
@@ -2869,11 +2998,41 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "I help [who it is for] get [what they get] through [how it is delivered], for [what it costs]."
+                    "text": "I help "
+                  },
+                  {
+                    "text": "who it is for",
+                    "blank": 0
+                  },
+                  {
+                    "text": " get "
+                  },
+                  {
+                    "text": "what they get",
+                    "blank": 1
+                  },
+                  {
+                    "text": " through "
+                  },
+                  {
+                    "text": "how it is delivered",
+                    "blank": 2
+                  },
+                  {
+                    "text": ", for "
+                  },
+                  {
+                    "text": "what it costs",
+                    "blank": 3
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "offer-in-one-sentence",
+            "fields": 4
           },
           {
             "type": "asset",
@@ -3061,7 +3220,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "offer-questionnaire-part-1-the-basics",
+            "fields": 35
           },
           {
             "type": "asset",
@@ -3251,7 +3412,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "The old way: Most [type of buyer] believe [old belief], so they [what they do]."
+                    "text": "The old way: Most "
+                  },
+                  {
+                    "text": "type of buyer",
+                    "blank": 0
+                  },
+                  {
+                    "text": " believe "
+                  },
+                  {
+                    "text": "old belief",
+                    "blank": 1
+                  },
+                  {
+                    "text": ", so they "
+                  },
+                  {
+                    "text": "what they do",
+                    "blank": 2
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -3259,7 +3441,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Why it fails: That does not work because [the flaw]."
+                    "text": "Why it fails: That does not work because "
+                  },
+                  {
+                    "text": "the flaw",
+                    "blank": 3
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -3267,7 +3456,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "How it feels: They end up [the frustration, in their words]."
+                    "text": "How it feels: They end up "
+                  },
+                  {
+                    "text": "the frustration, in their words",
+                    "blank": 4
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -3275,7 +3471,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "What it costs: Every [week or month] they keep doing this, it costs them [the cost]."
+                    "text": "What it costs: Every "
+                  },
+                  {
+                    "text": "week or month",
+                    "blank": 5
+                  },
+                  {
+                    "text": " they keep doing this, it costs them "
+                  },
+                  {
+                    "text": "the cost",
+                    "blank": 6
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -3283,7 +3493,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "The new way: Instead, [new belief], so you [new action]."
+                    "text": "The new way: Instead, "
+                  },
+                  {
+                    "text": "new belief",
+                    "blank": 7
+                  },
+                  {
+                    "text": ", so you "
+                  },
+                  {
+                    "text": "new action",
+                    "blank": 8
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               },
@@ -3291,11 +3515,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Why to believe it: [proof: a result, a story, or how your mechanism works]."
+                    "text": "Why to believe it: "
+                  },
+                  {
+                    "text": "proof: a result, a story, or how your mechanism works",
+                    "blank": 9
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "old-way-versus-new-way",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -3469,7 +3702,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "offer-questionnaire-part-2-how-it-works",
+            "fields": 26
           },
           {
             "type": "asset",
@@ -3773,7 +4008,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "offer-questionnaire-part-3-proof-and-positioning",
+            "fields": 30
           },
           {
             "type": "asset",
@@ -3811,7 +4048,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "proof-check",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -4094,7 +4333,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "fields": 29
           },
           {
             "type": "asset",
@@ -4127,7 +4368,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "the-person-you-do-not-want",
+            "fields": 4
           },
           {
             "type": "asset",
@@ -4520,7 +4763,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "avatar-questionnaire-part-2-how-they-think-and-talk",
+            "fields": 37
           },
           {
             "type": "asset",
@@ -4558,7 +4803,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "your-avatars-colour",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -4711,11 +4958,45 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "You are [avatar's made-up name], a [one line description from my avatar]. Here is everything I know about you: [paste your filled-in avatar questionnaire]. Here are real conversations with people like you: [paste transcripts or messages]. Stay in character and answer as this person would, in the words they use. Do not write hooks, scripts or posts. My question: [for example, what would stop you from buying an offer like mine?]"
+                    "text": "You are "
+                  },
+                  {
+                    "text": "avatar's made-up name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", a "
+                  },
+                  {
+                    "text": "one line description from my avatar",
+                    "blank": 1
+                  },
+                  {
+                    "text": ". Here is everything I know about you: "
+                  },
+                  {
+                    "text": "paste your filled-in avatar questionnaire",
+                    "blank": 2
+                  },
+                  {
+                    "text": ". Here are real conversations with people like you: "
+                  },
+                  {
+                    "text": "paste transcripts or messages",
+                    "blank": 3
+                  },
+                  {
+                    "text": ". Stay in character and answer as this person would, in the words they use. Do not write hooks, scripts or posts. My question: "
+                  },
+                  {
+                    "text": "for example, what would stop you from buying an offer like mine?",
+                    "blank": 4
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "talk-to-your-avatar",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -4726,11 +5007,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "You have [real achievement this buyer already has], but [the challenge they still face]."
+                    "text": "You have "
+                  },
+                  {
+                    "text": "real achievement this buyer already has",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", but "
+                  },
+                  {
+                    "text": "the challenge they still face",
+                    "blank": 1
+                  },
+                  {
+                    "text": "."
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "content-pillar",
+            "fields": 2
           },
           {
             "type": "asset",
@@ -4807,7 +5104,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "after-every-sales-conversation",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -5517,7 +5816,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "outlier-checklist",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -5609,82 +5910,144 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Number: [01]"
+                      "text": "Number: "
+                    },
+                    {
+                      "text": "01",
+                      "blank": 0
                     }
                   ],
                   [
                     {
-                      "text": "Title (a few words): [short name you will recognise]"
+                      "text": "Title (a few words): "
+                    },
+                    {
+                      "text": "short name you will recognise",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "Link to the original: [link]"
+                      "text": "Link to the original: "
+                    },
+                    {
+                      "text": "link",
+                      "blank": 2
                     }
                   ],
                   [
                     {
-                      "text": "Account and follower count when saved: [handle, follower count]"
+                      "text": "Account and follower count when saved: "
+                    },
+                    {
+                      "text": "handle, follower count",
+                      "blank": 3
                     }
                   ],
                   [
                     {
-                      "text": "Group: [direct competitor / other niche: which niche]"
+                      "text": "Group: "
+                    },
+                    {
+                      "text": "direct competitor / other niche: which niche",
+                      "blank": 4
                     }
                   ],
                   [
                     {
-                      "text": "Numbers when saved: [views, likes, comments, shares; write \"not visible\" if you cannot see one]"
+                      "text": "Numbers when saved: "
+                    },
+                    {
+                      "text": "views, likes, comments, shares; write \"not visible\" if you cannot see one",
+                      "blank": 5
                     }
                   ],
                   [
                     {
-                      "text": "Why it is an outlier: [how far above the account's normal range]"
+                      "text": "Why it is an outlier: "
+                    },
+                    {
+                      "text": "how far above the account's normal range",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "Format: [talking head, text over footage, street interview, skit, list, day in the life, other]"
+                      "text": "Format: "
+                    },
+                    {
+                      "text": "talking head, text over footage, street interview, skit, list, day in the life, other",
+                      "blank": 7
                     }
                   ],
                   [
                     {
-                      "text": "Hook type: [curiosity, bold claim, question, quote, relatable statement, identity label, future prediction, result and number, behind-the-scenes promise, controversial opinion]"
+                      "text": "Hook type: "
+                    },
+                    {
+                      "text": "curiosity, bold claim, question, quote, relatable statement, identity label, future prediction, result and number, behind-the-scenes promise, controversial opinion",
+                      "blank": 8
                     }
                   ],
                   [
                     {
-                      "text": "First three seconds: [first words, first text on screen, what the first frame shows]"
+                      "text": "First three seconds: "
+                    },
+                    {
+                      "text": "first words, first text on screen, what the first frame shows",
+                      "blank": 9
                     }
                   ],
                   [
                     {
-                      "text": "Why it worked for that audience: [one or two sentences]"
+                      "text": "Why it worked for that audience: "
+                    },
+                    {
+                      "text": "one or two sentences",
+                      "blank": 10
                     }
                   ],
                   [
                     {
-                      "text": "What I need to film it: [where, who, props, tools]"
+                      "text": "What I need to film it: "
+                    },
+                    {
+                      "text": "where, who, props, tools",
+                      "blank": 11
                     }
                   ],
                   [
                     {
-                      "text": "Which of my pillars it fits: [pillar name]"
+                      "text": "Which of my pillars it fits: "
+                    },
+                    {
+                      "text": "pillar name",
+                      "blank": 12
                     }
                   ],
                   [
                     {
-                      "text": "Status: [saved / broken down / scripted / filmed / posted]"
+                      "text": "Status: "
+                    },
+                    {
+                      "text": "saved / broken down / scripted / filmed / posted",
+                      "blank": 13
                     }
                   ],
                   [
                     {
-                      "text": "Post link and date, once posted: [link, date]"
+                      "text": "Post link and date, once posted: "
+                    },
+                    {
+                      "text": "link, date",
+                      "blank": 14
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "reference-bank-one-row-per-reference",
+            "fields": 15
           },
           {
             "type": "heading",
@@ -6183,7 +6546,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "write-your-pillars",
+            "fields": 6
           },
           {
             "type": "heading",
@@ -6251,7 +6616,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Research day: [day of the week]"
+                    "text": "Research day: "
+                  },
+                  {
+                    "text": "day of the week",
+                    "blank": 0
                   }
                 ]
               },
@@ -6261,12 +6630,26 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Scroll your direct competitors (0 to 200K followers) for [30] minutes. Save every candidate."
+                      "text": "Scroll your direct competitors (0 to 200K followers) for "
+                    },
+                    {
+                      "text": "30",
+                      "blank": 1
+                    },
+                    {
+                      "text": " minutes. Save every candidate."
                     }
                   ],
                   [
                     {
-                      "text": "Scroll your other niches for [30] minutes. Save every candidate."
+                      "text": "Scroll your other niches for "
+                    },
+                    {
+                      "text": "30",
+                      "blank": 2
+                    },
+                    {
+                      "text": " minutes. Save every candidate."
                     }
                   ],
                   [
@@ -6348,12 +6731,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "Check the bank holds at least one week of ideas for every pillar: [yes / no]. If no, add another research block."
+                      "text": "Check the bank holds at least one week of ideas for every pillar: "
+                    },
+                    {
+                      "text": "yes / no",
+                      "blank": 3
+                    },
+                    {
+                      "text": ". If no, add another research block."
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "weekly-research-routine",
+            "fields": 4
           },
           {
             "type": "asset",
@@ -6687,7 +7079,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "turn-facts-into-application",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -7008,7 +7402,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "bond-binge-buy-audit",
+            "fields": 8
           },
           {
             "type": "asset",
@@ -7249,7 +7645,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "your-free-and-paid-map",
+            "fields": 7
           },
           {
             "type": "heading",
@@ -7451,7 +7849,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "your-messy-middle-list",
+            "fields": 6
           },
           {
             "type": "asset",
@@ -7702,7 +8102,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "format-picker",
+            "fields": 9
           },
           {
             "type": "asset",
@@ -7750,7 +8152,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "is-this-format-repeatable",
+            "fields": 7
           },
           {
             "type": "asset",
@@ -7897,27 +8301,47 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Week of: [date]"
+                      "text": "Week of: "
+                    },
+                    {
+                      "text": "date",
+                      "blank": 0
                     }
                   ],
                   [
                     {
-                      "text": "Account state: [new or low engagement / established]"
+                      "text": "Account state: "
+                    },
+                    {
+                      "text": "new or low engagement / established",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "Target ratio: [80% attraction, 20% trust / 80% trust, 20% attraction]"
+                      "text": "Target ratio: "
+                    },
+                    {
+                      "text": "80% attraction, 20% trust / 80% trust, 20% attraction",
+                      "blank": 2
                     }
                   ],
                   [
                     {
-                      "text": "Main short-form platform: [platform]"
+                      "text": "Main short-form platform: "
+                    },
+                    {
+                      "text": "platform",
+                      "blank": 3
                     }
                   ],
                   [
                     {
-                      "text": "Posts planned this week: [number]"
+                      "text": "Posts planned this week: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 4
                     }
                   ]
                 ]
@@ -7928,37 +8352,261 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Day 1: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 1: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 5
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 6
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 7
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 8
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 9
                     }
                   ],
                   [
                     {
-                      "text": "Day 2: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 2: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 10
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 11
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 12
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 13
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 14
                     }
                   ],
                   [
                     {
-                      "text": "Day 3: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 3: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 15
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 16
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 17
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 18
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 19
                     }
                   ],
                   [
                     {
-                      "text": "Day 4: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 4: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 20
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 21
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 22
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 23
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 24
                     }
                   ],
                   [
                     {
-                      "text": "Day 5: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 5: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 25
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 26
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 27
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 28
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 29
                     }
                   ],
                   [
                     {
-                      "text": "Day 6: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 6: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 30
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 31
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 32
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 33
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 34
                     }
                   ],
                   [
                     {
-                      "text": "Day 7: [attraction or trust], [story or application], Format: [format], Idea: [reference number and idea line], Hook: [first line]"
+                      "text": "Day 7: "
+                    },
+                    {
+                      "text": "attraction or trust",
+                      "blank": 35
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "story or application",
+                      "blank": 36
+                    },
+                    {
+                      "text": ", Format: "
+                    },
+                    {
+                      "text": "format",
+                      "blank": 37
+                    },
+                    {
+                      "text": ", Idea: "
+                    },
+                    {
+                      "text": "reference number and idea line",
+                      "blank": 38
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "first line",
+                      "blank": 39
                     }
                   ]
                 ]
@@ -7969,12 +8617,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Messy middle slot this week: [day and moment]"
+                      "text": "Messy middle slot this week: "
+                    },
+                    {
+                      "text": "day and moment",
+                      "blank": 40
                     }
                   ],
                   [
                     {
-                      "text": "Buy post this week, if any: [day and what it offers, or \"none\"]"
+                      "text": "Buy post this week, if any: "
+                    },
+                    {
+                      "text": "day and what it offers, or \"none\"",
+                      "blank": 41
                     }
                   ]
                 ]
@@ -7993,27 +8649,59 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Top three posts: [1] [2] [3]"
+                      "text": "Top three posts: "
+                    },
+                    {
+                      "text": "1",
+                      "blank": 42
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "2",
+                      "blank": 43
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "3",
+                      "blank": 44
                     }
                   ],
                   [
                     {
-                      "text": "Why they worked: [hook, topic, format, timing]"
+                      "text": "Why they worked: "
+                    },
+                    {
+                      "text": "hook, topic, format, timing",
+                      "blank": 45
                     }
                   ],
                   [
                     {
-                      "text": "Weakest post and why: [hook, topic, format, timing]"
+                      "text": "Weakest post and why: "
+                    },
+                    {
+                      "text": "hook, topic, format, timing",
+                      "blank": 46
                     }
                   ],
                   [
                     {
-                      "text": "Winners added back to the reference bank: [numbers]"
+                      "text": "Winners added back to the reference bank: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 47
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "weekly-content-mix",
+            "fields": 48
           },
           {
             "type": "asset",
@@ -8063,7 +8751,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Most remakes fail because the person never really studied the original. They saw it once, liked it, and wrote their own version from memory. Somewhere in the gap, the thing that made it work got lost. Studying the whole transcript and the visuals beat by beat is what turns you from someone who guesses into someone who knows."
+                "text": "Most remakes fail because the person never studied the original. They wrote from memory, and what made it work got lost. Studying the transcript and visuals beat by beat turns guessing into knowing."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "From reference to your script",
+            "shape": "flow",
+            "items": [
+              {
+                "label": "Find the reference",
+                "caption": "A proven video from your reference bank"
+              },
+              {
+                "label": "Break it into beats",
+                "caption": "Record exactly what is there"
+              },
+              {
+                "label": "Map your idea on the beats",
+                "caption": "Your world, the same shape"
+              },
+              {
+                "label": "Write",
+                "caption": "Same frames, same order"
+              },
+              {
+                "label": "Check the word count",
+                "caption": "It must match the original"
               }
             ]
           },
@@ -8080,48 +8795,81 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every video you break down has three parts:"
+                "text": "Every video you break down has three parts, each with one job. Some videos have no call to action."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": true,
+            "type": "diagram",
+            "title": "Three parts across one short video",
+            "shape": "timeline",
             "items": [
-              [
-                {
-                  "text": "The hook.",
-                  "bold": true
-                },
-                {
-                  "text": " The first three seconds. Its only job is to stop the scroll."
-                }
-              ],
-              [
-                {
-                  "text": "The body.",
-                  "bold": true
-                },
-                {
-                  "text": " Everything in the middle. Its job is to keep people watching."
-                }
-              ],
-              [
-                {
-                  "text": "The call to action.",
-                  "bold": true
-                },
-                {
-                  "text": " The ask at the end, if there is one. Its job is to get people to do something."
-                }
-              ]
+              {
+                "label": "Hook",
+                "caption": "The first three seconds, stops the scroll",
+                "weight": 1
+              },
+              {
+                "label": "Body",
+                "caption": "Everything in the middle, keeps people watching",
+                "weight": 4
+              },
+              {
+                "label": "Call to action",
+                "caption": "The ask at the end, gets people to act",
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Beats inside the body"
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "Inside the body there are beats: each separate moment, in order. A beat might be \"the problem\", \"the first try\", \"the twist\", \"the result\"."
+                "text": "Inside the body there are beats: each separate moment, in order. Here is a short made-up script with every part marked."
+              }
+            ]
+          },
+          {
+            "type": "script",
+            "title": "A made-up script from a language tutor, marked",
+            "lines": [
+              {
+                "part": "hook",
+                "text": "You don't forget new words because your memory is bad."
+              },
+              {
+                "part": "body",
+                "text": "I used to learn a list every night and lose it by Friday.",
+                "note": "Beat 1, the problem"
+              },
+              {
+                "part": "body",
+                "text": "So I wrote each list out again and again. Same result.",
+                "note": "Beat 2, the first try"
+              },
+              {
+                "part": "body",
+                "text": "Then I started saying each new word out loud in one real sentence that day.",
+                "note": "Beat 3, the twist"
+              },
+              {
+                "part": "body",
+                "text": "Now the words stay.",
+                "note": "Beat 4, the result"
+              },
+              {
+                "part": "cta",
+                "text": "Comment WORDS and I'll send you the sentence list I use.",
+                "note": "The call to action gives something first"
               }
             ]
           },
@@ -8138,7 +8886,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "When you break a video down, you only record what is there. No new ideas yet. If something cannot be checked (the views are hidden, a word is unclear), you say so. Never guess a word or a number. If a word is unclear, mark it [unclear]."
+                "text": "Record only what is there. No new ideas yet. If something cannot be checked, such as hidden views, say so. Never guess a word or a number. Mark an unclear word as [unclear]."
               }
             ]
           },
@@ -8147,7 +8895,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "How to break it down"
+                "text": "Get the words and the picture"
               }
             ]
           },
@@ -8157,12 +8905,12 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "Open the reference and get the transcript. Many platforms show captions you can copy. You can also use a transcript tool, or type it out yourself."
+                  "text": "Get the transcript: copy the platform's captions, use a transcript tool, or type it out."
                 }
               ],
               [
                 {
-                  "text": "Check the transcript against what you can see and hear. Fix words the tool got wrong only if the on-screen captions clearly show the right word."
+                  "text": "Check it against what you hear. Fix a word only if the on-screen captions clearly show the right one."
                 }
               ],
               [
@@ -8174,7 +8922,22 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 {
                   "text": "Describe the first frame: what is on screen, who is there, what they hold, where they are."
                 }
-              ],
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Split it into beats and count"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
               [
                 {
                   "text": "Split the transcript into beats, each with its time range."
@@ -8182,22 +8945,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Note the cuts, zooms, text changes and the sound."
+                  "text": "Note the cuts, zooms, text changes and sound."
                 }
               ],
               [
                 {
-                  "text": "Write the call to action exactly as said or written, and when it comes."
+                  "text": "Write the call to action exactly, and when it comes."
                 }
               ],
               [
                 {
-                  "text": "Count the spoken words. Count numbers like \"20k\" as one word. This number matters later."
-                }
-              ],
-              [
-                {
-                  "text": "Fill in the breakdown template below."
+                  "text": "Count the spoken words. Numbers like \"20k\" count as one word. This number matters later."
                 }
               ]
             ]
@@ -8206,7 +8964,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If the video is only song lyrics or music, treat it as a text-only video. Never copy song lyrics into your files."
+                "text": "If the video is only song lyrics or music, treat it as text-only. Never copy song lyrics into your files."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Fill in the breakdown"
               }
             ]
           },
@@ -8221,22 +8988,38 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Reference number and title: [from your reference bank]"
+                      "text": "Reference number and title: "
+                    },
+                    {
+                      "text": "from your reference bank",
+                      "blank": 0
                     }
                   ],
                   [
                     {
-                      "text": "Link: [link]"
+                      "text": "Link: "
+                    },
+                    {
+                      "text": "link",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "Account and numbers: [handle, length, views, likes, comments, shares, date posted; \"not visible\" where hidden]"
+                      "text": "Account and numbers: "
+                    },
+                    {
+                      "text": "handle, length, views, likes, comments, shares, date posted; \"not visible\" where hidden",
+                      "blank": 2
                     }
                   ],
                   [
                     {
-                      "text": "Format: [talking head, text over footage, street interview, skit, list, day in the life, other]"
+                      "text": "Format: "
+                    },
+                    {
+                      "text": "talking head, text over footage, street interview, skit, list, day in the life, other",
+                      "blank": 3
                     }
                   ]
                 ]
@@ -8255,27 +9038,47 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "First words: [exact words]"
+                      "text": "First words: "
+                    },
+                    {
+                      "text": "exact words",
+                      "blank": 4
                     }
                   ],
                   [
                     {
-                      "text": "First text on screen: [exact text, where it sits]"
+                      "text": "First text on screen: "
+                    },
+                    {
+                      "text": "exact text, where it sits",
+                      "blank": 5
                     }
                   ],
                   [
                     {
-                      "text": "First frame: [what the viewer sees]"
+                      "text": "First frame: "
+                    },
+                    {
+                      "text": "what the viewer sees",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "Hook type: [curiosity, bold claim, question, quote, relatable statement, identity label, future prediction, result and number, behind-the-scenes promise, controversial opinion]"
+                      "text": "Hook type: "
+                    },
+                    {
+                      "text": "curiosity, bold claim, question, quote, relatable statement, identity label, future prediction, result and number, behind-the-scenes promise, controversial opinion",
+                      "blank": 7
                     }
                   ],
                   [
                     {
-                      "text": "Why it stops the scroll: [one sentence]"
+                      "text": "Why it stops the scroll: "
+                    },
+                    {
+                      "text": "one sentence",
+                      "blank": 8
                     }
                   ]
                 ]
@@ -8284,7 +9087,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "The person on screen: [role, energy, tone, clothing, setting, how they talk to the viewer]"
+                    "text": "The person on screen: "
+                  },
+                  {
+                    "text": "role, energy, tone, clothing, setting, how they talk to the viewer",
+                    "blank": 9
                   }
                 ]
               },
@@ -8302,22 +9109,77 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Beat 1, [start] to [end]: [what happens and the exact words]"
+                      "text": "Beat 1, "
+                    },
+                    {
+                      "text": "start",
+                      "blank": 10
+                    },
+                    {
+                      "text": " to "
+                    },
+                    {
+                      "text": "end",
+                      "blank": 11
+                    },
+                    {
+                      "text": ": "
+                    },
+                    {
+                      "text": "what happens and the exact words",
+                      "blank": 12
                     }
                   ],
                   [
                     {
-                      "text": "Beat 2, [start] to [end]: [what happens and the exact words]"
+                      "text": "Beat 2, "
+                    },
+                    {
+                      "text": "start",
+                      "blank": 13
+                    },
+                    {
+                      "text": " to "
+                    },
+                    {
+                      "text": "end",
+                      "blank": 14
+                    },
+                    {
+                      "text": ": "
+                    },
+                    {
+                      "text": "what happens and the exact words",
+                      "blank": 15
                     }
                   ],
                   [
                     {
-                      "text": "Beat 3, [start] to [end]: [what happens and the exact words]"
+                      "text": "Beat 3, "
+                    },
+                    {
+                      "text": "start",
+                      "blank": 16
+                    },
+                    {
+                      "text": " to "
+                    },
+                    {
+                      "text": "end",
+                      "blank": 17
+                    },
+                    {
+                      "text": ": "
+                    },
+                    {
+                      "text": "what happens and the exact words",
+                      "blank": 18
                     }
                   ],
                   [
                     {
-                      "text": "[add beats as needed]"
+                      "text": "add beats as needed",
+                      "blank": 19
                     }
                   ]
                 ]
@@ -8328,62 +9190,141 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Editing: [number of cuts, zooms, b-roll, when text changes]"
+                      "text": "Editing: "
+                    },
+                    {
+                      "text": "number of cuts, zooms, b-roll, when text changes",
+                      "blank": 20
                     }
                   ],
                   [
                     {
-                      "text": "On-screen text and captions: [style, size, placement, how long each stays, does it repeat the speech or add to it]"
+                      "text": "On-screen text and captions: "
+                    },
+                    {
+                      "text": "style, size, placement, how long each stays, does it repeat the speech or add to it",
+                      "blank": 21
                     }
                   ],
                   [
                     {
-                      "text": "Sound: [music or audio name, where the sound changes]"
+                      "text": "Sound: "
+                    },
+                    {
+                      "text": "music or audio name, where the sound changes",
+                      "blank": 22
                     }
                   ],
                   [
                     {
-                      "text": "Caption under the post: [exact caption]"
+                      "text": "Caption under the post: "
+                    },
+                    {
+                      "text": "exact caption",
+                      "blank": 23
                     }
                   ],
                   [
                     {
-                      "text": "Call to action: [exact ask and when it comes, or \"none\"]"
+                      "text": "Call to action: "
+                    },
+                    {
+                      "text": "exact ask and when it comes, or \"none\"",
+                      "blank": 24
                     }
                   ],
                   [
                     {
-                      "text": "Who it is for: [the audience and the belief or desire it hits]"
+                      "text": "Who it is for: "
+                    },
+                    {
+                      "text": "the audience and the belief or desire it hits",
+                      "blank": 25
                     }
                   ],
                   [
                     {
-                      "text": "Why it works: [three to five plain sentences]"
+                      "text": "Why it works: "
+                    },
+                    {
+                      "text": "three to five plain sentences",
+                      "blank": 26
                     }
                   ],
                   [
                     {
-                      "text": "What must stay the same in a remake: [sentence frames, beat order, pacing, layout, text placement]"
+                      "text": "What must stay the same in a remake: "
+                    },
+                    {
+                      "text": "sentence frames, beat order, pacing, layout, text placement",
+                      "blank": 27
                     }
                   ],
                   [
                     {
-                      "text": "What can be swapped: [one line]"
+                      "text": "What can be swapped: "
+                    },
+                    {
+                      "text": "one line",
+                      "blank": 28
                     }
                   ],
                   [
                     {
-                      "text": "Spoken word count: [number]"
+                      "text": "Spoken word count: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 29
                     }
                   ],
                   [
                     {
-                      "text": "On-screen word count: [number]"
+                      "text": "On-screen word count: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 30
                     }
                   ]
                 ]
               }
+            ],
+            "slug": "breakdown-template",
+            "fields": 31
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When you break a reference down, what do you write?",
+            "options": [
+              "Your own better version of each beat",
+              "Only what is there, marking anything you cannot check",
+              "Your best guess at any hidden numbers"
+            ],
+            "answer": 1,
+            "why": "A breakdown records what is in the video. New ideas come later, and you never guess a word or a number."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "How do you count \"20k\" in the spoken word count?",
+            "options": [
+              "As two words",
+              "As one word",
+              "You leave it out"
+            ],
+            "answer": 1,
+            "why": "Numbers like \"20k\" count as one word."
           },
           {
             "type": "asset",
@@ -8435,15 +9376,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The hook is the most important part of any video. A platform first shows a new video to a small test group. If fewer than half of them watch past the first three seconds, the platform stops pushing it. Everything else in your video only matters if the hook works."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "The hook in your reference already passed that test. So you copy it almost exactly, as is."
+                "text": "The hook is the most important part of any video. A platform first shows a new video to a small test group. If fewer than half of them watch past the first three seconds, it stops pushing it. Your reference's hook already passed that test, so you copy it almost exactly."
               }
             ]
           },
@@ -8452,58 +9385,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "What you copy"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "The visual cue.",
-                  "bold": true
-                },
-                {
-                  "text": " What is on screen in the first frame: the setting, the prop, the angle, what the person is doing. If the original opens with someone tied to a chair, the viewer's first question is \"what happens next?\" Keep the thing that makes them ask."
-                }
-              ],
-              [
-                {
-                  "text": "The on-screen text.",
-                  "bold": true
-                },
-                {
-                  "text": " Same length, same placement, same style. Change only the words that belong to the original's subject."
-                }
-              ],
-              [
-                {
-                  "text": "The first spoken words.",
-                  "bold": true
-                },
-                {
-                  "text": " Same sentence frame, same hook type. If the original says \"You're not [X] because you're [Y]\", yours says \"You're not [your X] because you're [your Y].\""
-                }
-              ],
-              [
-                {
-                  "text": "The caption.",
-                  "bold": true
-                },
-                {
-                  "text": " Same length and shape, with your subject in it."
-                }
-              ]
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "What you change"
+                "text": "What you copy, what you change"
               }
             ]
           },
@@ -8511,7 +9393,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Only the parts that belong to the original's world: the niche words, the subject, the product. Everything that does the stopping stays."
+                "text": "Everything that does the stopping stays. Change only what belongs to the original's world: the niche words, the subject, the product. If the original opens with someone tied to a chair, the viewer asks \"what happens next?\" Keep the thing that makes them ask."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Copy the frame, change the subject",
+            "shape": "compare",
+            "left": "The original hook",
+            "right": "Your hook",
+            "rows": [
+              {
+                "left": "A first frame with its setting, prop and angle",
+                "right": "The same kind of first frame, in your world"
+              },
+              {
+                "left": "On-screen text at its length, place and style",
+                "right": "Same length, place and style, your words"
+              },
+              {
+                "left": "You're not [X] because you're [Y]",
+                "right": "You're not [your X] because you're [your Y]"
+              },
+              {
+                "left": "A caption of a set length and shape",
+                "right": "Same length and shape, your subject"
               }
             ]
           },
@@ -8528,7 +9435,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "If you are writing a hook from scratch or your hook is losing people, open with the most interesting sentence in the whole video, even if it spoils the build. Move the background into the seconds after. The viewer who stays past the hook will put up with context. The viewer who leaves never sees any of it. Make the first frame unusual too: a new place, an odd angle, a prop."
+                "text": "Writing a hook from scratch, or losing people at the hook? Open with the most interesting sentence in the whole video, even if it spoils the build. Background comes after: the viewer who leaves never sees it. Make the first frame unusual too: a new place, an odd angle, a prop."
               }
             ]
           },
@@ -8545,7 +9452,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Name your hook's type in your breakdown. It helps you keep the same type in your remake."
+                "text": "Name the type in your breakdown, so your remake keeps it."
               }
             ]
           },
@@ -8690,7 +9597,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "One useful shape for a bold claim or controversial opinion: state a belief most people hold, then the word \"but\", then what is actually true. The \"but\" creates the tension that keeps people watching."
+                "text": "For a bold claim or controversial opinion, one useful shape is a belief most people hold, then \"but\", then what is true. The \"but\" creates tension."
               }
             ]
           },
@@ -8707,9 +9614,65 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "After you post, check one number on that video: did at least half of viewers stay past three seconds? If not, keep the hook and keep testing. Post the video again as a trial reel with one small change, such as the caption colour or placement or the timing of the sound. Change one thing at a time, then try again. Trial reels are your best videos, or ones you know will perform, posted again with a small change. They are not new filming."
+                "text": "After you post, check one number on that video. If fewer than half stayed past three seconds, keep the hook and keep testing with trial reels: your best videos, or ones you know will perform, posted again with one small change. Not new filming."
               }
             ]
+          },
+          {
+            "type": "diagram",
+            "title": "Keep the hook, change one thing",
+            "shape": "cycle",
+            "items": [
+              {
+                "label": "Post",
+                "caption": "Your video as it is"
+              },
+              {
+                "label": "Check",
+                "caption": "Did half stay past three seconds?"
+              },
+              {
+                "label": "Change one small thing",
+                "caption": "Caption colour or placement, or the timing of the sound"
+              },
+              {
+                "label": "Post again",
+                "caption": "As a trial reel"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "In your remake's hook, what should you change?",
+            "options": [
+              "The setting and the camera angle",
+              "The hook type",
+              "Only the parts that belong to the original's world, like the niche words and the subject"
+            ],
+            "answer": 2,
+            "why": "Everything that does the stopping stays. You only swap what belongs to the original's world."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your video lost most viewers before three seconds. What do you do?",
+            "options": [
+              "Write a brand new hook and film again",
+              "Keep the hook and post it again as a trial reel with one small change",
+              "Change the caption, the sound and the text all at once"
+            ],
+            "answer": 1,
+            "why": "Keep the hook and keep testing. Change one thing at a time, such as the caption colour or the timing of the sound."
           },
           {
             "type": "asset",
@@ -8753,27 +9716,19 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
         ],
         "blocks": [
           {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "The hook got them in. The body decides whether they stay, and it has the most room for your own style. Not unlimited, but the most."
+              }
+            ]
+          },
+          {
             "type": "heading",
             "level": 2,
             "text": [
               {
-                "text": "The body carries retention"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "The body has the most room for your own style. Not unlimited room, but the most. The hook got them in. Now the body decides whether they stay."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              {
-                "text": "Two things keep people watching:"
+                "text": "Two things keep people watching"
               }
             ]
           },
@@ -8787,7 +9742,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " The rhythm of the telling: short lines, a problem, a turn, a result. Keep the original's rhythm. If it uses short punchy lines, so do you. If it pauses before a reveal, so do you."
+                  "text": " The rhythm: short lines, a problem, a turn, a result. Punchy lines or a pause before a reveal stay in yours."
                 }
               ],
               [
@@ -8796,16 +9751,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " The viewer has to keep wanting the next moment. A running count, an unanswered question, a promised reveal. Find where the original creates anticipation in your breakdown and make sure yours has the same thing in the same place."
+                  "text": " Wanting the next moment: a running count, an unanswered question, a promised reveal. Put yours where the original has it."
                 }
               ]
             ]
           },
           {
-            "type": "paragraph",
+            "type": "heading",
+            "level": 2,
             "text": [
               {
-                "text": "Your room is in the content of each beat: your example, your story, your numbers, your words. The beats themselves, and their order, stay."
+                "text": "Where your room is"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "What stays and what is yours",
+            "shape": "compare",
+            "left": "Stays the same",
+            "right": "Yours to fill",
+            "rows": [
+              {
+                "left": "The beats",
+                "right": "Your example"
+              },
+              {
+                "left": "The order of the beats",
+                "right": "Your story"
+              },
+              {
+                "left": "The rhythm and the pauses",
+                "right": "Your numbers"
+              },
+              {
+                "left": "Where anticipation sits",
+                "right": "Your words"
               }
             ]
           },
@@ -8839,12 +9820,12 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Read the original body out loud, then yours. Does yours have the same rhythm and the same pauses?"
+                  "text": "Read both out loud. Same rhythm, same pauses?"
                 }
               ],
               [
                 {
-                  "text": "If a beat in yours is longer or flatter than the original's, cut it back to the same shape."
+                  "text": "Cut any beat that is longer or flatter than the original's back to its shape."
                 }
               ]
             ]
@@ -8862,29 +9843,25 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The best calls to action give the viewer something before asking for anything. People feel the pull to give back when they receive something. That is reciprocity. People also act when they can see what is in it for them."
+                "text": "People who receive something feel the pull to give back. That is reciprocity. They also act when they see what is in it for them. So the best calls to action give before they ask."
               }
             ]
           },
           {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "Weak: \"Follow me.\""
-                }
-              ],
-              [
-                {
-                  "text": "Strong: \"Follow for [the thing they get more of].\""
-                }
-              ],
-              [
-                {
-                  "text": "Strong: \"Comment [keyword] and I'll send you [something useful].\""
-                }
-              ]
+            "type": "diagram",
+            "title": "Asking versus giving first",
+            "shape": "compare",
+            "left": "Weak",
+            "right": "Strong",
+            "rows": [
+              {
+                "left": "Follow me.",
+                "right": "Follow for [the thing they get more of]."
+              },
+              {
+                "left": "Follow me.",
+                "right": "Comment [keyword] and I'll send you [something useful]."
+              }
             ]
           },
           {
@@ -8892,7 +9869,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Keep the call to action doing the same job"
+                "text": "Same job, same moment"
               }
             ]
           },
@@ -8900,29 +9877,8 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Your call to action does the same job as the original's, at the same moment."
+                "text": "Your call to action does the original's job at the original's moment. A comment ask stays a comment ask, with your keyword for your free guide or checklist. A follow stays a follow. None stays none."
               }
-            ]
-          },
-          {
-            "type": "list",
-            "ordered": false,
-            "items": [
-              [
-                {
-                  "text": "If the original asks for a comment, yours asks for a comment, with your keyword for your free guide or checklist."
-                }
-              ],
-              [
-                {
-                  "text": "If the original asks for a follow, yours asks for a follow."
-                }
-              ],
-              [
-                {
-                  "text": "If the original has no call to action, yours has none."
-                }
-              ]
             ]
           },
           {
@@ -8930,6 +9886,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "text": [
               {
                 "text": "Do not add a sales pitch the original did not have. A video built to attract strangers that suddenly sells to them will lose them."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Plan your body and call to action"
               }
             ]
           },
@@ -8984,7 +9949,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
+            ],
+            "slug": "body-and-call-to-action",
+            "fields": 8
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "In the body, what is yours to change?",
+            "options": [
+              "The order of the beats",
+              "The content of each beat, such as your example, your story and your words",
+              "The number of beats"
+            ],
+            "answer": 1,
+            "why": "The beats and their order stay. Your room is in what goes inside each beat."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "The original video has no call to action. What does yours have?",
+            "options": [
+              "A comment keyword for your free guide",
+              "A short sales pitch",
+              "None"
+            ],
+            "answer": 2,
+            "why": "Your call to action does the same job as the original's. If the original has none, yours has none."
           },
           {
             "type": "asset",
@@ -9031,7 +10031,32 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A remake is a translation. You are not adding to the original and you are not cutting from it. You take the same shape and put your world into it. Every change needs a reason."
+                "text": "A remake is a translation: the same shape with your world put into it. Every change needs a reason."
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "Translation versus subtraction or addition",
+            "shape": "compare",
+            "left": "Translation",
+            "right": "Subtraction or addition",
+            "rows": [
+              {
+                "left": "Same sentence frames, your content",
+                "right": "Frames rewritten or dropped"
+              },
+              {
+                "left": "Same beats in the same order",
+                "right": "Beats added, removed or moved"
+              },
+              {
+                "left": "Same spoken word count",
+                "right": "More or fewer words"
+              },
+              {
+                "left": "A reason for every change",
+                "right": "Changes made with no reason"
               }
             ]
           },
@@ -9054,7 +10079,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " Where the original says \"I spent three years learning X so you don't have to\", yours says \"I spent [your time] learning [your X] so you don't have to.\" Change the content, not the frame."
+                  "text": " \"I spent three years learning X so you don't have to\" becomes \"I spent [your time] learning [your X] so you don't have to.\""
                 }
               ],
               [
@@ -9063,16 +10088,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " No beats added, none removed, none moved."
+                  "text": " None added, removed or moved."
                 }
               ],
               [
                 {
-                  "text": "Same word count.",
+                  "text": "Same word count,",
                   "bold": true
                 },
                 {
-                  "text": " Match the spoken word count of the original exactly. Count after every change. If you are off, adjust small words until you land on the number."
+                  "text": " exactly. Count after every change and adjust small words."
                 }
               ],
               [
@@ -9099,16 +10124,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   "bold": true
                 },
                 {
-                  "text": " If the original speaks as an outsider giving advice, so does yours. Do not flip who owns what."
+                  "text": " An outsider giving advice stays an outsider giving advice. Do not flip who owns what."
                 }
               ],
               [
                 {
-                  "text": "A reason for every change.",
+                  "text": "A reason for every change,",
                   "bold": true
                 },
                 {
-                  "text": " For each change, you can say why you made it and what it does."
+                  "text": " and what it does."
                 }
               ]
             ]
@@ -9126,7 +10151,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The word count holds the pacing. If your script has many more words than the original, you either talk much faster or the video gets longer. Either way, the rhythm that kept people watching is gone. Matching the count is the simplest way to keep the pace."
+                "text": "The word count holds the pacing. More words means you talk faster or the video gets longer. Either way, the rhythm that kept people watching is gone."
               }
             ]
           },
@@ -9143,9 +10168,15 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Do not start writing straight away. First, say your version out loud in your own words: what is your video about? Then map it onto the original beat by beat. Only then write the script."
+                "text": "Do not write straight away. Say your version out loud: what is your video about? Map it onto the original beat by beat. Then write."
               }
             ]
+          },
+          {
+            "type": "recall",
+            "title": "Your pillars, from Ideation",
+            "from": "ideation/turn-your-pillars-into-ideas-and-keep-the-routine/write-your-pillars",
+            "empty": "You have not written your pillars yet. They help you say who each video is for."
           },
           {
             "type": "heading",
@@ -9160,7 +10191,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Before writing, list every choice the original forces you to make:"
+                "text": "List every choice the original forces on you, and answer each before writing:"
               }
             ]
           },
@@ -9194,7 +10225,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Answer each one before you write. If the original names a tool or brand that belongs to that creator, swap it for your own so your version does not read as a copy or free promotion."
+                "text": "Swap any tool or brand that belongs to the original creator for your own, so yours does not read as a copy or free promotion."
               }
             ]
           },
@@ -9211,7 +10242,16 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "Every number, result and story in your script must be true for you. If a slot needs a number you do not have, leave it as [your number] and find the real one before you film. Use plain words people actually say out loud."
+                "text": "Every number, result and story must be true for you. Missing a number? Leave [your number] and find the real one before you film. Use plain spoken words."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check your script"
               }
             ]
           },
@@ -9296,7 +10336,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
+            ],
+            "slug": "script-checklist",
+            "fields": 14
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "Your script has a lot more words than the original. Why is that a problem?",
+            "options": [
+              "The platform limits how many words a video can have",
+              "You either talk much faster or the video gets longer, and the rhythm is lost",
+              "It is not a problem if every line is good"
+            ],
+            "answer": 1,
+            "why": "The word count holds the pacing. Matching it is the simplest way to keep the rhythm that kept people watching."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "A slot in the original needs a number you do not have. What do you do?",
+            "options": [
+              "Use a round number that sounds right",
+              "Keep the original creator's number",
+              "Write [your number] and find the real one before you film"
+            ],
+            "answer": 2,
+            "why": "Every number, result and story in your script must be true for you."
           },
           {
             "type": "asset",
@@ -9348,7 +10423,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "An AI assistant can do most of the slow work: pulling apart the transcript, laying out the beats, and fitting your offer and your story into the frame. You still make the decisions. You still check the result. Use any AI assistant you like."
+                "text": "Any AI assistant can do the slow work: pulling apart the transcript, laying out the beats, fitting your offer and story into the frame. You still decide and check."
               }
             ]
           },
@@ -9367,17 +10442,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "items": [
               [
                 {
-                  "text": "Give it the reference: the link (if your assistant can open videos), the transcript and a description of what is on screen."
+                  "text": "Give it the link (if it can open videos), the transcript and what is on screen."
                 }
               ],
               [
                 {
-                  "text": "Have it break the video down with you. Read the breakdown and correct anything it got wrong."
+                  "text": "Break the video down together and correct its mistakes."
                 }
               ],
               [
                 {
-                  "text": "Tell it your idea in your own words, and let it lay out the beats side by side."
+                  "text": "Tell it your idea in your own words; it lays out the beats side by side."
                 }
               ],
               [
@@ -9392,7 +10467,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
               ],
               [
                 {
-                  "text": "Count the words yourself. Do not trust the assistant's count. Paste both scripts into a word counter."
+                  "text": "Count the words yourself in a word counter. Do not trust its count."
                 }
               ]
             ]
@@ -9402,7 +10477,57 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "The prompts"
+                "text": "What it looks like"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "A made-up exchange, using the trainer video from this module's worked example."
+              }
+            ]
+          },
+          {
+            "type": "chat",
+            "title": "A made-up session with an AI assistant",
+            "messages": [
+              {
+                "from": "you",
+                "text": "Here is Prompt 1, with the transcript and what is on screen."
+              },
+              {
+                "from": "them",
+                "text": "Hook is a controversial opinion. First words \"You're not failing at the gym because you're lazy.\" Four beats, then a call to action asking for a comment.",
+                "note": "Read it and fix anything it got wrong."
+              },
+              {
+                "from": "you",
+                "text": "Beat 2 ends at \"no stronger\". Fix that. Now here is Prompt 2 with my idea."
+              },
+              {
+                "from": "them",
+                "text": "Here is the beat table. Before I write, which real client story goes in beat 3, and what keyword and free thing go in the call to action?",
+                "note": "Answer every question with something true for you."
+              },
+              {
+                "from": "you",
+                "text": "Here are my answers. Now Prompt 3."
+              },
+              {
+                "from": "them",
+                "text": "Here is your script, the on-screen text, the caption and a table of every change with its reason.",
+                "note": "Count the words yourself before you trust it."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Prompt 1: break down the reference"
               }
             ]
           },
@@ -9513,22 +10638,80 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "The video: [link, if you can open it]"
+                      "text": "The video: "
+                    },
+                    {
+                      "text": "link, if you can open it",
+                      "blank": 0
                     }
                   ],
                   [
                     {
-                      "text": "The transcript: [paste the transcript]"
+                      "text": "The transcript: "
+                    },
+                    {
+                      "text": "paste the transcript",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "What is on screen: [describe the first frame, the setting, the text and the cuts]"
+                      "text": "What is on screen: "
+                    },
+                    {
+                      "text": "describe the first frame, the setting, the text and the cuts",
+                      "blank": 2
                     }
                   ]
                 ]
               }
+            ],
+            "slug": "prompt-1-break-down-the-reference",
+            "fields": 3
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Have your offer and avatar ready"
+              }
             ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Prompt 2 needs what your business does and who you want to reach. Copy from your earlier answers."
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your offer, from Offer and avatar",
+            "from": "offer-and-avatar/your-offer/offer-questionnaire-part-1-the-basics",
+            "empty": "You have not filled this in yet. Your offer is what Prompt 2 fits into the frame."
+          },
+          {
+            "type": "recall",
+            "title": "Your avatar, from Offer and avatar",
+            "from": "offer-and-avatar/your-avatar-the-one-person-you-talk-to/avatar-questionnaire-part-1-who-they-are-and-what-they-want",
+            "empty": "You have not filled this in yet. It tells the assistant who they are and what they struggle with."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Prompt 2: map your idea onto the beats"
+              }
+            ]
+          },
+          {
+            "type": "recall",
+            "title": "Your avatar's words, from Offer and avatar",
+            "from": "offer-and-avatar/how-your-avatar-thinks-and-talks/avatar-questionnaire-part-2-how-they-think-and-talk",
+            "empty": "You have not filled this in yet. Their exact words make your script sound like one of them."
           },
           {
             "type": "asset",
@@ -9539,7 +10722,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Here is the breakdown of the reference: [paste the breakdown]"
+                    "text": "Here is the breakdown of the reference: "
+                  },
+                  {
+                    "text": "paste the breakdown",
+                    "blank": 0
                   }
                 ]
               },
@@ -9549,17 +10736,29 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Here is what my business does: [one or two sentences about your offer]"
+                      "text": "Here is what my business does: "
+                    },
+                    {
+                      "text": "one or two sentences about your offer",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "Here is who I want to reach: [who they are, what they struggle with, words they use]"
+                      "text": "Here is who I want to reach: "
+                    },
+                    {
+                      "text": "who they are, what they struggle with, words they use",
+                      "blank": 2
                     }
                   ],
                   [
                     {
-                      "text": "Here is my idea for my version, in my own words: [your idea]"
+                      "text": "Here is my idea for my version, in my own words: "
+                    },
+                    {
+                      "text": "your idea",
+                      "blank": 3
                     }
                   ]
                 ]
@@ -9580,6 +10779,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   }
                 ]
               }
+            ],
+            "slug": "prompt-2-map-my-idea-onto-the-beats",
+            "fields": 4
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Prompt 3: write your script"
+              }
             ]
           },
           {
@@ -9591,7 +10801,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Here are my answers to the open decisions: [your answers]"
+                    "text": "Here are my answers to the open decisions: "
+                  },
+                  {
+                    "text": "your answers",
+                    "blank": 0
                   }
                 ]
               },
@@ -9619,7 +10833,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "Match the original's spoken word count: [number] words."
+                      "text": "Match the original's spoken word count: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 1
+                    },
+                    {
+                      "text": " words."
                     }
                   ],
                   [
@@ -9629,7 +10850,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "The call to action does the same job as the original's and comes at the same moment. If the original asks for a comment, mine asks for a comment with my keyword: [keyword]."
+                      "text": "The call to action does the same job as the original's and comes at the same moment. If the original asks for a comment, mine asks for a comment with my keyword: "
+                    },
+                    {
+                      "text": "keyword",
+                      "blank": 2
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
@@ -9639,7 +10867,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "Swap any tool or brand name that belongs to the original creator for mine: [your replacements]."
+                      "text": "Swap any tool or brand name that belongs to the original creator for mine: "
+                    },
+                    {
+                      "text": "your replacements",
+                      "blank": 3
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
@@ -9649,7 +10884,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "Every number, result or claim must come from what I gave you. If a slot needs one I did not give, write [your number] and tell me."
+                      "text": "Every number, result or claim must come from what I gave you. If a slot needs one I did not give, write "
+                    },
+                    {
+                      "text": "your number",
+                      "blank": 4
+                    },
+                    {
+                      "text": " and tell me."
                     }
                   ],
                   [
@@ -9672,6 +10914,25 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   }
                 ]
               }
+            ],
+            "slug": "prompt-3-write-my-script",
+            "fields": 5
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Prompt 4: fix the word count"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "If your own counts do not match, use this."
+              }
             ]
           },
           {
@@ -9683,11 +10944,67 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "The original has [number] spoken words. My script has [number] words (I counted). Change only small words to land on exactly [number]. Do not change the frames, the beats, the hook or the call to action. Show me every word you changed."
+                    "text": "The original has "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 0
+                  },
+                  {
+                    "text": " spoken words. My script has "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 1
+                  },
+                  {
+                    "text": " words (I counted). Change only small words to land on exactly "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 2
+                  },
+                  {
+                    "text": ". Do not change the frames, the beats, the hook or the call to action. Show me every word you changed."
                   }
                 ]
               }
+            ],
+            "slug": "prompt-4-fix-the-word-count",
+            "fields": 3
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
             ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "The assistant says your script matches the original's word count. What do you do?",
+            "options": [
+              "Trust it and film",
+              "Count both scripts yourself in a word counter",
+              "Ask the assistant to count again"
+            ],
+            "answer": 1,
+            "why": "Do not trust the assistant's count. Count the words yourself."
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "When should the assistant write your script?",
+            "options": [
+              "After it has broken the video down, laid out the beats and you have answered its open questions",
+              "Straight after you paste the transcript",
+              "Before you tell it your idea, so it is not biased"
+            ],
+            "answer": 0,
+            "why": "You make the decisions first. Only then does it write the script."
           },
           {
             "type": "asset",
@@ -9739,16 +11056,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "This example is invented to show the process. The reference video, the creator and the numbers in it are made up. It is not a real video."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": [
-              {
-                "text": "The reference"
+                "text": "This example is invented to show the process. The video, the creator and the numbers are made up."
               }
             ]
           },
@@ -9756,94 +11064,53 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "A made-up personal trainer posts a talking-head video. It did far better than the account's other videos."
+                "text": "A made-up personal trainer's talking-head video (one location, three cuts) did far better than the account's other videos."
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "example",
+            "type": "script",
             "title": "The made-up reference, broken down",
-            "body": [
+            "lines": [
               {
-                "type": "paragraph",
-                "text": [
+                "part": "hook",
+                "text": "You're not failing at the gym because you're lazy.",
+                "subs": [
                   {
-                    "text": "Format: talking head, one location, three cuts."
+                    "kind": "visual",
+                    "text": "The trainer sits on a bench in an empty gym, holding an empty water bottle, looking straight at the camera."
+                  },
+                  {
+                    "kind": "onScreen",
+                    "text": "It's not laziness",
+                    "note": "Hook type, controversial opinion. 9 words."
                   }
                 ]
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Hook (0 to 3 seconds). First frame: the trainer sits on a bench in an empty gym, holding an empty water bottle, looking straight at the camera. On-screen text at the top: \"It's not laziness\". First words: \"You're not failing at the gym because you're lazy.\" Hook type: controversial opinion."
-                  }
-                ]
+                "part": "body",
+                "text": "You're failing because you walk in with no plan.",
+                "note": "Beat 1, the real reason. 9 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 1, the real reason: \"You're failing because you walk in with no plan.\""
-                  }
-                ]
+                "part": "body",
+                "text": "You wander from machine to machine, copy whatever the person next to you is doing, and leave an hour later tired but no stronger.",
+                "note": "Beat 2, the picture of the problem. 24 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 2, the picture of the problem: \"You wander from machine to machine, copy whatever the person next to you is doing, and leave an hour later tired but no stronger.\""
-                  }
-                ]
+                "part": "body",
+                "text": "I had a client who trained five days a week for a year and looked exactly the same.",
+                "note": "Beat 3, the story. 18 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 3, the story: \"I had a client who trained five days a week for a year and looked exactly the same.\""
-                  }
-                ]
+                "part": "body",
+                "text": "We cut her to three days, wrote every session down before she arrived, and within weeks she was lifting more than ever.",
+                "note": "Beat 4, the fix and result. 22 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 4, the fix and result: \"We cut her to three days, wrote every session down before she arrived, and within weeks she was lifting more than ever.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Call to action, last line: \"Comment PLAN and I'll send you the three-day plan I give every new client.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Caption: \"Most people don't need more gym days. They need a plan. Comment PLAN for mine.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Why it works: it blames something other than the viewer, which feels like relief. The middle paints a picture the viewer knows from their own life. The story proves it with a before and after. The call to action gives a free plan before asking for anything."
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Spoken word count: 9 + 9 + 24 + 18 + 22 + 14 = 96 words."
-                  }
-                ]
+                "part": "cta",
+                "text": "Comment PLAN and I'll send you the three-day plan I give every new client.",
+                "note": "14 words. Spoken total, 96 words. Caption, \"Most people don't need more gym days. They need a plan. Comment PLAN for mine.\""
               }
             ]
           },
@@ -9852,7 +11119,7 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "The translation"
+                "text": "Why the reference works"
               }
             ]
           },
@@ -9860,78 +11127,87 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "type": "paragraph",
             "text": [
               {
-                "text": "The member in this example runs a bookkeeping service for small shop owners. Their idea, said out loud first: \"Shop owners think they're bad with money. They're not. They just have no plan for their bills.\" Their real story, given before writing: a shop owner client who worked six days a week for a year and saved nothing, until they moved her bills to one account, wrote every bill down before payday, and within weeks she was saving."
+                "text": "It blames something other than the viewer, which feels like relief. The middle paints a picture the viewer knows from their own life. The story proves it with a before and after. The call to action gives a free plan before asking for anything."
               }
             ]
           },
           {
-            "type": "asset",
-            "kind": "example",
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The idea, said out loud"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "The member runs a bookkeeping service for small shop owners. Their idea, said out loud: \"Shop owners think they're bad with money. They're not. They just have no plan for their bills.\""
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "They also give their real client story before writing a word. It becomes beats 3 and 4."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "The translated script"
+              }
+            ]
+          },
+          {
+            "type": "script",
             "title": "The translated script",
-            "body": [
+            "lines": [
               {
-                "type": "paragraph",
-                "text": [
+                "part": "hook",
+                "text": "You're not broke at month end because you're careless.",
+                "subs": [
                   {
-                    "text": "Hook. First frame: the shop owner sits on the shop counter after closing, holding an empty till drawer, looking straight at the camera. On-screen text at the top: \"It's not carelessness\". First words: \"You're not broke at month end because you're careless.\""
+                    "kind": "visual",
+                    "text": "The shop owner sits on the shop counter after closing, holding an empty till drawer, looking straight at the camera."
+                  },
+                  {
+                    "kind": "onScreen",
+                    "text": "It's not carelessness",
+                    "note": "Same hook type. 9 words."
                   }
                 ]
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 1: \"You're broke because you start out with no plan.\""
-                  }
-                ]
+                "part": "body",
+                "text": "You're broke because you start out with no plan.",
+                "note": "Beat 1. 9 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 2: \"You jump from bill to bill, copy whatever the shop next to you is doing, and get to month end tired but no richer.\""
-                  }
-                ]
+                "part": "body",
+                "text": "You jump from bill to bill, copy whatever the shop next to you is doing, and get to month end tired but no richer.",
+                "note": "Beat 2. 24 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 3: \"I had a client who worked six days a week for a year and still saved exactly nothing.\""
-                  }
-                ]
+                "part": "body",
+                "text": "I had a client who worked six days a week for a year and still saved exactly nothing.",
+                "note": "Beat 3. 18 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Beat 4: \"We cut her to one account, wrote every bill down before payday came, and within weeks she was saving more than ever.\""
-                  }
-                ]
+                "part": "body",
+                "text": "We cut her to one account, wrote every bill down before payday came, and within weeks she was saving more than ever.",
+                "note": "Beat 4. 22 words."
               },
               {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Call to action: \"Comment BOOKS and I'll send you the one-page plan I give every new client.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Caption: \"Most shop owners don't need more sales days. They need a plan. Comment BOOKS for mine.\""
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": [
-                  {
-                    "text": "Spoken word count: 9 + 9 + 24 + 18 + 22 + 14 = 96 words. Matches the original."
-                  }
-                ]
+                "part": "cta",
+                "text": "Comment BOOKS and I'll send you the one-page plan I give every new client.",
+                "note": "14 words. Spoken total, 96 words, matching the original. Caption, \"Most shop owners don't need more sales days. They need a plan. Comment BOOKS for mine.\""
               }
             ]
           },
@@ -9940,220 +11216,113 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
             "level": 2,
             "text": [
               {
-                "text": "Every change and its reason"
+                "text": "What changed in the hook"
               }
             ]
           },
           {
-            "type": "table",
-            "head": [
-              [
-                {
-                  "text": "Beat"
-                }
-              ],
-              [
-                {
-                  "text": "Original"
-                }
-              ],
-              [
-                {
-                  "text": "Translation"
-                }
-              ],
-              [
-                {
-                  "text": "Reason for the change"
-                }
-              ]
-            ],
+            "type": "diagram",
+            "title": "The hook, reference and translation",
+            "shape": "compare",
+            "left": "Reference",
+            "right": "Translation",
             "rows": [
-              [
-                [
-                  {
-                    "text": "First frame"
-                  }
-                ],
-                [
-                  {
-                    "text": "Empty gym, empty water bottle"
-                  }
-                ],
-                [
-                  {
-                    "text": "Shop counter after closing, empty till drawer"
-                  }
-                ],
-                [
-                  {
-                    "text": "Same feeling of \"nothing left at the end\", in the shop owner's world"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "On-screen text"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"It's not laziness\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"It's not carelessness\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Same frame, the blame a shop owner puts on themselves"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Hook"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"failing at the gym\", \"lazy\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"broke at month end\", \"careless\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Same \"You're not X because you're Y\" frame, my subject"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Beat 1"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"walk in with no plan\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"start out with no plan\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Same frame, a month instead of a gym visit"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Beat 2"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"machine to machine\", \"person next to you\", \"an hour later\", \"no stronger\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"bill to bill\", \"shop next to you\", \"month end\", \"no richer\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Same picture of busy but no progress, in shop words"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Beat 3"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"trained five days a week\", \"looked exactly the same\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"worked six days a week\", \"still saved exactly nothing\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Real story from the member, same before picture"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Beat 4"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"three days\", \"every session\", \"lifting more\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"one account\", \"every bill\", \"saving more\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Real fix and result from the member, same frame"
-                  }
-                ]
-              ],
-              [
-                [
-                  {
-                    "text": "Call to action"
-                  }
-                ],
-                [
-                  {
-                    "text": "\"PLAN\", \"three-day plan\""
-                  }
-                ],
-                [
-                  {
-                    "text": "\"BOOKS\", \"one-page plan\""
-                  }
-                ],
-                [
-                  {
-                    "text": "Same job (a comment for a free plan), the member's keyword and free thing"
-                  }
-                ]
-              ]
+              {
+                "left": "First frame, empty gym and empty water bottle",
+                "right": "First frame, shop counter after closing and empty till drawer"
+              },
+              {
+                "left": "On-screen text, \"It's not laziness\"",
+                "right": "On-screen text, \"It's not carelessness\""
+              },
+              {
+                "left": "\"failing at the gym\", \"lazy\"",
+                "right": "\"broke at month end\", \"careless\""
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
               {
-                "text": "What did not change: the hook type, every sentence frame, the beat order, the word count, the moment of the call to action, the length and shape of the caption."
+                "text": "Why: the first frame keeps the feeling of \"nothing left at the end\". The text names the blame a shop owner puts on themselves. The first words keep the frame."
               }
             ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "What changed in the body and call to action"
+              }
+            ]
+          },
+          {
+            "type": "diagram",
+            "title": "The body and call to action, reference and translation",
+            "shape": "compare",
+            "left": "Reference",
+            "right": "Translation",
+            "rows": [
+              {
+                "left": "\"walk in with no plan\"",
+                "right": "\"start out with no plan\""
+              },
+              {
+                "left": "\"machine to machine\", \"person next to you\", \"an hour later\", \"no stronger\"",
+                "right": "\"bill to bill\", \"shop next to you\", \"month end\", \"no richer\""
+              },
+              {
+                "left": "\"trained five days a week\", \"looked exactly the same\"",
+                "right": "\"worked six days a week\", \"still saved exactly nothing\""
+              },
+              {
+                "left": "\"three days\", \"every session\", \"lifting more\"",
+                "right": "\"one account\", \"every bill\", \"saving more\""
+              },
+              {
+                "left": "\"PLAN\", \"three-day plan\"",
+                "right": "\"BOOKS\", \"one-page plan\""
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Why: a month replaces a gym visit. Beat 2 keeps the picture of busy but no progress. Beats 3 and 4 hold the member's real story. The call to action keeps its job, a comment for a free plan."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Unchanged: the hook type, every sentence frame, the beat order, the word count, the moment of the call to action, and the caption's length and shape."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": [
+              {
+                "text": "Check yourself"
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "title": "Quick check",
+            "question": "In the worked example, what stayed exactly the same between the two scripts?",
+            "options": [
+              "The keyword in the call to action",
+              "The story in beat 3",
+              "The sentence frames, the beat order and the word count"
+            ],
+            "answer": 2,
+            "why": "The member changed the words that belong to the trainer's world and kept every frame, the order of the beats and all 96 words."
           },
           {
             "type": "asset",
@@ -10906,7 +12075,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "before-you-press-record",
+            "fields": 6
           },
           {
             "type": "asset",
@@ -11092,7 +12263,25 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Week of: [date]\nPlatform: [the one platform you post on]\nPosts planned this week: [number]"
+                    "text": "Week of: "
+                  },
+                  {
+                    "text": "date",
+                    "blank": 0
+                  },
+                  {
+                    "text": "\nPlatform: "
+                  },
+                  {
+                    "text": "the one platform you post on",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nPosts planned this week: "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 2
                   }
                 ]
               },
@@ -11100,7 +12289,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Planning day: [day]"
+                    "text": "Planning day: "
+                  },
+                  {
+                    "text": "day",
+                    "blank": 3
                   }
                 ]
               },
@@ -11110,17 +12303,71 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Video: [title], Reference: [link], Hook: [hook written out]"
+                      "text": "Video: "
+                    },
+                    {
+                      "text": "title",
+                      "blank": 4
+                    },
+                    {
+                      "text": ", Reference: "
+                    },
+                    {
+                      "text": "link",
+                      "blank": 5
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "hook written out",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "Video: [title], Reference: [link], Hook: [hook written out]"
+                      "text": "Video: "
+                    },
+                    {
+                      "text": "title",
+                      "blank": 7
+                    },
+                    {
+                      "text": ", Reference: "
+                    },
+                    {
+                      "text": "link",
+                      "blank": 8
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "hook written out",
+                      "blank": 9
                     }
                   ],
                   [
                     {
-                      "text": "Video: [title], Reference: [link], Hook: [hook written out]"
+                      "text": "Video: "
+                    },
+                    {
+                      "text": "title",
+                      "blank": 10
+                    },
+                    {
+                      "text": ", Reference: "
+                    },
+                    {
+                      "text": "link",
+                      "blank": 11
+                    },
+                    {
+                      "text": ", Hook: "
+                    },
+                    {
+                      "text": "hook written out",
+                      "blank": 12
                     }
                   ]
                 ]
@@ -11147,17 +12394,50 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Session 1: [day and time], Videos: [numbers from the list above]"
+                      "text": "Session 1: "
+                    },
+                    {
+                      "text": "day and time",
+                      "blank": 13
+                    },
+                    {
+                      "text": ", Videos: "
+                    },
+                    {
+                      "text": "numbers from the list above",
+                      "blank": 14
                     }
                   ],
                   [
                     {
-                      "text": "Session 2: [day and time], Videos: [numbers]"
+                      "text": "Session 2: "
+                    },
+                    {
+                      "text": "day and time",
+                      "blank": 15
+                    },
+                    {
+                      "text": ", Videos: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 16
                     }
                   ],
                   [
                     {
-                      "text": "Session 3: [day and time], Videos: [numbers]"
+                      "text": "Session 3: "
+                    },
+                    {
+                      "text": "day and time",
+                      "blank": 17
+                    },
+                    {
+                      "text": ", Videos: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 18
                     }
                   ]
                 ]
@@ -11166,7 +12446,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Everyday footage to capture this week: [calls, work sessions, walks, events]"
+                    "text": "Everyday footage to capture this week: "
+                  },
+                  {
+                    "text": "calls, work sessions, walks, events",
+                    "blank": 19
                   }
                 ]
               },
@@ -11174,7 +12458,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Editing: every day at [time]. Post same day when footage is fresh."
+                    "text": "Editing: every day at "
+                  },
+                  {
+                    "text": "time",
+                    "blank": 20
+                  },
+                  {
+                    "text": ". Post same day when footage is fresh."
                   }
                 ]
               },
@@ -11182,7 +12473,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Review day: [day]"
+                    "text": "Review day: "
+                  },
+                  {
+                    "text": "day",
+                    "blank": 21
                   }
                 ]
               },
@@ -11192,12 +12487,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Top three posts this week: [1] [2] [3]"
+                      "text": "Top three posts this week: "
+                    },
+                    {
+                      "text": "1",
+                      "blank": 22
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "2",
+                      "blank": 23
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "3",
+                      "blank": 24
                     }
                   ],
                   [
                     {
-                      "text": "Weak posts and why (hook, topic, format, timing or audience): [notes]"
+                      "text": "Weak posts and why (hook, topic, format, timing or audience): "
+                    },
+                    {
+                      "text": "notes",
+                      "blank": 25
                     }
                   ]
                 ]
@@ -11206,11 +12523,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Next week's plan closed by: [day]"
+                    "text": "Next week's plan closed by: "
+                  },
+                  {
+                    "text": "day",
+                    "blank": 26
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "weekly-batch-plan",
+            "fields": 27
           },
           {
             "type": "asset",
@@ -11273,7 +12596,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "recording-day-checklist",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -11518,7 +12843,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "before-you-post",
+            "fields": 7
           },
           {
             "type": "asset",
@@ -11735,7 +13062,25 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Video number and title: [07, title]\nDeadline: [date and time]\nPlatform: [Instagram, LinkedIn or TikTok]"
+                    "text": "Video number and title: "
+                  },
+                  {
+                    "text": "07, title",
+                    "blank": 0
+                  },
+                  {
+                    "text": "\nDeadline: "
+                  },
+                  {
+                    "text": "date and time",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nPlatform: "
+                  },
+                  {
+                    "text": "Instagram, LinkedIn or TikTok",
+                    "blank": 2
                   }
                 ]
               },
@@ -11743,7 +13088,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Raw footage: [link to the files]\nOriginal reference: [link]\nWatch the original first. Study the hook, the pacing and where the energy lifts."
+                    "text": "Raw footage: "
+                  },
+                  {
+                    "text": "link to the files",
+                    "blank": 3
+                  },
+                  {
+                    "text": "\nOriginal reference: "
+                  },
+                  {
+                    "text": "link",
+                    "blank": 4
+                  },
+                  {
+                    "text": "\nWatch the original first. Study the hook, the pacing and where the energy lifts."
                   }
                 ]
               },
@@ -11761,17 +13120,65 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "0 to 3 seconds: original [what happens, big text, small text], mine [what I filmed, my big text, my small text]"
+                      "text": "0 to 3 seconds: original "
+                    },
+                    {
+                      "text": "what happens, big text, small text",
+                      "blank": 5
+                    },
+                    {
+                      "text": ", mine "
+                    },
+                    {
+                      "text": "what I filmed, my big text, my small text",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "[time] to [time]: original [what happens], mine [what I filmed]"
+                      "text": "time",
+                      "blank": 7
+                    },
+                    {
+                      "text": " to "
+                    },
+                    {
+                      "text": "time",
+                      "blank": 8
+                    },
+                    {
+                      "text": ": original "
+                    },
+                    {
+                      "text": "what happens",
+                      "blank": 9
+                    },
+                    {
+                      "text": ", mine "
+                    },
+                    {
+                      "text": "what I filmed",
+                      "blank": 10
                     }
                   ],
                   [
                     {
-                      "text": "[time] to end: original [what happens], mine [what I filmed]"
+                      "text": "time",
+                      "blank": 11
+                    },
+                    {
+                      "text": " to end: original "
+                    },
+                    {
+                      "text": "what happens",
+                      "blank": 12
+                    },
+                    {
+                      "text": ", mine "
+                    },
+                    {
+                      "text": "what I filmed",
+                      "blank": 13
                     }
                   ]
                 ]
@@ -11780,7 +13187,18 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Original script: [paste]\nMy script (changed words highlighted): [paste]"
+                    "text": "Original script: "
+                  },
+                  {
+                    "text": "paste",
+                    "blank": 14
+                  },
+                  {
+                    "text": "\nMy script (changed words highlighted): "
+                  },
+                  {
+                    "text": "paste",
+                    "blank": 15
                   }
                 ]
               },
@@ -11798,12 +13216,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "[time]: big text [text], small text [text]"
+                      "text": "time",
+                      "blank": 16
+                    },
+                    {
+                      "text": ": big text "
+                    },
+                    {
+                      "text": "text",
+                      "blank": 17
+                    },
+                    {
+                      "text": ", small text "
+                    },
+                    {
+                      "text": "text",
+                      "blank": 18
                     }
                   ],
                   [
                     {
-                      "text": "[time]: big text [text], small text [text]"
+                      "text": "time",
+                      "blank": 19
+                    },
+                    {
+                      "text": ": big text "
+                    },
+                    {
+                      "text": "text",
+                      "blank": 20
+                    },
+                    {
+                      "text": ", small text "
+                    },
+                    {
+                      "text": "text",
+                      "blank": 21
                     }
                   ]
                 ]
@@ -11812,7 +13260,18 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Caption: [paste]\nCall to action: [what the viewer is asked to do]"
+                    "text": "Caption: "
+                  },
+                  {
+                    "text": "paste",
+                    "blank": 22
+                  },
+                  {
+                    "text": "\nCall to action: "
+                  },
+                  {
+                    "text": "what the viewer is asked to do",
+                    "blank": 23
                   }
                 ]
               },
@@ -11820,11 +13279,31 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Must match the original: the hook (visuals, on-screen text, timing), the pacing, the job of the call to action.\nCan be different: [only the parts specific to me]\nFinish: [simple cuts, J cuts where they help, colour grade yes or no]\nSend back as: [format and size the platform needs]"
+                    "text": "Must match the original: the hook (visuals, on-screen text, timing), the pacing, the job of the call to action.\nCan be different: "
+                  },
+                  {
+                    "text": "only the parts specific to me",
+                    "blank": 24
+                  },
+                  {
+                    "text": "\nFinish: "
+                  },
+                  {
+                    "text": "simple cuts, J cuts where they help, colour grade yes or no",
+                    "blank": 25
+                  },
+                  {
+                    "text": "\nSend back as: "
+                  },
+                  {
+                    "text": "format and size the platform needs",
+                    "blank": 26
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "editor-brief",
+            "fields": 27
           },
           {
             "type": "asset",
@@ -12025,7 +13504,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Original video: [number and title]\nOriginal result: [views] views, [share past 3 seconds] stayed past 3 seconds"
+                    "text": "Original video: "
+                  },
+                  {
+                    "text": "number and title",
+                    "blank": 0
+                  },
+                  {
+                    "text": "\nOriginal result: "
+                  },
+                  {
+                    "text": "views",
+                    "blank": 1
+                  },
+                  {
+                    "text": " views, "
+                  },
+                  {
+                    "text": "share past 3 seconds",
+                    "blank": 2
+                  },
+                  {
+                    "text": " stayed past 3 seconds"
                   }
                 ]
               },
@@ -12043,27 +13543,54 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Date posted: [date]"
+                      "text": "Date posted: "
+                    },
+                    {
+                      "text": "date",
+                      "blank": 3
                     }
                   ],
                   [
                     {
-                      "text": "The one thing I changed: [caption colour / caption placement / sound timing / other]"
+                      "text": "The one thing I changed: "
+                    },
+                    {
+                      "text": "caption colour / caption placement / sound timing / other",
+                      "blank": 4
                     }
                   ],
                   [
                     {
-                      "text": "Result: [views], [share past 3 seconds]"
+                      "text": "Result: "
+                    },
+                    {
+                      "text": "views",
+                      "blank": 5
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "share past 3 seconds",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "Better or worse than the original: [better / worse]"
+                      "text": "Better or worse than the original: "
+                    },
+                    {
+                      "text": "better / worse",
+                      "blank": 7
                     }
                   ],
                   [
                     {
-                      "text": "Keep the change: [yes / no]"
+                      "text": "Keep the change: "
+                    },
+                    {
+                      "text": "yes / no",
+                      "blank": 8
                     }
                   ]
                 ]
@@ -12082,27 +13609,54 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Date posted: [date]"
+                      "text": "Date posted: "
+                    },
+                    {
+                      "text": "date",
+                      "blank": 9
                     }
                   ],
                   [
                     {
-                      "text": "The one thing I changed: [change]"
+                      "text": "The one thing I changed: "
+                    },
+                    {
+                      "text": "change",
+                      "blank": 10
                     }
                   ],
                   [
                     {
-                      "text": "Result: [views], [share past 3 seconds]"
+                      "text": "Result: "
+                    },
+                    {
+                      "text": "views",
+                      "blank": 11
+                    },
+                    {
+                      "text": ", "
+                    },
+                    {
+                      "text": "share past 3 seconds",
+                      "blank": 12
                     }
                   ],
                   [
                     {
-                      "text": "Better or worse than the last version: [better / worse]"
+                      "text": "Better or worse than the last version: "
+                    },
+                    {
+                      "text": "better / worse",
+                      "blank": 13
                     }
                   ],
                   [
                     {
-                      "text": "Keep the change: [yes / no]"
+                      "text": "Keep the change: "
+                    },
+                    {
+                      "text": "yes / no",
+                      "blank": 14
                     }
                   ]
                 ]
@@ -12111,11 +13665,17 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Moved to main feed: [yes / no, date]"
+                    "text": "Moved to main feed: "
+                  },
+                  {
+                    "text": "yes / no, date",
+                    "blank": 15
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "trial-reel-log",
+            "fields": 16
           },
           {
             "type": "asset",
@@ -12398,7 +13958,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "analytics-reading-checklist",
+            "fields": 7
           },
           {
             "type": "asset",
@@ -12601,7 +14163,46 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Start date: [date]\nEnd date (120 days later): [date]\nPlatform: [one platform]\nPosts made target per month: [number]\nMonthly views today: [number]\nMonthly views target by the end: [number]"
+                    "text": "Start date: "
+                  },
+                  {
+                    "text": "date",
+                    "blank": 0
+                  },
+                  {
+                    "text": "\nEnd date (120 days later): "
+                  },
+                  {
+                    "text": "date",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nPlatform: "
+                  },
+                  {
+                    "text": "one platform",
+                    "blank": 2
+                  },
+                  {
+                    "text": "\nPosts made target per month: "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 3
+                  },
+                  {
+                    "text": "\nMonthly views today: "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 4
+                  },
+                  {
+                    "text": "\nMonthly views target by the end: "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 5
                   }
                 ]
               },
@@ -12609,7 +14210,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Month 1 ([dates])"
+                    "text": "Month 1 ("
+                  },
+                  {
+                    "text": "dates",
+                    "blank": 6
+                  },
+                  {
+                    "text": ")"
                   }
                 ]
               },
@@ -12619,42 +14227,81 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Week 1 posts made: [number]"
+                      "text": "Week 1 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 7
                     }
                   ],
                   [
                     {
-                      "text": "Week 2 posts made: [number]"
+                      "text": "Week 2 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 8
                     }
                   ],
                   [
                     {
-                      "text": "Week 3 posts made: [number]"
+                      "text": "Week 3 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 9
                     }
                   ],
                   [
                     {
-                      "text": "Week 4 posts made: [number]"
+                      "text": "Week 4 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 10
                     }
                   ],
                   [
                     {
-                      "text": "Total posts made: [number] of [target]"
+                      "text": "Total posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 11
+                    },
+                    {
+                      "text": " of "
+                    },
+                    {
+                      "text": "target",
+                      "blank": 12
                     }
                   ],
                   [
                     {
-                      "text": "Monthly views: [number]"
+                      "text": "Monthly views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 13
                     }
                   ],
                   [
                     {
-                      "text": "Business side (sign-ups, sales, DMs): [numbers]"
+                      "text": "Business side (sign-ups, sales, DMs): "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 14
                     }
                   ],
                   [
                     {
-                      "text": "What I change next month: [one line]"
+                      "text": "What I change next month: "
+                    },
+                    {
+                      "text": "one line",
+                      "blank": 15
                     }
                   ]
                 ]
@@ -12663,7 +14310,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Month 2 ([dates])"
+                    "text": "Month 2 ("
+                  },
+                  {
+                    "text": "dates",
+                    "blank": 16
+                  },
+                  {
+                    "text": ")"
                   }
                 ]
               },
@@ -12673,27 +14327,75 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Week 1 to 4 posts made: [number] [number] [number] [number]"
+                      "text": "Week 1 to 4 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 17
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 18
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 19
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 20
                     }
                   ],
                   [
                     {
-                      "text": "Total posts made: [number] of [target]"
+                      "text": "Total posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 21
+                    },
+                    {
+                      "text": " of "
+                    },
+                    {
+                      "text": "target",
+                      "blank": 22
                     }
                   ],
                   [
                     {
-                      "text": "Monthly views: [number]"
+                      "text": "Monthly views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 23
                     }
                   ],
                   [
                     {
-                      "text": "Business side: [numbers]"
+                      "text": "Business side: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 24
                     }
                   ],
                   [
                     {
-                      "text": "What I change next month: [one line]"
+                      "text": "What I change next month: "
+                    },
+                    {
+                      "text": "one line",
+                      "blank": 25
                     }
                   ]
                 ]
@@ -12702,7 +14404,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Month 3 ([dates])"
+                    "text": "Month 3 ("
+                  },
+                  {
+                    "text": "dates",
+                    "blank": 26
+                  },
+                  {
+                    "text": ")"
                   }
                 ]
               },
@@ -12712,27 +14421,75 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Week 1 to 4 posts made: [number] [number] [number] [number]"
+                      "text": "Week 1 to 4 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 27
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 28
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 29
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 30
                     }
                   ],
                   [
                     {
-                      "text": "Total posts made: [number] of [target]"
+                      "text": "Total posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 31
+                    },
+                    {
+                      "text": " of "
+                    },
+                    {
+                      "text": "target",
+                      "blank": 32
                     }
                   ],
                   [
                     {
-                      "text": "Monthly views: [number]"
+                      "text": "Monthly views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 33
                     }
                   ],
                   [
                     {
-                      "text": "Business side: [numbers]"
+                      "text": "Business side: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 34
                     }
                   ],
                   [
                     {
-                      "text": "What I change next month: [one line]"
+                      "text": "What I change next month: "
+                    },
+                    {
+                      "text": "one line",
+                      "blank": 35
                     }
                   ]
                 ]
@@ -12741,7 +14498,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Month 4 ([dates])"
+                    "text": "Month 4 ("
+                  },
+                  {
+                    "text": "dates",
+                    "blank": 36
+                  },
+                  {
+                    "text": ")"
                   }
                 ]
               },
@@ -12751,22 +14515,66 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Week 1 to 4 posts made: [number] [number] [number] [number]"
+                      "text": "Week 1 to 4 posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 37
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 38
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 39
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 40
                     }
                   ],
                   [
                     {
-                      "text": "Total posts made: [number] of [target]"
+                      "text": "Total posts made: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 41
+                    },
+                    {
+                      "text": " of "
+                    },
+                    {
+                      "text": "target",
+                      "blank": 42
                     }
                   ],
                   [
                     {
-                      "text": "Monthly views: [number]"
+                      "text": "Monthly views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 43
                     }
                   ],
                   [
                     {
-                      "text": "Business side: [numbers]"
+                      "text": "Business side: "
+                    },
+                    {
+                      "text": "numbers",
+                      "blank": 44
                     }
                   ]
                 ]
@@ -12785,17 +14593,27 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Are my posts regularly reaching roughly 10,000 to 30,000 views? [yes / no]"
+                      "text": "Are my posts regularly reaching roughly 10,000 to 30,000 views? "
+                    },
+                    {
+                      "text": "yes / no",
+                      "blank": 45
                     }
                   ],
                   [
                     {
-                      "text": "Next step: [stay on this platform / add a second platform]"
+                      "text": "Next step: "
+                    },
+                    {
+                      "text": "stay on this platform / add a second platform",
+                      "blank": 46
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "120-day-tracker",
+            "fields": 47
           },
           {
             "type": "asset",
@@ -13115,7 +14933,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "your-storefront-today",
+            "fields": 6
           },
           {
             "type": "asset",
@@ -13619,7 +15439,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "feed-clean-up",
+            "fields": 8
           },
           {
             "type": "asset",
@@ -13872,11 +15694,122 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Name field: [Your name], [a few words on what you do]\nLine 1, identity: [a line that speaks to who your visitor is or wants to be]\nLine 2, credibility: At [age], while [the hard thing you are doing], I [what you achieved].\nLine 3, proof: [biggest name], [name from a different kind of business], [another]\nLine 4, call to action: Check the link in my bio.\nLink: [your opt-in page]\nPinned: [best video 1], [best video 2], [best video 3]\nHighlights: [client 1 result], [client 2 result], [me at work]"
+                    "text": "Name field: "
+                  },
+                  {
+                    "text": "Your name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "a few words on what you do",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nLine 1, identity: "
+                  },
+                  {
+                    "text": "a line that speaks to who your visitor is or wants to be",
+                    "blank": 2
+                  },
+                  {
+                    "text": "\nLine 2, credibility: At "
+                  },
+                  {
+                    "text": "age",
+                    "blank": 3
+                  },
+                  {
+                    "text": ", while "
+                  },
+                  {
+                    "text": "the hard thing you are doing",
+                    "blank": 4
+                  },
+                  {
+                    "text": ", I "
+                  },
+                  {
+                    "text": "what you achieved",
+                    "blank": 5
+                  },
+                  {
+                    "text": ".\nLine 3, proof: "
+                  },
+                  {
+                    "text": "biggest name",
+                    "blank": 6
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "name from a different kind of business",
+                    "blank": 7
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "another",
+                    "blank": 8
+                  },
+                  {
+                    "text": "\nLine 4, call to action: Check the link in my bio.\nLink: "
+                  },
+                  {
+                    "text": "your opt-in page",
+                    "blank": 9
+                  },
+                  {
+                    "text": "\nPinned: "
+                  },
+                  {
+                    "text": "best video 1",
+                    "blank": 10
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "best video 2",
+                    "blank": 11
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "best video 3",
+                    "blank": 12
+                  },
+                  {
+                    "text": "\nHighlights: "
+                  },
+                  {
+                    "text": "client 1 result",
+                    "blank": 13
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "client 2 result",
+                    "blank": 14
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "me at work",
+                    "blank": 15
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "instagram-bio",
+            "fields": 16
           },
           {
             "type": "asset",
@@ -13887,11 +15820,87 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Headline: [Your role] @ [Your business]\nPhoto: professional headshot, friendly expression\nBanner: [your branded banner]\nAbout, paragraph 1: [identity: who you are and who you serve]\nAbout, paragraph 2: [how you help [the person you serve] with [the outcome], and the proof you have]\nAbout, paragraph 3: [the next step, pointing to your opt-in page]\nExperience: [Your role] at [Your business], listed first\nFeatured: [best post 1], [best post 2], [your opt-in page]"
+                    "text": "Headline: "
+                  },
+                  {
+                    "text": "Your role",
+                    "blank": 0
+                  },
+                  {
+                    "text": " @ "
+                  },
+                  {
+                    "text": "Your business",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nPhoto: professional headshot, friendly expression\nBanner: "
+                  },
+                  {
+                    "text": "your branded banner",
+                    "blank": 2
+                  },
+                  {
+                    "text": "\nAbout, paragraph 1: "
+                  },
+                  {
+                    "text": "identity: who you are and who you serve",
+                    "blank": 3
+                  },
+                  {
+                    "text": "\nAbout, paragraph 2: "
+                  },
+                  {
+                    "text": "how you help [the person you serve] with [the outcome], and the proof you have",
+                    "blank": 4
+                  },
+                  {
+                    "text": "\nAbout, paragraph 3: "
+                  },
+                  {
+                    "text": "the next step, pointing to your opt-in page",
+                    "blank": 5
+                  },
+                  {
+                    "text": "\nExperience: "
+                  },
+                  {
+                    "text": "Your role",
+                    "blank": 6
+                  },
+                  {
+                    "text": " at "
+                  },
+                  {
+                    "text": "Your business",
+                    "blank": 7
+                  },
+                  {
+                    "text": ", listed first\nFeatured: "
+                  },
+                  {
+                    "text": "best post 1",
+                    "blank": 8
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "best post 2",
+                    "blank": 9
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "your opt-in page",
+                    "blank": 10
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "linkedin-profile",
+            "fields": 11
           },
           {
             "type": "asset",
@@ -13902,11 +15911,66 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Name: [Your name], [a few words on what you do]\nLine 1, identity: [a line that speaks to who your visitor is or wants to be]\nLine 2, proof: [your strongest proof in a few words]\nLine 3, call to action: Check the link in my bio.\nLink: [your opt-in page]\nPinned: [best video 1], [best video 2], [best video 3]"
+                    "text": "Name: "
+                  },
+                  {
+                    "text": "Your name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "a few words on what you do",
+                    "blank": 1
+                  },
+                  {
+                    "text": "\nLine 1, identity: "
+                  },
+                  {
+                    "text": "a line that speaks to who your visitor is or wants to be",
+                    "blank": 2
+                  },
+                  {
+                    "text": "\nLine 2, proof: "
+                  },
+                  {
+                    "text": "your strongest proof in a few words",
+                    "blank": 3
+                  },
+                  {
+                    "text": "\nLine 3, call to action: Check the link in my bio.\nLink: "
+                  },
+                  {
+                    "text": "your opt-in page",
+                    "blank": 4
+                  },
+                  {
+                    "text": "\nPinned: "
+                  },
+                  {
+                    "text": "best video 1",
+                    "blank": 5
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "best video 2",
+                    "blank": 6
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "best video 3",
+                    "blank": 7
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "tiktok-bio",
+            "fields": 8
           },
           {
             "type": "asset",
@@ -13984,7 +16048,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "profile-audit",
+            "fields": 13
           },
           {
             "type": "asset",
@@ -14284,7 +16350,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "three-page-funnel-checklist",
+            "fields": 9
           },
           {
             "type": "asset",
@@ -14530,7 +16598,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "They messaged first: Hi [name], appreciate you reaching out! [One-line answer to what they asked, if they asked something.] Quick question, [your two-door question]?"
+                    "text": "They messaged first: Hi "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", appreciate you reaching out! "
+                  },
+                  {
+                    "text": "One-line answer to what they asked, if they asked something.",
+                    "blank": 1
+                  },
+                  {
+                    "text": " Quick question, "
+                  },
+                  {
+                    "text": "your two-door question",
+                    "blank": 2
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -14538,7 +16627,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Keyword comment: Hi [name], saw your comment on the [topic] post, I've got it ready for you! Quick one so I send you the right version, [your two-door question]?"
+                    "text": "Keyword comment: Hi "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 3
+                  },
+                  {
+                    "text": ", saw your comment on the "
+                  },
+                  {
+                    "text": "topic",
+                    "blank": 4
+                  },
+                  {
+                    "text": " post, I've got it ready for you! Quick one so I send you the right version, "
+                  },
+                  {
+                    "text": "your two-door question",
+                    "blank": 5
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -14546,7 +16656,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "New follow: Hi [name], appreciate the follow! [One line about something real on their profile.] [Your two-door question]?"
+                    "text": "New follow: Hi "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 6
+                  },
+                  {
+                    "text": ", appreciate the follow! "
+                  },
+                  {
+                    "text": "One line about something real on their profile.",
+                    "blank": 7
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "Your two-door question",
+                    "blank": 8
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -14554,7 +16685,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Like or story view: Hi [name], saw your like on the [topic] post, appreciate it! [Your two-door question]?"
+                    "text": "Like or story view: Hi "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 9
+                  },
+                  {
+                    "text": ", saw your like on the "
+                  },
+                  {
+                    "text": "topic",
+                    "blank": 10
+                  },
+                  {
+                    "text": " post, appreciate it! "
+                  },
+                  {
+                    "text": "Your two-door question",
+                    "blank": 11
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -14562,7 +16714,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Normal comment: Hi [name], [one line reacting to what they actually said]. [Your two-door question]?"
+                    "text": "Normal comment: Hi "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 12
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "one line reacting to what they actually said",
+                    "blank": 13
+                  },
+                  {
+                    "text": ". "
+                  },
+                  {
+                    "text": "Your two-door question",
+                    "blank": 14
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -14570,11 +16743,34 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Personal opener for anyone: Hey [name], [specific thing you saw on their profile, for example a launch, a product or a project]. [One easy question about it, for example when it comes out or what they want it to do]?"
+                    "text": "Personal opener for anyone: Hey "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 15
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "specific thing you saw on their profile, for example a launch, a product or a project",
+                    "blank": 16
+                  },
+                  {
+                    "text": ". "
+                  },
+                  {
+                    "text": "One easy question about it, for example when it comes out or what they want it to do",
+                    "blank": 17
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "warm-outreach-openers",
+            "fields": 18
           },
           {
             "type": "asset",
@@ -14957,7 +17153,70 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Voice note, once they accept: Hey [first name], saw you're working on [what they do] over at [company], and I really liked [specific thing you noticed]. I'm [your name], I run [your business], we help [who you help] [the result you get them]. Would you be open to me sending over [a short breakdown or overview] to see if there's a fit?"
+                    "text": "Voice note, once they accept: Hey "
+                  },
+                  {
+                    "text": "first name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", saw you're working on "
+                  },
+                  {
+                    "text": "what they do",
+                    "blank": 1
+                  },
+                  {
+                    "text": " over at "
+                  },
+                  {
+                    "text": "company",
+                    "blank": 2
+                  },
+                  {
+                    "text": ", and I really liked "
+                  },
+                  {
+                    "text": "specific thing you noticed",
+                    "blank": 3
+                  },
+                  {
+                    "text": ". I'm "
+                  },
+                  {
+                    "text": "your name",
+                    "blank": 4
+                  },
+                  {
+                    "text": ", I run "
+                  },
+                  {
+                    "text": "your business",
+                    "blank": 5
+                  },
+                  {
+                    "text": ", we help "
+                  },
+                  {
+                    "text": "who you help",
+                    "blank": 6
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "the result you get them",
+                    "blank": 7
+                  },
+                  {
+                    "text": ". Would you be open to me sending over "
+                  },
+                  {
+                    "text": "a short breakdown or overview",
+                    "blank": 8
+                  },
+                  {
+                    "text": " to see if there's a fit?"
                   }
                 ]
               },
@@ -14965,7 +17224,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Text follow-up with value, about two days later: Hey [first name], put together a short breakdown of how [people like them] are [the result you help with, in one line]. Here it is: [what you are sending]. Which part is most relevant to what you're building?"
+                    "text": "Text follow-up with value, about two days later: Hey "
+                  },
+                  {
+                    "text": "first name",
+                    "blank": 9
+                  },
+                  {
+                    "text": ", put together a short breakdown of how "
+                  },
+                  {
+                    "text": "people like them",
+                    "blank": 10
+                  },
+                  {
+                    "text": " are "
+                  },
+                  {
+                    "text": "the result you help with, in one line",
+                    "blank": 11
+                  },
+                  {
+                    "text": ". Here it is: "
+                  },
+                  {
+                    "text": "what you are sending",
+                    "blank": 12
+                  },
+                  {
+                    "text": ". Which part is most relevant to what you're building?"
                   }
                 ]
               },
@@ -14973,7 +17260,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Soft touch, about five days later: No pressure if now's not the moment. Always good to know people shaping [their industry]. Let's stay in touch."
+                    "text": "Soft touch, about five days later: No pressure if now's not the moment. Always good to know people shaping "
+                  },
+                  {
+                    "text": "their industry",
+                    "blank": 13
+                  },
+                  {
+                    "text": ". Let's stay in touch."
                   }
                 ]
               },
@@ -14981,11 +17275,48 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Final message with something new, about a week later: Hey [first name], hope the week's been good. We've had [a new result, client or update] lately that lines up with what you're doing at [company]. Thought it was worth sharing: [the result or case study]. Anything there useful for your upcoming [projects or campaigns]?"
+                    "text": "Final message with something new, about a week later: Hey "
+                  },
+                  {
+                    "text": "first name",
+                    "blank": 14
+                  },
+                  {
+                    "text": ", hope the week's been good. We've had "
+                  },
+                  {
+                    "text": "a new result, client or update",
+                    "blank": 15
+                  },
+                  {
+                    "text": " lately that lines up with what you're doing at "
+                  },
+                  {
+                    "text": "company",
+                    "blank": 16
+                  },
+                  {
+                    "text": ". Thought it was worth sharing: "
+                  },
+                  {
+                    "text": "the result or case study",
+                    "blank": 17
+                  },
+                  {
+                    "text": ". Anything there useful for your upcoming "
+                  },
+                  {
+                    "text": "projects or campaigns",
+                    "blank": 18
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "linkedin-voice-note-and-text-follow-ups",
+            "fields": 19
           },
           {
             "type": "asset",
@@ -15236,12 +17567,33 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Opener: [personal line about something real on their profile] [easy question about it]?"
+                      "text": "Opener: "
+                    },
+                    {
+                      "text": "personal line about something real on their profile",
+                      "blank": 0
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "easy question about it",
+                      "blank": 1
+                    },
+                    {
+                      "text": "?"
                     }
                   ],
                   [
                     {
-                      "text": "Goal: Got it. What's the goal when it comes to growing [their business or project] in the next 3 months?"
+                      "text": "Goal: Got it. What's the goal when it comes to growing "
+                    },
+                    {
+                      "text": "their business or project",
+                      "blank": 2
+                    },
+                    {
+                      "text": " in the next 3 months?"
                     }
                   ],
                   [
@@ -15256,7 +17608,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "Bridge and call: Okay, I might have something that can help you out there. Let's hop on a quick call so I can show you how I'd fix [their exact problem] for [their business]. Does [day, time] or [day, time] work better for you?"
+                      "text": "Bridge and call: Okay, I might have something that can help you out there. Let's hop on a quick call so I can show you how I'd fix "
+                    },
+                    {
+                      "text": "their exact problem",
+                      "blank": 3
+                    },
+                    {
+                      "text": " for "
+                    },
+                    {
+                      "text": "their business",
+                      "blank": 4
+                    },
+                    {
+                      "text": ". Does "
+                    },
+                    {
+                      "text": "day, time",
+                      "blank": 5
+                    },
+                    {
+                      "text": " or "
+                    },
+                    {
+                      "text": "day, time",
+                      "blank": 6
+                    },
+                    {
+                      "text": " work better for you?"
                     }
                   ],
                   [
@@ -15266,12 +17646,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ],
                   [
                     {
-                      "text": "If they could not say what they tried: No worries, that's really common. Send me your [email or number] and I'll send you a short [video or breakdown] on how to fix [their problem]. Have a look and tell me what you think."
+                      "text": "If they could not say what they tried: No worries, that's really common. Send me your "
+                    },
+                    {
+                      "text": "email or number",
+                      "blank": 7
+                    },
+                    {
+                      "text": " and I'll send you a short "
+                    },
+                    {
+                      "text": "video or breakdown",
+                      "blank": 8
+                    },
+                    {
+                      "text": " on how to fix "
+                    },
+                    {
+                      "text": "their problem",
+                      "blank": 9
+                    },
+                    {
+                      "text": ". Have a look and tell me what you think."
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "three-question-dm-flow",
+            "fields": 10
           },
           {
             "type": "asset",
@@ -15562,7 +17965,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "pre-call-checklist",
+            "fields": 11
           },
           {
             "type": "asset",
@@ -15900,7 +18305,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Update with something new: Hey [name], quick note, we just [new result, finished project or case study]. Thought it might be useful context for [their goal]. [The result or link]. What do you think?"
+                    "text": "Update with something new: Hey "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", quick note, we just "
+                  },
+                  {
+                    "text": "new result, finished project or case study",
+                    "blank": 1
+                  },
+                  {
+                    "text": ". Thought it might be useful context for "
+                  },
+                  {
+                    "text": "their goal",
+                    "blank": 2
+                  },
+                  {
+                    "text": ". "
+                  },
+                  {
+                    "text": "The result or link",
+                    "blank": 3
+                  },
+                  {
+                    "text": ". What do you think?"
                   }
                 ]
               },
@@ -15908,7 +18341,42 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Case study: Hey [name], put together a short breakdown on how [someone in a similar situation] went from [before] to [after]. Felt very close to what you told me about [their challenge]. Which part is most useful for you?"
+                    "text": "Case study: Hey "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 4
+                  },
+                  {
+                    "text": ", put together a short breakdown on how "
+                  },
+                  {
+                    "text": "someone in a similar situation",
+                    "blank": 5
+                  },
+                  {
+                    "text": " went from "
+                  },
+                  {
+                    "text": "before",
+                    "blank": 6
+                  },
+                  {
+                    "text": " to "
+                  },
+                  {
+                    "text": "after",
+                    "blank": 7
+                  },
+                  {
+                    "text": ". Felt very close to what you told me about "
+                  },
+                  {
+                    "text": "their challenge",
+                    "blank": 8
+                  },
+                  {
+                    "text": ". Which part is most useful for you?"
                   }
                 ]
               },
@@ -15916,7 +18384,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Short walkthrough: Hey [name], recorded a quick [2 minute] walkthrough of how I'd approach [their exact problem]. Have a look when you get a sec. What would you change for [their business]?"
+                    "text": "Short walkthrough: Hey "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 9
+                  },
+                  {
+                    "text": ", recorded a quick "
+                  },
+                  {
+                    "text": "2 minute",
+                    "blank": 10
+                  },
+                  {
+                    "text": " walkthrough of how I'd approach "
+                  },
+                  {
+                    "text": "their exact problem",
+                    "blank": 11
+                  },
+                  {
+                    "text": ". Have a look when you get a sec. What would you change for "
+                  },
+                  {
+                    "text": "their business",
+                    "blank": 12
+                  },
+                  {
+                    "text": "?"
                   }
                 ]
               },
@@ -15924,7 +18420,21 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Something about them: Congrats on [their launch or news]! Saw it and thought of what you said about [their goal]. How's it going so far?"
+                    "text": "Something about them: Congrats on "
+                  },
+                  {
+                    "text": "their launch or news",
+                    "blank": 13
+                  },
+                  {
+                    "text": "! Saw it and thought of what you said about "
+                  },
+                  {
+                    "text": "their goal",
+                    "blank": 14
+                  },
+                  {
+                    "text": ". How's it going so far?"
                   }
                 ]
               },
@@ -15944,7 +18454,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "value-first-follow-ups",
+            "fields": 15
           },
           {
             "type": "asset",
@@ -16030,7 +18542,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "dm-tracker-columns",
+            "fields": 0
           },
           {
             "type": "asset",
@@ -16263,7 +18777,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "am-i-ready-for-a-clipping-campaign",
+            "fields": 5
           },
           {
             "type": "asset",
@@ -16487,7 +19003,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "budget-and-rate-worksheet",
+            "fields": 9
           },
           {
             "type": "asset",
@@ -16649,7 +19167,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Campaign: [name]"
+                    "text": "Campaign: "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 0
                   }
                 ]
               },
@@ -16657,7 +19179,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Who this is for: [one line on you, your brand or your business]"
+                    "text": "Who this is for: "
+                  },
+                  {
+                    "text": "one line on you, your brand or your business",
+                    "blank": 1
                   }
                 ]
               },
@@ -16665,7 +19191,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Goal: [what you want people to do or feel after seeing a clip]"
+                    "text": "Goal: "
+                  },
+                  {
+                    "text": "what you want people to do or feel after seeing a clip",
+                    "blank": 2
                   }
                 ]
               },
@@ -16673,7 +19203,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Source footage: [links to every video clippers may use]"
+                    "text": "Source footage: "
+                  },
+                  {
+                    "text": "links to every video clippers may use",
+                    "blank": 3
                   }
                 ]
               },
@@ -16691,17 +19225,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "[moment or angle 1, with timestamp]"
+                      "text": "moment or angle 1, with timestamp",
+                      "blank": 4
                     }
                   ],
                   [
                     {
-                      "text": "[moment or angle 2, with timestamp]"
+                      "text": "moment or angle 2, with timestamp",
+                      "blank": 5
                     }
                   ],
                   [
                     {
-                      "text": "[moment or angle 3, with timestamp]"
+                      "text": "moment or angle 3, with timestamp",
+                      "blank": 6
                     }
                   ]
                 ]
@@ -16710,7 +19247,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Off limits: [topics, moments or edits not allowed]"
+                    "text": "Off limits: "
+                  },
+                  {
+                    "text": "topics, moments or edits not allowed",
+                    "blank": 7
                   }
                 ]
               },
@@ -16718,7 +19259,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Required sound: [sound or track, or \"none\"]"
+                    "text": "Required sound: "
+                  },
+                  {
+                    "text": "sound or track, or \"none\"",
+                    "blank": 8
                   }
                 ]
               },
@@ -16726,7 +19271,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Required hashtags and tags: [list]"
+                    "text": "Required hashtags and tags: "
+                  },
+                  {
+                    "text": "list",
+                    "blank": 9
                   }
                 ]
               },
@@ -16734,7 +19283,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Caption: [exact caption or caption rules]"
+                    "text": "Caption: "
+                  },
+                  {
+                    "text": "exact caption or caption rules",
+                    "blank": 10
                   }
                 ]
               },
@@ -16742,7 +19295,28 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Pay: $[rate] per 1,000 views. Cap of $[cap] per video. A post earns once it passes [minimum] views."
+                    "text": "Pay: $"
+                  },
+                  {
+                    "text": "rate",
+                    "blank": 11
+                  },
+                  {
+                    "text": " per 1,000 views. Cap of $"
+                  },
+                  {
+                    "text": "cap",
+                    "blank": 12
+                  },
+                  {
+                    "text": " per video. A post earns once it passes "
+                  },
+                  {
+                    "text": "minimum",
+                    "blank": 13
+                  },
+                  {
+                    "text": " views."
                   }
                 ]
               },
@@ -16770,7 +19344,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "campaign-brief",
+            "fields": 14
           },
           {
             "type": "asset",
@@ -16956,7 +19532,14 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "First message: Hey [name], do you run paid promotions?"
+                    "text": "First message: Hey "
+                  },
+                  {
+                    "text": "name",
+                    "blank": 0
+                  },
+                  {
+                    "text": ", do you run paid promotions?"
                   }
                 ]
               },
@@ -16964,7 +19547,35 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "If they say yes: Nice. I'm running a campaign for [your brand or business] and it's paid per view, not per post. You post clips from my content on your page and get $[rate] for every 1,000 views, up to $[cap] per video, once a post passes [minimum] views. Would you be down?"
+                    "text": "If they say yes: Nice. I'm running a campaign for "
+                  },
+                  {
+                    "text": "your brand or business",
+                    "blank": 1
+                  },
+                  {
+                    "text": " and it's paid per view, not per post. You post clips from my content on your page and get $"
+                  },
+                  {
+                    "text": "rate",
+                    "blank": 2
+                  },
+                  {
+                    "text": " for every 1,000 views, up to $"
+                  },
+                  {
+                    "text": "cap",
+                    "blank": 3
+                  },
+                  {
+                    "text": " per video, once a post passes "
+                  },
+                  {
+                    "text": "minimum",
+                    "blank": 4
+                  },
+                  {
+                    "text": " views. Would you be down?"
                   }
                 ]
               },
@@ -16972,11 +19583,20 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "If they are in: Great. Here's the brief with the footage and the rules: [brief]. Submit each post within 24 hours of posting it, with the link. Payouts go out after the final check at the end of the campaign. Any questions, ask me here."
+                    "text": "If they are in: Great. Here's the brief with the footage and the rules: "
+                  },
+                  {
+                    "text": "brief",
+                    "blank": 5
+                  },
+                  {
+                    "text": ". Submit each post within 24 hours of posting it, with the link. Payouts go out after the final check at the end of the campaign. Any questions, ask me here."
                   }
                 ]
               }
-            ]
+            ],
+            "slug": "outreach-message-for-pages",
+            "fields": 6
           },
           {
             "type": "asset",
@@ -17215,7 +19835,9 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "clip-review-checklist",
+            "fields": 12
           },
           {
             "type": "asset",
@@ -17443,27 +20065,78 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Campaign: [name]"
+                      "text": "Campaign: "
+                    },
+                    {
+                      "text": "name",
+                      "blank": 0
                     }
                   ],
                   [
                     {
-                      "text": "Start date: [date]"
+                      "text": "Start date: "
+                    },
+                    {
+                      "text": "date",
+                      "blank": 1
                     }
                   ],
                   [
                     {
-                      "text": "Budget: $[amount]. Rate: $[rate] per 1,000 views. Cap: $[cap] per video. Minimum views: [number]."
+                      "text": "Budget: $"
+                    },
+                    {
+                      "text": "amount",
+                      "blank": 2
+                    },
+                    {
+                      "text": ". Rate: $"
+                    },
+                    {
+                      "text": "rate",
+                      "blank": 3
+                    },
+                    {
+                      "text": " per 1,000 views. Cap: $"
+                    },
+                    {
+                      "text": "cap",
+                      "blank": 4
+                    },
+                    {
+                      "text": " per video. Minimum views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 5
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "Business result I am measuring: [sign-ups, sales, listeners, Shazams, videos using the sound]"
+                      "text": "Business result I am measuring: "
+                    },
+                    {
+                      "text": "sign-ups, sales, listeners, Shazams, videos using the sound",
+                      "blank": 6
                     }
                   ],
                   [
                     {
-                      "text": "Starting number: [number] on [date]"
+                      "text": "Starting number: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 7
+                    },
+                    {
+                      "text": " on "
+                    },
+                    {
+                      "text": "date",
+                      "blank": 8
                     }
                   ]
                 ]
@@ -17472,7 +20145,18 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Week [number], [date]"
+                    "text": "Week "
+                  },
+                  {
+                    "text": "number",
+                    "blank": 9
+                  },
+                  {
+                    "text": ", "
+                  },
+                  {
+                    "text": "date",
+                    "blank": 10
                   }
                 ]
               },
@@ -17482,47 +20166,123 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Submissions this week: [number]"
+                      "text": "Submissions this week: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 11
                     }
                   ],
                   [
                     {
-                      "text": "Approved: [number]. Rejected: [number]."
+                      "text": "Approved: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 12
+                    },
+                    {
+                      "text": ". Rejected: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 13
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "Approved views this week: [number]. Total so far: [number]."
+                      "text": "Approved views this week: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 14
+                    },
+                    {
+                      "text": ". Total so far: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 15
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "Budget earned so far by approved posts: $[amount]. Left: $[amount]."
+                      "text": "Budget earned so far by approved posts: $"
+                    },
+                    {
+                      "text": "amount",
+                      "blank": 16
+                    },
+                    {
+                      "text": ". Left: $"
+                    },
+                    {
+                      "text": "amount",
+                      "blank": 17
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "Pages active: [number]"
+                      "text": "Pages active: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 18
                     }
                   ],
                   [
                     {
-                      "text": "Hooks and angles picking up: [notes]"
+                      "text": "Hooks and angles picking up: "
+                    },
+                    {
+                      "text": "notes",
+                      "blank": 19
                     }
                   ],
                   [
                     {
-                      "text": "Business result this week: [number]. Change from start: [number]."
+                      "text": "Business result this week: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 20
+                    },
+                    {
+                      "text": ". Change from start: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 21
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "What I did this week: [notes]"
+                      "text": "What I did this week: "
+                    },
+                    {
+                      "text": "notes",
+                      "blank": 22
                     }
                   ],
                   [
                     {
-                      "text": "What I will change next week: [raise rate, new angles, recruit pages, more budget behind top clips, or nothing]"
+                      "text": "What I will change next week: "
+                    },
+                    {
+                      "text": "raise rate, new angles, recruit pages, more budget behind top clips, or nothing",
+                      "blank": 23
                     }
                   ]
                 ]
@@ -17531,7 +20291,11 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "type": "paragraph",
                 "text": [
                   {
-                    "text": "Final report, [date]"
+                    "text": "Final report, "
+                  },
+                  {
+                    "text": "date",
+                    "blank": 24
                   }
                 ]
               },
@@ -17541,32 +20305,64 @@ export const MODULE_CONTENT: readonly ModuleContent[] = [
                 "items": [
                   [
                     {
-                      "text": "Total approved views: [number]"
+                      "text": "Total approved views: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 25
                     }
                   ],
                   [
                     {
-                      "text": "Total paid: $[amount]"
+                      "text": "Total paid: $"
+                    },
+                    {
+                      "text": "amount",
+                      "blank": 26
                     }
                   ],
                   [
                     {
-                      "text": "Business result at the start: [number]. At the end: [number]."
+                      "text": "Business result at the start: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 27
+                    },
+                    {
+                      "text": ". At the end: "
+                    },
+                    {
+                      "text": "number",
+                      "blank": 28
+                    },
+                    {
+                      "text": "."
                     }
                   ],
                   [
                     {
-                      "text": "Did it reach the result I wanted? [yes or no, and why]"
+                      "text": "Did it reach the result I wanted? "
+                    },
+                    {
+                      "text": "yes or no, and why",
+                      "blank": 29
                     }
                   ],
                   [
                     {
-                      "text": "What I would do differently: [notes]"
+                      "text": "What I would do differently: "
+                    },
+                    {
+                      "text": "notes",
+                      "blank": 30
                     }
                   ]
                 ]
               }
-            ]
+            ],
+            "slug": "results-log",
+            "fields": 31
           },
           {
             "type": "asset",

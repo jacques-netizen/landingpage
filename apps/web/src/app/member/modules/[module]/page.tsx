@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { MemberFrame } from '@/member/frame'
 import { getModule, getProgress, moduleProgress, resumeLesson } from '@/member/modules'
 import { requireMember } from '@/server/member'
+import { ModuleCover } from '../covers'
 import { BackLink, LessonList, lessonsDone, PrimaryLink, ProgressLine } from '../ui'
 
 export const dynamic = 'force-dynamic'
@@ -25,11 +26,9 @@ export default async function ModulePage({ params }: { params: Promise<{ module:
     <MemberFrame active="modules">
       <div className="px-2 pt-1 pb-6 font-app text-[var(--t-text)] max-sm:px-1">
         <BackLink href="/member/modules">All modules</BackLink>
-        <header className="mt-4 mb-10 max-w-[680px] max-sm:mb-8">
-          <h1 className="m-0 font-serif text-[56px] leading-[1.02] font-normal tracking-[-0.02em] max-sm:text-[40px]">
-            {m.title}
-          </h1>
-          <p className="mt-4 mb-0 text-[16px] leading-[1.6] text-[var(--t-muted)]">{m.summary}</p>
+        <header className="mt-4 mb-10 max-sm:mb-8">
+          <ModuleCover order={m.order} title={m.title} size="page" headingLevel="h1" />
+          <p className="mt-6 mb-0 max-w-[680px] text-[16px] leading-[1.6] text-[var(--t-muted)]">{m.summary}</p>
           <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-5">
             {next ? (
               <PrimaryLink href={`/member/modules/${m.slug}/${p.done === p.total ? m.lessons[0]!.slug : next.slug}`}>

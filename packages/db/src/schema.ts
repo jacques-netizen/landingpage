@@ -1217,6 +1217,26 @@ export const lessonProgress = pgTable(
   (t) => [primaryKey({ columns: [t.userId, t.lessonKey] })],
 )
 
+// What a member wrote or ticked in a lesson (owner, 2026-12-07): worksheet answers, template blanks and
+// checklist ticks. block_key is "module/lesson/block-slug" from the built content; field is the question,
+// blank or item number ("0", "1", ...). A tick is value '1'; clearing an answer deletes its row.
+export const memberAnswers = pgTable(
+  'member_answers',
+  {
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    blockKey: text('block_key').notNull(),
+    field: text('field').notNull(),
+    value: text('value').notNull(),
+    updatedAt: tz('updated_at').notNull().defaultNow(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.blockKey, t.field] }),
+    check('member_answers_value_length', sql`char_length(value) <= 4000`),
+  ],
+)
+
 // A campaign a member asked for. self_serve: the member pays the budget and staff approve it before it
 // goes live. large: an application for the done-for-you team, no payment here.
 export const MEMBER_CAMPAIGN_KINDS = ['self_serve', 'large'] as const

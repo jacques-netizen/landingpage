@@ -2,10 +2,21 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { MemberFrame } from '@/member/frame'
-import { getLesson, getProgress, moduleProgress, nextLesson, prevLesson } from '@/member/modules'
+import {
+  getLesson,
+  getProgress,
+  lessonAnswerKeys,
+  lessonSteps,
+  moduleProgress,
+  nextLesson,
+  prevLesson,
+  runsText,
+} from '@/member/modules'
 import { requireMember } from '@/server/member'
+import { getAnswers } from '@/server/member-answers'
 import { MarkDone } from '../../client'
-import { BackLink, LessonBody, LessonList, lessonsDone, PRINT_CSS, ProgressLine, Runs } from '../../ui'
+import { LessonStepper } from '../../stepper'
+import { BackLink, LessonList, lessonsDone, PRINT_CSS, ProgressLine, Runs, StepBlocks } from '../../ui'
 
 export const dynamic = 'force-dynamic'
 
@@ -41,8 +52,9 @@ function Neighbour({
   )
 }
 
-// The lesson reader: a comfortable measure, the lesson's assets as calm panels, the action block to
-// close, then Mark as done and the way on. Prints cleanly (lesson only).
+// The lesson reader (version 2, owner 2026-12-07): the lesson as steps, one per screen, every step
+// rendered here on the server and shown one at a time by LessonStepper. The last step is the action block
+// with Mark as done and the way on. "Read as one page" stacks them; printing prints every step.
 export default async function LessonPage({ params }: Params) {
   const { module: moduleSlug, lesson: lessonSlug } = await params
   const { viewer } = await requireMember(
@@ -51,8 +63,9 @@ export default async function LessonPage({ params }: Params) {
   const found = getLesson(moduleSlug, lessonSlug)
   if (!found) notFound()
   const { module: m, lesson } = found
-  const done = await getProgress(viewer.id)
+  const [done, answers] = await Promise.all([getProgress(viewer.id), getAnswers(viewer.id, lessonAnswerKeys(lesson))])
   const p = moduleProgress(m, done)
+  const steps = lessonSteps(lesson)
   const position = m.lessons.findIndex((l) => l.key === lesson.key) + 1
   const prev = prevLesson(lesson.key)
   const next = nextLesson(lesson.key)
@@ -91,41 +104,77 @@ export default async function LessonPage({ params }: Params) {
             <div className="border-0 border-t border-solid border-[var(--t-hair)] px-4 pt-3 pb-2">{sideList}</div>
           </details>
 
-          <header className="mt-8 mb-8">
-            <h1
-              id="lesson-title"
-              className="m-0 font-serif text-[50px] leading-[1.04] font-normal tracking-[-0.02em] max-sm:text-[36px]"
-            >
-              {lesson.title}
-            </h1>
-            {lesson.lead.length ? (
-              <p className="mt-5 mb-0 font-serif text-[23px] leading-[1.4] text-[var(--t-muted)] italic max-sm:text-[20px]">
-                <Runs runs={lesson.lead} />
-              </p>
-            ) : null}
-          </header>
-
-          <LessonBody lesson={lesson} />
-
-          <div className="no-print mt-10 border-0 border-t border-solid border-[var(--t-hair)] pt-8">
-            <MarkDone lessonKey={lesson.key} done={done.has(lesson.key)} />
-          </div>
-
-          <nav
-            aria-label="More lessons"
-            className="no-print mt-10 grid grid-cols-2 gap-6 border-0 border-t border-solid border-[var(--t-hair)] pt-6 max-sm:grid-cols-1 max-sm:gap-2"
+          <LessonStepper
+            count={steps.length}
+            titles={steps.map((st) => runsText(st.title))}
+            next={
+              next
+                ? { href: `/member/modules/${next.module.slug}/${next.lesson.slug}`, label: 'Next lesson' }
+                : { href: '/member/modules', label: 'All modules' }
+            }
           >
-            <Neighbour dir="Previous" to={prev} currentModule={m.slug} />
-            <Neighbour dir="Next" to={next} currentModule={m.slug} />
-          </nav>
-          {!next ? (
-            <p className="no-print mt-4 mb-0 text-[14px] text-[var(--t-muted)]">
-              This is the last lesson.{' '}
-              <Link href="/member/modules" className="font-semibold text-[var(--t-text)]">
-                See all modules
-              </Link>
-            </p>
-          ) : null}
+            {steps.map((step, i) => (
+              <section
+                key={i}
+                id={`step-${i + 1}`}
+                data-step={i}
+                className="lesson-step scroll-mt-4"
+                aria-labelledby={i === 0 ? 'lesson-title' : `step-title-${i + 1}`}
+              >
+                {i === 0 ? (
+                  <header className="mt-6 mb-8">
+                    <h1
+                      id="lesson-title"
+                      data-step-heading
+                      tabIndex={-1}
+                      className="m-0 font-serif text-[50px] leading-[1.04] font-normal tracking-[-0.02em] outline-none max-sm:text-[36px]"
+                    >
+                      {lesson.title}
+                    </h1>
+                    {lesson.lead.length ? (
+                      <p className="mt-5 mb-0 font-serif text-[23px] leading-[1.4] text-[var(--t-muted)] italic max-sm:text-[20px]">
+                        <Runs runs={lesson.lead} />
+                      </p>
+                    ) : null}
+                  </header>
+                ) : (
+                  <h2
+                    id={`step-title-${i + 1}`}
+                    data-step-heading
+                    tabIndex={-1}
+                    className="mt-8 mb-4 font-serif text-[36px] leading-[1.1] font-normal tracking-[-0.015em] outline-none max-sm:text-[30px]"
+                  >
+                    <Runs runs={step.title} />
+                  </h2>
+                )}
+
+                <StepBlocks lesson={lesson} indexes={step.blocks} answers={answers} />
+
+                {step.kind === 'action' ? (
+                  <>
+                    <div className="no-print mt-10 border-0 border-t border-solid border-[var(--t-hair)] pt-8">
+                      <MarkDone lessonKey={lesson.key} done={done.has(lesson.key)} />
+                    </div>
+                    <nav
+                      aria-label="More lessons"
+                      className="no-print mt-10 grid grid-cols-2 gap-6 border-0 border-t border-solid border-[var(--t-hair)] pt-6 max-sm:grid-cols-1 max-sm:gap-2"
+                    >
+                      <Neighbour dir="Previous" to={prev} currentModule={m.slug} />
+                      <Neighbour dir="Next" to={next} currentModule={m.slug} />
+                    </nav>
+                    {!next ? (
+                      <p className="no-print mt-4 mb-0 text-[14px] text-[var(--t-muted)]">
+                        This is the last lesson.{' '}
+                        <Link href="/member/modules" className="font-semibold text-[var(--t-text)]">
+                          See all modules
+                        </Link>
+                      </p>
+                    ) : null}
+                  </>
+                ) : null}
+              </section>
+            ))}
+          </LessonStepper>
         </article>
 
         <aside aria-label="Lessons in this module" className="no-print w-[260px] flex-none max-lg:hidden">

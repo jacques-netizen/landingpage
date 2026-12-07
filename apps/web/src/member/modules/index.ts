@@ -11,7 +11,9 @@ export {
   moduleProgress,
   overallProgress,
   resumeLesson,
+  getAnswerBlock,
+  lessonAnswerKeys,
 } from './catalog'
 export { getProgress, markLesson } from '@/server/member-progress'
 export type * from './types'
-export { assetPlainText, runsText } from './types'
+export { assetPlainText, runsText, lessonSteps, worksheetQuestions, checklistItems, blockKey } from './types'

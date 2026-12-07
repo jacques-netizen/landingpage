@@ -1,8 +1,12 @@
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import type { Asset, Block, Inline, LessonContent } from '@/member/modules/types'
-import { assetPlainText } from '@/member/modules/types'
-import { Checklist, CopyButton } from './client'
+import { getAnswerBlock } from '@/member/modules/catalog'
+import type { Asset, Block, Inline, LessonContent, Quiz, Recall } from '@/member/modules/types'
+import { blockKey, worksheetQuestions } from '@/member/modules/types'
+import type { Answers } from '@/server/member-answers'
+import { Checklist, QuizGroup, RecallList, Template, Worksheet } from './interactive'
+import { Runs } from './runs'
+import { ChartBlock, ChatBlock, DiagramBlock, ProfileBlock, ScriptBlock } from './visual'
 
 // Shared pieces of the module screens: progress, lesson lists and the lesson reader's text. Built in
 // the app screens' style (themed tokens from the mockups, serif titles, hairlines, no stat boxes).
@@ -68,30 +72,7 @@ export function PrimaryLink({ href, children }: { href: string; children: ReactN
   )
 }
 
-export function Runs({ runs }: { runs: Inline }) {
-  return (
-    <>
-      {runs.map((r, i) => {
-        let node: ReactNode = r.text
-        if (r.italic) node = <em>{node}</em>
-        if (r.bold) node = <strong className="font-bold">{node}</strong>
-        if (r.href) {
-          const external = /^https?:/.test(r.href)
-          node = (
-            <a
-              href={r.href}
-              className="text-[var(--t-text)] underline decoration-[var(--t-muted)] underline-offset-[3px] hover:text-[var(--t-accent-ink)] hover:decoration-current"
-              {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-            >
-              {node}
-            </a>
-          )
-        }
-        return <span key={i}>{node}</span>
-      })}
-    </>
-  )
-}
+export { Runs }
 
 function ListBlock({ ordered, start, items }: { ordered: boolean; start?: number; items: readonly Inline[] }) {
   const cls = 'my-5 pl-6 marker:text-[var(--t-muted)] [&>li]:mb-2 [&>li]:pl-1'
@@ -114,9 +95,8 @@ function ListBlock({ ordered, start, items }: { ordered: boolean; start?: number
   )
 }
 
-function AssetPanel({ asset, lessonKey, index }: { asset: Asset; lessonKey: string; index: number }) {
+function AssetPanel({ asset, index }: { asset: Asset; index: number }) {
   const action = asset.kind === 'action'
-  const copyable = asset.kind === 'template' || asset.kind === 'worksheet' || asset.kind === 'checklist'
   const headingId = `${action ? 'action' : 'asset'}-${index}`
   return (
     <section
@@ -124,21 +104,23 @@ function AssetPanel({ asset, lessonKey, index }: { asset: Asset; lessonKey: stri
       data-asset={asset.kind}
       className={
         action
-          ? 'lesson-asset mt-14 rounded-[24px] border border-solid border-[var(--t-accent-ink)] bg-[var(--t-glass-bg)] px-7 pt-6 pb-7 max-sm:px-5'
+          ? 'lesson-asset mt-6 rounded-[24px] border border-solid border-[var(--t-accent-ink)] bg-[var(--t-glass-bg)] px-7 pt-6 pb-7 max-sm:px-5'
           : 'lesson-asset my-9 rounded-[20px] border border-solid border-[var(--t-hair2)] bg-[var(--t-glass-bg)] px-6 pt-5 pb-6 max-sm:px-4'
       }
     >
       <header className="mb-3 flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
-        <h2
-          id={headingId}
-          className={`m-0 font-serif font-normal tracking-[-0.01em] ${action ? 'text-[30px] leading-[1.1]' : 'text-[23px] leading-[1.15]'}`}
-        >
-          {asset.title}
-        </h2>
-        <div className="flex items-center gap-3">
-          <span className="text-[12px] font-semibold text-[var(--t-muted)]">{KIND_LABEL[asset.kind]}</span>
-          {copyable ? <CopyButton text={assetPlainText(asset)} label={`Copy ${asset.title}`} /> : null}
-        </div>
+        {action ? (
+          <span id={headingId} className="text-[12px] font-semibold text-[var(--t-muted)]">
+            {KIND_LABEL.action}
+          </span>
+        ) : (
+          <>
+            <h3 id={headingId} className="m-0 font-serif text-[23px] leading-[1.15] font-normal tracking-[-0.01em]">
+              {asset.title}
+            </h3>
+            <span className="text-[12px] font-semibold text-[var(--t-muted)]">{KIND_LABEL[asset.kind]}</span>
+          </>
+        )}
       </header>
       <div className="whitespace-pre-line">
         {asset.body.map((b, i) =>
@@ -146,8 +128,6 @@ function AssetPanel({ asset, lessonKey, index }: { asset: Asset; lessonKey: stri
             <p key={i} className="my-3">
               <Runs runs={b.text} />
             </p>
-          ) : asset.kind === 'checklist' && !b.ordered ? (
-            <Checklist key={i} storageKey={`mde:checklist:${lessonKey}:${index}:${i}`} items={b.items} />
           ) : (
             <ListBlock key={i} ordered={b.ordered} start={b.start} items={b.items} />
           ),
@@ -157,70 +137,177 @@ function AssetPanel({ asset, lessonKey, index }: { asset: Asset; lessonKey: stri
   )
 }
 
-/** A lesson's body: subheads, paragraphs, lists, tables and the asset panels. */
-export function LessonBody({ lesson }: { lesson: LessonContent }) {
+/** A recall block: the member's saved answers from an earlier worksheet, or the empty text and a link. */
+function RecallPanel({ block, answers, index }: { block: Recall; answers: Answers; index: number }) {
+  const source = getAnswerBlock(block.from)
+  const saved = answers[block.from] ?? {}
+  const questions = source ? worksheetQuestions(source.asset) : []
+  const picked = block.questions ? block.questions.flatMap((q) => (questions[q] ? [questions[q]] : [])) : questions
+  const rows = picked.flatMap((q) => {
+    const answer = saved[q.field]?.trim()
+    return answer ? [{ n: Number(q.field) + 1, question: q.text, answer }] : []
+  })
+  const href = source
+    ? `/member/modules/${source.module.slug}/${source.lesson.slug}#step-${source.step + 1}`
+    : '/member/modules'
+  const id = `recall-${index}`
   return (
-    <div className="text-[16.5px] leading-[1.7] [overflow-wrap:anywhere]">
-      {lesson.blocks.map((b: Block, i) => {
-        switch (b.type) {
-          case 'paragraph':
-            return (
-              <p key={i} className="my-5">
-                <Runs runs={b.text} />
-              </p>
-            )
-          case 'heading':
-            return b.level === 2 ? (
-              <h2 key={i} className="mt-12 mb-4 font-serif text-[31px] leading-[1.12] font-normal tracking-[-0.01em]">
-                <Runs runs={b.text} />
-              </h2>
-            ) : (
-              <h3 key={i} className="mt-8 mb-3 text-[17px] leading-[1.35] font-bold">
-                <Runs runs={b.text} />
-              </h3>
-            )
-          case 'list':
-            return <ListBlock key={i} ordered={b.ordered} start={b.start} items={b.items} />
-          case 'table':
-            return (
-              <div key={i} className="my-7 w-full overflow-x-auto">
-                <table className="w-full border-collapse text-left text-[14.5px] leading-[1.5] [overflow-wrap:break-word]">
-                  <thead>
-                    <tr>
-                      {b.head.map((c, j) => (
-                        <th
-                          key={j}
-                          scope="col"
-                          className="border-0 border-b border-solid border-[var(--t-hair2)] py-3 pr-5 align-bottom text-[13px] font-semibold text-[var(--t-muted)] last:pr-0"
-                        >
-                          <Runs runs={c} />
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {b.rows.map((row, r) => (
-                      <tr key={r}>
-                        {row.map((c, j) => (
-                          <td
-                            key={j}
-                            className="border-0 border-b border-solid border-[var(--t-hair)] py-3 pr-5 align-top last:pr-0"
-                          >
-                            <Runs runs={c} />
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )
-          case 'asset':
-            return <AssetPanel key={i} asset={b} lessonKey={lesson.key} index={i} />
-        }
-      })}
+    <section
+      aria-labelledby={id}
+      data-asset="recall"
+      className="lesson-asset my-9 border-0 border-l-2 border-solid border-[var(--t-accent-ink)] pl-5 max-sm:pl-4"
+    >
+      <header className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 id={id} className="m-0 font-serif text-[23px] leading-[1.15] font-normal tracking-[-0.01em]">
+          {block.title}
+        </h3>
+        <span className="text-[12px] font-semibold text-[var(--t-muted)]">Your answers</span>
+      </header>
+      {rows.length ? (
+        <>
+          <RecallList rows={rows} collapse={questions.length > 6} />
+          <Link
+            href={href}
+            className="no-print mt-2 inline-flex min-h-[40px] items-center text-[13px] font-semibold text-[var(--t-text)]"
+          >
+            Change them in {source?.lesson.title ?? 'the lesson'}
+          </Link>
+        </>
+      ) : (
+        <>
+          <p className="my-2 text-[15.5px] leading-[1.6] text-[var(--t-muted)]">{block.empty}</p>
+          <Link
+            href={href}
+            className="inline-flex min-h-[44px] items-center gap-2 text-[14px] font-semibold text-[var(--t-text)]"
+          >
+            Open {source?.lesson.title ?? 'the lesson'} <span aria-hidden>→</span>
+          </Link>
+        </>
+      )}
+    </section>
+  )
+}
+
+function TableBlock({ head, rows }: { head: readonly Inline[]; rows: readonly (readonly Inline[])[] }) {
+  return (
+    <div className="my-7 w-full overflow-x-auto">
+      <table className="w-full border-collapse text-left text-[14.5px] leading-[1.5] [overflow-wrap:break-word]">
+        <thead>
+          <tr>
+            {head.map((c, j) => (
+              <th
+                key={j}
+                scope="col"
+                className="border-0 border-b border-solid border-[var(--t-hair2)] py-3 pr-5 align-bottom text-[13px] font-semibold text-[var(--t-muted)] last:pr-0"
+              >
+                <Runs runs={c} />
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, r) => (
+            <tr key={r}>
+              {row.map((c, j) => (
+                <td
+                  key={j}
+                  className="border-0 border-b border-solid border-[var(--t-hair)] py-3 pr-5 align-top last:pr-0"
+                >
+                  <Runs runs={c} />
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   )
+}
+
+/**
+ * Some of a lesson's blocks (one step's, by index), in order. Quiz blocks in a row are drawn together as
+ * one quick check. `answers` holds the member's saved answers for this lesson and the worksheets it recalls.
+ */
+export function StepBlocks({
+  lesson,
+  indexes,
+  answers,
+}: {
+  lesson: LessonContent
+  indexes: readonly number[]
+  answers: Answers
+}) {
+  const out: ReactNode[] = []
+  for (let k = 0; k < indexes.length; k++) {
+    const i = indexes[k]!
+    const b: Block = lesson.blocks[i]!
+    switch (b.type) {
+      case 'paragraph':
+        out.push(
+          <p key={i} className="my-5">
+            <Runs runs={b.text} />
+          </p>,
+        )
+        break
+      case 'heading':
+        out.push(
+          b.level === 2 ? (
+            <h2 key={i} className="mt-12 mb-4 font-serif text-[31px] leading-[1.12] font-normal tracking-[-0.01em]">
+              <Runs runs={b.text} />
+            </h2>
+          ) : (
+            <h3 key={i} className="mt-8 mb-3 text-[17px] leading-[1.35] font-bold">
+              <Runs runs={b.text} />
+            </h3>
+          ),
+        )
+        break
+      case 'list':
+        out.push(<ListBlock key={i} ordered={b.ordered} start={b.start} items={b.items} />)
+        break
+      case 'table':
+        out.push(<TableBlock key={i} head={b.head} rows={b.rows} />)
+        break
+      case 'asset': {
+        const key = b.slug ? blockKey(lesson.key, b.slug) : ''
+        const initial = answers[key] ?? {}
+        if (b.kind === 'worksheet') out.push(<Worksheet key={i} asset={b} blockKey={key} initial={initial} />)
+        else if (b.kind === 'template') out.push(<Template key={i} asset={b} blockKey={key} initial={initial} />)
+        else if (b.kind === 'checklist')
+          out.push(
+            <Checklist key={i} asset={b} blockKey={key} initial={initial} lessonKey={lesson.key} blockIndex={i} />,
+          )
+        else out.push(<AssetPanel key={i} asset={b} index={i} />)
+        break
+      }
+      case 'quiz': {
+        const group: Quiz[] = [b]
+        while (k + 1 < indexes.length && lesson.blocks[indexes[k + 1]!]!.type === 'quiz')
+          group.push(lesson.blocks[indexes[++k]!] as Quiz)
+        out.push(<QuizGroup key={i} title={b.title} quizzes={group} />)
+        break
+      }
+      case 'recall':
+        out.push(<RecallPanel key={i} block={b} answers={answers} index={i} />)
+        break
+      case 'diagram':
+        out.push(<DiagramBlock key={i} block={b} />)
+        break
+      case 'chat':
+        out.push(<ChatBlock key={i} block={b} />)
+        break
+      case 'profile':
+        out.push(<ProfileBlock key={i} block={b} />)
+        break
+      case 'script':
+        out.push(<ScriptBlock key={i} block={b} />)
+        break
+      case 'chart':
+        out.push(<ChartBlock key={i} block={b} />)
+        break
+    }
+  }
+  return <div className="text-[16.5px] leading-[1.7] [overflow-wrap:anywhere]">{out}</div>
 }
 
 /** The lessons of a module as hairline rows with done marks; the current lesson is marked. */
@@ -286,7 +373,9 @@ export const PRINT_CSS = `@media print {
   #lesson-print { position: absolute; inset: 0 auto auto 0; width: 100%; max-width: none !important; margin: 0 !important; padding: 0 !important;
     --t-text: #111; --t-muted: #444; --t-hair: #ccc; --t-hair2: #999; --t-accent-ink: #111; --t-glass-bg: #fff; color: #111 !important; }
   #lesson-print .no-print { display: none !important; }
-  #lesson-print .lesson-asset { break-inside: avoid; background: #fff !important; }
+  #lesson-print .lesson-asset, #lesson-print .lesson-visual { break-inside: avoid; background: #fff !important; }
+  #lesson-print .lesson-step { break-before: auto; }
+  #lesson-print textarea, #lesson-print input { border-color: #999 !important; color: #111 !important; }
   #lesson-print a { text-decoration: none; }
   #lesson-print h1, #lesson-print h2, #lesson-print h3 { break-after: avoid; }
 }`

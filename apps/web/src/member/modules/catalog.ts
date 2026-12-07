@@ -1,5 +1,5 @@
 import { MODULE_CONTENT } from './content.generated'
-import type { LessonContent, ModuleContent } from './types'
+import { blockKey, lessonSteps, type Asset, type LessonContent, type ModuleContent } from './types'
 
 // The member modules in order, and lookups by slug and by lesson key. No server-only code here, so
 // server components and tests can import it directly.
@@ -52,4 +52,53 @@ export function overallProgress(done: ReadonlySet<string>) {
 /** The first lesson of a module the member has not finished, or the first lesson when all are done. */
 export function resumeLesson(module: ModuleContent, done: ReadonlySet<string>): LessonContent | null {
   return module.lessons.find((l) => !done.has(l.key)) ?? module.lessons[0] ?? null
+}
+
+/** A block whose answers a member saves (template, checklist, worksheet), found by its answer key. */
+export type AnswerBlock = {
+  key: string
+  module: ModuleContent
+  lesson: LessonContent
+  asset: Asset & { slug: string; fields: number }
+  /** 0-based step of the lesson that holds the block, for links straight to it. */
+  step: number
+}
+
+const ANSWER_BLOCKS: ReadonlyMap<string, AnswerBlock> = new Map(
+  ALL.flatMap(({ module, lesson }) => {
+    const steps = lessonSteps(lesson)
+    return lesson.blocks.flatMap((b, i) =>
+      b.type === 'asset' && b.slug !== undefined && b.fields !== undefined
+        ? [
+            [
+              blockKey(lesson.key, b.slug),
+              {
+                key: blockKey(lesson.key, b.slug),
+                module,
+                lesson,
+                asset: b as AnswerBlock['asset'],
+                step: Math.max(
+                  0,
+                  steps.findIndex((s) => s.blocks.includes(i)),
+                ),
+              },
+            ] as const,
+          ]
+        : [],
+    )
+  }),
+)
+
+export function getAnswerBlock(key: string): AnswerBlock | null {
+  return ANSWER_BLOCKS.get(key) ?? null
+}
+
+/** The answer keys a lesson reads: its own saved blocks and the worksheets its recall blocks show. */
+export function lessonAnswerKeys(lesson: LessonContent): string[] {
+  const keys = new Set<string>()
+  for (const b of lesson.blocks) {
+    if (b.type === 'asset' && b.slug) keys.add(blockKey(lesson.key, b.slug))
+    if (b.type === 'recall') keys.add(b.from)
+  }
+  return [...keys]
 }
