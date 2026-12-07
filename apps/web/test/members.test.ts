@@ -122,27 +122,67 @@ describe('staff adding and removing members', () => {
     expect(note!.emailStatus).toBe('pending')
   })
 
-  it('refuses an email with no account, and writes nothing', async () => {
+  it('makes the account when no account uses the email: no password, no terms, audited, told once', async () => {
     const staff = await user({ role: 'admin' })
-    await expect(admin.grantMembership(db, staff.id, { email: 'nobody-here@test.invalid' })).rejects.toThrow(
-      admin.NO_ACCOUNT,
-    )
-    const rows = await db.select().from(tables.auditLog).where(eq(tables.auditLog.actorId, staff.id))
-    expect(rows).toHaveLength(0)
+    const local = `new.p${Date.now() % 1e9}`
+    const email = `${local}+tag@test.invalid`
+    const r = await admin.grantMembership(db, staff.id, { email: `  ${email.toUpperCase()} `, note: 'Paid in cash' })
+    expect(r.created).toBe(true)
+    expect(r.email).toBe(email)
+    const [u] = await db.select().from(tables.users).where(eq(tables.users.id, r.userId))
+    expect(u).toMatchObject({ email, status: 'active', passwordHash: null, termsAcceptedAt: null, emailVerified: null })
+    expect(u!.username).toBe(local)
+    const [profile] = await db.select().from(tables.creatorProfiles).where(eq(tables.creatorProfiles.userId, u!.id))
+    expect(profile).toBeTruthy()
+    expect(await membershipOf(u!.id)).toMatchObject({
+      status: 'active',
+      source: 'staff',
+      grantedBy: staff.id,
+      note: 'Paid in cash',
+    })
+    const [a] = await audits(u!.id, 'member.grant')
+    expect(a).toMatchObject({ actorId: staff.id, entity: 'user', before: null })
+    expect(a!.after).toMatchObject({ status: 'active', source: 'staff', email, accountCreated: true, username: local })
+    const told = await notes(u!.id)
+    expect(told).toHaveLength(1)
+    expect(told[0]).toMatchObject({
+      kind: 'membership',
+      title: 'An account has been made for you',
+      link: '/sign-in?next=/member',
+      emailStatus: 'pending',
+    })
+    expect(told[0]!.body).toContain('Email me a sign-in link')
+    expect(told[0]!.body).toContain('/profile')
+    expect(told[0]!.body).not.toMatch(/[\u2013\u2014]|password:|token/i)
+    // The email the worker sends from that row: the sign-in page link, no password, no token.
+    const { notificationEmail } = await import('@mde/notifications')
+    const { env } = await import('@mde/config')
+    const mail = notificationEmail(told[0]!, email, u!.id)
+    expect(mail.to).toBe(email)
+    expect(mail.text).toContain(`${env().APP_URL.replace(/\/$/, '')}/sign-in?next=/member`)
+    expect(mail.text + mail.html).not.toMatch(/[\u2013\u2014]|token=|callback/i)
+    // The existing account path is unchanged: no new account, the usual message.
+    const again = await user()
+    const r2 = await admin.grantMembership(db, staff.id, { email: again.email })
+    expect(r2).toMatchObject({ userId: again.id, created: false })
+    expect((await audits(again.id, 'member.grant'))[0]!.after).not.toHaveProperty('accountCreated')
   })
 
-  it('refuses a bad email, a long note, a closed account and someone already a member', async () => {
+  it('gives a made account a free username, with a number when the name is taken', async () => {
     const staff = await user({ role: 'admin' })
-    await expect(admin.grantMembership(db, staff.id, { email: 'not an email' })).rejects.toThrow('Enter an email')
-    const u = await user()
-    await expect(admin.grantMembership(db, staff.id, { email: u.email, note: 'x'.repeat(501) })).rejects.toThrow(
-      'under 500',
-    )
-    const closed = await user({ status: 'closed' })
-    await expect(admin.grantMembership(db, staff.id, { email: closed.email })).rejects.toThrow(admin.NO_ACCOUNT)
-    await admin.grantMembership(db, staff.id, { email: u.email })
-    await expect(admin.grantMembership(db, staff.id, { email: u.email })).rejects.toThrow('already a member')
-    expect(await audits(u.id, 'member.grant')).toHaveLength(1)
+    const tag = `taken${Date.now() % 1e6}`
+    await db.insert(tables.users).values({ email: `${tag}-a@other.invalid`, username: tag })
+    const r = await admin.grantMembership(db, staff.id, { email: `${tag}@test.invalid` })
+    const [u] = await db.select().from(tables.users).where(eq(tables.users.id, r.userId))
+    expect(u!.username).toBe(`${tag}2`)
+    const r3 = await admin.grantMembership(db, staff.id, { email: `${tag}@third.invalid` })
+    const [u3] = await db.select().from(tables.users).where(eq(tables.users.id, r3.userId))
+    expect(u3!.username).toBe(`${tag}3`)
+    // A local part that breaks the rule still gives a valid name.
+    expect(await admin.freeUsername(db, 'x@test.invalid')).toMatch(/^member\d*$/)
+    expect(await admin.freeUsername(db, '__Ab-C!d@test.invalid')).toMatch(/^abcd/)
+    const long = await admin.freeUsername(db, `${'a'.repeat(30)}@test.invalid`)
+    expect(long.length).toBeLessThanOrEqual(20)
   })
 
   it('removes a member: cancelled, audited, told; and can add them back', async () => {

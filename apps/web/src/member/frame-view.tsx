@@ -8,7 +8,7 @@ import type { ThemeName } from '@/designed/themes'
 // which reads the theme cookie.
 export type MemberSection = 'home' | 'modules' | 'campaigns' | 'coaching'
 
-type Item = readonly [MemberSection | 'earn', string, string]
+type Item = readonly [MemberSection | 'earn' | 'profile', string, string]
 
 const MAIN: Item[] = [
   ['home', 'Home', '/member'],
@@ -16,7 +16,10 @@ const MAIN: Item[] = [
   ['campaigns', 'Campaigns', '/member/campaigns'],
   ['coaching', 'Coaching', '/member/coaching'],
 ]
-const OTHER: Item[] = [['earn', 'Earn as a clipper', '/campaigns']]
+const OTHER: Item[] = [
+  ['profile', 'Profile and password', '/profile'],
+  ['earn', 'Earn as a clipper', '/campaigns'],
+]
 
 function MemberMenu({ active }: { active: MemberSection | null }) {
   const link = ([key, label, href]: Item) => (

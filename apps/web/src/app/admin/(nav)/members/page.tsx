@@ -68,14 +68,12 @@ export default async function MembersPage({ searchParams }: { searchParams: Prom
   const { q } = await searchParams
   const rows = await listMembers(db(), q)
   return (
-    <AdminPage
-      title="Members"
-      lead="People with a membership. Add someone by the email of their account, or end a membership."
-    >
+    <AdminPage title="Members" lead="People with a membership. Add someone by email, or end a membership.">
       <section className="max-w-[860px] rounded-card border border-solid border-line bg-field p-6">
         <h2 className="m-0 mb-1 font-app text-[16px] font-semibold">Add a member</h2>
         <p className="mt-0 mb-4 text-[13px] text-muted-2">
-          They need an account first. If they do not have one, ask them to create an account, then add them here.
+          If no account uses this email yet, one is made for them with no password. They are emailed how to sign in with
+          an emailed link and can then set their own password on their profile.
         </p>
         <AddMemberForm />
       </section>

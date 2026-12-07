@@ -12,7 +12,7 @@ export function AddMemberForm() {
       {state.error ? <Notice kind="bad">{state.error}</Notice> : null}
       {state.ok ? <Notice kind="ok">{state.ok}</Notice> : null}
       <div className="grid grid-cols-[1fr_1fr_auto] items-end gap-3 max-md:grid-cols-1">
-        <Field label="Email of their account">
+        <Field label="Email">
           {(p) => (
             <Input
               id={p.id}

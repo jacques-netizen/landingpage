@@ -9,15 +9,19 @@ import { grantMembership, MemberAdminError, removeMembership } from '@/server/me
 
 export type MemberAdminState = { error?: string; ok?: string }
 
-/** Admin and finance: add a member by the email of their existing account. Audited, and the member is told. */
+/** Admin and finance: add a member by email, making their account if they have none. Audited, and they are told. */
 export async function addMemberAction(_prev: MemberAdminState, form: FormData): Promise<MemberAdminState> {
   const viewer = await requireStaff('money', '/admin/members')
   if (!(await rateLimit(`members-admin:${viewer.id}`, 120, 3600)))
     return { error: 'Too many changes in a short time. Wait a moment and try again.' }
   try {
-    const { email } = await grantMembership(db(), viewer.id, { email: form.get('email'), note: form.get('note') })
+    const { created } = await grantMembership(db(), viewer.id, { email: form.get('email'), note: form.get('note') })
     revalidatePath('/admin/members')
-    return { ok: `Added. ${email} can open the member area now; we told them in the app and by email.` }
+    return {
+      ok: created
+        ? 'Added and account created. They have been emailed how to sign in.'
+        : 'Added. They already had an account.',
+    }
   } catch (e) {
     if (e instanceof MemberAdminError) return { error: e.message }
     throw e
