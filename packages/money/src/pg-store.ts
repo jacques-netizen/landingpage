@@ -95,6 +95,7 @@ function pgTx(tx: Tx): MoneyTx {
         clientBudgetCents: c.clientBudgetCents,
         clientSpendFactor: c.clientSpendFactor,
         keepOpen: c.keepOpen,
+        maxSpendCents: c.maxSpendCents,
       }
     },
 

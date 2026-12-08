@@ -207,7 +207,12 @@ export async function accrueEarnings(store: MoneyStore, i: { submissionId: strin
     // Clippers earn the campaign budget set internally, nothing else (owner, 2026-12-02, replacing the
     // 2026-11-06 client cap: "they can earn the budget that we set internally, that's it"). The client
     // budget and spend factor only change what the client's report shows.
-    const available = budgetBalance
+    // Max spend (owner, 2026-12-09): a stop staff set below the budget. Clippers earn in total at most
+    // that; under the budget lock above, so parallel accruals cannot both take the last cents.
+    const available =
+      c.maxSpendCents === null || c.maxSpendCents === undefined
+        ? budgetBalance
+        : Math.min(budgetBalance, Math.max(0, c.maxSpendCents - (await tx.campaignEarned(c.id))))
     const r = postEarnings({
       countedViews: s.countedViews,
       rateCentsPer1000Locked: s.rateCentsPer1000Locked,

@@ -33,6 +33,7 @@ import { RefreshButton } from './refresh-button'
 import { ArchivedClips } from './archived-clips'
 import { ImportCsv } from './import-csv'
 import { messageClippersAction } from './message-actions'
+import { MaxSpend } from './max-spend'
 import { ReportLink } from './report-link'
 import { CampaignMusic } from './music-tab'
 import { CampaignReports } from './reports-tab'
@@ -347,6 +348,7 @@ export default async function CampaignAdminPage({
             {[
               ['Total views', n(head.views)],
               ['Left', formatDollars(figures.leftCents)],
+              ...(c.maxSpendCents === null ? [] : [['Max spend', formatDollars(c.maxSpendCents)]]),
               ['Per 1,000 views', formatDollars(c.rateCentsPer1000)],
             ].map(([k, v]) => (
               <div key={k}>
@@ -409,6 +411,14 @@ export default async function CampaignAdminPage({
             keepsRecords={funded || hasPosts}
           />
         </section>
+      ) : null}
+      {canMoney && c.status !== 'cancelled' ? (
+        <MaxSpend
+          campaignId={c.id}
+          maxSpend={c.maxSpendCents === null ? '' : (c.maxSpendCents / 100).toFixed(2)}
+          budget={formatDollars(c.budgetCents)}
+          spent={formatDollars(figures.paidCents)}
+        />
       ) : null}
       {canMoney ? (
         <ReportLink
