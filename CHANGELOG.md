@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-08
 
+- Max spend: a stop below a campaign's budget that staff set on the campaign page · Requested by: owner · Made by: Claude Code session …oZc8T8 · c446034
 - Members who are not clippers see only the member area · Requested by: owner · Made by: Claude Code session …oZc8T8 · 60d4bea
 
 ## 2026-12-07
