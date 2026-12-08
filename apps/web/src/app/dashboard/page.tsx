@@ -12,6 +12,7 @@ import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { rating } from '@/designed/wallet-model'
 import { creatorHome, type Split } from '@/server/creator-home'
 import { myCampaigns } from '@/server/my-campaigns'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
@@ -59,6 +60,7 @@ function Tile({ label, children, action }: { label: string; children: ReactNode;
 // profile, earnings, views and submissions, then active campaigns. Every figure is the creator's own.
 export default async function DashboardPage() {
   const viewer = await getViewer()
+  await keepMembersInMemberArea(viewer)
   if (!viewer) redirect('/sign-in?next=/dashboard')
   const theme = readThemeCookie((await cookies()).get(THEME_COOKIE)?.value)
   const [me, joined] = await Promise.all([creatorHome(viewer.id), myCampaigns(viewer.id)])

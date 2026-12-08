@@ -9,6 +9,7 @@ import { AppFrame } from '@/components/app-frame'
 import { AppHeading, panel } from '@/components/app-ui'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { reasonMessages } from '@/server/submissions'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 import { SubmissionsTable } from './submissions-table'
 
@@ -23,6 +24,7 @@ export default async function SubmissionsPage({
   searchParams: Promise<{ state?: string; open?: string }>
 }) {
   const viewer = await getViewer()
+  await keepMembersInMemberArea(viewer)
   if (!viewer) redirect('/sign-in?next=/submissions')
   const { state, open } = await searchParams
   const filter = CREATOR_FILTERS.find((f) => f.key === state)

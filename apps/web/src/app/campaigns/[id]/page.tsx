@@ -19,6 +19,7 @@ import { AppFrame } from '@/components/app-frame'
 import { LINK_CLASS, LinkedText } from '@/components/linked-text'
 import { LocalDateTime } from '@/components/local-time'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer, hasAccess } from '@/server/viewer'
 import { listAccounts } from '@mde/platforms'
 import { JoinPanel } from './join-panel'
@@ -61,6 +62,7 @@ const panel =
 export default async function CampaignPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   const viewer = await getViewer()
+  await keepMembersInMemberArea(viewer)
   const isStaff = hasAccess(viewer, 'staff')
   const d = db()
   const data = await getPublicCampaign(d, id, { includeUnpublished: isStaff })

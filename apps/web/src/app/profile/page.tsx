@@ -4,6 +4,8 @@ import { eq } from 'drizzle-orm'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { AppFrame } from '@/components/app-frame'
+import { MemberFrame } from '@/member/frame'
+import { isMemberOnly } from '@/server/member'
 import { AppHeading } from '@/components/app-ui'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { getViewer } from '@/server/viewer'
@@ -27,8 +29,10 @@ export default async function ProfilePage() {
     })
     .from(tables.users)
     .where(eq(tables.users.id, viewer.id))
-  return (
-    <AppFrame theme={theme} active="home" signedIn>
+  // A member who is not a clipper keeps the member menu here (owner, 2026-12-08).
+  const memberOnly = await isMemberOnly(viewer)
+  const body = (
+    <>
       <AppHeading title="Profile" lead="How staff and other creators see you." />
       <ProfileForms
         email={viewer.email}
@@ -37,6 +41,13 @@ export default async function ProfilePage() {
         image={u?.image ?? null}
         hasPassword={!!u?.hasPassword}
       />
+    </>
+  )
+  return memberOnly ? (
+    <MemberFrame active={'profile'}>{body}</MemberFrame>
+  ) : (
+    <AppFrame theme={theme} active="home" signedIn>
+      {body}
     </AppFrame>
   )
 }

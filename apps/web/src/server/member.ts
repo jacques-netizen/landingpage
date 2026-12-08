@@ -1,7 +1,8 @@
 import 'server-only'
 import { db, tables } from '@mde/db'
-import { eq } from 'drizzle-orm'
+import { eq, sql } from 'drizzle-orm'
 import { redirect } from 'next/navigation'
+import { cache } from 'react'
 import { getViewer, type Viewer } from './viewer'
 
 // Members (owner, 2026-12-06): a signed-in user with an active membership row, from Whop or granted by
@@ -33,4 +34,28 @@ export async function requireMember(next = '/member'): Promise<Member> {
   if (!membershipIsActive(membership) && !isStaff)
     redirect(next === '/member' ? '/join' : `/join?next=${encodeURIComponent(next)}`)
   return { viewer, membership, isStaff }
+}
+
+/**
+ * A member who is not a clipper sees only the member area (owner, 2026-12-08: a coaching student found
+ * the clipping screens confusing: "can his access be just only for that"). True for an active member
+ * who is not staff and has never joined a campaign or submitted a post; clippers who are also members
+ * keep both. Cached for the request.
+ */
+const memberOnlyById = cache(async (userId: string): Promise<boolean> => {
+  if (!membershipIsActive(await getMembership(userId))) return false
+  const [r] = await db().execute<{ clips: boolean }>(sql`
+    select (exists(select 1 from campaign_members where creator_id = ${userId})
+         or exists(select 1 from submissions where creator_id = ${userId})) as clips`)
+  return !r?.clips
+})
+
+export async function isMemberOnly(viewer: Viewer | null): Promise<boolean> {
+  if (!viewer || viewer.roles.length > 0) return false
+  return memberOnlyById(viewer.id)
+}
+
+/** On every clipper screen: a member who is not a clipper is sent to the member area instead. */
+export async function keepMembersInMemberArea(viewer: Viewer | null) {
+  if (await isMemberOnly(viewer)) redirect('/member')
 }

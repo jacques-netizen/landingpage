@@ -17,12 +17,13 @@ const MAIN: Item[] = [
   ['calls', 'Calls', '/member/calls'],
   ['coaching', 'Coaching', '/member/coaching'],
 ]
-const OTHER: Item[] = [
-  ['profile', 'Profile and password', '/profile'],
-  ['earn', 'Earn as a clipper', '/campaigns'],
-]
+// "Earn as a clipper" shows only to members who already clip (owner, 2026-12-08: a coaching student
+// found the clipping screens confusing); other members see the member area only.
+const PROFILE: Item = ['profile', 'Profile and password', '/profile']
+const EARN: Item = ['earn', 'Earn as a clipper', '/campaigns']
 
-function MemberMenu({ active }: { active: MemberSection | null }) {
+function MemberMenu({ active, clipper }: { active: MemberSection | 'profile' | null; clipper: boolean }) {
+  const OTHER = clipper ? [PROFILE, EARN] : [PROFILE]
   const link = ([key, label, href]: Item) => (
     <a
       key={key}
@@ -68,10 +69,13 @@ function MemberMenu({ active }: { active: MemberSection | null }) {
 export function MemberFrameView({
   theme,
   active,
+  clipper = false,
   children,
 }: {
   theme: ThemeName
-  active: MemberSection | null
+  active: MemberSection | 'profile' | null
+  /** The member also clips, so the menu links to the clipper app. */
+  clipper?: boolean
   children: ReactNode
 }) {
   return (
@@ -86,7 +90,7 @@ export function MemberFrameView({
           aria-label="Member menu"
           className="box-border flex w-[220px] flex-none flex-col gap-[6px] rounded-[26px] border border-solid border-[var(--t-hair)] bg-[var(--t-side)] px-4 py-[22px] max-sm:w-auto max-sm:flex-row max-sm:flex-wrap max-sm:rounded-[22px]"
         >
-          <MemberMenu active={active} />
+          <MemberMenu active={active} clipper={clipper} />
         </nav>
         <main className="min-w-0 flex-1">{children}</main>
       </div>

@@ -9,6 +9,7 @@ import { AppFrame } from '@/components/app-frame'
 import { AppHeading, panel, StatusDot } from '@/components/app-ui'
 import { LocalDateTime } from '@/components/local-time'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 import { googleCheck } from '@/server/google-check'
 import { youtubeLogin } from '@/server/youtube'
@@ -38,6 +39,7 @@ export default async function AccountsPage({
 }) {
   const { linked, error } = await searchParams
   const viewer = await getViewer()
+  await keepMembersInMemberArea(viewer)
   if (!viewer) redirect('/sign-in?next=/accounts')
   const theme = readThemeCookie((await cookies()).get(THEME_COOKIE)?.value)
   const [accounts, s] = await Promise.all([listAccounts(db(), viewer.id), getSettings(db())])

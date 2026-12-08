@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { BrowseView } from '@/designed/browse-view'
 import { browseChrome, loadCards, loadFeatured, loadPastCards } from '@/server/browse'
+import { keepMembersInMemberArea } from '@/server/member'
+import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
@@ -20,6 +22,8 @@ async function safely<T>(p: Promise<T>): Promise<T | null> {
 // The hero and the campaign list load separately: if the list fails, the screen shows the mockup's
 // error state inside the page, with the hero still in place.
 export default async function CampaignsPage() {
+  // A member who is not a clipper sees the member area only (owner, 2026-12-08).
+  await keepMembersInMemberArea(await getViewer())
   const [cards, featured, past, chrome] = await Promise.all([
     safely(loadCards()),
     safely(loadFeatured()),

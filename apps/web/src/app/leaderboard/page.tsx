@@ -5,6 +5,7 @@ import { AppFrame } from '@/components/app-frame'
 import { AppHeading, panel } from '@/components/app-ui'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { leaderboard } from '@/server/creator-home'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
@@ -16,6 +17,7 @@ const count = (n: number) => n.toLocaleString('en-US')
 // ranked by counted views on approved posts; a private profile shows without its name.
 export default async function LeaderboardPage() {
   const [viewer, jar] = await Promise.all([getViewer(), cookies()])
+  await keepMembersInMemberArea(viewer)
   const theme = readThemeCookie(jar.get(THEME_COOKIE)?.value)
   const rows = await leaderboard()
   const cell = 'border-0 border-t border-solid border-[var(--t-hair)] px-3 py-[14px] text-[13px]'

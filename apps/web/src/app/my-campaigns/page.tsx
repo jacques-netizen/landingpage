@@ -7,6 +7,7 @@ import { AppFrame } from '@/components/app-frame'
 import { AppHeading, panel, StatusDot } from '@/components/app-ui'
 import { readThemeCookie, THEME_COOKIE } from '@/designed/themes'
 import { myCampaigns } from '@/server/my-campaigns'
+import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
@@ -19,6 +20,7 @@ const ACTIVE = ['live', 'closing']
 // (01_PRODUCT.md 8.2). Not in the mockups, so it is built in the campaign page's style.
 export default async function MyCampaignsPage({ searchParams }: { searchParams: Promise<{ show?: string }> }) {
   const viewer = await getViewer()
+  await keepMembersInMemberArea(viewer)
   if (!viewer) redirect('/sign-in?next=/my-campaigns')
   const { show = 'active' } = await searchParams
   const theme = readThemeCookie((await cookies()).get(THEME_COOKIE)?.value)
