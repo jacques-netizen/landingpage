@@ -1,9 +1,9 @@
 'use client'
 
-import { Button, Field, Select, Textarea } from '@mde/ui'
-import { useActionState } from 'react'
+import { Button, Field, Input, Select, Textarea } from '@mde/ui'
+import { useActionState, useState } from 'react'
 import { Notice } from '../../_components/ui'
-import { notesAction, suspendAction, warnAction, type CreatorFormState } from './actions'
+import { banAction, notesAction, suspendAction, warnAction, type CreatorFormState } from './actions'
 
 export function WarnForm({ id, reasons }: { id: string; reasons: { value: string; label: string }[] }) {
   const [state, action, pending] = useActionState<CreatorFormState, FormData>(warnAction.bind(null, id), {})
@@ -82,5 +82,41 @@ export function NotesForm({ id, notes }: { id: string; notes: string | null }) {
         </Button>
       </div>
     </form>
+  )
+}
+
+/** Ban, at the top of the page (owner's team list, 2026-12-09). One click, then confirm; a reason is optional. */
+export function BanButton({ id, banned }: { id: string; banned: boolean }) {
+  const [state, action, pending] = useActionState<CreatorFormState, FormData>(banAction.bind(null, id), {})
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="mb-4 flex flex-col gap-3">
+      {state.error ? <Notice kind="bad">{state.error}</Notice> : null}
+      {state.ok ? <Notice kind="ok">{state.ok}</Notice> : null}
+      {!open ? (
+        <div>
+          <Button type="button" size="sm" variant={banned ? 'secondary' : 'destructive'} onClick={() => setOpen(true)}>
+            {banned ? 'Unban' : 'Ban'}
+          </Button>
+        </div>
+      ) : (
+        <form action={action} className="flex flex-wrap items-center gap-3">
+          <input type="hidden" name="intent" value={banned ? 'unban' : 'ban'} />
+          <Input
+            name="reason"
+            aria-label={banned ? 'Reason for unbanning (optional)' : 'Reason for the ban (optional)'}
+            placeholder="Reason (optional)"
+            maxLength={500}
+            className="h-10 min-w-[260px] flex-1 text-[13px]"
+          />
+          <Button type="submit" size="sm" variant={banned ? 'primary' : 'destructive'} loading={pending}>
+            {banned ? 'Confirm unban' : 'Confirm ban'}
+          </Button>
+          <Button type="button" size="sm" variant="secondary" onClick={() => setOpen(false)}>
+            Cancel
+          </Button>
+        </form>
+      )}
+    </div>
   )
 }

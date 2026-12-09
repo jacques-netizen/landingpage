@@ -71,3 +71,21 @@ export async function messageAction(id: string, _p: MessageState, form: FormData
     throw e
   }
 }
+
+/**
+ * Ban from the top of the clipper's page (owner's team list, 2026-12-09: "a ban option on a clipper's
+ * profile page, available as soon as the profile is opened"). A ban is a suspension: they cannot submit
+ * posts or withdraw. The reason is optional here. Admins only; audited.
+ */
+export async function banAction(id: string, _p: CreatorFormState, form: FormData): Promise<CreatorFormState> {
+  const viewer = await requireStaff('admin', `/admin/creators/${id}`)
+  const ban = form.get('intent') !== 'unban'
+  const reason =
+    String(form.get('reason') ?? '')
+      .slice(0, 500)
+      .trim() || (ban ? 'Banned by staff' : 'Unbanned by staff')
+  return run(async () => {
+    await setSuspended(db(), viewer.id, id, ban, reason)
+    return done(id, ban ? 'Banned. They cannot submit posts or withdraw.' : 'Unbanned.')
+  })
+}

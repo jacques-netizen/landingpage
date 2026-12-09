@@ -13,7 +13,8 @@ import { hasAccess } from '@/server/viewer'
 import { AdminPage } from '../../_components/ui'
 import { MessageForm } from '../../_components/message-form'
 import { messageAction } from './actions'
-import { NotesForm, SuspendForm, WarnForm } from './forms'
+import { invitees, referralSummary } from '@/server/referrals'
+import { BanButton, NotesForm, SuspendForm, WarnForm } from './forms'
 
 export const dynamic = 'force-dynamic'
 
@@ -50,12 +51,16 @@ export default async function CreatorPage({ params }: { params: Promise<{ id: st
   const now = new Date()
   const active = c.strikes.filter((w) => !w.expiresAt || w.expiresAt > now).length
   const suspended = c.user.status === 'suspended'
+  const [ref, invited] = await Promise.all([referralSummary(c.user.id), invitees(c.user.id)])
 
   return (
     <AdminPage
       title={c.user.username ? `@${c.user.username}` : (c.user.name ?? c.user.email)}
       lead={`${c.user.email}${c.user.discordUsername ? ` · Discord ${c.user.discordUsername}` : ''} · joined ${day(c.user.createdAt)} · ${suspended ? 'Suspended' : c.user.status === 'closed' ? 'Closed' : 'Active'}`}
     >
+      {viewer.roles.includes('admin') && c.user.status !== 'closed' ? (
+        <BanButton id={c.user.id} banned={suspended} />
+      ) : null}
       {c.user.image ? (
         <img
           src={c.user.image}
@@ -99,6 +104,26 @@ export default async function CreatorPage({ params }: { params: Promise<{ id: st
                 : 'Bank account'}
           .
         </p>
+      </Section>
+
+      <Section title="Referrals">
+        <p className="m-0 text-[13px]">
+          Invite code {ref.code} · {ref.invited} joined with it · {formatDollars(ref.earnedCents)} earned from invites
+          {ref.invitedBy
+            ? ` · invited by ${ref.invitedBy.username ? `@${ref.invitedBy.username}` : ref.invitedBy.email}`
+            : ''}
+          .
+        </p>
+        {invited.length ? (
+          <ul className="mt-2 mb-0 list-none p-0 text-[13px]">
+            {invited.map((u) => (
+              <li key={u.id} className="py-[2px]">
+                <a href={`/admin/creators/${u.id}`}>{u.username ? `@${u.username}` : u.email}</a>
+                {u.at ? ` · joined ${day(u.at)}` : ''}
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </Section>
 
       <Section title="Accounts">
