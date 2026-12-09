@@ -121,10 +121,11 @@ export function postUnreachableForReview(check: 6 | 7 | 9 | 10, c: CampaignRules
   return tags.length ? review(10, 'Required hashtag present', detail) : pass(10, 'Required hashtag present')
 }
 
-/** 4. The same post is not already in this campaign. */
-export function checkNotDuplicate(alreadySubmitted: boolean): CheckResult {
+/** 4. The same post is not already in this campaign, nor in another one (owner's team list, 2026-12-09). */
+export function checkNotDuplicate(alreadySubmitted: boolean, inOtherCampaign = false): CheckResult {
   const label = 'Not already in this campaign'
-  return alreadySubmitted ? fail(4, label, 'duplicate_post') : pass(4, label)
+  if (alreadySubmitted) return fail(4, label, 'duplicate_post')
+  return inOtherCampaign ? fail(4, label, 'post_in_other_campaign') : pass(4, label)
 }
 
 /** 5. The account has not reached the campaign's posts per account. */

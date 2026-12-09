@@ -6,6 +6,12 @@ export const REASON_CODES = [
   ['posted_after_end', 'Posted after end', 'The campaign had already closed.'],
   ['private_or_hidden_stats', 'Private or hidden stats', 'The post or its stats are not public.'],
   ['duplicate_post', 'Duplicate post', 'This post is already in the campaign.'],
+  // One post, one campaign (owner's team list, 2026-12-09).
+  [
+    'post_in_other_campaign',
+    'In another campaign',
+    'This post is already in another campaign. A post can only be in one.',
+  ],
   ['wrong_platform', 'Wrong platform', 'This platform is not allowed in this campaign.'],
   ['below_min_duration', 'Below minimum duration', 'The video is shorter than the minimum.'],
   ['missing_hashtag', 'Missing hashtag', 'A required hashtag is missing.'],

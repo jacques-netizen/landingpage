@@ -213,6 +213,25 @@ describe('submitting a post', () => {
     expect(twice.checks.at(-1)).toMatchObject({ check: 4, reason: 'duplicate_post' })
   })
 
+  // Owner's team list (2026-12-09): the same video was counted on two Wyde campaigns. One post can only
+  // be in one campaign; once it is rejected there, it can be submitted elsewhere.
+  it('refuses a post that is already in another campaign', async () => {
+    const a = await liveCampaign()
+    const b = await liveCampaign()
+    const me = await creatorIn(a.id)
+    await joinCampaign(db, me.id, b.id)
+    const p = post()
+    script(p.pid, { ...p.data, authorPlatformUserId: me.account.platformUserId })
+    const first = await submitPost(db, { creatorId: me.id, campaignId: a.id, postUrl: p.url }, deps())
+    expect(first.outcome).toBe('needs_review')
+    const second = await submitPost(db, { creatorId: me.id, campaignId: b.id, postUrl: p.url }, deps())
+    expect(second.outcome).toBe('not_submitted')
+    expect(second.checks.at(-1)).toMatchObject({ check: 4, reason: 'post_in_other_campaign' })
+    await db.update(tables.submissions).set({ state: 'rejected' }).where(eq(tables.submissions.id, first.submissionId!))
+    const third = await submitPost(db, { creatorId: me.id, campaignId: b.id, postUrl: p.url }, deps())
+    expect(third.outcome).toBe('needs_review')
+  })
+
   it('counts posts per account and stops at the limit', async () => {
     const c = await liveCampaign({ maxPostsPerAccount: '1' })
     const me = await creatorIn(c.id)

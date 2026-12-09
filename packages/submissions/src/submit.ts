@@ -181,7 +181,20 @@ export async function submitPost(db: Db, input: SubmitInput, deps: SubmitDeps): 
   const s = await getSettings(db)
   const failedAt = () => checks.find((r) => r.status === 'fail')
   if (author.result.status !== 'fail') {
-    checks.push(checkNotDuplicate(!!existing && !retry))
+    // The same video in another campaign, still counted there (owner's team list, 2026-12-09).
+    const [elsewhere] = await db
+      .select({ id: submissions.id })
+      .from(submissions)
+      .where(
+        and(
+          ne(submissions.campaignId, c.id),
+          eq(submissions.platform, platform),
+          eq(submissions.platformPostId, parsed.platformPostId),
+          notInArray(submissions.state, NOT_COUNTED),
+        ),
+      )
+      .limit(1)
+    checks.push(checkNotDuplicate(!!existing && !retry, !!elsewhere))
     if (checks.at(-1)!.status === 'fail') return stop()
     const [{ n }] = (await db
       .select({ n: sql<number>`count(*)::int` })

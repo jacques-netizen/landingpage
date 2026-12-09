@@ -567,6 +567,8 @@ export default async function CampaignAdminPage({
                     stateLabel: CREATOR_STATE[p.state]?.label ?? p.state,
                     bucket: p.bucket,
                     needsVerification: p.needsVerification,
+                    notLive: p.notLive,
+                    alsoIn: p.alsoIn,
                     submittedAt: p.submittedAt.toISOString(),
                   }))}
                 />

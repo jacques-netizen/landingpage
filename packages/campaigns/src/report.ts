@@ -133,8 +133,11 @@ export async function campaignReport(db: DbOrTx, campaignId: string, q: ReportQu
   const toTs = `${toDay}T23:59:59.999Z`
 
   // Rejected and removed posts never appear on the client's report (owner request, 2026-10-17).
+  // A post the platform reports as deleted or private (missing_since set) is left out while it is not live
+  // (owner's team list, 2026-12-09: "dead posts still count"); it comes back if it reappears, and is
+  // removed for good after the grace period.
   const inRange = sql`s.campaign_id = ${campaignId} and s.submitted_at >= ${fromTs}::timestamptz and s.submitted_at <= ${toTs}::timestamptz
-    and s.state not in (${list(REJECTED)})`
+    and s.state not in (${list(REJECTED)}) and s.missing_since is null`
   // What a post was paid outside the platform: its own amount plus the campaign's flat fee per approved post.
   const outside = sql`(s.outside_paid_cents + case when s.state in (${list(APPROVED)}) then ${c.postFeeCents}::bigint else 0 end)`
   // A campaign paid per post outside the platform (owner, 2026-11-02: the Billboard campaign, "$10 a post

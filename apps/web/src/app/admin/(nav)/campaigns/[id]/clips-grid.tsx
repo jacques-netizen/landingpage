@@ -30,6 +30,8 @@ export type ClipTile = {
   stateLabel: string
   bucket: 'approved' | 'pending' | 'rejected'
   needsVerification: boolean
+  notLive?: boolean
+  alsoIn?: string | null
   submittedAt: string
 }
 
@@ -73,6 +75,12 @@ export function ClipsGrid({
                 {unavailable.has(c.id) ? <UnavailableBadge /> : null}
                 {c.needsVerification ? (
                   <span className="text-[10px] font-medium text-pending">Needs verification</span>
+                ) : null}
+                {c.notLive ? <span className="text-[10px] font-medium text-bad">Not live on the platform</span> : null}
+                {c.alsoIn ? (
+                  <span className="text-[10px] font-medium text-bad" title={c.alsoIn}>
+                    Also in {c.alsoIn}
+                  </span>
                 ) : null}
               </div>
             </div>

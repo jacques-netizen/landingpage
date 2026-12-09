@@ -155,6 +155,10 @@ export type ClipRow = {
   submittedAt: Date
   postedAt: Date | null
   needsVerification: boolean
+  /** The platform reports the post as deleted or private (owner's team list, 2026-12-09). */
+  notLive: boolean
+  /** Another campaign this same video is in, still counted there. */
+  alsoIn: string | null
 }
 
 /** Every clip in the campaign for the grid, filtered and sorted from the page's address. */
@@ -188,8 +192,13 @@ export async function campaignClips(campaignId: string, f: ClipFilters = {}): Pr
     likes: string | null
     comments: string | null
     checked_at: Date | null
+    missing_since: Date | null
+    also_in: string | null
   }>(sql`
-    select s.id, s.state, s.platform, s.platform_post_id, s.post_url, s.video_url, s.thumbnail_url,
+    select s.id, s.state, s.platform, s.platform_post_id, s.post_url, s.video_url, s.thumbnail_url, s.missing_since,
+      (select c2.title from submissions x join campaigns c2 on c2.id = x.campaign_id
+        where x.platform = s.platform and x.platform_post_id = s.platform_post_id and x.campaign_id <> s.campaign_id
+          and x.state not in ('rejected', 'rejected_auto', 'removed') limit 1) as also_in,
       ${shownViews('s')} as latest_views, s.counted_views, s.verified_views, s.earned_cents, s.submitted_at, s.published_at,
       s.creator_id, u.email, coalesce(u.username, u.display_name) as name, a.handle,
       v.likes, v.comments, v.taken_at as checked_at
@@ -242,6 +251,8 @@ export async function campaignClips(campaignId: string, f: ClipFilters = {}): Pr
     postedAt: r.published_at ? new Date(r.published_at) : null,
     needsVerification:
       isInstagramPost(r.platform, r.post_url) && n(r.verified_views) === 0 && APPROVED.includes(r.state as never),
+    notLive: !!r.missing_since,
+    alsoIn: r.also_in,
   }))
 }
 
