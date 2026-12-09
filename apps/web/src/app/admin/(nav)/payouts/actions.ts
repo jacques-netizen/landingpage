@@ -28,7 +28,7 @@ export async function payoutAction(id: string, _prev: PayoutState, form: FormDat
   // Two steps (owner, 2026-12-02): the team approves; only the owner gives the final approval that sends
   // the money (paying through Whop, or marking it sent). Checked here on the server, not only in the page.
   const final = isFinalApprover(viewer)
-  const PAYS = ['whop-pay', 'paid']
+  const PAYS = ['whop-pay', 'paid', 'mark-paid']
   if (PAYS.includes(what) && !final)
     return { error: `Only the final approver (${maskedApprover() ?? 'the owner'}) can send a payout.` }
   try {
@@ -107,6 +107,41 @@ export async function payoutAction(id: string, _prev: PayoutState, form: FormDat
       })
       revalidatePath('/admin/payouts')
       return { ok: 'Marked as sent. The creator now sees Sent and was told.' }
+    }
+    // Payout controls (owner's team list, 2026-12-09), per withdrawal:
+    // "Set to $0" cancels it: nothing is paid and the full amount goes back to the clipper's available
+    // balance (the reason is optional). "Mark as paid" records it as paid without sending anything, for
+    // money staff already sent another way; it is a final approval, so only the final approver can.
+    if (what === 'zero') {
+      const reason =
+        String(form.get('reason') ?? '')
+          .trim()
+          .slice(0, 200) || 'Set to $0 by staff'
+      await markWithdrawalFailed(store, { withdrawalId: id, reason, actorId: viewer.id })
+      await notify(d, w.creatorId, 'withdrawal_status', {
+        title: 'Your withdrawal was returned to your balance',
+        body: `${formatDollars(w.amountCents)} is back in your available balance.${reason === 'Set to $0 by staff' ? '' : ` Reason: ${reason}`}`,
+        link: '/wallet',
+      })
+      revalidatePath('/admin/payouts')
+      return { ok: 'Set to $0. Nothing is paid and the amount is back in the clipper’s available balance.' }
+    }
+    if (what === 'mark-paid') {
+      if (w.status === 'requested') await approveWithdrawal(store, { withdrawalId: id, actorId: viewer.id })
+      if (w.status === 'sent' && w.method === 'whop')
+        return { error: 'This one was sent through Whop already. Use Check with Whop to confirm it.' }
+      await markWithdrawalPaid(store, {
+        withdrawalId: id,
+        partnerReference: 'marked paid by staff',
+        actorId: viewer.id,
+      })
+      await notify(d, w.creatorId, 'withdrawal_status', {
+        title: 'Your withdrawal was sent',
+        body: `${amount} was paid to you.`,
+        link: '/wallet',
+      })
+      revalidatePath('/admin/payouts')
+      return { ok: 'Marked as paid. The clipper now sees it as paid and was told.' }
     }
     if (what === 'reject') {
       const reason = String(form.get('reason') ?? '').trim()

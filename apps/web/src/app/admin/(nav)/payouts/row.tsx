@@ -192,6 +192,30 @@ export function PayoutRow(p: {
               ) : null}
             </form>
           )}
+          {/* Payout controls (owner's team list, 2026-12-09): set to $0 (cancel, money back to the clipper)
+              and, for the final approver, mark as paid without sending anything. */}
+          {p.status !== 'sent' || p.kind !== 'whop' ? (
+            <div className="flex flex-wrap items-center gap-3 border-0 border-t border-solid border-line pt-3">
+              <form action={action}>
+                <input type="hidden" name="action" value="zero" />
+                <Button type="submit" size="sm" variant="secondary" loading={pending}>
+                  Set to $0
+                </Button>
+              </form>
+              {p.final ? (
+                <form action={action}>
+                  <input type="hidden" name="action" value="mark-paid" />
+                  <Button type="submit" size="sm" variant="secondary" loading={pending}>
+                    Mark as paid
+                  </Button>
+                </form>
+              ) : null}
+              <span className="text-[12px] text-muted-2">
+                Set to $0 pays nothing and returns the amount to the clipper.
+                {p.final ? ' Mark as paid records it as paid without sending money.' : ''}
+              </span>
+            </div>
+          ) : null}
           {rejecting ? (
             <form action={action} className="flex flex-wrap items-center gap-3">
               <input type="hidden" name="action" value="reject" />
