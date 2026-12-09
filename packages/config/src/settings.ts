@@ -39,6 +39,10 @@ export const settingsSchema = z.object({
   member_price_cents: z.number().int().positive(),
   member_campaign_min_cents: z.number().int().positive(),
   member_campaign_fee_bps: z.number().int().min(0).max(10000),
+  // Referrals (owner, 2026-12-09): the share of an invitee's released earnings that goes to their inviter,
+  // for posts submitted within referral_days of joining. Taken from the invitee.
+  referral_bps: z.number().int().min(0).max(5000),
+  referral_days: z.number().int().min(0).max(3650),
 })
 
 export type Settings = z.infer<typeof settingsSchema>
@@ -76,4 +80,7 @@ export const SETTINGS_DEFAULTS: Settings = {
   member_price_cents: 5000,
   member_campaign_min_cents: 50000,
   member_campaign_fee_bps: 2000,
+  // 5% is the example figure the owner picked (2026-12-09, "taken from the invitee", first 90 days).
+  referral_bps: 500,
+  referral_days: 90,
 }

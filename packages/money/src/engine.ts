@@ -305,7 +305,7 @@ export async function releaseEarnings(store: MoneyStore, i: { submissionId: stri
   return store.transaction(async (tx) => {
     const s = await tx.submission(i.submissionId, true)
     if (!s) throw new MoneyError('not_found', 'No such submission')
-    if (s.state === 'paid_out') return { releasedCents: 0, alreadyReleased: true }
+    if (s.state === 'paid_out') return { releasedCents: 0, alreadyReleased: true, referralCents: 0 }
     if (s.state !== 'final') throw new MoneyError('not_releasable', 'Only final submissions can be released')
     if (await tx.hasOpenFlagOrAppeal(s.id))
       throw new MoneyError('not_releasable', 'An open flag or appeal holds this release')
@@ -329,7 +329,37 @@ export async function releaseEarnings(store: MoneyStore, i: { submissionId: stri
         ],
       )
     await tx.setSubmission(s.id, { state: 'paid_out' })
-    return { releasedCents: s.earnedCents, alreadyReleased: false }
+    // Referral share (owner, 2026-12-09): taken from the invitee's released earnings for posts submitted
+    // within the referral window of joining, and moved to the inviter's available balance. Rounded down;
+    // its own idempotency key, so a release run twice never pays it twice.
+    let referralCents = 0
+    const ref = s.earnedCents > 0 ? await tx.referral(s.creatorId) : null
+    if (ref && s.submittedAt && s.submittedAt.getTime() <= ref.referredAt.getTime() + ref.days * 86_400_000) {
+      const share = Math.floor((s.earnedCents * ref.bps) / 10_000)
+      if (share > 0) {
+        const [fromId, toId] = await tx.lockAccounts([
+          account.available(s.creatorId),
+          account.available(ref.referrerId),
+        ])
+        const r = await post(
+          tx,
+          {
+            kind: 'referral_share',
+            idempotencyKey: `referral:${s.id}`,
+            campaignId: s.campaignId,
+            submissionId: s.id,
+            creatorId: s.creatorId,
+            memo: `Referral share to ${ref.referrerId}`,
+          },
+          [
+            { id: fromId!, amountCents: -share },
+            { id: toId!, amountCents: share },
+          ],
+        )
+        if (r.created) referralCents = share
+      }
+    }
+    return { releasedCents: s.earnedCents, alreadyReleased: false, referralCents }
   })
 }
 

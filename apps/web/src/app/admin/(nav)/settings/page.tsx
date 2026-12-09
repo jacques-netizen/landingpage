@@ -4,7 +4,7 @@ import { EmptyState } from '@mde/ui'
 import { requireStaff } from '@/server/guard'
 import { AdminPage } from '../_components/ui'
 import { bpsToPercent, priceLabel } from '@/member/progress'
-import { MemberSettingsForm } from './member-settings'
+import { MemberSettingsForm, ReferralSettingsForm } from './member-settings'
 import { ReasonCodeRow } from './reason-code-row'
 
 export const dynamic = 'force-dynamic'
@@ -53,6 +53,16 @@ export default async function SettingsPage() {
           min={priceLabel(s.member_campaign_min_cents).slice(1)}
           fee={bpsToPercent(s.member_campaign_fee_bps)}
         />
+      </section>
+      <section aria-labelledby="referrals" className="mt-12">
+        <h2 id="referrals" className="m-0 font-app text-[16px] font-semibold">
+          Referrals
+        </h2>
+        <p className="mt-1 mb-4 max-w-[640px] text-[13px] text-muted-2">
+          Each clipper has an invite link on their profile. For the days set here after someone joins with it, the
+          inviter gets this share of what the new clipper earns, taken from the new clipper's released earnings.
+        </p>
+        <ReferralSettingsForm share={bpsToPercent(s.referral_bps)} days={String(s.referral_days)} />
       </section>
     </AdminPage>
   )

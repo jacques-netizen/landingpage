@@ -149,6 +149,11 @@ export function createMemoryStore() {
       async setWithdrawal(id, patch) {
         s.withdrawals[id]!.status = patch.status
       },
+      // The in-memory store (property tests) has no referrals.
+      async referral() {
+        return null
+      },
+
       async feeSettings() {
         return { ...s.fees }
       },

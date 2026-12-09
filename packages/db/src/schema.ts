@@ -67,6 +67,10 @@ export const users = pgTable(
     notifyNewCampaigns: boolean('notify_new_campaigns').notNull().default(true),
     // Staff only (owner, 2026-11-10): finance and admins hear when a clipper adds or changes a payout method.
     notifyPayoutChanges: boolean('notify_payout_changes').notNull().default(true),
+    // Referrals (owner, 2026-12-09): the creator's own invite code, and who invited them and when.
+    referralCode: citext('referral_code').unique(),
+    referredBy: uuid('referred_by'),
+    referredAt: tz('referred_at'),
     ...timestamps,
   },
   () => [check('users_status_check', inList('status', USER_STATUSES))],

@@ -3,7 +3,11 @@ import { db, tables } from '@mde/db'
 import { eq } from 'drizzle-orm'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
+import { env } from '@mde/config'
+import { formatDollars } from '@mde/money/dollars'
 import { AppFrame } from '@/components/app-frame'
+import { referralSummary } from '@/server/referrals'
+import { ReferralPanel } from './referral-panel'
 import { MemberFrame } from '@/member/frame'
 import { isMemberOnly } from '@/server/member'
 import { AppHeading } from '@/components/app-ui'
@@ -31,6 +35,8 @@ export default async function ProfilePage() {
     .where(eq(tables.users.id, viewer.id))
   // A member who is not a clipper keeps the member menu here (owner, 2026-12-08).
   const memberOnly = await isMemberOnly(viewer)
+  const ref = memberOnly ? null : await referralSummary(viewer.id)
+  const day = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' })
   const body = (
     <>
       <AppHeading title="Profile" lead="How staff and other creators see you." />
@@ -41,6 +47,17 @@ export default async function ProfilePage() {
         image={u?.image ?? null}
         hasPassword={!!u?.hasPassword}
       />
+      {ref ? (
+        <ReferralPanel
+          link={`${env().APP_URL.replace(/\/$/, '')}/invite/${ref.code}`}
+          invited={ref.invited}
+          earned={formatDollars(ref.earnedCents)}
+          sharePercent={ref.sharePercent}
+          days={ref.days}
+          invitedBy={ref.invitedBy ? (ref.invitedBy.username ? `@${ref.invitedBy.username}` : 'another clipper') : null}
+          inWindowUntil={ref.inWindowUntil && ref.inWindowUntil > new Date() ? day.format(ref.inWindowUntil) : null}
+        />
+      ) : null}
     </>
   )
   return memberOnly ? (

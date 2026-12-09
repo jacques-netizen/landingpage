@@ -16,6 +16,7 @@ import {
   sendSignInCode,
   trustThisDevice,
 } from '@/server/devices'
+import { recordReferral, REFERRAL_COOKIE } from '@/server/referrals'
 import { EmailSendError, escapeHtml, recentEmailFailure, sendEmail } from '@/server/email'
 import {
   hashPassword,
@@ -121,6 +122,10 @@ async function signUp(
           fields: { email: 'There is already an account with this email. Sign in instead.' },
           ...keep,
         }
+  // Invited through a creator's link (owner, 2026-12-09): record who invited this account.
+  await recordReferral(created.id, (await cookies()).get(REFERRAL_COOKIE)?.value).catch((err) =>
+    console.error(JSON.stringify({ level: 'error', msg: 'referral not recorded', err: String(err) })),
+  )
   // The device that created the account is trusted, so the next password sign in here needs no code.
   await trustThisDevice(created.id)
   await startSessionFor(created.id)

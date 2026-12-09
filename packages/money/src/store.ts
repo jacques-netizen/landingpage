@@ -52,6 +52,7 @@ export type TransactionKind =
   | 'campaign_budget_changed'
   | 'service_fee_adjusted'
   | 'manual_adjustment'
+  | 'referral_share'
 
 export type NewTransaction = {
   kind: TransactionKind
@@ -92,6 +93,7 @@ export type SubmissionMoney = {
   countedViews: number
   earnedCents: number
   rateCentsPer1000Locked: number
+  submittedAt?: Date
 }
 
 export type WithdrawalMoney = {
@@ -148,6 +150,8 @@ export interface MoneyTx {
     patch: { status: string; partnerReference?: string | null; failureReason?: string | null },
   ): Promise<void>
   feeSettings(): Promise<WithdrawalFeeSettings>
+  /** Who invited a creator and when, with the referral share settings (owner, 2026-12-09). */
+  referral(creatorId: string): Promise<{ referrerId: string; referredAt: Date; bps: number; days: number } | null>
 
   audit(e: AuditEntry): Promise<void>
 }

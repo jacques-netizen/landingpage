@@ -125,6 +125,7 @@ function pgTx(tx: Tx): MoneyTx {
           countedViews: tables.submissions.countedViews,
           earnedCents: tables.submissions.earnedCents,
           rateCentsPer1000Locked: tables.submissions.rateCentsPer1000Locked,
+          submittedAt: tables.submissions.submittedAt,
         })
         .from(tables.submissions)
         .where(eq(tables.submissions.id, id))
@@ -208,6 +209,16 @@ function pgTx(tx: Tx): MoneyTx {
 
     async setWithdrawal(id, patch) {
       await tx.update(tables.withdrawals).set(patch).where(eq(tables.withdrawals.id, id))
+    },
+
+    async referral(creatorId) {
+      const [u] = await tx
+        .select({ by: tables.users.referredBy, at: tables.users.referredAt })
+        .from(tables.users)
+        .where(eq(tables.users.id, creatorId))
+      if (!u?.by || !u.at || u.by === creatorId) return null
+      const s = await getSettings(tx)
+      return { referrerId: u.by, referredAt: u.at, bps: s.referral_bps, days: s.referral_days }
     },
 
     async feeSettings() {

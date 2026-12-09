@@ -36,3 +36,27 @@ export async function saveMemberSettingsAction(
   revalidatePath('/admin/settings')
   return { ok: 'Saved.' }
 }
+
+/**
+ * Admin only: the referral share (owner, 2026-12-09): the percent of an invitee's released earnings that
+ * goes to their inviter, at most 50%, and for how many days after joining. Audited by updateSetting.
+ */
+export async function saveReferralSettingsAction(
+  _prev: MemberSettingsState,
+  form: FormData,
+): Promise<MemberSettingsState> {
+  const viewer = await requireStaff('admin', '/admin/settings')
+  if (!(await rateLimit(`referral-settings:${viewer.id}`, 120, 3600)))
+    return { error: 'Too many changes in a short time. Wait a moment and try again.' }
+  const share = percentToBps(String(form.get('share') ?? ''))
+  if (share === null || share > 5000) return { error: 'Enter the referral share as a percentage from 0 to 50, like 5.' }
+  const daysText = String(form.get('days') ?? '').trim()
+  if (!/^\d{1,4}$/.test(daysText) || Number(daysText) > 3650)
+    return { error: 'Enter the number of days as a whole number, like 90.' }
+  const d = db()
+  const now = await getSettings(d)
+  if (now.referral_bps !== share) await updateSetting(d, viewer.id, 'referral_bps', share)
+  if (now.referral_days !== Number(daysText)) await updateSetting(d, viewer.id, 'referral_days', Number(daysText))
+  revalidatePath('/admin/settings')
+  return { ok: 'Saved. Applies to earnings released from now on.' }
+}
