@@ -3,10 +3,11 @@ import { and, desc, eq } from 'drizzle-orm'
 import { afterAll, describe, expect, it } from 'vitest'
 import {
   activeStrikes,
-  answerInfo,
   addBusinessDays,
+  answerInfo,
   approve,
   clearFlag,
+  deleteAppeal,
   deleteSubmission,
   expireStrikes,
   issueWarning,
@@ -101,16 +102,30 @@ describe('reviewer decisions', () => {
     await expect(answerInfo(db, t.creator, t.id, 'Again')).rejects.toMatchObject({ code: 'wrong_state' })
   })
 
-  it('clearing a flag needs a note and puts the post back where it was', async () => {
+  // Owner's team list (2026-12-09): a flagged post can be approved, and a flag cleared, without a reason.
+  it('clearing a flag needs no note and puts the post back where it was', async () => {
     const t = await postInReview()
     await approve(db, t.staffId, t.id)
     t.views(2_000, { authorPlatformUserId: 'someone-else' })
     await t.check(2)
     expect((await t.sub()).state).toBe('flagged')
     const [flag] = await db.select().from(tables.fraudFlags).where(eq(tables.fraudFlags.submissionId, t.id))
-    await expect(clearFlag(db, t.staffId, flag!.id, ' ')).rejects.toMatchObject({ code: 'note_required' })
-    await clearFlag(db, t.staffId, flag!.id, 'Same creator, account renamed.')
+    await clearFlag(db, t.staffId, flag!.id, ' ')
     expect((await t.sub()).state).toBe('earning')
+    const [after] = await db.select().from(tables.fraudFlags).where(eq(tables.fraudFlags.id, flag!.id))
+    expect(after!.status).toBe('cleared')
+  })
+
+  it('approving a flagged post needs no note and clears its flags', async () => {
+    const t = await postInReview()
+    await approve(db, t.staffId, t.id)
+    t.views(2_000, { authorPlatformUserId: 'someone-else' })
+    await t.check(2)
+    expect((await t.sub()).state).toBe('flagged')
+    await approve(db, t.staffId, t.id)
+    const flags = await db.select().from(tables.fraudFlags).where(eq(tables.fraudFlags.submissionId, t.id))
+    expect(flags.every((f) => f.status === 'cleared')).toBe(true)
+    expect(['approved', 'earning']).toContain((await t.sub()).state)
   })
 
   it('rejecting a post with a view jump confirms the flag and issues a strike', async () => {
@@ -256,6 +271,20 @@ describe('appeals', () => {
     await expect(resolveAppeal(db, t.staffId, a.id, { outcome: 'overturned', reply: 'x' })).rejects.toMatchObject({
       code: 'wrong_state',
     })
+  })
+
+  // Owner's team list (2026-12-09): staff can delete an appeal. An open one puts the post back as it was.
+  it('deleting an appeal removes it and puts the post of an open one back as it was', async () => {
+    const t = await postInReview()
+    await reject(db, t.staffId, t.id, { reasonCode: 'brand_unsafe' })
+    const a = await openAppeal(db, t.creator, t.id, { message: 'Please look again.' })
+    expect((await t.sub()).state).toBe('appealed')
+    await deleteAppeal(db, t.staffId, a.id)
+    expect((await t.sub()).state).toBe('rejected')
+    expect(await db.select().from(tables.appeals).where(eq(tables.appeals.id, a.id))).toHaveLength(0)
+    const audit = await db.select().from(tables.auditLog).where(eq(tables.auditLog.entityId, a.id))
+    expect(audit.some((r) => r.action === 'appeal.delete')).toBe(true)
+    await expect(deleteAppeal(db, t.staffId, a.id)).rejects.toMatchObject({ code: 'not_found' })
   })
 
   it('only the creator can appeal, and only rejected or removed posts', async () => {

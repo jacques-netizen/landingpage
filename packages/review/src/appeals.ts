@@ -112,3 +112,33 @@ export async function resolveAppeal(
     return { outcome: input.outcome, strikesCleared: cleared }
   })
 }
+
+/**
+ * Delete an appeal (owner's team list, 2026-12-09: "an option to delete appeals"). An open appeal's post
+ * goes back to the state it had before the appeal, with no reply sent; an answered one is removed and its
+ * outcome stays as decided. Admins only (checked by the caller). Audited with the appeal's content.
+ */
+export async function deleteAppeal(db: Db, staffId: string, appealId: string) {
+  return db.transaction(async (tx) => {
+    const [a] = await tx.select().from(appeals).where(eq(appeals.id, appealId)).for('update')
+    if (!a) throw new ReviewError('not_found', 'This appeal does not exist.')
+    if (a.status === 'open') {
+      const [s] = await tx.select().from(submissions).where(eq(submissions.id, a.submissionId)).for('update')
+      if (s?.state === 'appealed')
+        await tx
+          .update(submissions)
+          .set({ state: a.previousState ?? 'rejected' })
+          .where(eq(submissions.id, s.id))
+    }
+    await tx.delete(appeals).where(eq(appeals.id, a.id))
+    await writeAudit(tx, {
+      actorId: staffId,
+      action: 'appeal.delete',
+      entity: 'appeal',
+      entityId: a.id,
+      before: { status: a.status, submissionId: a.submissionId, creatorId: a.creatorId, message: a.message },
+      after: null,
+    })
+    return { submissionId: a.submissionId }
+  })
+}

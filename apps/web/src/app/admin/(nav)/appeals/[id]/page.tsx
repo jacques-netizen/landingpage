@@ -4,6 +4,7 @@ import { asc, eq } from 'drizzle-orm'
 import { notFound } from 'next/navigation'
 import { appealById, dueSoon } from '@/server/appeals'
 import { requireStaff } from '@/server/guard'
+import { DeleteButton } from '../../_components/delete-button'
 import { AdminPage, LinkButton } from '../../_components/ui'
 import { ResolveForm } from './form'
 
@@ -15,7 +16,7 @@ const when = (d: Date) => d.toISOString().replace('T', ' ').slice(0, 16) + ' UTC
 // a reply (01_PRODUCT.md 8.4, 03_SYSTEMS.md section 7).
 export default async function AppealPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  await requireStaff('staff', `/admin/appeals/${id}`)
+  const viewer = await requireStaff('staff', `/admin/appeals/${id}`)
   if (!/^[0-9a-f-]{36}$/i.test(id)) notFound()
   const a = await appealById(id)
   if (!a) notFound()
@@ -41,6 +42,7 @@ export default async function AppealPage({ params }: { params: Promise<{ id: str
           <LinkButton href={`/admin/submissions/${a.submissionId}`} variant="secondary">
             Post detail
           </LinkButton>
+          {viewer.roles.includes('admin') ? <DeleteButton kind="appeal" id={a.id} /> : null}
         </>
       }
     >

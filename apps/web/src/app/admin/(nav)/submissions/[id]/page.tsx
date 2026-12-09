@@ -5,6 +5,7 @@ import { LineChart, StatusBadge } from '@mde/ui'
 import { asc, eq } from 'drizzle-orm'
 import { notFound } from 'next/navigation'
 import { requireStaff } from '@/server/guard'
+import { DeleteButton } from '../../_components/delete-button'
 import { AdminPage, LinkButton } from '../../_components/ui'
 import { ClearFlag, DecisionForm } from './forms'
 
@@ -25,7 +26,7 @@ const FLAG_LABEL: Record<string, string> = {
 // flags, previous decisions, reason picker and note. Not in the mockups; staff screen style.
 export default async function SubmissionAdminPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  await requireStaff('staff', `/admin/submissions/${id}`)
+  const viewer = await requireStaff('staff', `/admin/submissions/${id}`)
   if (!/^[0-9a-f-]{36}$/i.test(id)) notFound()
   const d = db()
   const [row] = await d
@@ -82,9 +83,14 @@ export default async function SubmissionAdminPage({ params }: { params: Promise<
       title="Post detail"
       lead={`${row.campaign} · ${row.name ?? row.email} · submitted ${when(s.submittedAt)}`}
       actions={
-        <LinkButton href={s.postUrl} variant="secondary">
-          Open post
-        </LinkButton>
+        <>
+          <LinkButton href={s.postUrl} variant="secondary">
+            Open post
+          </LinkButton>
+          {viewer.roles.includes('admin') && s.state !== 'paid_out' ? (
+            <DeleteButton kind="submission" id={s.id} />
+          ) : null}
+        </>
       }
     >
       <dl className="m-0 grid grid-cols-4 gap-8 border-0 border-y border-solid border-line py-6">
