@@ -9,6 +9,16 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-09
+
+- Test the team to-do features end to end and record decisions · Requested by: owner · Made by: Claude Code session …oZc8T8 · 906940d
+- Fix view counts: one campaign per post, hide dead posts from reports · Requested by: owner · Made by: Claude Code session …oZc8T8 · 4c3a216
+- Let admins delete appeals and submissions · Requested by: owner · Made by: Claude Code session …oZc8T8 · ed3d13d
+- Approve flagged posts without a reason · Requested by: owner · Made by: Claude Code session …oZc8T8 · 577baac
+- Add Set to $0 and Mark as paid to payouts · Requested by: owner · Made by: Claude Code session …oZc8T8 · 8ca89f1
+- Let admins ban and unban a clipper from their page · Requested by: owner · Made by: Claude Code session …oZc8T8 · de8b758
+- Add referral links with a share for the inviter · Requested by: owner · Made by: Claude Code session …oZc8T8 · 3a37fad
+
 ## 2026-12-08
 
 - Max spend: a stop below a campaign's budget that staff set on the campaign page · Requested by: owner · Made by: Claude Code session …oZc8T8 · c446034
