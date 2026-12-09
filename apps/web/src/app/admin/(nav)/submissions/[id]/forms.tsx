@@ -68,8 +68,8 @@ export function ClearFlag({ id, flagId }: { id: string; flagId: string }) {
     <form action={action} className="mt-2 flex items-start gap-2">
       <input
         name="note"
-        aria-label="Why this flag is cleared"
-        placeholder="Why it is fine"
+        aria-label="Why this flag is cleared (optional)"
+        placeholder="Why it is fine (optional)"
         className="h-9 flex-1 rounded-input border border-solid border-sand bg-field px-3 font-sans text-[13px]"
       />
       <Button type="submit" size="sm" variant="secondary" loading={pending}>

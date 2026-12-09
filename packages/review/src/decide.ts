@@ -60,9 +60,9 @@ export async function approve(db: Db, reviewerId: string, id: string, opts: { no
     const reversal = REVERSIBLE.includes(s.state)
     if (!APPROVABLE.includes(s.state) && !reversal)
       throw new ReviewError('wrong_state', `A post that is ${s.state.replace('_', ' ')} cannot be approved here.`)
+    // Approving clears the post's open flags; a note is optional (owner's team list, 2026-12-09:
+    // "allow approving a flagged post without having to state a reason"). The approval is audited either way.
     const flags = await openFlags(tx, id)
-    if (flags.length && !note)
-      throw new ReviewError('note_required', 'Add a note to clear the open flags on this post.')
     for (const f of flags)
       await tx
         .update(fraudFlags)
@@ -234,8 +234,8 @@ export async function answerInfo(db: Db, creatorId: string, id: string, reply: s
 
 /** Clear one flag with a note. When none are left open, the post goes back to where it was. */
 export async function clearFlag(db: Db, reviewerId: string, flagId: string, note: string) {
-  const text = note.trim()
-  if (!text) throw new ReviewError('note_required', 'Add a note to clear this flag.')
+  // A note is optional (owner's team list, 2026-12-09); clearing is audited either way.
+  const text = note.trim() || null
   const id = await db.transaction(async (tx) => {
     const [f] = await tx.select().from(fraudFlags).where(eq(fraudFlags.id, flagId)).for('update')
     if (!f) throw new ReviewError('not_found', 'This flag does not exist.')

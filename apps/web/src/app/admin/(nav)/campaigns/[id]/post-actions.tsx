@@ -95,7 +95,8 @@ export function PostActions({
   const approveNow = () =>
     go(
       () => approvePostAction(campaignId, id, note),
-      // Clearing open flags needs a note: ask for one in place.
+      // Approving clears open flags without a note (owner's team list, 2026-12-09); an older server may
+      // still ask for one, so the note box stays as a fallback.
       (m) => (m.startsWith('Add a note') ? setPanel('note') : undefined),
     )
 
