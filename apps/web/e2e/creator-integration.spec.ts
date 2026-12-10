@@ -15,6 +15,8 @@ async function makeKey(page: Page, kind: 'reporting' | 'integration') {
   await page.getByLabel('Partner').fill(`E2E ${kind} ${Date.now()}`)
   await page.getByLabel('Kind of key').selectOption('live')
   await page.getByLabel('What it is for').selectOption(kind)
+  // An integration key shows only its partner's own campaigns: here the client of "Sample music".
+  if (kind === 'integration') await page.getByRole('checkbox', { name: 'Seed client 2' }).check()
   await page.getByRole('button', { name: 'Create key' }).click()
   const key = await page.getByRole('textbox', { name: 'New API key' }).inputValue()
   await page.getByRole('button', { name: 'Done' }).click()
@@ -86,6 +88,7 @@ test('a partner app runs a creator from sign-up to a tracked submission through 
   }[]
   const music = campaigns.find((c) => c.title === 'Sample music')!
   expect(music).toBeTruthy()
+  expect(campaigns.find((c) => c.title === 'Sample clipping')).toBeUndefined()
   const stale = await call(request, 'POST', `campaigns/${music.id}/join`, auth, {
     creator_id: creator,
     rules_version: 'old',

@@ -83,8 +83,8 @@ async function campaign(demo = false) {
   return row!
 }
 
-const newKey = async (mode: 'live' | 'sandbox' = 'live') =>
-  (await createPartnerKey(db, staffId, { partner: 'App', mode, clientIds: null, kind: 'integration' })).row
+const newKey = async (mode: 'live' | 'sandbox' = 'live', clientIds: string[] | null = [clientId]) =>
+  (await createPartnerKey(db, staffId, { partner: 'App', mode, clientIds, kind: 'integration' })).row
 
 const signup = (key: Awaited<ReturnType<typeof newKey>>, extra: Record<string, unknown> = {}) => {
   const u = uniq()
@@ -184,6 +184,22 @@ describe('campaigns', () => {
     const sandboxIds = (await listCreatorCampaigns(db, await newKey('sandbox'), BASE)).map((x) => x.id)
     expect(sandboxIds).toContain(demo.id)
     expect(sandboxIds).not.toContain(live.id)
+  })
+
+  it("shows only the chosen clients' campaigns, and none when no client is chosen", async () => {
+    const otherClient = (
+      await createClient(db, staffId, {
+        name: 'Other',
+        contactName: null,
+        contactEmail: null,
+        serviceFeeBps: 0,
+        notes: null,
+      })
+    ).id
+    const ids = (await listCreatorCampaigns(db, await newKey('live', [otherClient]), BASE)).map((c) => c.id)
+    expect(ids).not.toContain(live.id)
+    expect(await getCreatorCampaign(db, await newKey('live', [otherClient]), BASE, live.id)).toBeNull()
+    expect(await listCreatorCampaigns(db, await newKey('live', null), BASE)).toEqual([])
   })
 })
 

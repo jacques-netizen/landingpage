@@ -20,10 +20,12 @@ export async function createKeyAction(input: {
   const partner = String(input.partner ?? '').trim()
   if (!partner) return { ok: false, error: 'Give the partner a name.' }
   const ids = Array.isArray(input.clientIds) ? input.clientIds.filter((x) => /^[0-9a-f-]{36}$/i.test(x)) : []
+  if (input.kind === 'integration' && !ids.length)
+    return { ok: false, error: 'Choose the clients whose campaigns this app shows.' }
   const { key } = await createPartnerKey(db(), viewer.id, {
     partner,
     mode: input.mode === 'sandbox' ? 'sandbox' : 'live',
-    clientIds: ids.length && input.kind !== 'integration' ? ids : null,
+    clientIds: ids.length ? ids : null,
     kind: input.kind === 'integration' ? 'integration' : 'reporting',
   })
   revalidatePath('/admin/developers')

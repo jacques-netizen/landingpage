@@ -294,7 +294,16 @@ type CampaignRow = typeof tables.campaigns.$inferSelect
 /** Campaigns a creator may see: public, not deleted, live or after; demo campaigns for a sandbox key. */
 function campaignScope(key: PartnerKey) {
   return sql`c.deleted_at is null and c.visibility = 'public' and c.status in ('live', 'closing', 'closed')
-    and c.demo = ${key.mode === 'sandbox'}`
+    and c.demo = ${key.mode === 'sandbox'} ${clientsOnly(key)}`
+}
+
+/** An integration key shows only its partner's own campaigns: those of the clients chosen on the key. */
+function clientsOnly(key: PartnerKey) {
+  if (!key.clientIds?.length) return key.kind === 'integration' ? sql`and false` : sql``
+  return sql`and c.client_id in (${sql.join(
+    key.clientIds.map((id) => sql`${id}::uuid`),
+    sql`, `,
+  )})`
 }
 
 async function toCampaigns(db: DbOrTx, base: string, rows: CampaignRow[]): Promise<ApiCreatorCampaign[]> {

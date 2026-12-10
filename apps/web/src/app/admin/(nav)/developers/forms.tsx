@@ -67,7 +67,7 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
             partner,
             mode,
             kind,
-            clientIds: all || kind === 'integration' ? [] : chosen,
+            clientIds: all && kind !== 'integration' ? [] : chosen,
           })
           if (!r.ok) return setError(r.error)
           setMade({ key: r.key, partner: r.partner })
@@ -112,15 +112,21 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
           withdrawals for them. Every withdrawal still needs staff review and the final approval.
         </p>
       ) : null}
-      <fieldset className={`m-0 border-0 p-0 ${kind === 'integration' ? 'hidden' : ''}`}>
-        <legend className="mb-1 text-[12px] text-muted-2">Campaigns it can see</legend>
-        <label className="flex items-center gap-2 text-[13px]">
-          <input type="radio" checked={all} onChange={() => setAll(true)} /> Every campaign
-        </label>
-        <label className="flex items-center gap-2 text-[13px]">
-          <input type="radio" checked={!all} onChange={() => setAll(false)} /> Only these clients&apos; campaigns
-        </label>
-        {!all ? (
+      <fieldset className="m-0 border-0 p-0">
+        <legend className="mb-1 text-[12px] text-muted-2">
+          {kind === 'integration' ? 'Clients whose campaigns the app shows' : 'Campaigns it can see'}
+        </legend>
+        {kind === 'reporting' ? (
+          <>
+            <label className="flex items-center gap-2 text-[13px]">
+              <input type="radio" checked={all} onChange={() => setAll(true)} /> Every campaign
+            </label>
+            <label className="flex items-center gap-2 text-[13px]">
+              <input type="radio" checked={!all} onChange={() => setAll(false)} /> Only these clients&apos; campaigns
+            </label>
+          </>
+        ) : null}
+        {!all || kind === 'integration' ? (
           <div className="mt-2 grid grid-cols-3 gap-1 max-md:grid-cols-1">
             {clients.map((c) => (
               <label key={c.id} className="flex items-center gap-2 text-[13px]">
@@ -141,7 +147,11 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
         </p>
       ) : null}
       <div>
-        <button type="submit" className={gold} disabled={busy || (kind === 'reporting' && !all && chosen.length === 0)}>
+        <button
+          type="submit"
+          className={gold}
+          disabled={busy || ((kind === 'integration' || !all) && chosen.length === 0)}
+        >
           Create key
         </button>
       </div>
