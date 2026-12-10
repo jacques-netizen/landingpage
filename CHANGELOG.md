@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-10
 
+- Limit a creator integration key to its partner's campaigns · Requested by: owner · Made by: Claude Code session …oZc8T8 · e76b99d
 - Add the creator integration API · Requested by: owner · Made by: Claude Code session …oZc8T8 · b6f5ffa
 
 ## 2026-12-09
