@@ -18,7 +18,7 @@ export const hashKey = (key: string) => createHash('sha256').update(key).digest(
 export async function createPartnerKey(
   db: DbOrTx,
   actorId: string,
-  input: { partner: string; mode: KeyMode; clientIds: string[] | null },
+  input: { partner: string; mode: KeyMode; clientIds: string[] | null; kind?: 'reporting' | 'integration' },
 ): Promise<{ key: string; row: PartnerKey }> {
   const partner = input.partner.trim().slice(0, 80)
   if (!partner) throw new Error('Give the partner a name.')
@@ -31,6 +31,7 @@ export async function createPartnerKey(
       prefix: key.slice(0, 13),
       keyHash: hashKey(key),
       clientIds: input.clientIds?.length ? input.clientIds : null,
+      kind: input.kind ?? 'reporting',
       createdBy: actorId,
     })
     .returning()
@@ -39,7 +40,7 @@ export async function createPartnerKey(
     action: 'partner_key.create',
     entity: 'partner_key',
     entityId: row!.id,
-    after: { partner, mode: input.mode, prefix: row!.prefix, clientIds: row!.clientIds },
+    after: { partner, mode: input.mode, kind: row!.kind, prefix: row!.prefix, clientIds: row!.clientIds },
   })
   return { key, row: row! }
 }

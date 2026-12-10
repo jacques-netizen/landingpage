@@ -1,7 +1,6 @@
 'use server'
 
 import { db, tables, writeAudit } from '@mde/db'
-import { createPgStore, MoneyError, requestWithdrawal } from '@mde/money'
 import { parseDollarsToCents } from '@mde/money/dollars'
 import { notifyPayoutMethodChange } from '@mde/notifications'
 import { eq } from 'drizzle-orm'
@@ -9,7 +8,8 @@ import { revalidatePath } from 'next/cache'
 import { bankDestination, describeDestination, methodOf, parseWhop, walletDestination } from '@/lib/crypto-wallets'
 import { rateLimit } from '@/server/rate-limit'
 import { getViewer } from '@/server/viewer'
-import { accountLink, accountReady, createAccount, getAccount, whopEnabled, WhopError } from '@/server/whop'
+import { withdrawFor, whopSetupLink } from '@/server/creator-ops'
+import { accountLink, whopEnabled, WhopError } from '@/server/whop'
 
 export type PayoutField =
   | 'coin'
@@ -151,6 +151,7 @@ const MESSAGES: Partial<Record<string, string>> = {
   creator_suspended: 'Your account cannot withdraw right now. Contact support.',
   withdrawal_already_requested: 'You already have a withdrawal being processed. Wait for it to finish.',
   insufficient_available: 'That is more than your available balance.',
+  payout_not_whop: 'Payouts go through Whop now. Set up Whop as your payout method first.',
 }
 
 /** Ask to withdraw available earnings to the saved wallet or bank account. Staff verify and pay it. */
@@ -161,44 +162,10 @@ export async function requestWithdrawalAction(raw: { amount?: string }): Promise
     return { ok: false, error: 'Too many attempts. Wait an hour and try again.' }
   const parsed = parseDollarsToCents(raw.amount ?? '')
   if (!parsed.ok) return { ok: false, error: 'Enter an amount in dollars, like 50 or 50.25.' }
-  const [p] = await db()
-    .select({
-      provider: tables.creatorProfiles.payoutProvider,
-      ref: tables.creatorProfiles.payoutProviderRef,
-      status: tables.creatorProfiles.payoutStatus,
-    })
-    .from(tables.creatorProfiles)
-    .where(eq(tables.creatorProfiles.userId, viewer.id))
-  const method = methodOf(p?.ref)
-  if (!method || !p?.ref) return { ok: false, error: MESSAGES.payout_not_verified! }
-  if (whopEnabled() && method !== 'whop')
-    return { ok: false, error: 'Payouts go through Whop now. Set up Whop as your payout method first.' }
-  // Whop: the ID check may have finished on Whop since the clipper last came back; ask before refusing.
-  const whopId = parseWhop(p.ref)
-  if (whopId && p.status !== 'verified') {
-    try {
-      if (accountReady(await getAccount(whopId)))
-        await db()
-          .update(tables.creatorProfiles)
-          .set({ payoutStatus: 'verified', updatedAt: new Date() })
-          .where(eq(tables.creatorProfiles.userId, viewer.id))
-    } catch (e) {
-      if (!(e instanceof WhopError)) throw e
-    }
-  }
-  try {
-    const w = await requestWithdrawal(createPgStore(db()), {
-      creatorId: viewer.id,
-      amountCents: parsed.cents,
-      method,
-      destination: p.ref,
-    })
-    revalidatePath('/wallet')
-    return { ok: true, netCents: w.netCents }
-  } catch (e) {
-    if (e instanceof MoneyError) return { ok: false, error: MESSAGES[e.code] ?? e.message }
-    throw e
-  }
+  const r = await withdrawFor(viewer.id, parsed.cents)
+  if (!r.ok) return { ok: false, error: MESSAGES[r.code] ?? r.error }
+  revalidatePath('/wallet')
+  return { ok: true, netCents: r.netCents }
 }
 
 /**
@@ -232,51 +199,7 @@ export async function startWhopSetupAction(): Promise<WhopLinkResult> {
   if (!(await rateLimit(`whop-setup:${viewer.id}`, 10, 3600)))
     return { ok: false, error: 'Too many tries. Wait an hour and try again.' }
   try {
-    const [p] = await db()
-      .select({ ref: tables.creatorProfiles.payoutProviderRef })
-      .from(tables.creatorProfiles)
-      .where(eq(tables.creatorProfiles.userId, viewer.id))
-    let accountId = parseWhop(p?.ref)
-    if (!accountId) {
-      const [u] = await db()
-        .select({ username: tables.users.username, email: tables.users.email })
-        .from(tables.users)
-        .where(eq(tables.users.id, viewer.id))
-      const a = await createAccount({
-        userId: viewer.id,
-        email: u?.email ?? viewer.email,
-        title: u?.username ? `@${u.username}` : (viewer.name ?? viewer.email),
-      })
-      accountId = a.id
-      const destination = `whop:${a.id}`
-      const values = { payoutProvider: 'whop', payoutProviderRef: destination, payoutStatus: 'pending' }
-      await db().transaction(async (tx) => {
-        await tx
-          .insert(tables.creatorProfiles)
-          .values({ userId: viewer.id, ...values })
-          .onConflictDoUpdate({ target: tables.creatorProfiles.userId, set: { ...values, updatedAt: new Date() } })
-        await writeAudit(tx, {
-          actorId: viewer.id,
-          action: 'payout_method.change',
-          entity: 'user',
-          entityId: viewer.id,
-          before: p?.ref ? { destination: p.ref } : null,
-          after: { destination },
-        })
-        const [x] = await tx
-          .select({ username: tables.users.username })
-          .from(tables.users)
-          .where(eq(tables.users.id, viewer.id))
-        await notifyPayoutMethodChange(tx, {
-          creatorId: viewer.id,
-          creatorName: x?.username ? `@${x.username}` : (viewer.name ?? viewer.email),
-          before: p?.ref ? describeDestination(p.ref) : null,
-          after: 'Whop payouts',
-        })
-      })
-    }
-    const link = await accountLink(accountId, 'account_onboarding')
-    return { ok: true, url: link.url }
+    return { ok: true, url: await whopSetupLink(viewer.id, viewer.name ?? viewer.email) }
   } catch (e) {
     if (e instanceof WhopError) return { ok: false, error: await whopFailed(viewer.id, e) }
     throw e

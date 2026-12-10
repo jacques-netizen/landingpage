@@ -45,11 +45,15 @@ export function checkWebhookUrl(raw: string): string {
   return url.toString()
 }
 
+/** The events a key can subscribe to: reporting keys get the partner events, integration keys the creator ones. */
+export const eventsFor = (key: PartnerKey): readonly string[] =>
+  key.kind === 'integration' ? tables.INTEGRATION_EVENTS : WEBHOOK_EVENTS
+
 export async function createWebhook(db: DbOrTx, key: PartnerKey, input: { url: string; events: string[] }) {
   const url = checkWebhookUrl(input.url)
   const events = [...new Set(input.events)]
   if (!events.length) throw new WebhookError('Choose at least one event.')
-  const unknown = events.filter((e) => !(WEBHOOK_EVENTS as readonly string[]).includes(e))
+  const unknown = events.filter((e) => !eventsFor(key).includes(e))
   if (unknown.length) throw new WebhookError(`Unknown event: ${unknown.join(', ')}.`)
   const existing = await listWebhooks(db, key)
   if (existing.length >= MAX_WEBHOOKS_PER_KEY)
@@ -191,7 +195,13 @@ export async function queueWebhookEvents(db: DbOrTx, now = new Date()) {
       .select({ hook: tables.partnerWebhooks, key: tables.partnerKeys })
       .from(tables.partnerWebhooks)
       .innerJoin(tables.partnerKeys, eq(tables.partnerKeys.id, tables.partnerWebhooks.keyId))
-      .where(and(isNull(tables.partnerWebhooks.disabledAt), isNull(tables.partnerKeys.revokedAt)))
+      .where(
+        and(
+          isNull(tables.partnerWebhooks.disabledAt),
+          isNull(tables.partnerKeys.revokedAt),
+          eq(tables.partnerKeys.kind, 'reporting'),
+        ),
+      )
     if (hooks.length) {
       const clips = await clipsById(db, [...new Set(found.map((f) => f.clipId).filter((x): x is string => !!x))])
       const campaigns = new Map<string, ApiCampaign | null>()

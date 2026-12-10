@@ -365,6 +365,8 @@ export const campaignMembers = pgTable(
       .notNull()
       .references(() => users.id),
     joinedAt: tz('joined_at').notNull().defaultNow(),
+    // The campaign rules version the creator accepted when joining through the creator integration.
+    termsVersionId: uuid('terms_version_id').references(() => termsVersions.id),
     ...timestamps,
   },
   (t) => [primaryKey({ columns: [t.campaignId, t.creatorId] })],
@@ -907,6 +909,19 @@ export const campaignReportVersions = pgTable(
 // campaigns only), all of them or those of chosen clients. Only the key's hash is stored.
 export const PARTNER_KEY_MODES = ['live', 'sandbox'] as const
 export const WEBHOOK_EVENTS = ['campaign.started', 'campaign.ended', 'clip.approved', 'clip.views_updated'] as const
+// Creator integration (owner, 2026-12-10): a partner app (EAT) runs the creator screens and MDE runs
+// tracking, review, earnings and payouts. Its key acts for the creators it signed up, and these events
+// tell it what changed for them.
+export const PARTNER_KEY_KINDS = ['reporting', 'integration'] as const
+export const INTEGRATION_EVENTS = [
+  'campaign.updated',
+  'creator.updated',
+  'account.updated',
+  'submission.status_changed',
+  'submission.views_updated',
+  'earnings.updated',
+  'withdrawal.updated',
+] as const
 
 export const partnerKeys = pgTable(
   'partner_keys',
@@ -919,12 +934,65 @@ export const partnerKeys = pgTable(
     keyHash: text('key_hash').notNull().unique(),
     /** Clients whose campaigns the key sees; null sees every campaign. */
     clientIds: uuid('client_ids').array(),
+    /** "reporting": the read-only partner API. "integration": acts for the creators it signs up. */
+    kind: text('kind').notNull().default('reporting'),
     createdBy: uuid('created_by').references(() => users.id),
     lastUsedAt: tz('last_used_at'),
     revokedAt: tz('revoked_at'),
     ...timestamps,
   },
-  () => [check('partner_keys_mode_check', inList('mode', PARTNER_KEY_MODES))],
+  () => [
+    check('partner_keys_mode_check', inList('mode', PARTNER_KEY_MODES)),
+    check('partner_keys_kind_check', inList('kind', PARTNER_KEY_KINDS)),
+  ],
+)
+
+/** A creator signed up through an integration key, by the partner's own id for them. */
+export const integrationCreators = pgTable(
+  'integration_creators',
+  {
+    keyId: uuid('key_id')
+      .notNull()
+      .references(() => partnerKeys.id),
+    externalId: text('external_id').notNull(),
+    userId: uuid('user_id')
+      .notNull()
+      .unique()
+      .references(() => users.id),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ columns: [t.keyId, t.externalId] })],
+)
+
+/** The answer to a write sent with an Idempotency-Key, so a retry gets the same answer back. */
+export const apiIdempotency = pgTable(
+  'api_idempotency',
+  {
+    keyId: uuid('key_id')
+      .notNull()
+      .references(() => partnerKeys.id),
+    idempotencyKey: text('idempotency_key').notNull(),
+    request: text('request').notNull(),
+    status: integer('status').notNull(),
+    body: jsonb('body').notNull(),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ columns: [t.keyId, t.idempotencyKey] })],
+)
+
+/** What an integration key was last told about each object, to send an event only when it changes. */
+export const integrationSnapshots = pgTable(
+  'integration_snapshots',
+  {
+    keyId: uuid('key_id')
+      .notNull()
+      .references(() => partnerKeys.id),
+    object: text('object').notNull(),
+    objectId: text('object_id').notNull(),
+    hash: text('hash').notNull(),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ columns: [t.keyId, t.object, t.objectId] })],
 )
 
 export const partnerWebhooks = pgTable(

@@ -13,6 +13,7 @@ export type KeyResult = { ok: true; key: string; partner: string } | { ok: false
 export async function createKeyAction(input: {
   partner: string
   mode: 'live' | 'sandbox'
+  kind?: 'reporting' | 'integration'
   clientIds: string[]
 }): Promise<KeyResult> {
   const viewer = await requireStaff('admin', '/admin/developers')
@@ -22,7 +23,8 @@ export async function createKeyAction(input: {
   const { key } = await createPartnerKey(db(), viewer.id, {
     partner,
     mode: input.mode === 'sandbox' ? 'sandbox' : 'live',
-    clientIds: ids.length ? ids : null,
+    clientIds: ids.length && input.kind !== 'integration' ? ids : null,
+    kind: input.kind === 'integration' ? 'integration' : 'reporting',
   })
   revalidatePath('/admin/developers')
   return { ok: true, key, partner }

@@ -1,7 +1,7 @@
 import { db } from '@mde/db'
 import { createWebhook, listWebhooks, toApi, WebhookError } from '@mde/partners'
 import { z } from 'zod'
-import { apiError, json, withKey } from '@/server/partner-api'
+import { apiError, json, withKeyAny } from '@/server/partner-api'
 
 // The request body, checked strictly (2026-11-13): known fields only, with their types and lengths.
 const body = z
@@ -14,11 +14,11 @@ const body = z
 export const dynamic = 'force-dynamic'
 
 export const GET = (req: Request) =>
-  withKey(req, async (key) => json({ object: 'list', data: (await listWebhooks(db(), key)).map(toApi) }))
+  withKeyAny(req, async (key) => json({ object: 'list', data: (await listWebhooks(db(), key)).map(toApi) }))
 
 // The secret is in this answer only: it signs every delivery and is never shown again.
 export const POST = (req: Request) =>
-  withKey(req, async (key) => {
+  withKeyAny(req, async (key) => {
     let raw: unknown
     try {
       raw = await req.json()

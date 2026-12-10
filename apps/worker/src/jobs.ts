@@ -7,7 +7,7 @@ import { ledgerCheck } from '@mde/money'
 import { buildMusicProvider, runMusicPulls } from '@mde/music'
 import { deliverPendingEmails, notifyAppealDeadlines } from '@mde/notifications'
 import type { LinkedAccount, ProviderRouter } from '@mde/platforms'
-import { deliverWebhooks, queueWebhookEvents } from '@mde/partners'
+import { deliverWebhooks, queueIntegrationEvents, queueWebhookEvents } from '@mde/partners'
 import { expireStrikes } from '@mde/review'
 import { runAccountRechecks, runDueViewChecks, runReleases, staleCampaigns } from '@mde/tracking'
 
@@ -68,7 +68,12 @@ export const SCHEDULED_JOBS: Record<string, ScheduledJob> = {
   // Partner webhooks (owner decision, 2026-10-28): new events since the last run, then due deliveries.
   'partner-webhooks': {
     every: MINUTE,
-    run: async ({ db, now }) => ({ ...(await queueWebhookEvents(db, now)), ...(await deliverWebhooks(db, { now })) }),
+    run: async ({ db, now }) => ({
+      ...(await queueWebhookEvents(db, now)),
+      // Creator integration (owner, 2026-12-10): what changed for each partner app's creators.
+      ...(await queueIntegrationEvents(db, process.env.APP_URL ?? '', now)),
+      ...(await deliverWebhooks(db, { now })),
+    }),
   },
   // Notification emails go out from the notification rows, with retries (03_SYSTEMS.md section 9).
   'email-send': { every: MINUTE, run: ({ db, now }) => deliverPendingEmails(db, { now }) },

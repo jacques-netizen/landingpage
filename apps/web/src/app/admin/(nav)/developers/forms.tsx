@@ -12,6 +12,7 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
   const router = useRouter()
   const [partner, setPartner] = useState('')
   const [mode, setMode] = useState<'live' | 'sandbox'>('sandbox')
+  const [kind, setKind] = useState<'reporting' | 'integration'>('reporting')
   const [all, setAll] = useState(true)
   const [chosen, setChosen] = useState<string[]>([])
   const [made, setMade] = useState<{ key: string; partner: string } | null>(null)
@@ -62,7 +63,12 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
         e.preventDefault()
         setError(null)
         start(async () => {
-          const r = await createKeyAction({ partner, mode, clientIds: all ? [] : chosen })
+          const r = await createKeyAction({
+            partner,
+            mode,
+            kind,
+            clientIds: all || kind === 'integration' ? [] : chosen,
+          })
           if (!r.ok) return setError(r.error)
           setMade({ key: r.key, partner: r.partner })
           router.refresh()
@@ -86,7 +92,27 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
           </select>
         </label>
       </div>
-      <fieldset className="m-0 border-0 p-0">
+      <label className="text-[12px] text-muted-2">
+        What it is for
+        <select
+          aria-label="What it is for"
+          value={kind}
+          onChange={(e) => setKind(e.target.value === 'integration' ? 'integration' : 'reporting')}
+          className={`mt-1 ${field}`}
+        >
+          <option value="reporting">Reporting: read campaign results</option>
+          <option value="integration">
+            Creator integration: another app signs up creators and submits their posts
+          </option>
+        </select>
+      </label>
+      {kind === 'integration' ? (
+        <p className="m-0 text-[12px] text-muted-2">
+          An integration key acts for the creators its app signs up: it joins campaigns, submits posts and asks for
+          withdrawals for them. Every withdrawal still needs staff review and the final approval.
+        </p>
+      ) : null}
+      <fieldset className={`m-0 border-0 p-0 ${kind === 'integration' ? 'hidden' : ''}`}>
         <legend className="mb-1 text-[12px] text-muted-2">Campaigns it can see</legend>
         <label className="flex items-center gap-2 text-[13px]">
           <input type="radio" checked={all} onChange={() => setAll(true)} /> Every campaign
@@ -115,7 +141,7 @@ export function NewKeyForm({ clients }: { clients: { id: string; name: string }[
         </p>
       ) : null}
       <div>
-        <button type="submit" className={gold} disabled={busy || (!all && chosen.length === 0)}>
+        <button type="submit" className={gold} disabled={busy || (kind === 'reporting' && !all && chosen.length === 0)}>
           Create key
         </button>
       </div>

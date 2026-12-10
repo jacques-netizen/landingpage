@@ -72,7 +72,8 @@ export default async function DevelopersPage() {
                     <div>
                       <b className="text-[14px]">{k.partner}</b>{' '}
                       <span className="text-[12px] text-muted-2">
-                        {k.mode === 'live' ? 'Live' : 'Sandbox'} · <code>{k.prefix}…</code> ·{' '}
+                        {k.mode === 'live' ? 'Live' : 'Sandbox'}
+                        {k.kind === 'integration' ? ' · Creator integration' : ''} · <code>{k.prefix}…</code> ·{' '}
                         {k.clientIds?.length
                           ? k.clientIds.map((c) => clientName.get(c) ?? 'Removed client').join(', ')
                           : 'Every campaign'}
