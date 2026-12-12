@@ -63,6 +63,8 @@ header{padding:26px 22px}
 .mini{font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 16px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
 .total{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
 .total p{margin:0}
+.count{display:flex;gap:8px;margin:0 0 20px}
+.count span{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-family:"EB Garamond",serif;font-size:20px}
 @media(max-width:640px){.row{grid-template-columns:minmax(0,1fr);gap:14px;padding:36px 0}.acc li{grid-template-columns:minmax(0,1fr) auto}.cost{grid-column:1;grid-row:2;color:var(--ink)}.mini{grid-row:1/3;grid-column:2}.phases li{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
 <main class="wrap">
@@ -98,7 +100,16 @@ header{padding:26px 22px}
     <h2>Your <em>coaching</em></h2>
     <div>
       <p>You also get access to our coaching platform. Its modules explain every part of running a clipping campaign, so your team can look anything up when they need it.</p>
-      <p>We will send your login by email when your access is ready. Once the platform is live, we hold weekly coaching sessions with your team.</p>
+      <p>We will send your login by email when your access is ready.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>Training <em>calls</em></h2>
+    <div>
+      <div class="count" aria-label="Four calls per month"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+      <p>Your team gets four training calls a month, starting from the day your platform is delivered. We use them to train everyone on running campaigns, moderation and payouts until you can run it all yourselves.</p>
+      <a class="btn" href="https://cal.com/maison-d-elites-tvxf8y/build-and-release-training-call">Book a training call <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
