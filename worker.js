@@ -3,6 +3,7 @@
 import { handleRunItBakApi, handleRunItBakPage } from './lib/runitbak.js';
 import { handleOnboarding } from './lib/onboarding.js';
 import { handleBlueprintApi } from './lib/blueprint.js';
+import { handleWorkbookApi, handleWorkbookPage } from './lib/workbook.js';
 import { runSequence } from './lib/sequence.js';
 import { handleUpload, handleList, handleMedia, handleNotify, handleBrandSheet, handleCampaign, handleCampaignList, handleCampaignImport, handleCampaignBanner, pullCampaignCSV, handleWhopProbe, handleThumbTest, handleResolveThumbs, handleImageProxy, resolveStoredThumbnails } from './lib/handlers.js';
 
@@ -25,6 +26,12 @@ export default {
     if (path === '/api/img') return handleImageProxy(request, env);
     if (path.startsWith('/v/')) return handleMedia(request, env);
     if (path.startsWith('/api/runitbak/')) return handleRunItBakApi(request, env);
+    // Brand workbook (one private link per client). Page in workbook/, code in lib/workbook.js.
+    if (path.startsWith('/api/workbook/')) return handleWorkbookApi(request, env);
+    if (path.startsWith('/workbook/') && path !== '/workbook/') {
+      const wb = await handleWorkbookPage(request, env);
+      if (wb) return wb;
+    }
     // The Athlete Income Blueprint opt-in (Chris Bak). Pages in blueprint/,
     // settings in lib/blueprint-config.js. On a blueprint.* host the root is the opt-in.
     if (path.startsWith('/api/blueprint/')) return handleBlueprintApi(request, env, ctx);
