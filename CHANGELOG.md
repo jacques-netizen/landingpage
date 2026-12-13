@@ -9,6 +9,11 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-13
+
+- Stop one Discord account being linked to several users · Requested by: owner · Made by: Claude Code session …NoAk54 · 8ab3df2
+- Let staff unlink a clipper's account or move it to another clipper · Requested by: owner · Made by: Claude Code session …NoAk54 · 2d80343
+
 ## 2026-12-10
 
 - Limit a creator integration key to its partner's campaigns · Requested by: owner · Made by: Claude Code session …oZc8T8 · e76b99d
