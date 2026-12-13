@@ -5,7 +5,14 @@ import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { z } from 'zod'
 import { signIn, signOut } from '@/auth'
-import { accountExists, createPasswordAccount, findAccount, provenEmail, startSessionFor } from '@/server/accounts'
+import {
+  accountExists,
+  createPasswordAccount,
+  discordTaken,
+  findAccount,
+  provenEmail,
+  startSessionFor,
+} from '@/server/accounts'
 import { clientIp } from '@/server/client-ip'
 import { makeConsentCookie } from '@/server/consent'
 import {
@@ -105,6 +112,8 @@ async function signUp(
     fields.password = `Use at least ${PASSWORD_MIN} characters.`
   const discord = keep.discord.trim().replace(/^@/, '')
   if (discord.length > 40) fields.discord = 'That Discord username is too long.'
+  else if (await discordTaken(discord))
+    fields.discord = 'That Discord account is already linked to another account. Contact support if it is yours.'
   if (Object.keys(fields).length || !email.success) return { fields, ...keep }
   if (!(await rateLimit(`auth:email:${email.data}`, 5, 3600))) return { error: TOO_MANY, ...keep }
 

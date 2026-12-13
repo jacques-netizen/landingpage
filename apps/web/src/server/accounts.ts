@@ -82,3 +82,17 @@ export async function accountExists(email: string) {
   const rows = await db().execute(sql`select 1 from users where email = ${email}`)
   return rows.length > 0
 }
+
+/**
+ * One Discord account per platform account (Kymen's report, 2026-12-12: people linked one Discord
+ * account to several users). Case-insensitive; the account being edited is left out.
+ */
+export async function discordTaken(discord: string, exceptUserId?: string) {
+  if (!discord) return false
+  const rows = await db().execute(
+    exceptUserId
+      ? sql`select 1 from users where lower(discord_username) = lower(${discord}) and id <> ${exceptUserId} limit 1`
+      : sql`select 1 from users where lower(discord_username) = lower(${discord}) limit 1`,
+  )
+  return rows.length > 0
+}

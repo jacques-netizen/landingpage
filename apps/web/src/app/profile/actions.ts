@@ -4,6 +4,7 @@ import { db, tables } from '@mde/db'
 import { and, eq, ne, sql } from 'drizzle-orm'
 import { revalidatePath } from 'next/cache'
 import { forgetDevices, trustThisDevice } from '@/server/devices'
+import { discordTaken } from '@/server/accounts'
 import {
   hashPassword,
   normaliseUsername,
@@ -37,6 +38,10 @@ export async function saveProfileAction(_prev: ProfileState, form: FormData): Pr
     .from(tables.users)
     .where(and(sql`username = ${username}`, ne(tables.users.id, viewer.id)))
   if (taken) return { fields: { username: 'That username is taken. Try another.' } }
+  if (await discordTaken(discord, viewer.id))
+    return {
+      fields: { discord: 'That Discord account is already linked to another account. Contact support if it is yours.' },
+    }
   await d
     .update(tables.users)
     .set({ username, discordUsername: discord || null, updatedAt: new Date() })
