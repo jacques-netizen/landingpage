@@ -1,6 +1,8 @@
 'use server'
 
-import { db } from '@mde/db'
+import { db, tables } from '@mde/db'
+import { AccountError, staffMoveAccount, staffUnlinkAccount } from '@mde/platforms'
+import { sql } from 'drizzle-orm'
 import { sendStaffMessage, StaffMessageError } from '@mde/notifications'
 import { issueWarning, ReviewError, setStaffNotes, setSuspended } from '@mde/review'
 import { revalidatePath } from 'next/cache'
@@ -88,4 +90,48 @@ export async function banAction(id: string, _p: CreatorFormState, form: FormData
     await setSuspended(db(), viewer.id, id, ban, reason)
     return done(id, ban ? 'Banned. They cannot submit posts or withdraw.' : 'Unbanned.')
   })
+}
+
+/** Unlink one of this clipper's accounts (Kymen, 2026-12-12). Staff; audited. */
+export async function unlinkAccountAction(
+  id: string,
+  accountId: string,
+  _p: CreatorFormState,
+  _form: FormData,
+): Promise<CreatorFormState> {
+  const viewer = await requireStaff('staff', `/admin/creators/${id}`)
+  try {
+    const row = await staffUnlinkAccount(db(), viewer.id, accountId)
+    return done(id, `Unlinked @${row.handle}. It can now be linked again.`)
+  } catch (e) {
+    if (e instanceof AccountError) return { error: e.message }
+    throw e
+  }
+}
+
+/** Move one of this clipper's accounts to another clipper, found by username or email (Kymen, 2026-12-12). */
+export async function moveAccountAction(
+  id: string,
+  accountId: string,
+  _p: CreatorFormState,
+  form: FormData,
+): Promise<CreatorFormState> {
+  const viewer = await requireStaff('staff', `/admin/creators/${id}`)
+  const who = String(form.get('to') ?? '')
+    .trim()
+    .replace(/^@/, '')
+  if (!who) return { error: 'Enter the username or email of the clipper to move it to.' }
+  const [target] = await db()
+    .select({ id: tables.users.id, username: tables.users.username, email: tables.users.email })
+    .from(tables.users)
+    .where(who.includes('@') ? sql`email = ${who}` : sql`username = ${who}`)
+  if (!target) return { error: `No clipper found for ${who}.` }
+  try {
+    const row = await staffMoveAccount(db(), viewer.id, accountId, target.id)
+    revalidatePath(`/admin/creators/${target.id}`)
+    return done(id, `Moved @${row.handle} to ${target.username ? `@${target.username}` : target.email}.`)
+  } catch (e) {
+    if (e instanceof AccountError) return { error: e.message }
+    throw e
+  }
 }

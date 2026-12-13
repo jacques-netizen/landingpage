@@ -14,7 +14,7 @@ import { AdminPage } from '../../_components/ui'
 import { MessageForm } from '../../_components/message-form'
 import { messageAction } from './actions'
 import { invitees, referralSummary } from '@/server/referrals'
-import { BanButton, NotesForm, SuspendForm, WarnForm } from './forms'
+import { AccountControls, BanButton, NotesForm, SuspendForm, WarnForm } from './forms'
 
 export const dynamic = 'force-dynamic'
 
@@ -132,9 +132,10 @@ export default async function CreatorPage({ params }: { params: Promise<{ id: st
         ) : (
           <ul className="m-0 list-none p-0">
             {c.accounts.map((a) => (
-              <li key={a.id} className="py-1">
+              <li key={a.id} className="border-0 border-t border-solid border-line py-3 first:border-t-0">
                 {platform(a.platform)} @{a.handle} · {a.status === 'verified' ? 'Verified' : a.status}
                 {a.followers !== null ? ` · ${a.followers.toLocaleString('en-US')} followers` : ''}
+                <AccountControls id={c.user.id} accountId={a.id} />
               </li>
             ))}
           </ul>

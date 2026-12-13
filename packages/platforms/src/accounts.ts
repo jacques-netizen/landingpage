@@ -201,3 +201,58 @@ export async function removeAccount(db: Db, creatorId: string, id: string) {
   await getOwn(db, creatorId, id)
   await db.update(linkedAccounts).set({ status: 'removed' }).where(eq(linkedAccounts.id, id))
 }
+
+/**
+ * Staff unlink a clipper's account (Kymen's request, 2026-12-12). The link is marked removed, which
+ * frees the platform account to be linked again. Past submissions keep their history. Audited.
+ */
+export async function staffUnlinkAccount(db: Db, actorId: string, id: string) {
+  return db.transaction(async (tx) => {
+    const [row] = await tx
+      .select()
+      .from(linkedAccounts)
+      .where(and(eq(linkedAccounts.id, id), ne(linkedAccounts.status, 'removed')))
+      .for('update')
+    if (!row) throw new AccountError('not_found', 'This account is not linked to anyone.')
+    await tx.update(linkedAccounts).set({ status: 'removed', updatedAt: new Date() }).where(eq(linkedAccounts.id, id))
+    await writeAudit(tx, {
+      actorId,
+      action: 'linked_account.staff_unlink',
+      entity: 'linked_account',
+      entityId: id,
+      before: { creatorId: row.creatorId, platform: row.platform, handle: row.handle, status: row.status },
+      after: { status: 'removed' },
+    })
+    return row
+  })
+}
+
+/**
+ * Staff move a linked account to another clipper (Kymen's request, 2026-12-12). Only the link moves:
+ * submissions and earnings already made stay with the clipper who made them. Audited.
+ */
+export async function staffMoveAccount(db: Db, actorId: string, id: string, toCreatorId: string) {
+  return db.transaction(async (tx) => {
+    const [row] = await tx
+      .select()
+      .from(linkedAccounts)
+      .where(and(eq(linkedAccounts.id, id), ne(linkedAccounts.status, 'removed')))
+      .for('update')
+    if (!row) throw new AccountError('not_found', 'This account is not linked to anyone.')
+    if (row.creatorId === toCreatorId)
+      throw new AccountError('already_added', 'This account is already linked to that clipper.')
+    await tx
+      .update(linkedAccounts)
+      .set({ creatorId: toCreatorId, updatedAt: new Date() })
+      .where(eq(linkedAccounts.id, id))
+    await writeAudit(tx, {
+      actorId,
+      action: 'linked_account.staff_move',
+      entity: 'linked_account',
+      entityId: id,
+      before: { creatorId: row.creatorId, platform: row.platform, handle: row.handle },
+      after: { creatorId: toCreatorId },
+    })
+    return row
+  })
+}

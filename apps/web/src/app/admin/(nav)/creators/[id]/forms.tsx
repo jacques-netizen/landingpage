@@ -3,7 +3,15 @@
 import { Button, Field, Input, Select, Textarea } from '@mde/ui'
 import { useActionState, useState } from 'react'
 import { Notice } from '../../_components/ui'
-import { banAction, notesAction, suspendAction, warnAction, type CreatorFormState } from './actions'
+import {
+  banAction,
+  moveAccountAction,
+  notesAction,
+  suspendAction,
+  unlinkAccountAction,
+  warnAction,
+  type CreatorFormState,
+} from './actions'
 
 export function WarnForm({ id, reasons }: { id: string; reasons: { value: string; label: string }[] }) {
   const [state, action, pending] = useActionState<CreatorFormState, FormData>(warnAction.bind(null, id), {})
@@ -117,6 +125,47 @@ export function BanButton({ id, banned }: { id: string; banned: boolean }) {
           </Button>
         </form>
       )}
+    </div>
+  )
+}
+
+/** Unlink or move one linked account (Kymen, 2026-12-12). Staff style; not in the mockups. */
+export function AccountControls({ id, accountId }: { id: string; accountId: string }) {
+  const [u, unlink, unlinking] = useActionState<CreatorFormState, FormData>(
+    unlinkAccountAction.bind(null, id, accountId),
+    {},
+  )
+  const [m, move, moving] = useActionState<CreatorFormState, FormData>(moveAccountAction.bind(null, id, accountId), {})
+  const [confirm, setConfirm] = useState(false)
+  const state = m.error || m.ok ? m : u
+  return (
+    <div className="mt-2 flex flex-col gap-2">
+      {state.error ? <Notice kind="bad">{state.error}</Notice> : null}
+      {state.ok ? <Notice kind="ok">{state.ok}</Notice> : null}
+      <div className="flex flex-wrap items-end gap-2">
+        <form action={move} className="flex flex-wrap items-end gap-2">
+          <Field label="Move to clipper" helper="Username or email.">
+            {(p) => <Input id={p.id} name="to" aria-describedby={p.describedBy} placeholder="@username" />}
+          </Field>
+          <Button type="submit" variant="secondary" loading={moving}>
+            Move
+          </Button>
+        </form>
+        {confirm ? (
+          <form action={unlink} className="flex items-end gap-2">
+            <Button type="submit" variant="destructive" loading={unlinking}>
+              Confirm unlink
+            </Button>
+            <Button type="button" variant="quiet" onClick={() => setConfirm(false)}>
+              Cancel
+            </Button>
+          </form>
+        ) : (
+          <Button type="button" variant="quiet" onClick={() => setConfirm(true)}>
+            Unlink
+          </Button>
+        )}
+      </div>
     </div>
   )
 }
