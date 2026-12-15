@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server'
-import { verifyWebhook } from '@/server/whop'
+import { checkWebhook } from '@/server/whop'
 import { handleMemberBillingEvent } from '@/server/member-billing'
 import { settleWhopTransfer } from '@/server/whop-payouts'
 
@@ -8,11 +8,22 @@ import { settleWhopTransfer } from '@/server/whop-payouts'
 // non-2xx, and settling a withdrawal twice changes nothing, so retries are safe.
 export async function POST(req: NextRequest) {
   const body = await req.text()
-  if (body.length > 256_000 || !verifyWebhook(req.headers, body))
+  const check = body.length > 256_000 ? ({ ok: false, reason: 'too_large' } as const) : checkWebhook(req.headers, body)
+  if (!check.ok) {
+    // Logged (never the secret or the body) so a wrong secret shows up before Whop gives up on us.
+    console.warn(
+      JSON.stringify({
+        level: 'warn',
+        msg: 'whop webhook refused',
+        reason: check.reason,
+        id: req.headers.get('webhook-id'),
+      }),
+    )
     return NextResponse.json(
       { error: { code: 'bad_signature', message: 'Not a valid Whop webhook.' } },
       { status: 401 },
     )
+  }
   let event: { type?: string; data?: { id?: string; status?: string; failure_reason?: string | null } }
   try {
     event = JSON.parse(body)

@@ -115,22 +115,58 @@ export function getTransfer(id: string) {
 }
 
 /**
- * Checks a webhook from Whop (Standard Webhooks): HMAC-SHA256 of "id.timestamp.body" with the ws_
- * secret, base64, in the webhook-signature header as "v1,<sig>" (several may be listed). Older than
- * five minutes is refused, so a captured request cannot be replayed.
+ * Checks a webhook from Whop (Standard Webhooks): HMAC-SHA256 of "id.timestamp.body", base64, in the
+ * webhook-signature header as "v1,<sig>" (several may be listed). Whop's key is the UTF-8 bytes of the
+ * whole ws_ secret. Older than five minutes is refused, so a captured request cannot be replayed.
+ * Returns why a request was refused, so a broken setup shows in the logs (Whop disabled the webhook on
+ * 2026-12-09 after three days of refusals nobody could see).
  */
-export function verifyWebhook(headers: Headers, body: string, now = Date.now()) {
-  const secret = env().WHOP_WEBHOOK_SECRET
+export function checkWebhook(
+  headers: Headers,
+  body: string,
+  now = Date.now(),
+): { ok: true } | { ok: false; reason: 'no_secret' | 'missing_headers' | 'stale' | 'bad_signature' } {
+  const keys = webhookKeys(env().WHOP_WEBHOOK_SECRET)
   const id = headers.get('webhook-id')
   const ts = headers.get('webhook-timestamp')
   const sigs = headers.get('webhook-signature')
-  if (!secret || !id || !ts || !sigs) return false
-  if (!/^\d+$/.test(ts) || Math.abs(now / 1000 - Number(ts)) > 300) return false
-  const expected = createHmac('sha256', secret).update(`${id}.${ts}.${body}`).digest()
-  return sigs.split(' ').some((s) => {
-    const [v, b64] = s.split(',')
-    if (v !== 'v1' || !b64) return false
-    const got = Buffer.from(b64, 'base64')
-    return got.length === expected.length && timingSafeEqual(got, expected)
+  if (!keys.length) return { ok: false, reason: 'no_secret' }
+  if (!id || !ts || !sigs) return { ok: false, reason: 'missing_headers' }
+  if (!/^\d+$/.test(ts) || Math.abs(now / 1000 - Number(ts)) > 300) return { ok: false, reason: 'stale' }
+  const signed = `${id}.${ts}.${body}`
+  const good = keys.some((key) => {
+    const expected = createHmac('sha256', key).update(signed).digest()
+    return sigs.split(' ').some((s) => {
+      const [v, b64] = s.split(',')
+      if (v !== 'v1' || !b64) return false
+      const got = Buffer.from(b64, 'base64')
+      return got.length === expected.length && timingSafeEqual(got, expected)
+    })
   })
+  return good ? { ok: true } : { ok: false, reason: 'bad_signature' }
+}
+
+export function verifyWebhook(headers: Headers, body: string, now = Date.now()) {
+  return checkWebhook(headers, body, now).ok
+}
+
+/**
+ * The keys the saved secret may stand for. Whop's own: the whole ws_ string as typed. Also forgiven,
+ * because each is an easy slip when pasting it into the hosting settings: spaces or quotes around it, a
+ * Standard Webhooks whsec_ secret (its key is the base64 after the prefix), and the ws_ secret saved
+ * already base64-encoded (what Standard Webhooks libraries are given).
+ */
+function webhookKeys(raw: string | undefined): Buffer[] {
+  const secret = (raw ?? '')
+    .trim()
+    .replace(/^(['"])(.*)\1$/, '$2')
+    .trim()
+  if (!secret) return []
+  const keys = [Buffer.from(secret, 'utf8')]
+  if (secret.startsWith('whsec_')) keys.push(Buffer.from(secret.slice(6), 'base64'))
+  else if (/^[A-Za-z0-9+/]+={0,2}$/.test(secret) && secret.length % 4 === 0) {
+    const decoded = Buffer.from(secret, 'base64')
+    if (decoded.toString('utf8').startsWith('ws_')) keys.push(decoded)
+  }
+  return keys
 }
