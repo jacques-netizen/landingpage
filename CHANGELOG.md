@@ -9,6 +9,10 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-18
+
+- Let the platform keep its own Whop webhook working · Requested by: owner · Made by: Claude Code session …oZc8T8 · b61007d
+
 ## 2026-12-15
 
 - Make the Whop webhook check forgive pasting slips and log refusals · Requested by: owner · Made by: Claude Code session …oZc8T8 · 0fb007a
