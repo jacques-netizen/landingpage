@@ -25,7 +25,7 @@ export function whopEnabled() {
   return !!(e.WHOP_API_KEY && e.WHOP_COMPANY_ID)
 }
 
-export async function call<T>(method: 'GET' | 'POST', path: string, body?: unknown): Promise<T> {
+export async function call<T>(method: 'GET' | 'POST' | 'PATCH', path: string, body?: unknown): Promise<T> {
   const e = env()
   if (!e.WHOP_API_KEY) throw new WhopError('Whop is not set up.', 0)
   const res = await fetch(`${e.WHOP_API_URL.replace(/\/$/, '')}${path}`, {
@@ -125,8 +125,9 @@ export function checkWebhook(
   headers: Headers,
   body: string,
   now = Date.now(),
+  extraSecrets: (string | null)[] = [],
 ): { ok: true } | { ok: false; reason: 'no_secret' | 'missing_headers' | 'stale' | 'bad_signature' } {
-  const keys = webhookKeys(env().WHOP_WEBHOOK_SECRET)
+  const keys = [env().WHOP_WEBHOOK_SECRET, ...extraSecrets].flatMap((x) => webhookKeys(x ?? undefined))
   const id = headers.get('webhook-id')
   const ts = headers.get('webhook-timestamp')
   const sigs = headers.get('webhook-signature')
