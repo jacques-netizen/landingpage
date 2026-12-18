@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-18
 
+- Move the owner's account to the company email address · Requested by: owner · Made by: Claude Code session …oZc8T8 · 71edf0b
 - Let the platform keep its own Whop webhook working · Requested by: owner · Made by: Claude Code session …oZc8T8 · b61007d
 
 ## 2026-12-15
