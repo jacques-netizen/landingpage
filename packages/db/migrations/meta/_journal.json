@@ -393,6 +393,13 @@
       "when": 1797100000000,
       "tag": "0055_creator_integration",
       "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "7",
+      "when": 1797200000000,
+      "tag": "0056_move_owner_email",
+      "breakpoints": true
     }
   ]
 }

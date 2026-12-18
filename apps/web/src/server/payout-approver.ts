@@ -2,6 +2,7 @@ import 'server-only'
 import { env } from '@mde/config'
 import type { Viewer } from './viewer'
 import { ownerEmails } from './team'
+import { currentAddress } from './owner-address'
 
 // Final approval of payouts (owner, 2026-12-02: "the final approval sits with me personally and literally
 // only me. My team members can approve, I review, and when I approve it goes through"). Team members
@@ -10,7 +11,7 @@ import { ownerEmails } from './team'
 
 export function finalApproverEmail() {
   const e = env().PAYOUT_APPROVER_EMAIL?.trim().toLowerCase()
-  return e || ownerEmails()[0] || null
+  return (e && currentAddress(e)) || ownerEmails()[0] || null
 }
 
 export function isFinalApprover(viewer: Pick<Viewer, 'email' | 'roles'>) {

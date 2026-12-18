@@ -1,8 +1,9 @@
 import 'server-only'
-import { canAccess, env, type Access, type StaffRole } from '@mde/config'
+import { canAccess, type Access, type StaffRole } from '@mde/config'
 import { db, tables, writeAudit } from '@mde/db'
 import { and, eq, gt } from 'drizzle-orm'
 import { auth } from '@/auth'
+import { ownerEmails } from './team'
 
 export type Viewer = { id: string; email: string; name: string | null; roles: StaffRole[] }
 
@@ -18,10 +19,7 @@ async function withOwnerAdmin(
 ): Promise<StaffRole[]> {
   // Only a proven address: a new sign-up is signed in before its email link is used.
   if (roles.includes('admin') || !verified) return roles
-  const owners = (env().ADMIN_EMAIL ?? '')
-    .split(',')
-    .map((e) => e.trim().toLowerCase())
-    .filter(Boolean)
+  const owners = ownerEmails()
   if (!owners.includes(email.trim().toLowerCase())) return roles
   await db().transaction(async (tx) => {
     await tx.insert(tables.staffRoles).values({ userId, role: 'admin' }).onConflictDoNothing()

@@ -3,6 +3,7 @@ import { brand, env, STAFF_ROLES, type StaffRole } from '@mde/config'
 import { db, tables, writeAudit } from '@mde/db'
 import { and, asc, eq, sql } from 'drizzle-orm'
 import { escapeHtml, sendEmail } from './email'
+import { currentAddress } from './owner-address'
 
 // The staff team: who has which role. Admins add and remove people here; every change is audited.
 export const ROLE_LABEL: Record<StaffRole, { name: string; can: string }> = {
@@ -40,6 +41,7 @@ export const ownerEmails = () =>
     .split(',')
     .map((e) => e.trim().toLowerCase())
     .filter(Boolean)
+    .map(currentAddress)
 
 /** Give someone a role, creating their account if they have none, and email them how to sign in. */
 export async function addTeamMember(adminId: string, rawEmail: string, role: string) {
