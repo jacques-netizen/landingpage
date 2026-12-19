@@ -35,7 +35,9 @@ export type CheckOutcome =
 // A claimed check that never finishes is retried after this long.
 const LEASE_MS = 30 * 60_000
 // Posts in these states are paused by a new flag (03_SYSTEMS.md section 6).
-const PAUSABLE = ['needs_review', 'needs_info', 'approved', 'earning']
+// A final post (campaign closed, not yet released) is flagged too, so it shows in review instead of
+// being held out of sight (owner, 2026-12-19: money stuck in pending after a campaign closed).
+const PAUSABLE = ['needs_review', 'needs_info', 'approved', 'earning', 'final']
 const EARNING = ['approved', 'earning']
 
 export async function runViewCheck(db: Db, submissionId: string, deps: CheckDeps): Promise<CheckOutcome> {

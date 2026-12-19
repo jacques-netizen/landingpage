@@ -5,18 +5,40 @@
 import { notify, tables, type Db } from '@mde/db'
 import { createPgStore, MoneyError, releaseEarnings, returnCampaignRemainder } from '@mde/money'
 import { formatDollars } from '@mde/money/dollars'
-import { and, eq, lte } from 'drizzle-orm'
+import { and, eq, lte, sql } from 'drizzle-orm'
 
 const { campaigns, submissions } = tables
 
 export async function runReleases(db: Db, now = new Date()) {
   const store = createPgStore(db)
+  // Owner, 2026-12-19: "the money is still stuck at pending even after we have closed the campaign".
+  // Two kinds of post were held for good. A final post with an open flag is moved to flagged, so it is
+  // in the review queue (it stays held until staff decide). A post approved, or cleared, after its
+  // campaign closed is made final, so it is released like the others.
+  const toReview = await db.execute(sql`
+    update submissions s set state = 'flagged', updated_at = now()
+    where s.state = 'final'
+      and exists (select 1 from fraud_flags f where f.submission_id = s.id and f.status = 'open')
+    returning s.id`)
+  const madeFinal = await db.execute(sql`
+    update submissions s set state = 'final', updated_at = now()
+    from campaigns c
+    where c.id = s.campaign_id and c.status = 'closed' and s.state in ('approved', 'earning')
+    returning s.id`)
   const due = await db
     .select({ id: campaigns.id, title: campaigns.title })
     .from(campaigns)
     // Demo campaigns hold play money for a showcase: never released to anyone.
     .where(and(eq(campaigns.status, 'closed'), lte(campaigns.releaseAt, now), eq(campaigns.demo, false)))
-  const totals = { campaigns: due.length, released: 0, releasedCents: 0, held: 0, returnedCents: 0 }
+  const totals = {
+    campaigns: due.length,
+    released: 0,
+    releasedCents: 0,
+    held: 0,
+    returnedCents: 0,
+    movedToReview: toReview.length,
+    madeFinal: madeFinal.length,
+  }
   for (const c of due) {
     const byCreator = new Map<string, number>()
     const finals = await db

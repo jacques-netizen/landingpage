@@ -431,8 +431,65 @@ describe('view checks and earnings', () => {
     await db.update(tables.submissions).set({ state: 'final' }).where(eq(tables.submissions.id, u.id))
     await db.transaction((tx) => closeCampaign(tx, staffId, u.c.id, closedAt))
     const held = await runReleases(db, later)
-    expect(held.held).toBeGreaterThanOrEqual(1)
-    expect((await u.sub()).state).toBe('final')
+    expect(held.movedToReview).toBeGreaterThanOrEqual(1)
+    // Held, and in the review queue where staff can see it (owner, 2026-12-19: money stuck in pending).
+    expect((await u.sub()).state).toBe('flagged')
+  })
+
+  // Owner, 2026-12-19: "the money is still stuck at pending even after we have closed the campaign".
+  it('a post flagged after its campaign closed goes to review, and is released once the flag is cleared', async () => {
+    const t = await setup()
+    t.post(10_000)
+    await t.check(2) // earns $20.00
+    const closedAt = new Date(t0Of(t) + 3 * HOUR)
+    await db.transaction((tx) => closeCampaign(tx, staffId, t.c.id, closedAt))
+    expect((await t.sub()).state).toBe('final')
+    // A later check finds a post by someone else: flagged, so a reviewer sees it, not silently held.
+    t.post(10_500, { authorPlatformUserId: 'someone-else' })
+    expect((await t.check(4)).flags).toEqual(['wrong_author'])
+    expect((await t.sub()).state).toBe('flagged')
+    const later = new Date(closedAt.getTime() + 7 * 86_400_000 + 1)
+    await runReleases(db, later)
+    expect(await t.pending()).toBe(2_000)
+    // Staff clear the flag: the post goes back to final and the next run releases it.
+    await db
+      .update(tables.fraudFlags)
+      .set({ status: 'cleared', resolvedAt: later })
+      .where(eq(tables.fraudFlags.submissionId, t.id))
+    await db.update(tables.submissions).set({ state: 'final' }).where(eq(tables.submissions.id, t.id))
+    await runReleases(db, later)
+    expect((await t.sub()).state).toBe('paid_out')
+    expect(await t.pending()).toBe(0)
+  })
+
+  it('a final post with an open flag from before is moved to review by the release run', async () => {
+    const t = await setup()
+    t.post(10_000)
+    await t.check(2)
+    const closedAt = new Date(t0Of(t) + 3 * HOUR)
+    await db.transaction((tx) => closeCampaign(tx, staffId, t.c.id, closedAt))
+    await db
+      .insert(tables.fraudFlags)
+      .values({ submissionId: t.id, kind: 'view_jump', detail: { previousState: 'final' } })
+    await runReleases(db, new Date(closedAt.getTime() + 7 * 86_400_000 + 1))
+    expect((await t.sub()).state).toBe('flagged')
+    expect(await t.pending()).toBe(2_000)
+  })
+
+  it('a post approved after its campaign closed is released, not left pending', async () => {
+    const t = await setup()
+    t.post(10_000)
+    await t.check(2) // earns $20.00
+    const closedAt = new Date(t0Of(t) + 3 * HOUR)
+    // Flagged when the campaign closed, so it was not made final; a reviewer approves it later.
+    await db.update(tables.submissions).set({ state: 'flagged' }).where(eq(tables.submissions.id, t.id))
+    await db.transaction((tx) => closeCampaign(tx, staffId, t.c.id, closedAt))
+    expect((await t.sub()).state).toBe('flagged')
+    await db.update(tables.submissions).set({ state: 'approved' }).where(eq(tables.submissions.id, t.id))
+    const r = await runReleases(db, new Date(closedAt.getTime() + 7 * 86_400_000 + 1))
+    expect(r.releasedCents).toBeGreaterThanOrEqual(2_000)
+    expect((await t.sub()).state).toBe('paid_out')
+    expect(await t.pending()).toBe(0)
   })
 })
 

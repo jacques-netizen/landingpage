@@ -14,7 +14,9 @@ import { followerDrop } from './fraud'
 
 const { linkedAccounts, submissions, fraudFlags } = tables
 const DAY = 86_400_000
-const PAUSABLE = ['needs_review', 'needs_info', 'approved', 'earning']
+// A final post (campaign closed, not yet released) is flagged too, so it shows in review instead of
+// being held out of sight (owner, 2026-12-19: money stuck in pending after a campaign closed).
+const PAUSABLE = ['needs_review', 'needs_info', 'approved', 'earning', 'final']
 
 export type RecheckResult = 'ok' | 'handle_changed' | 'gone' | 'private' | 'follower_drop' | 'unavailable'
 
