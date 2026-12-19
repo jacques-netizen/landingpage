@@ -389,7 +389,9 @@ export async function campaignPayouts(campaignId: string) {
     const status: PayoutStatus =
       r.state === 'paid_out'
         ? 'paid'
-        : r.state === 'final'
+        : // Final, or waiting on staff (a flag, a question): still in pending, so in hold, not returned
+          // (2026-12-19: flagged posts read as "Returned $0.00").
+          ['final', 'flagged', 'needs_review', 'needs_info'].includes(r.state)
           ? 'held'
           : APPROVED.includes(r.state as never)
             ? 'reserved'
