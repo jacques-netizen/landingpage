@@ -132,6 +132,26 @@ async function ensureInner(): Promise<{ result: WebhookCheck | 'busy'; error?: s
   }
 }
 
+/**
+ * Ask Whop to send the platform's webhook a sample event (2026-12-19, owner: "can we do a test?").
+ * A sample transfer names a transfer no withdrawal has, so it changes nothing. Returns what Whop got
+ * back from this site.
+ */
+export async function sendWhopTestEvent(event = 'transfer.completed') {
+  const stored = await readStored()
+  if (!whopEnabled() || !stored) return { ok: false as const, reason: 'no_webhook' }
+  try {
+    const r = await call<{ status: number; body: string; success: boolean }>(
+      'POST',
+      `/webhooks/${encodeURIComponent(stored.id)}/test`,
+      { event },
+    )
+    return { ok: !!r.success, status: r.status, body: String(r.body ?? '').slice(0, 200) }
+  } catch (e) {
+    return { ok: false as const, reason: e instanceof Error ? e.message.slice(0, 200) : String(e) }
+  }
+}
+
 // What the live site can show about its Whop webhook (2026-12-19, owner: "does the webhook work now?").
 // Times, event types and refusal reasons only: never a secret, an id or a body.
 const STATUS = 'whop_webhook_status'

@@ -19,6 +19,7 @@ type Hook = { id: string; url: string; enabled: boolean; events: string[] }
 const hooks: Hook[] = [{ id: 'hook_old', url: 'https://app.example.com/api/whop/webhook', enabled: true, events: [] }]
 const calls: string[] = []
 let made = 0
+let testSecret = ''
 let server: Server
 let sql: postgres.Sql
 let mod: typeof import('@/server/whop-webhook')
@@ -36,6 +37,14 @@ beforeAll(async () => {
         res.end(JSON.stringify(v))
       }
       const id = req.url!.match(/^\/webhooks\/([^/?]+)/)?.[1]
+      if (req.method === 'POST' && req.url!.endsWith('/test')) {
+        // Whop sends the sample to the site and reports the site's answer; here the route is called directly.
+        const secret = testSecret
+        void route
+          .POST(delivery(secret, JSON.parse(body).event) as never)
+          .then(async (r) => send(200, { status: r.status, body: await r.text(), success: r.status === 200 }))
+        return
+      }
       if (req.method === 'POST' && req.url === '/webhooks') {
         const b = JSON.parse(body)
         const h = { id: `hook_new${++made}`, url: b.url, enabled: true, events: b.events }
@@ -71,8 +80,8 @@ afterAll(async () => {
   server?.close()
 })
 
-function delivery(secret: string) {
-  const body = JSON.stringify({ id: 'msg_1', type: 'transfer.completed', api_version: 'v1', data: { id: 'ctt_none' } })
+function delivery(secret: string, type = 'transfer.completed') {
+  const body = JSON.stringify({ id: 'msg_1', type, api_version: 'v1', data: { id: 'ctt_none' } })
   const ts = Math.floor(Date.now() / 1000)
   const sig = createHmac('sha256', secret).update(`msg_1.${ts}.${body}`).digest('base64')
   return new Request('https://app.example.com/api/whop/webhook', {
@@ -126,5 +135,11 @@ describe('the managed Whop webhook', () => {
     expect(s.lastAccepted).toMatchObject({ type: 'transfer.completed' })
     expect(s.lastRefused).toMatchObject({ reason: 'bad_signature' })
     expect(JSON.stringify(s)).not.toContain('ws_made_secret')
+  })
+
+  it('asks Whop to send a test event and reports what the site answered', async () => {
+    testSecret = 'ws_made_secret_2'
+    expect(await mod.sendWhopTestEvent()).toMatchObject({ ok: true, status: 200 })
+    expect((await mod.whopWebhookStatus()).lastAccepted).toMatchObject({ type: 'transfer.completed' })
   })
 })
