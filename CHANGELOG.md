@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-19
 
+- Let staff send the Whop webhook a test event · Requested by: owner · Made by: Claude Code session …oZc8T8 · c1ecd8e
 - Show the Whop webhook's state in the health check · Requested by: owner · Made by: Claude Code session …oZc8T8 · 3ace840
 
 ## 2026-12-18
