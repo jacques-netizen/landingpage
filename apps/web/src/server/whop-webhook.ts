@@ -73,50 +73,92 @@ export type WebhookCheck = 'off' | 'ok' | 'reenabled' | 'updated' | 'created' | 
 /** Make sure Whop has one working webhook to this site. Safe to run on every server at once. */
 export async function ensureWhopWebhook(): Promise<WebhookCheck> {
   if (!whopEnabled() || !/^https:\/\//.test(env().APP_URL)) return 'off'
+  const r = await ensureInner()
+  // A server that found another one already checking records nothing, so it never hides that one's result.
+  if (r.result !== 'busy')
+    await recordWhopWebhook({
+      check: { result: r.result, at: new Date().toISOString(), ...(r.error ? { error: r.error } : {}) },
+    })
+  return r.result === 'busy' ? 'ok' : r.result
+}
+
+async function ensureInner(): Promise<{ result: WebhookCheck | 'busy'; error?: string }> {
   const url = webhookUrl()
   try {
-    return await db().transaction(async (tx) => {
-      // One server at a time; the others skip this round.
-      const [lock] = await tx.execute<{ ok: boolean }>(
-        sql`select pg_try_advisory_xact_lock(hashtext('whop_webhook')) as ok`,
-      )
-      if (!lock?.ok) return 'ok'
-      const stored = await readStored()
-      if (stored && openSecret(stored.secret)) {
-        let hook: WhopWebhook | null = null
-        try {
-          hook = await call<WhopWebhook>('GET', `/webhooks/${encodeURIComponent(stored.id)}`)
-        } catch (e) {
-          if (!(e instanceof WhopError && e.status === 404)) throw e
+    return {
+      result: await db().transaction(async (tx): Promise<WebhookCheck | 'busy'> => {
+        // One server at a time; the others skip this round.
+        const [lock] = await tx.execute<{ ok: boolean }>(
+          sql`select pg_try_advisory_xact_lock(hashtext('whop_webhook')) as ok`,
+        )
+        if (!lock?.ok) return 'busy'
+        const stored = await readStored()
+        if (stored && openSecret(stored.secret)) {
+          let hook: WhopWebhook | null = null
+          try {
+            hook = await call<WhopWebhook>('GET', `/webhooks/${encodeURIComponent(stored.id)}`)
+          } catch (e) {
+            if (!(e instanceof WhopError && e.status === 404)) throw e
+          }
+          if (hook) {
+            if (hook.enabled && hook.url === url) return 'ok'
+            await call('PATCH', `/webhooks/${encodeURIComponent(stored.id)}`, { enabled: true, url })
+            log('whop webhook turned back on', { id: stored.id })
+            return hook.enabled ? 'updated' : 'reenabled'
+          }
         }
-        if (hook) {
-          if (hook.enabled && hook.url === url) return 'ok'
-          await call('PATCH', `/webhooks/${encodeURIComponent(stored.id)}`, { enabled: true, url })
-          log('whop webhook turned back on', { id: stored.id })
-          return hook.enabled ? 'updated' : 'reenabled'
-        }
-      }
-      const made = await call<WhopWebhook>('POST', '/webhooks', {
-        url,
-        events: WHOP_WEBHOOK_EVENTS,
-        enabled: true,
-        title: 'Platform (managed automatically)',
-      })
-      if (!made.webhook_secret) throw new WhopError('webhooks: Whop did not return the secret', 0)
-      const value: Stored = { id: made.id, url, secret: sealSecret(made.webhook_secret) }
-      await tx
-        .insert(tables.settings)
-        .values({ key: SETTING, value })
-        .onConflictDoUpdate({ target: tables.settings.key, set: { value, updatedAt: new Date() } })
-      cached = null
-      await switchOffOthers(made.id, url)
-      log('whop webhook created', { id: made.id })
-      return 'created'
-    })
+        const made = await call<WhopWebhook>('POST', '/webhooks', {
+          url,
+          events: WHOP_WEBHOOK_EVENTS,
+          enabled: true,
+          title: 'Platform (managed automatically)',
+        })
+        if (!made.webhook_secret) throw new WhopError('webhooks: Whop did not return the secret', 0)
+        const value: Stored = { id: made.id, url, secret: sealSecret(made.webhook_secret) }
+        await tx
+          .insert(tables.settings)
+          .values({ key: SETTING, value })
+          .onConflictDoUpdate({ target: tables.settings.key, set: { value, updatedAt: new Date() } })
+        cached = null
+        await switchOffOthers(made.id, url)
+        log('whop webhook created', { id: made.id })
+        return 'created'
+      }),
+    }
   } catch (e) {
-    log('whop webhook check failed', { error: e instanceof Error ? e.message : String(e) }, 'warn')
-    return 'failed'
+    const error = e instanceof Error ? e.message : String(e)
+    log('whop webhook check failed', { error }, 'warn')
+    return { result: 'failed', error: error.slice(0, 200) }
   }
+}
+
+// What the live site can show about its Whop webhook (2026-12-19, owner: "does the webhook work now?").
+// Times, event types and refusal reasons only: never a secret, an id or a body.
+const STATUS = 'whop_webhook_status'
+export type WhopWebhookStatus = {
+  check?: { result: WebhookCheck; at: string; error?: string }
+  lastAccepted?: { at: string; type: string | null }
+  lastRefused?: { at: string; reason: string }
+}
+
+/** Merge into the recorded status. Never throws: a webhook is answered whether or not this is saved. */
+export async function recordWhopWebhook(patch: WhopWebhookStatus) {
+  try {
+    await db()
+      .insert(tables.settings)
+      .values({ key: STATUS, value: patch })
+      .onConflictDoUpdate({
+        target: tables.settings.key,
+        set: { value: sql`${tables.settings.value} || ${JSON.stringify(patch)}::jsonb`, updatedAt: new Date() },
+      })
+  } catch (e) {
+    log('whop webhook status not saved', { error: e instanceof Error ? e.message : String(e) }, 'warn')
+  }
+}
+
+export async function whopWebhookStatus(): Promise<WhopWebhookStatus> {
+  const [row] = await db().select().from(tables.settings).where(eq(tables.settings.key, STATUS))
+  return (row?.value as WhopWebhookStatus | undefined) ?? {}
 }
 
 /** Older webhooks to the same address are switched off (not deleted), so no event arrives twice. */

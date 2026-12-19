@@ -116,4 +116,15 @@ describe('the managed Whop webhook', () => {
     expect(await mod.ensureWhopWebhook()).toBe('created')
     expect(made).toBe(2)
   })
+
+  it('records the last check and the last delivery accepted or refused, for the health check', async () => {
+    expect(await mod.ensureWhopWebhook()).toBe('ok')
+    await route.POST(delivery('ws_made_secret_2') as never)
+    await route.POST(delivery('ws_wrong') as never)
+    const s = await mod.whopWebhookStatus()
+    expect(s.check).toMatchObject({ result: 'ok' })
+    expect(s.lastAccepted).toMatchObject({ type: 'transfer.completed' })
+    expect(s.lastRefused).toMatchObject({ reason: 'bad_signature' })
+    expect(JSON.stringify(s)).not.toContain('ws_made_secret')
+  })
 })

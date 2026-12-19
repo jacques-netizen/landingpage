@@ -4,6 +4,7 @@ import { NextResponse, type NextRequest } from 'next/server'
 import { googleCheck } from '@/server/google-check'
 import { providerStatus } from '@/server/providers'
 import { workerStatus } from '@/server/worker-status'
+import { whopWebhookStatus } from '@/server/whop-webhook'
 
 export const dynamic = 'force-dynamic'
 
@@ -35,6 +36,9 @@ export async function GET(req: NextRequest) {
       worker: await workerStatus(),
       // Whether Google accepts the app's sign-in and YouTube addresses; rejected lists any it refuses.
       google: await googleCheck(),
+      // The Whop webhook: the last hourly check (ok, reenabled, created, failed...) and the last delivery
+      // accepted or refused. Times, event types and reasons only.
+      whopWebhook: await whopWebhookStatus().catch(() => null),
       ...(hosts ? { hosts } : {}),
     })
   } catch {

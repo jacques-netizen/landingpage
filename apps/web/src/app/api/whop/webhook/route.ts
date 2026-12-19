@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server'
 import { checkWebhook } from '@/server/whop'
 import { handleMemberBillingEvent } from '@/server/member-billing'
 import { settleWhopTransfer } from '@/server/whop-payouts'
-import { storedWebhookSecret } from '@/server/whop-webhook'
+import { recordWhopWebhook, storedWebhookSecret } from '@/server/whop-webhook'
 
 // The secret is the one in WHOP_WEBHOOK_SECRET or the one of the webhook the platform made itself
 // (whop-webhook.ts). Whop tells us a transfer finished (owner, 2026-11-24: Whop payouts). Signed with the webhook secret
@@ -24,6 +24,7 @@ export async function POST(req: NextRequest) {
         id: req.headers.get('webhook-id'),
       }),
     )
+    await recordWhopWebhook({ lastRefused: { at: new Date().toISOString(), reason: check.reason } })
     return NextResponse.json(
       { error: { code: 'bad_signature', message: 'Not a valid Whop webhook.' } },
       { status: 401 },
@@ -35,6 +36,7 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: { code: 'bad_body', message: 'Not JSON.' } }, { status: 400 })
   }
+  await recordWhopWebhook({ lastAccepted: { at: new Date().toISOString(), type: event.type ?? null } })
   const t = event.data
   if ((event.type === 'transfer.completed' || event.type === 'transfer.failed') && t?.id) {
     await settleWhopTransfer({
