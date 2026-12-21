@@ -10,296 +10,298 @@
 <title>Fay Diamond x Asake &middot; Concert Clip Campaign &middot; Maison d'&Eacute;lites</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Archivo:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#14110D;--ink-soft:#2A251D;--cream:#F4EEE2;--cream-2:#EDE5D4;
-    --gold:#A88A4F;--gold-bright:#C7A867;--muted:#7A7163;--muted-d:#9A9081;--line:rgba(168,138,79,0.28);
-    --serif:'EB Garamond', Garamond, 'Times New Roman', serif;
-    --sans:'Archivo', system-ui, sans-serif;
-  }
+  :root{--bg:#ECE6DA;--bg2:#F4F0E9;--card:#FCFAF7;--ink:#1B1612;--text:#625D55;--gold:#A8863F;--gold-soft:#D9C690;--line:rgba(27,22,18,.13);
+    --serif:'EB Garamond',Garamond,'Times New Roman',serif;--sans:'Archivo',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,Menlo,monospace}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.4;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");mix-blend-mode:multiply}
-  .wrap{max-width:900px;margin:0 auto;padding:0 32px;position:relative;z-index:2}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.22em;font-size:11px}
+  h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.022em;line-height:1.04}
+  h1 em,h2 em{font-style:italic}
+  h2{font-size:clamp(2.2rem,5.4vw,3.6rem);margin-bottom:18px;max-width:18ch}
+  p{color:var(--text);max-width:60ch}
+  p + p{margin-top:14px}
+  p b{color:var(--ink);font-weight:600}
+  .kick{display:flex;align-items:center;gap:14px;color:var(--gold);margin-bottom:20px}
+  .kick:before{content:"";width:30px;height:1px;background:var(--gold)}
+  section{padding:76px 0}
+  section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
-  /* hero (dark) */
-  .hero{background:radial-gradient(120% 80% at 50% 10%, rgba(168,138,79,.12), transparent 60%), var(--ink);color:var(--cream);position:relative;z-index:2;padding:34px 24px 64px;text-align:center}
-  .hero .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;max-width:900px;margin:0 auto 64px;font-family:var(--serif);font-size:1.12rem;letter-spacing:.04em}
-  .hero .top div{white-space:nowrap}
-  .hero .top span{text-align:right}
-  .hero .top b{color:var(--gold-bright);font-weight:500}
-  .hero .top span{font-family:var(--sans);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-d);font-weight:500}
-  .eyebrow{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
-  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,8.4vw,4.6rem);line-height:1.02;letter-spacing:-.01em;margin-top:22px}
-  .hero h1 span{color:var(--gold-bright)}
-  .hero .lead{font-family:var(--serif);margin:18px auto 0;max-width:30ch;font-size:clamp(1.25rem,2.9vw,1.6rem);line-height:1.4;color:var(--cream)}
-  .hero .note{font-family:var(--sans);font-size:13.5px;color:var(--muted-d);margin:16px auto 0;line-height:1.6;max-width:44ch}
-  .rule{width:46px;height:1px;background:var(--gold);opacity:.5;margin:36px auto}
-  .hero .clip{max-width:300px;margin:0 auto}
-  .hero figcaption b{color:var(--cream)}
-  .hero figcaption span{color:var(--muted-d)}
-  .scrollcue{margin-top:42px;font-family:var(--sans);font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-bright)}
-  .scrollcue .chev{display:block;margin:10px auto 0;width:10px;height:10px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);transform:rotate(45deg);animation:bob 1.8s ease-in-out infinite}
-  @keyframes bob{0%,100%{transform:translateY(0) rotate(45deg)}50%{transform:translateY(5px) rotate(45deg)}}
+  /* top + hero */
+  .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0}
+  .wm{font-family:var(--serif);font-size:1.32rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .wm b{font-weight:400;color:var(--gold)}
+  .pill{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 22px;font-weight:500;font-size:15px;white-space:nowrap}
+  .pill.ink{background:var(--ink);color:#F4EFE6}
+  .badge{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);background:rgba(252,250,247,.7);border-radius:999px;padding:10px 18px;color:var(--ink)}
+  .badge:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .hero{text-align:center;padding:34px 0 0}
+  .hero h1{font-size:clamp(2.05rem,8.2vw,5.4rem);margin:26px auto 20px}
+  .hero h1 em{display:block}
+  .hero .sub{margin:0 auto;max-width:44ch;font-size:1.06rem}
+  .stage{position:relative;margin:44px auto 0;max-width:760px;display:flex;justify-content:center;padding-bottom:120px}
+  .stage .ph{width:min(64%,270px)}
+  .stage figcaption{display:none}
+  .tilt{position:absolute;bottom:0;width:47%;max-width:300px;background:var(--card);border-radius:26px;padding:22px 22px 26px;text-align:left;box-shadow:0 24px 50px -22px rgba(27,22,18,.35)}
+  .tilt.a{left:0;transform:rotate(-4deg)}
+  .tilt.b{right:0;transform:rotate(4deg)}
+  .tilt b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,5.6vw,2.5rem);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+  .tilt span{display:block;color:var(--text);font-size:.92rem;line-height:1.35;margin-top:8px}
+  .under{display:flex;justify-content:space-between;gap:20px;padding:34px 0 40px;color:var(--text);font-size:.92rem;line-height:1.45}
+  .under div{max-width:20ch}
+  .under div:before{content:"";display:block;width:26px;height:1px;background:var(--gold);margin-bottom:12px}
 
-  section{padding:74px 0;position:relative;z-index:2}
-  section + section{border-top:1px solid var(--line)}
-  .ix{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.1rem;margin-bottom:14px}
-  h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;letter-spacing:-0.01em;margin-bottom:30px;max-width:20ch}
-  p.big{font-family:var(--serif);font-size:1.5rem;line-height:1.5;color:var(--ink-soft);max-width:60ch}
-  p{max-width:62ch;margin-bottom:20px;color:var(--ink-soft);font-size:1.04rem}
-  p strong{font-weight:500;color:var(--ink)}
-  h4.sub{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:52px 0 18px}
+  /* phones */
+  .phone{background:#0E0B08;border-radius:30px;padding:7px;box-shadow:0 30px 60px -26px rgba(27,22,18,.6)}
+  .screen{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(90% 60% at 50% 34%,#C8752B 0%,#7A2E12 42%,#1B0D08 100%)}
+  .ph:nth-child(2n) .screen{background:radial-gradient(90% 60% at 40% 30%,#D08A34 0%,#8A3A14 40%,#1B0D08 100%)}
+  .screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:4;background:#000}
+  .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:34%;height:15px;border-radius:999px;background:#0E0B08;z-index:2}
+  .play{width:52px;height:52px;border-radius:50%;background:rgba(252,250,247,.94);display:flex;align-items:center;justify-content:center;transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .play:before{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--ink);margin-left:4px}
+  .screen:hover .play{transform:scale(1.08)}
+  .pbar{position:absolute;left:12%;right:12%;bottom:14px;height:3px;border-radius:3px;background:rgba(255,255,255,.3)}
+  .pbar i{display:block;width:38%;height:100%;border-radius:3px;background:#fff}
+  .screen.on .play,.screen.on .pbar,.screen.on .notch{display:none}
+  .ph{margin:0}
+  figcaption{padding:14px 4px 0}
+  figcaption b{display:block;font-weight:600;font-size:1.02rem;line-height:1.25}
+  figcaption span{display:block;color:var(--text);font-size:.86rem;line-height:1.4;margin-top:3px}
+  figcaption .lk{font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;font-size:10px;color:var(--gold);margin-top:8px}
+  figcaption a{display:inline-block;margin-top:8px;font-size:.84rem;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+  .wall{background:var(--ink);border-radius:30px;padding:30px 18px 28px;margin-top:40px}
+  .wall .badge{background:rgba(252,250,247,.1);border-color:rgba(252,250,247,.18);color:#F4EFE6;margin-bottom:26px}
+  .wall .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .wall figcaption b{color:#F4EFE6}
+  .wall figcaption span{color:#A8A096}
+  .wall figcaption .lk{color:var(--gold-soft)}
+  .wall figcaption a{color:#F4EFE6}
+  .wall .phone{background:#2A221B;box-shadow:none}
 
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:34px 0 8px}
-  .stat{padding:34px 14px;text-align:center;border-right:1px solid var(--line)}
-  .stat:last-child{border-right:none}
-  .stat .v{font-family:var(--serif);font-size:clamp(1.7rem,3.8vw,2.5rem);color:var(--gold);line-height:1;white-space:nowrap}
-  .stat .k{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:12px;font-weight:500}
+  /* cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .cards.two{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border-radius:26px;padding:26px 26px 28px;box-shadow:0 18px 40px -26px rgba(27,22,18,.28)}
+  .star{width:22px;height:22px;fill:var(--gold);display:block;margin-bottom:18px}
+  .card h3{font-family:var(--sans);font-weight:600;font-size:1.2rem;line-height:1.2;margin-bottom:8px}
+  .card p{font-size:.95rem;line-height:1.5}
+  .card p.why{color:var(--ink);margin-top:10px}
+  .card .len{color:var(--gold);margin-bottom:8px;font-size:10px}
+  .num{font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--gold);letter-spacing:-.03em;margin-bottom:14px}
+  .num.sm{font-size:clamp(2rem,6vw,2.8rem);white-space:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{display:inline-flex;align-items:center;gap:10px;background:var(--card);border-radius:999px;padding:11px 18px;font-size:.95rem;font-weight:500;box-shadow:0 10px 24px -18px rgba(27,22,18,.3)}
+  .chip:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
 
-  .offers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
-  .offer{border:1px solid var(--line);border-radius:4px;padding:34px 30px;background:rgba(255,255,255,.2);transition:.35s}
-  .offer:hover{border-color:var(--gold);transform:translateY(-3px)}
-  .offer .o-ix{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.1rem}
-  .offer h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin:10px 0 10px;line-height:1.15}
-  .offer p{font-size:.98rem;margin:0}
-  .offer p.why{color:var(--ink);font-weight:400;margin-top:10px}
+  .bars{display:grid;gap:22px}
+  .bar-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+  .bar-top b{font-weight:600;font-size:1.05rem}
+  .bar-top span{font-family:var(--serif);font-size:1.7rem;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+  .track{height:10px;border-radius:999px;background:rgba(168,134,63,.16);overflow:hidden}
+  .fill{height:100%;width:0;border-radius:999px;background:var(--gold);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+  .bar p{font-size:.92rem;margin-top:8px}
+  .card h4{font-weight:600;font-size:1.05rem;margin-bottom:22px}
 
-  /* clips */
-  .clips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .clip{margin:0}
-  .player{position:relative;width:100%;border-radius:4px;overflow:hidden;border:1px solid var(--line);cursor:pointer;display:flex;align-items:center;justify-content:center;
-    background:radial-gradient(120% 120% at 50% 30%,#221c14,#14110D);transition:border-color .3s}
-  .player:hover{border-color:var(--gold)}
-  .player.vertical{aspect-ratio:9/16}
-  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .player .play{width:62px;height:62px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;position:relative;transition:.4s;background:rgba(168,138,79,.08)}
-  .player .play:before{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--gold-bright);margin-left:5px}
-  .player:hover .play{background:var(--gold);transform:scale(1.06)}
-  .player:hover .play:before{border-left-color:var(--ink)}
-  .player .likes{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);font-weight:500}
-  .player.on .play,.player.on .likes{display:none}
-  figcaption{padding-top:12px;text-align:left}
-  figcaption b{display:block;font-family:var(--serif);font-weight:500;font-size:1.18rem;line-height:1.2;color:var(--ink)}
-  figcaption span{display:block;font-size:.8rem;color:var(--muted);margin-top:4px;line-height:1.45}
-  figcaption a{display:inline-block;margin-top:8px;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:500;text-decoration:none}
-  .hero figcaption{text-align:center}
+  /* packages */
+  .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;align-items:start}
+  .pack{position:relative;background:var(--card);border-radius:26px;padding:30px 28px;box-shadow:0 18px 40px -26px rgba(27,22,18,.28)}
+  .pack.pick{background:var(--ink);color:#F4EFE6;border:1px solid var(--gold)}
+  .pack .tag{position:absolute;top:-13px;left:26px;background:var(--gold-soft);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:10px}
+  .pack h3{font-weight:600;font-size:1.15rem}
+  .pack .wk{color:var(--gold);margin-top:6px;font-size:10px}
+  .pack.pick .wk{color:var(--gold-soft)}
+  .pack .fig{font-family:var(--serif);font-size:2.3rem;line-height:1;letter-spacing:-.02em;margin:18px 0 6px;white-space:nowrap}
+  .pack .est{color:var(--text);font-size:.9rem;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .pack.pick .est{color:#A8A096;border-color:rgba(252,250,247,.16)}
+  ul.cks{list-style:none;margin-top:18px}
+  ul.cks li{display:flex;gap:12px;align-items:flex-start;padding:5px 0;font-size:.96rem;line-height:1.4}
+  .ck{flex:none;width:17px;height:17px;margin-top:3px;fill:none;stroke:var(--gold);stroke-width:2.4}
+  .rep li{padding:13px 0;border-bottom:1px solid var(--line)}
+  .rep li:last-child{border-bottom:0}
+  .rep li div b{display:block;font-weight:600}
+  .rep li div span{color:var(--text);font-size:.93rem}
+  ol.next{list-style:none;counter-reset:n}
+  ol.next li{counter-increment:n;display:grid;grid-template-columns:54px 1fr;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line);font-size:1.02rem;line-height:1.45}
+  ol.next li:last-child{border-bottom:0}
+  ol.next li:before{content:counter(n,decimal-leading-zero);font-family:var(--serif);font-size:1.7rem;line-height:1;color:var(--gold)}
 
-  /* bars */
-  .bars{display:grid;gap:22px;margin-top:8px}
-  .bar-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
-  .bar-name{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .bar-val{font-family:var(--serif);font-size:1.45rem;color:var(--ink);white-space:nowrap}
-  .bar-track{height:14px;border-radius:999px;background:rgba(168,138,79,.12);overflow:hidden}
-  .bar-fill{height:100%;border-radius:999px;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1);background:linear-gradient(90deg,var(--gold),var(--gold-bright))}
-  .bar p{font-size:.92rem;color:var(--muted);margin:8px 0 0}
+  /* close */
+  .close{background:radial-gradient(120% 90% at 50% 0%,#3A2A18 0%,#1B1612 60%);color:#F4EFE6;text-align:center;padding:96px 20px 80px}
+  .close h2{margin:0 auto 22px;max-width:14ch;font-size:clamp(2.6rem,8vw,4.6rem)}
+  .close h2 em{display:block}
+  .close .mono{color:var(--gold-soft)}
+  .close p{color:#CFC7BA;margin:22px auto 0;max-width:40ch}
+  footer{background:var(--ink);color:#A8A096;padding:34px 20px 40px;text-align:center;border-top:1px solid rgba(252,250,247,.1)}
+  footer .wm{color:#F4EFE6;display:block;margin-bottom:10px}
+  footer .wm b{color:var(--gold-soft)}
+  footer a{color:inherit;text-decoration:none}
 
-  .steps{margin-top:10px;border-top:1px solid var(--line)}
-  .step{padding:24px 0 24px 120px;position:relative;border-bottom:1px solid var(--line)}
-  .step .when{position:absolute;left:0;top:25px;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.05rem}
-  .step h4{font-family:var(--serif);font-weight:500;font-size:1.28rem;margin-bottom:6px}
-  .step p{margin:0;font-size:.98rem}
-  .step p + p{margin-top:8px;color:var(--ink)}
-  .steps.n{counter-reset:s}
-  .steps.n .step{padding-left:56px;font-family:var(--serif);font-size:1.22rem;line-height:1.45;color:var(--ink)}
-  .steps.n .step:before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;left:0;top:26px;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.05rem}
-
-  .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;align-items:start}
-  .card{border:1px solid var(--line);padding:32px 26px;border-radius:4px;background:rgba(255,255,255,.18)}
-  .card.pick{background:radial-gradient(120% 140% at 50% 0%, #221c14, #14110D);color:var(--cream);border-color:var(--gold)}
-  .card .o-ix{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.05rem}
-  .card.pick .o-ix{color:var(--gold-bright)}
-  .card h3{font-family:var(--serif);font-weight:500;font-size:1.8rem;margin:8px 0 18px}
-  .card .figure{font-family:var(--serif);font-size:2.1rem;line-height:1;color:var(--gold);white-space:nowrap}
-  .card.pick .figure{color:var(--gold-bright)}
-  .card .clabel{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:10px 0 18px}
-  .card.pick .clabel{color:var(--muted-d)}
-  .card ul{list-style:none}
-  .card li{font-size:.96rem;padding:10px 0;border-top:1px solid var(--line);color:var(--ink-soft);line-height:1.45}
-  .card.pick li{color:var(--cream)}
-
-  .rep{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:10px}
-  .rep div{padding:20px 0;border-bottom:1px solid var(--line)}
-  .rep b{display:block;font-family:var(--serif);font-weight:500;font-size:1.28rem;color:var(--ink)}
-  .rep span{font-size:.95rem;color:var(--ink-soft)}
-
-  .signoff{font-family:var(--serif);color:var(--ink);margin-top:54px;font-size:1.3rem;line-height:1.4}
-  .signoff b{color:var(--gold);font-weight:500}
-  .signoff small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:8px}
-  .signoff a{color:inherit;text-decoration:none}
-  footer{background:var(--ink);color:#867d6e;text-align:center;padding:30px 0;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;border-top:1px solid rgba(199,168,103,.18);position:relative;z-index:2}
-
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-  @media(max-width:720px){
-    .wrap{padding:0 22px}section{padding:54px 0}
-    .hero .top{margin-bottom:46px}
-    .offers,.packs,.rep{grid-template-columns:1fr;gap:16px}
-    .rep{gap:0}
-    .stats{grid-template-columns:1fr 1fr}
-    .stat:nth-child(2){border-right:none}
-    .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
-    .clips{grid-template-columns:1fr 1fr;gap:22px 14px}
-    .step{padding-left:0}.step .when{position:static;display:block;margin-bottom:4px}
-    p.big{font-size:1.32rem}
+  .rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+  @media(max-width:820px){
+    section{padding:60px 0}
+    .cards,.packs{grid-template-columns:1fr}
+    .cards.two{grid-template-columns:1fr 1fr;gap:12px}
+    .cards.two .card{padding:20px 18px 22px;border-radius:22px}
+    .wall .grid{grid-template-columns:1fr 1fr;gap:26px 14px}
+    .pill{padding:11px 18px;font-size:14px}
+    .wm{font-size:1.14rem}
+    .tilt{padding:18px 16px 20px;border-radius:22px}
+    .packs{gap:26px}
   }
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="top"><div>Maison <b>d'&Eacute;lites</b></div><span>Campaign proposal &middot; Confidential</span></div>
-  <div class="eyebrow">Concert clip campaign</div>
-  <h1>Fay Diamond <span>x</span> Asake</h1>
-  <p class="lead">One night on stage. A month on every feed.</p>
-  <p class="note">A 4-week plan to turn the Fay Diamond x Asake concert into hundreds of short clips across TikTok, Instagram and YouTube.</p>
-  <div class="rule"></div>
-  <figure class="clip ">
-        <div class="player vertical" data-id="7582873938334698760" role="button" tabindex="0" aria-label="Play clip from @asake_gallery">
-          <span class="likes">131.2K likes</span>
-          <span class="play"></span>
-        </div>
-        <figcaption><b>Two artists, one stage</b><span>@asake_gallery &middot; Asake x Wizkid, MMS</span><a href="https://www.tiktok.com/@asake_gallery/video/7582873938334698760" target="_blank" rel="noopener">Open on TikTok &rarr;</a></figcaption>
+<div class="wrap">
+  <div class="top"><div class="wm">Maison <b>D'</b>&Eacute;lites</div><span class="pill ink">Campaign proposal</span></div>
+  <header class="hero">
+    <span class="badge mono">Fay Diamond x Asake</span>
+    <h1>One night on stage. <em>A month on every feed.</em></h1>
+    <p class="sub">A 4-week plan to turn the Fay Diamond x Asake concert into hundreds of short clips across TikTok, Instagram and YouTube.</p>
+    <div class="stage">
+      <figure class="ph ">
+        <div class="phone"><div class="screen" data-id="7582873938334698760" role="button" tabindex="0" aria-label="Play clip from @asake_gallery"><span class="notch"></span><span class="play"></span><span class="pbar"><i></i></span></div></div>
+        <figcaption><b>Two artists, one stage</b><span>@asake_gallery &middot; Asake x Wizkid, MMS</span><span class="lk">131.2K likes</span><a href="https://www.tiktok.com/@asake_gallery/video/7582873938334698760" target="_blank" rel="noopener">Open on TikTok &#8599;</a></figcaption>
       </figure>
-  <div class="scrollcue">The plan<span class="chev"></span></div>
-</header>
+      <div class="tilt a"><b>8M to 9M</b><span>Target views across the campaign.</span></div>
+      <div class="tilt b"><b>4 weeks</b><span>Live on TikTok, Reels and Shorts.</span></div>
+    </div>
+    <div class="under"><div>Hundreds of short clips cut from one concert.</div><div style="text-align:right;margin-left:auto">A report for your teams every Monday.</div></div>
+  </header>
+</div>
 
-<section><div class="wrap">
-  <div class="ix reveal">01 &middot; The idea</div>
-  <h2 class="reveal">The show lasted one night. Most of the fans were not in the room.</h2>
-  <p class="big reveal">We take the footage from that night and cut it into hundreds of short clips.</p>
-  <p class="reveal" style="margin-top:22px">Our clippers post those clips on TikTok, Instagram Reels and YouTube Shorts for four weeks. People who missed the show keep seeing it on their feed. Some of them go and watch the full concert video. Some of them go and stream the songs from the setlist.</p>
-  <div class="stats reveal">
-    <div class="stat"><div class="v">8M to 9M</div><div class="k">Target views</div></div>
-    <div class="stat"><div class="v">3</div><div class="k">Platforms</div></div>
-    <div class="stat"><div class="v">4</div><div class="k">Weeks live</div></div>
-    <div class="stat"><div class="v">Weekly</div><div class="k">Reporting</div></div>
+<section class="alt"><div class="wrap">
+  <div class="kick mono rv">The idea</div>
+  <h2 class="rv">The show lasted one night. Most of the fans were <em>not in the room.</em></h2>
+  <p class="rv">We take the footage from that night and cut it into <b>hundreds of short clips</b>. Our clippers post those clips on TikTok, Instagram Reels and YouTube Shorts for four weeks.</p>
+  <p class="rv">People who missed the show keep seeing it on their feed. Some of them go and watch the full concert video. Some of them go and stream the songs from the setlist.</p>
+  <div class="cards two">
+    <div class="card rv"><div class="num sm">8M to 9M</div><h3>Target views</h3><p>On the Standard package.</p></div>
+    <div class="card rv"><div class="num sm">3</div><h3>Platforms</h3><p>TikTok, Instagram Reels and YouTube Shorts.</p></div>
+    <div class="card rv"><div class="num sm">4</div><h3>Weeks live</h3><p>From launch to the final recap.</p></div>
+    <div class="card rv"><div class="num sm">Weekly</div><h3>Reporting</h3><p>A clear report every Monday.</p></div>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="ix reveal">02 &middot; The clips</div>
-  <h2 class="reveal">Six kinds of clips from one night.</h2>
-  <p class="reveal">Every clip is vertical, and it has to grab you in the first two seconds. Clippers cut from a footage pack that we give them, so every clip looks and sounds like the real show.</p>
-  <div class="offers"><div class="offer reveal"><div class="o-ix">01 &middot; 15 to 30 seconds</div><h3>Both artists on stage</h3><p>Every moment where Fay Diamond and Asake share the stage.</p><p class="why">The two of them together is the headline of the night, so these clips go out first.</p></div><div class="offer reveal"><div class="o-ix">02 &middot; 7 to 15 seconds</div><h3>The biggest moments</h3><p>The biggest drops, the crowd singing every word and the stage entrances.</p><p class="why">Short clips get replayed, and people send them to their friends.</p></div><div class="offer reveal"><div class="o-ix">03 &middot; 20 to 45 seconds</div><h3>Song highlights</h3><p>A full chorus or verse from each hit that was performed.</p><p class="why">People hear the song live and then go and stream it.</p></div><div class="offer reveal"><div class="o-ix">04 &middot; 10 to 20 seconds</div><h3>The crowd</h3><p>Fans singing, dancing and reacting, filmed from inside the crowd.</p><p class="why">It makes people at home feel like they were there.</p></div><div class="offer reveal"><div class="o-ix">05 &middot; 15 to 30 seconds</div><h3>Backstage</h3><p>Getting ready, walking out and the moments off the mic, if that footage exists.</p><p class="why">People see who the artists are off stage, and that wins new fans.</p></div><div class="offer reveal"><div class="o-ix">06 &middot; 7 to 20 seconds</div><h3>Edits and memes</h3><p>Slowed, sped up, captioned and reaction edits.</p><p class="why">This is how TikTok already talks, and it spreads the audio.</p></div></div>
-  <h4 class="sub reveal">Concert clips already doing this on TikTok</h4>
-  <div class="clips reveal">
-    <figure class="clip ">
-        <div class="player vertical" data-id="7682022445573885214" role="button" tabindex="0" aria-label="Play clip from @bukky.b6">
-          <span class="likes">280.4K likes</span>
-          <span class="play"></span>
-        </div>
-        <figcaption><b>From inside the crowd</b><span>@bukky.b6 &middot; Asake in Houston</span><a href="https://www.tiktok.com/@bukky.b6/video/7682022445573885214" target="_blank" rel="noopener">Open on TikTok &rarr;</a></figcaption>
+  <div class="kick mono rv">The clips</div>
+  <h2 class="rv">Six kinds of clips from <em>one night</em></h2>
+  <p class="rv">Every clip is vertical, and it has to grab you in the first two seconds. Clippers cut from a footage pack that we give them, so every clip looks and sounds like the real show.</p>
+  <div class="cards"><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">15 to 30 seconds</div><h3>Both artists on stage</h3><p>Every moment where Fay Diamond and Asake share the stage.</p><p class="why">The two of them together is the headline of the night, so these clips go out first.</p></div><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">7 to 15 seconds</div><h3>The biggest moments</h3><p>The biggest drops, the crowd singing every word and the stage entrances.</p><p class="why">Short clips get replayed, and people send them to their friends.</p></div><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">20 to 45 seconds</div><h3>Song highlights</h3><p>A full chorus or verse from each hit that was performed.</p><p class="why">People hear the song live and then go and stream it.</p></div><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">10 to 20 seconds</div><h3>The crowd</h3><p>Fans singing, dancing and reacting, filmed from inside the crowd.</p><p class="why">It makes people at home feel like they were there.</p></div><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">15 to 30 seconds</div><h3>Backstage</h3><p>Getting ready, walking out and the moments off the mic, if that footage exists.</p><p class="why">People see who the artists are off stage, and that wins new fans.</p></div><div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><div class="mono len">7 to 20 seconds</div><h3>Edits and memes</h3><p>Slowed, sped up, captioned and reaction edits.</p><p class="why">This is how TikTok already talks, and it spreads the audio.</p></div></div>
+  <div class="wall rv">
+    <span class="badge mono">Concert clips on TikTok</span>
+    <div class="grid">
+      <figure class="ph ">
+        <div class="phone"><div class="screen" data-id="7682022445573885214" role="button" tabindex="0" aria-label="Play clip from @bukky.b6"><span class="notch"></span><span class="play"></span><span class="pbar"><i></i></span></div></div>
+        <figcaption><b>From inside the crowd</b><span>@bukky.b6 &middot; Asake in Houston</span><span class="lk">280.4K likes</span><a href="https://www.tiktok.com/@bukky.b6/video/7682022445573885214" target="_blank" rel="noopener">Open on TikTok &#8599;</a></figcaption>
       </figure>
-    <figure class="clip ">
-        <div class="player vertical" data-id="7400911929042062597" role="button" tabindex="0" aria-label="Play clip from @kjlyrics">
-          <span class="likes">73.1K likes</span>
-          <span class="play"></span>
-        </div>
-        <figcaption><b>A song, live</b><span>@kjlyrics &middot; MMS, live performance</span><a href="https://www.tiktok.com/@kjlyrics/video/7400911929042062597" target="_blank" rel="noopener">Open on TikTok &rarr;</a></figcaption>
+      <figure class="ph ">
+        <div class="phone"><div class="screen" data-id="7400911929042062597" role="button" tabindex="0" aria-label="Play clip from @kjlyrics"><span class="notch"></span><span class="play"></span><span class="pbar"><i></i></span></div></div>
+        <figcaption><b>A song, live</b><span>@kjlyrics &middot; MMS, live performance</span><span class="lk">73.1K likes</span><a href="https://www.tiktok.com/@kjlyrics/video/7400911929042062597" target="_blank" rel="noopener">Open on TikTok &#8599;</a></figcaption>
       </figure>
-    <figure class="clip ">
-        <div class="player vertical" data-id="7570835137345178910" role="button" tabindex="0" aria-label="Play clip from @jennerate">
-          <span class="likes">59K likes</span>
-          <span class="play"></span>
-        </div>
-        <figcaption><b>The big moment</b><span>@jennerate &middot; Red Bull Symphonic with Wizkid</span><a href="https://www.tiktok.com/@jennerate/video/7570835137345178910" target="_blank" rel="noopener">Open on TikTok &rarr;</a></figcaption>
+      <figure class="ph ">
+        <div class="phone"><div class="screen" data-id="7570835137345178910" role="button" tabindex="0" aria-label="Play clip from @jennerate"><span class="notch"></span><span class="play"></span><span class="pbar"><i></i></span></div></div>
+        <figcaption><b>The big moment</b><span>@jennerate &middot; Red Bull Symphonic with Wizkid</span><span class="lk">59K likes</span><a href="https://www.tiktok.com/@jennerate/video/7570835137345178910" target="_blank" rel="noopener">Open on TikTok &#8599;</a></figcaption>
       </figure>
-    <figure class="clip ">
-        <div class="player vertical" data-id="7697047420705803542" role="button" tabindex="0" aria-label="Play clip from @mschelseamichelle">
-          <span class="likes">36.7K likes</span>
-          <span class="play"></span>
-        </div>
-        <figcaption><b>A fan edit</b><span>@mschelseamichelle &middot; Made with another fan&#39;s sound</span><a href="https://www.tiktok.com/@mschelseamichelle/video/7697047420705803542" target="_blank" rel="noopener">Open on TikTok &rarr;</a></figcaption>
+      <figure class="ph ">
+        <div class="phone"><div class="screen" data-id="7697047420705803542" role="button" tabindex="0" aria-label="Play clip from @mschelseamichelle"><span class="notch"></span><span class="play"></span><span class="pbar"><i></i></span></div></div>
+        <figcaption><b>A fan edit</b><span>@mschelseamichelle &middot; Made with another fan&#39;s sound</span><span class="lk">36.7K likes</span><a href="https://www.tiktok.com/@mschelseamichelle/video/7697047420705803542" target="_blank" rel="noopener">Open on TikTok &#8599;</a></figcaption>
       </figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="kick mono rv">Distribution</div>
+  <h2 class="rv">Everywhere <em>at once</em></h2>
+  <p class="rv">The clips go out on <b>hundreds of fan pages, edit pages and music accounts</b> at the same time. That is what makes the concert feel like it is everywhere.</p>
+  <p class="rv">Each page has its own followers. So every post reaches people who have not seen the show yet.</p>
+  <div class="chips rv"><span class="chip">Nigeria</span><span class="chip">Ghana</span><span class="chip">The UK</span><span class="chip">The US</span><span class="chip">The wider diaspora</span></div>
+  <div class="card rv" style="margin-top:36px" id="bars">
+    <h4>Clips posted per day in weeks 2 and 3</h4>
+    <div class="bars">
+      <div class="bar"><div class="bar-top"><b>TikTok</b><span>40 to 60</span></div><div class="track"><div class="fill" data-w="100"></div></div><p>The main driver of reach. This is where the audio starts to trend.</p></div>
+      <div class="bar"><div class="bar-top"><b>Instagram Reels</b><span>25 to 40</span></div><div class="track"><div class="fill" data-w="67"></div></div><p>Afrobeats fan pages and music accounts.</p></div>
+      <div class="bar"><div class="bar-top"><b>YouTube Shorts</b><span>15 to 25</span></div><div class="track"><div class="fill" data-w="42"></div></div><p>Views keep coming in for longer, and every Short links to the full concert.</p></div>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><h3>Clippers are paid on results</h3><p>Clippers are paid for the verified views they bring in, and every clip has a cap. That way the work is spread over many creators.</p></div>
+    <div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><h3>We check every clip</h3><p>Our team looks at each clip before it counts. If a clip does not follow the brief, it is rejected.</p></div>
+    <div class="card rv"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><h3>We put more behind what works</h3><p>When a song or a kind of clip gets more views than average, we put more clippers on it the week after.</p></div>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="ix reveal">03 &middot; Distribution</div>
-  <h2 class="reveal">Everywhere at once.</h2>
-  <p class="big reveal">The clips go out on hundreds of fan pages, edit pages and music accounts at the same time.</p>
-  <p class="reveal" style="margin-top:22px">Each page has its own followers. So every post reaches people who have not seen the show yet, in Nigeria, Ghana, the UK, the US and the wider diaspora. That is what makes the concert feel like it is everywhere.</p>
-  <h4 class="sub reveal">Clips posted per day in weeks 2 and 3</h4>
-  <div class="bars reveal" id="bars">
-    <div class="bar"><div class="bar-top"><span class="bar-name">TikTok</span><span class="bar-val">40 to 60</span></div><div class="bar-track"><div class="bar-fill" data-w="100"></div></div><p>The main driver of reach. This is where the audio starts to trend.</p></div>
-    <div class="bar"><div class="bar-top"><span class="bar-name">Instagram Reels</span><span class="bar-val">25 to 40</span></div><div class="bar-track"><div class="bar-fill" data-w="67"></div></div><p>Afrobeats fan pages and music accounts.</p></div>
-    <div class="bar"><div class="bar-top"><span class="bar-name">YouTube Shorts</span><span class="bar-val">15 to 25</span></div><div class="bar-track"><div class="bar-fill" data-w="42"></div></div><p>Views keep coming in for longer, and every Short links to the full concert.</p></div>
+  <div class="kick mono rv">Timeline</div>
+  <h2 class="rv">Launch in week 1. <em>Scale what works.</em></h2>
+  <div class="cards two" style="grid-template-columns:repeat(2,1fr)">
+    <div class="card rv"><div class="num">01</div><div class="mono len">Week 0</div><h3>Set up</h3><p>We get the footage pack ready, send the brief to the clippers and recruit the clippers for this campaign.</p><p class="why">Nothing goes live before we have the footage and your sign-off.</p></div>
+    <div class="card rv"><div class="num">02</div><div class="mono len">Week 1</div><h3>Launch</h3><p>The clips with both artists on stage go out first, together with the biggest moments of the night. We approve clips every day.</p><p class="why">At the end of the week we review the results before we scale.</p></div>
+    <div class="card rv"><div class="num">03</div><div class="mono len">Weeks 2 and 3</div><h3>Scale</h3><p>More clippers go on the clips that are winning. The song clips and the edits come in. This is when the most clips go out per day.</p></div>
+    <div class="card rv"><div class="num">04</div><div class="mono len">Week 4</div><h3>Sustain</h3><p>YouTube Shorts keep bringing in views. We push people to the full concert video, and you get the final recap report.</p></div>
   </div>
-  <h4 class="sub reveal">How we run it</h4>
-  <div class="steps n reveal">
-    <div class="step"><h4>Clippers are paid on results</h4><p>Clippers are paid for the verified views they bring in, and every clip has a cap. That way the work is spread over many creators.</p></div>
-    <div class="step"><h4>We check every clip</h4><p>Our team looks at each clip before it counts. If a clip does not follow the brief, it is rejected.</p></div>
-    <div class="step"><h4>We put more behind what works</h4><p>When a song or a kind of clip gets more views than average, we put more clippers on it the week after.</p></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="kick mono rv">Packages</div>
+  <h2 class="rv">Three ways to run it. <em>We recommend Standard.</em></h2>
+  <p class="rv">Standard gives the campaign four full weeks and enough clippers to get the moments with both artists trending.</p>
+  <div class="packs">
+    <div class="pack rv"><h3>Starter</h3><div class="mono wk">2 weeks</div><div class="fig">3M to 5M</div><div class="est">Estimated views</div><ul class="cks"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>TikTok and Instagram</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>The full clipper network</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>A weekly report</li></ul></div>
+    <div class="pack pick rv"><span class="tag mono">Recommended</span><h3>Standard</h3><div class="mono wk">4 weeks</div><div class="fig">8M to 9M</div><div class="est">Estimated views</div><ul class="cks"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>TikTok, Instagram and YouTube</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Everything in Starter</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Hero edits made by our own team</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Changes halfway, based on the results</li></ul></div>
+    <div class="pack rv"><h3>Premium</h3><div class="mono wk">4 to 6 weeks</div><div class="fig">12M to 14M</div><div class="est">Estimated views</div><ul class="cks"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Everything in Standard</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Fan page seeding</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Your own campaign manager</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>A final case study</li></ul></div>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="ix reveal">04 &middot; Timeline</div>
-  <h2 class="reveal">Launch in week 1. Scale what works.</h2>
-  <div class="steps reveal">
-    <div class="step"><span class="when">Week 0</span><h4>Set up</h4><p>We get the footage pack ready, send the brief to the clippers and recruit the clippers for this campaign.</p><p>Nothing goes live before we have the footage and your sign-off.</p></div>
-    <div class="step"><span class="when">Week 1</span><h4>Launch</h4><p>The clips with both artists on stage go out first, together with the biggest moments of the night. We approve clips every day.</p><p>At the end of the week we review the results before we scale.</p></div>
-    <div class="step"><span class="when">Weeks 2 and 3</span><h4>Scale</h4><p>More clippers go on the clips that are winning. The song clips and the edits come in. This is when the most clips go out per day.</p></div>
-    <div class="step"><span class="when">Week 4</span><h4>Sustain</h4><p>YouTube Shorts keep bringing in views. We push people to the full concert video, and you get the final recap report.</p></div>
-  </div>
+  <div class="kick mono rv">Reporting</div>
+  <h2 class="rv">A clear report <em>every Monday</em></h2>
+  <p class="rv">Your teams get a report every week. Within 7 days after the campaign ends, you get a full recap.</p>
+  <div class="card rv" style="margin-top:36px"><ul class="cks rep">
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Verified views</b><span>How many people the clips reached, per platform.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Clips approved</b><span>How active the clipper network is.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Engagement</b><span>Likes, comments, shares and saves.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>The top 10 clips</b><span>Which moments and which songs people respond to.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Sound uses</b><span>New videos that other people made with the audio.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Traffic to the full video</b><span>How many more views the full concert gets.</span></div></li>
+    <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Streaming lift</b><span>Streams of the songs that were performed.</span></div></li>
+  </ul></div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="ix reveal">05 &middot; Packages</div>
-  <h2 class="reveal">Three ways to run it. We recommend Standard.</h2>
-  <p class="reveal">Standard gives the campaign four full weeks and enough clippers to get the moments with both artists trending.</p>
-  <div class="packs reveal">
-    <div class="card"><div class="o-ix">2 weeks</div><h3>Starter</h3><div class="figure">3M to 5M</div><div class="clabel">Estimated views</div><ul><li>TikTok and Instagram</li><li>The full clipper network</li><li>A weekly report</li></ul></div>
-    <div class="card pick"><div class="o-ix">4 weeks &middot; Recommended</div><h3>Standard</h3><div class="figure">8M to 9M</div><div class="clabel">Estimated views</div><ul><li>TikTok, Instagram and YouTube</li><li>Everything in Starter</li><li>Hero edits made by our own team</li><li>Changes halfway, based on the results</li></ul></div>
-    <div class="card"><div class="o-ix">4 to 6 weeks</div><h3>Premium</h3><div class="figure">12M to 14M</div><div class="clabel">Estimated views</div><ul><li>Everything in Standard</li><li>Fan page seeding</li><li>Your own campaign manager</li><li>A final case study</li></ul></div>
-  </div>
+<section class="alt"><div class="wrap">
+  <div class="kick mono rv">Next steps</div>
+  <h2 class="rv">What happens <em>next</em></h2>
+  <p class="rv">If you sign off this week, the <b>first clips go live within 7 days</b> after we get the footage.</p>
+  <div class="card rv" style="margin-top:36px"><ol class="next">
+    <li>Pick a package.</li>
+    <li>Send us the full concert video and the raw camera angles, in the best quality you have.</li>
+    <li>Tell us which songs we can push, and send the official audio links on TikTok, Instagram and YouTube.</li>
+    <li>Tell us where the full concert video lives, so every clip can point to it.</li>
+    <li>Send us the handles to tag, and anything that is off limits: moments, guests or brands.</li>
+    <li>Give us one contact on each team for approvals.</li>
+    <li>Give us access to the streaming data, if you want streaming lift in the reports.</li>
+  </ol></div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="ix reveal">06 &middot; Reporting</div>
-  <h2 class="reveal">A clear report every Monday.</h2>
-  <p class="reveal">Your teams get a report every week. Within 7 days after the campaign ends, you get a full recap.</p>
-  <div class="rep reveal">
-    <div><b>Verified views</b><span>How many people the clips reached, per platform.</span></div>
-    <div><b>Clips approved</b><span>How active the clipper network is.</span></div>
-    <div><b>Engagement</b><span>Likes, comments, shares and saves.</span></div>
-    <div><b>The top 10 clips</b><span>Which moments and which songs people respond to.</span></div>
-    <div><b>Sound uses</b><span>New videos that other people made with the audio.</span></div>
-    <div><b>Traffic to the full video</b><span>How many more views the full concert gets.</span></div>
-    <div><b>Streaming lift</b><span>Streams of the songs that were performed.</span></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="ix reveal">07 &middot; Next steps</div>
-  <h2 class="reveal">What happens next.</h2>
-  <p class="big reveal">If you sign off this week, the first clips go live within 7 days after we get the footage.</p>
-  <div class="steps n reveal" style="margin-top:30px">
-    <div class="step">Pick a package.</div>
-    <div class="step">Send us the full concert video and the raw camera angles, in the best quality you have.</div>
-    <div class="step">Tell us which songs we can push, and send the official audio links on TikTok, Instagram and YouTube.</div>
-    <div class="step">Tell us where the full concert video lives, so every clip can point to it.</div>
-    <div class="step">Send us the handles to tag, and anything that is off limits: moments, guests or brands.</div>
-    <div class="step">Give us one contact on each team for approvals.</div>
-    <div class="step">Give us access to the streaming data, if you want streaming lift in the reports.</div>
-  </div>
-  <div class="signoff reveal">Maison <b>d'&Eacute;lites</b><small>Jacques &middot; Founder &middot; <a href="https://maisondelites.com">maisondelites.com</a></small></div>
-</div></section>
-
-<footer>Maison d'&Eacute;lites &middot; Private &amp; Confidential</footer>
+<div class="close">
+  <h2>One night on stage. <em>A month on every feed.</em></h2>
+  <div class="mono">Fay Diamond x Asake</div>
+  <p>We look forward to putting this concert on every feed.</p>
+</div>
+<footer><span class="wm">Maison <b>D'</b>&Eacute;lites</span>Jacques &middot; Founder &middot; <a href="https://maisondelites.com">maisondelites.com</a></footer>
 
 <script>
 (function(){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
-    e.target.querySelectorAll&&e.target.querySelectorAll('.bar-fill').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(e.target);}}),{threshold:0.08});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-  /* clip tiles: load TikTok's player in place */
+    e.target.querySelectorAll('.fill').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(e.target);}}),{threshold:0.08});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
   const P='?autoplay=1&controls=1&progress_bar=1&play_button=1&volume_control=1&fullscreen_button=1&timestamp=1&loop=1&music_info=0&description=0&rel=0&native_context_menu=0&closed_caption=0';
   function play(t){
     if(t.classList.contains('on')) return;
@@ -310,7 +312,7 @@
     f.setAttribute('allowfullscreen','');
     t.appendChild(f);t.classList.add('on');
   }
-  document.querySelectorAll('.player').forEach(t=>{
+  document.querySelectorAll('.screen').forEach(t=>{
     t.addEventListener('click',()=>play(t));
     t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();play(t);}});
   });
