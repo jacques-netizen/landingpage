@@ -123,6 +123,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth(() => {
         const d = db()
         await d.update(tables.users).set({ termsAcceptedAt: at }).where(eq(tables.users.id, user.id!))
         await d.insert(tables.creatorProfiles).values({ userId: user.id! }).onConflictDoNothing()
+        // Came through a partner's link (owner, 2026-12-21): tracking only.
+        const { PARTNER_COOKIE, recordPartnerSignup } = await import('./server/partner-links')
+        await recordPartnerSignup(user.id!, (await cookies()).get(PARTNER_COOKIE)?.value).catch(() => false)
       },
       // One auth_identities row per way of signing in. OAuth rows are written by the adapter;
       // email sign-ins are recorded here.

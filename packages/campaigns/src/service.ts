@@ -584,7 +584,14 @@ const safeEqual = (a: string, b: string) => {
 }
 
 /** A creator joins a live campaign. Private campaigns need their access code. Joining twice is fine. */
-export async function joinCampaign(db: Db, creatorId: string, id: string, accessCode?: string) {
+export async function joinCampaign(
+  db: Db,
+  creatorId: string,
+  id: string,
+  accessCode?: string,
+  /** The partner link the creator came through (owner, 2026-12-21). A creator already in keeps theirs. */
+  opts: { partnerLinkId?: string | null } = {},
+) {
   const c = await load(db, id)
   if (!['live'].includes(c.status))
     throw new CampaignError('not_joinable', 'This campaign is not open to new creators.')
@@ -593,7 +600,10 @@ export async function joinCampaign(db: Db, creatorId: string, id: string, access
       'access_code',
       'That access code is not right. Check it with the person who shared the campaign.',
     )
-  await db.insert(tables.campaignMembers).values({ campaignId: id, creatorId }).onConflictDoNothing()
+  await db
+    .insert(tables.campaignMembers)
+    .values({ campaignId: id, creatorId, partnerLinkId: opts.partnerLinkId ?? null })
+    .onConflictDoNothing()
 }
 
 export async function isMember(db: DbOrTx, creatorId: string, campaignId: string) {

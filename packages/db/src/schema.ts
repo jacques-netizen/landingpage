@@ -71,6 +71,8 @@ export const users = pgTable(
     referralCode: citext('referral_code').unique(),
     referredBy: uuid('referred_by'),
     referredAt: tz('referred_at'),
+    // Partner links (owner, 2026-12-21): the partner link this account signed up through, if any.
+    partnerLinkId: uuid('partner_link_id'),
     ...timestamps,
   },
   () => [check('users_status_check', inList('status', USER_STATUSES))],
@@ -367,6 +369,8 @@ export const campaignMembers = pgTable(
     joinedAt: tz('joined_at').notNull().defaultNow(),
     // The campaign rules version the creator accepted when joining through the creator integration.
     termsVersionId: uuid('terms_version_id').references(() => termsVersions.id),
+    // The partner link the creator joined this campaign through, if any (owner, 2026-12-21).
+    partnerLinkId: uuid('partner_link_id'),
     ...timestamps,
   },
   (t) => [primaryKey({ columns: [t.campaignId, t.creatorId] })],
@@ -922,6 +926,19 @@ export const INTEGRATION_EVENTS = [
   'earnings.updated',
   'withdrawal.updated',
 ] as const
+
+// Partner links (owner, 2026-12-21: "set up a referral link system" for communities like ClipLaunch that
+// push campaigns to their clippers). Tracking only: no money moves (owner's choice). A link is for a
+// partner in general, or for one campaign. Sign-ups and campaign joins through it are counted.
+export const partnerLinks = pgTable('partner_links', {
+  id: uuid('id').primaryKey().defaultRandom(),
+  partner: text('partner').notNull(),
+  code: citext('code').notNull().unique(),
+  campaignId: uuid('campaign_id').references(() => campaigns.id),
+  createdBy: uuid('created_by').references(() => users.id),
+  archivedAt: tz('archived_at'),
+  ...timestamps,
+})
 
 export const partnerKeys = pgTable(
   'partner_keys',

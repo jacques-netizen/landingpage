@@ -41,6 +41,7 @@ const SECTIONS: { title?: string; links: [string, string, keyof typeof I][] }[] 
       ['Member calls', '/admin/calls', 'calls'],
       ['Ledger', '/admin/ledger', 'ledger'],
       ['Payouts', '/admin/payouts', 'payouts'],
+      ['Partner links', '/admin/partner-links', 'clients'],
       ['Credit a user', '/admin/credits', 'ledger'],
       ['Featured campaign', '/admin/featured', 'campaigns'],
       ['Brand site', '/admin/brand-site', 'brand'],

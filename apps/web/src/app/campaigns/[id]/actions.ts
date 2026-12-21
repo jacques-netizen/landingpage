@@ -4,8 +4,10 @@ import { CampaignError, joinCampaign } from '@mde/campaigns'
 import { ACCOUNT_LINKING } from '@/lib/features'
 import { db } from '@mde/db'
 import { revalidatePath } from 'next/cache'
+import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { submitPost } from '@mde/submissions'
+import { partnerLinkForJoin, PARTNER_COOKIE } from '@/server/partner-links'
 import { providers } from '@/server/providers'
 import { rateLimit } from '@/server/rate-limit'
 import { reasonMessages, tokenFor } from '@/server/submissions'
@@ -21,7 +23,11 @@ export async function joinAction(campaignId: string, _prev: JoinState, form: For
   if (code && !(await rateLimit(`join-code:${viewer.id}`, 10, 3600)))
     return { error: 'Too many tries. Wait an hour and try again.' }
   try {
-    await joinCampaign(db(), viewer.id, campaignId, code || undefined)
+    // Through a partner's link (owner, 2026-12-21): the join records it. Tracking only.
+    const partnerLinkId = await partnerLinkForJoin((await cookies()).get(PARTNER_COOKIE)?.value, campaignId).catch(
+      () => null,
+    )
+    await joinCampaign(db(), viewer.id, campaignId, code || undefined, { partnerLinkId })
   } catch (e) {
     if (e instanceof CampaignError) return { error: e.message }
     throw e

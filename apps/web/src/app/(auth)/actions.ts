@@ -24,6 +24,7 @@ import {
   trustThisDevice,
 } from '@/server/devices'
 import { recordReferral, REFERRAL_COOKIE } from '@/server/referrals'
+import { PARTNER_COOKIE, recordPartnerSignup } from '@/server/partner-links'
 import { EmailSendError, escapeHtml, recentEmailFailure, sendEmail } from '@/server/email'
 import {
   hashPassword,
@@ -134,6 +135,10 @@ async function signUp(
   // Invited through a creator's link (owner, 2026-12-09): record who invited this account.
   await recordReferral(created.id, (await cookies()).get(REFERRAL_COOKIE)?.value).catch((err) =>
     console.error(JSON.stringify({ level: 'error', msg: 'referral not recorded', err: String(err) })),
+  )
+  // Came through a partner's link (owner, 2026-12-21): record which one. Tracking only.
+  await recordPartnerSignup(created.id, (await cookies()).get(PARTNER_COOKIE)?.value).catch((err) =>
+    console.error(JSON.stringify({ level: 'error', msg: 'partner sign-up not recorded', err: String(err) })),
   )
   // The device that created the account is trusted, so the next password sign in here needs no code.
   await trustThisDevice(created.id)
