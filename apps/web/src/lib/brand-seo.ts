@@ -26,7 +26,7 @@ export const BRAND_PAGES: { path: string; title: string; description: string; up
   },
   {
     path: '/guides',
-    title: 'Guides to Reach, Personal Brands and Clipping',
+    title: 'Guides to Personal Branding, Reach and Clipping',
     description:
       'Plain guides on trial reels, personal branding, going viral and clipping campaigns, with real numbers from our own campaigns and our own account.',
   },
@@ -82,7 +82,8 @@ export function brandJsonLd(contactEmail: string) {
         url: `${origin}/`,
         logo: `${origin}/designed/logo-nav-clear.png`,
         email: contactEmail,
-        description: BRAND_PAGES[0]!.description,
+        description:
+          'Maison d’Élites helps founders, brands, artists and labels get attention: personal branding coaching, done-for-you content, clipping campaigns and clipping teams built inside companies.',
         sameAs: ['https://www.instagram.com/maisondelitesagency/'],
       },
       {
@@ -93,6 +94,26 @@ export function brandJsonLd(contactEmail: string) {
         inLanguage: 'en',
         publisher: { '@id': org },
       },
+      ...[
+        [
+          'Personal branding coaching',
+          'Group and one-to-one coaching on content and personal branding, done with the client.',
+        ],
+        [
+          'Done-for-you content',
+          'Planning, scripting, editing and posting short videos for coaches, founders and brands.',
+        ],
+        [
+          'Build and release',
+          'Building a clipping team inside a company or record label, training it and handing it over.',
+        ],
+      ].map(([name, description]) => ({
+        '@type': 'Service',
+        name,
+        description,
+        url: `${origin}/services`,
+        provider: { '@id': org },
+      })),
       {
         '@type': 'Service',
         name: 'Clipping campaigns',
@@ -119,13 +140,14 @@ export function articleJsonLd(article: Article) {
     url: `${origin}/`,
     logo: `${origin}/designed/logo-nav-clear.png`,
   }
+  const isServices = article.topic === 'What we do'
   const hub =
     article.topic === 'Client results' ? { name: 'Results', path: '/results' } : { name: 'Guides', path: '/guides' }
   return {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article',
+        '@type': isServices ? 'WebPage' : 'Article',
         headline: article.title,
         description: article.description,
         datePublished: article.published,
@@ -136,13 +158,17 @@ export function articleJsonLd(article: Article) {
         author: publisher,
         publisher,
       },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: hub.name, item: `${origin}${hub.path}` },
-          { '@type': 'ListItem', position: 2, name: article.title, item: url },
-        ],
-      },
+      ...(isServices
+        ? []
+        : [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: hub.name, item: `${origin}${hub.path}` },
+                { '@type': 'ListItem', position: 2, name: article.title, item: url },
+              ],
+            },
+          ]),
     ],
   }
 }

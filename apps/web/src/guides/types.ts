@@ -13,8 +13,8 @@ export type Block =
   | { checker: true }
 
 export type Topic =
-  'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results'
-export type Cta = 'campaign' | 'branding' | 'clipper'
+  'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results' | 'What we do'
+export type Cta = 'general' | 'campaign' | 'branding' | 'clipper'
 
 export type Article = {
   slug: string

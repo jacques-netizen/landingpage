@@ -14,6 +14,12 @@ export const BOOK_URL = 'https://book.maisondelites.com'
 const appUrl = () => process.env.APP_URL ?? ''
 
 const CTAS: Record<Cta, { title: string; text: string; label: string; href: () => string }> = {
+  general: {
+    title: 'Not sure what you need?',
+    text: 'Book a call. We look at where you are and where you want to go, and tell you which one fits, or that you do not need us yet.',
+    label: 'Book a call',
+    href: () => BOOK_URL,
+  },
   campaign: {
     title: 'Want to know what this could do for you?',
     text: 'Book a call. We look at your content and your goal, and we tell you honestly if clipping is a good idea for you now.',
@@ -119,13 +125,14 @@ function BlockView({ block }: { block: Block }) {
 }
 
 /** The brand site's nav and footer around the guides and the client results. */
-export function GuidesShell({ active, children }: { active: 'guides' | 'results'; children: ReactNode }) {
+export function GuidesShell({ active, children }: { active: 'services' | 'guides' | 'results'; children: ReactNode }) {
   const b = brand()
   return (
     <div className={s.shell}>
       <PublicNav
         links={[
           { label: 'Home', href: '/' },
+          { label: 'Services', href: '/services', active: active === 'services' },
           { label: 'Guides', href: '/guides', active: active === 'guides' },
           { label: 'Results', href: '/results', active: active === 'results' },
         ]}
@@ -178,14 +185,17 @@ const dateText = (iso: string) =>
 
 export function ArticleView({ article }: { article: Article }) {
   const isResult = article.topic === 'Client results'
+  const isServices = article.topic === 'What we do'
   const hub = isResult ? { label: 'Results', href: '/results' } : { label: 'Guides', href: '/guides' }
   return (
-    <GuidesShell active={isResult ? 'results' : 'guides'}>
+    <GuidesShell active={isServices ? 'services' : isResult ? 'results' : 'guides'}>
       <article>
-        <nav aria-label="Breadcrumb" className={s.crumbs}>
-          <a href={hub.href}>{hub.label}</a>
-          {isResult ? null : <> / {article.topic}</>}
-        </nav>
+        {isServices ? null : (
+          <nav aria-label="Breadcrumb" className={s.crumbs}>
+            <a href={hub.href}>{hub.label}</a>
+            {isResult ? null : <> / {article.topic}</>}
+          </nav>
+        )}
         <h1 className={s.title}>{article.title}</h1>
         <p className={s.byline}>
           Maison d&apos;Élites, updated <time dateTime={article.updated}>{dateText(article.updated)}</time>
@@ -234,7 +244,7 @@ export function HubView({
   lead,
   children,
 }: {
-  active: 'guides' | 'results'
+  active: 'services' | 'guides' | 'results'
   title: string
   lead: string
   children: ReactNode
@@ -244,7 +254,7 @@ export function HubView({
       <h1 className={s.title}>{title}</h1>
       <p className={s.lead}>{lead}</p>
       {children}
-      <CtaBand kind="campaign" />
+      <CtaBand kind="general" />
     </GuidesShell>
   )
 }
