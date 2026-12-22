@@ -47,7 +47,8 @@ describe('what search engines read about the brand site', () => {
         if ('table' in b) for (const r of b.table.rows) expect(r.length, `${a.slug}: ${r[0]}`).toBe(b.table.head.length)
     }
     const linked = new Set(ARTICLES.flatMap((a) => a.next))
-    for (const a of ARTICLES) expect(linked.has(articlePath(a)) || a.topic === 'For clippers', a.slug).toBe(true)
+    for (const a of ARTICLES)
+      expect(linked.has(articlePath(a)) || ['For clippers', 'What we do'].includes(a.topic), a.slug).toBe(true)
   })
 
   it('states the reel numbers the chart shows', () => {

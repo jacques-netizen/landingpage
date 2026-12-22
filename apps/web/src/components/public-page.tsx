@@ -10,6 +10,7 @@ export function footerColumns() {
     {
       title: 'Learn',
       links: [
+        { label: 'What we do', href: `${site}/services` },
         { label: 'Guides', href: `${site}/guides` },
         { label: 'Client results', href: `${site}/results` },
       ],
