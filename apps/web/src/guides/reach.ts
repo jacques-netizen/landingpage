@@ -4,6 +4,48 @@ const day = '2026-12-22'
 
 export const REACH: Article[] = [
   {
+    slug: 'reel-checker',
+    topic: 'Reach on Instagram',
+    title: 'Is your reel doing well? Check it against 83 real reels',
+    metaTitle: 'Reel Checker: Is Your Instagram Reel Doing Well?',
+    description:
+      'Free, no sign-up. Fill in your views, likes, shares and new followers, and see how your reel compares with 83 real reels and what to change next.',
+    answer:
+      'Views alone do not tell you if a reel is good. Fill in four numbers from your insights. You see where the reel stands next to 83 reels from our founder’s own account, and which number to work on.',
+    published: day,
+    updated: day,
+    blocks: [
+      { checker: true },
+      { h: 'Where to find your numbers' },
+      {
+        p: 'Open the reel on your phone and tap **View insights**. You need a professional account to see them. Wait three days after posting, because many reels only start to move on the second day.',
+      },
+      { h: 'How to read the result' },
+      {
+        ul: [
+          '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point.',
+          '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line.',
+          '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are.',
+          '**Many views and many shares:** make a new version this week.',
+        ],
+      },
+      { h: 'What we compare it with' },
+      {
+        p: 'The 83 reels are every reel Instagram listed for our founder’s account over 90 days, up to 22 December 2026. It is one account about business and content. A page about cooking or football can look different, so use it as a first check and then compare with your own last ten reels.',
+      },
+      { chart: 'reels' },
+    ],
+    questions: [
+      ['Do you save my numbers?', 'No. The sum happens on your own phone or computer. Nothing is sent to us.'],
+      [
+        'Why are shares so important?',
+        'Because they show that someone wanted another person to see it. On our founder’s account, the breakout reel was shared about 19 times as often per view as an ordinary good one. More in [our trial reels guide](/guides/instagram-trial-reels).',
+      ],
+    ],
+    next: ['/guides/instagram-trial-reels', '/guides/instagram-followers-but-no-views', '/guides/how-to-go-viral'],
+    cta: 'branding',
+  },
+  {
     slug: 'instagram-trial-reels',
     topic: 'Reach on Instagram',
     title: 'Instagram trial reels: what 83 real reels show',
@@ -114,7 +156,7 @@ export const REACH: Article[] = [
       ],
       ['The notice about 20 trial reels a day', 'https://www.kapwing.com/resources/how-to-use-instagram-trial-reels/'],
     ],
-    next: ['/guides/instagram-followers-but-no-views', '/guides/how-to-go-viral', '/results/hubert'],
+    next: ['/guides/reel-checker', '/guides/instagram-followers-but-no-views', '/guides/how-to-go-viral'],
     cta: 'branding',
   },
   {
@@ -207,7 +249,7 @@ export const REACH: Article[] = [
         'https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/',
       ],
     ],
-    next: ['/guides/instagram-trial-reels', '/guides/how-to-go-viral', '/guides/views-but-no-sales'],
+    next: ['/guides/reel-checker', '/guides/instagram-trial-reels', '/guides/how-to-go-viral'],
     cta: 'branding',
   },
   {

@@ -3,6 +3,7 @@ import robots from '../src/app/robots'
 import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
+import { checkReel } from '../src/guides/check-reel'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
 
@@ -56,6 +57,16 @@ describe('what search engines read about the brand site', () => {
     expect(Math.round(total / 5000) * 5000).toBe(205000)
     expect(Math.round((100 * (REEL_VIEWS[0]! + REEL_VIEWS[1]! + REEL_VIEWS[2]!)) / total)).toBe(36)
     expect(REEL_VIEWS.filter((v) => v < 1000)).toHaveLength(19)
+  })
+
+  it('reads a reel against the 83 reels', () => {
+    expect(checkReel({ views: 0, likes: 5, shares: 5, follows: 5 })).toBeNull()
+    const breakout = checkReel({ views: 181763, likes: 6000, shares: 3473, follows: 1311 })!
+    expect(breakout.beaten).toBe(83)
+    expect(breakout.readings.map((r) => r.value)).toEqual(['1.9', '3.3', '7.2'])
+    const ordinary = checkReel({ views: 23876, likes: 221, shares: 24, follows: 10 })!
+    expect(ordinary.beaten).toBe(82)
+    expect(ordinary.readings.map((r) => r.value)).toEqual(['0.1', '0.9', '0.4'])
   })
 
   it('claims no address when the brand site has no domain', () => {

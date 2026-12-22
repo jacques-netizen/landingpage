@@ -5,6 +5,7 @@ import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
 import { Calculator } from './calculator'
 import s from './guides.module.css'
+import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
 import { Video } from './video'
 
@@ -76,6 +77,7 @@ function BlockView({ block }: { block: Block }) {
   if ('video' in block) return <Video {...block.video} />
   if ('chart' in block) return <ReelsChart />
   if ('calculator' in block) return <Calculator />
+  if ('checker' in block) return <ReelChecker />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

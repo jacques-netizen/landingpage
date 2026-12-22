@@ -10,6 +10,7 @@ export type Block =
   | { video: { id: string; title: string } }
   | { chart: 'reels' }
   | { calculator: true }
+  | { checker: true }
 
 export type Topic =
   'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results'
