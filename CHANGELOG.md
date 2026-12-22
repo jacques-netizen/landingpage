@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-22
 
+- Add a free reel checker and the SEO growth plan · Requested by: owner · Made by: Claude Code · 9f60994
 - Add guides and client results to maisondelites.com · Requested by: owner · Made by: Claude Code · bbbe823
 - Say 500M+ views and send Book a call to the booking page by default · Requested by: owner · Made by: Claude Code · 859e8d4
 - Set up search basics for maisondelites.com · Requested by: owner · Made by: Claude Code · 2cbd60f
