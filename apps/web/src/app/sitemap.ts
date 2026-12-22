@@ -7,5 +7,7 @@ export const dynamic = 'force-dynamic'
 /** The brand site's pages for search engines (maisondelites.com/sitemap.xml). */
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = brandOrigin()
-  return origin ? BRAND_PAGES.map((p) => ({ url: `${origin}${p.path}` })) : []
+  return origin
+    ? BRAND_PAGES.map((p) => ({ url: `${origin}${p.path}`, ...(p.updated ? { lastModified: p.updated } : {}) }))
+    : []
 }

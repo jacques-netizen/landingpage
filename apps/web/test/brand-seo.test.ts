@@ -2,6 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import robots from '../src/app/robots'
 import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
+import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
+import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
 
 describe('what search engines read about the brand site', () => {
@@ -9,7 +11,13 @@ describe('what search engines read about the brand site', () => {
   afterEach(() => vi.unstubAllEnvs())
 
   it('lists every page once, on the main domain, and that domain serves each one', () => {
-    expect(sitemap().map((p) => p.url)).toEqual(['https://maisondelites.com/', 'https://maisondelites.com/for-clients'])
+    expect(sitemap().map((p) => p.url)).toEqual([
+      'https://maisondelites.com/',
+      'https://maisondelites.com/for-clients',
+      'https://maisondelites.com/guides',
+      'https://maisondelites.com/results',
+      ...ARTICLES.map((a) => `https://maisondelites.com${articlePath(a)}`),
+    ])
     const cfg = { brandHost: 'maisondelites.com', appHost: 'app.maisondelites.com' }
     for (const p of [...BRAND_PAGES.map((b) => b.path), '/robots.txt', '/sitemap.xml'])
       expect(routeForHost('maisondelites.com', p, '', cfg).kind, p).not.toBe('redirect')
@@ -23,6 +31,31 @@ describe('what search engines read about the brand site', () => {
       expect(p.description.length, p.description).toBeLessThanOrEqual(160)
       expect(brandMetadata(p.path).alternates?.canonical).toBe(p.path)
     }
+  })
+
+  it('keeps every guide and result readable, linked and within the writing rules', () => {
+    expect(new Set(ARTICLES.map(articlePath)).size).toBe(ARTICLES.length)
+    for (const a of ARTICLES) {
+      const text = JSON.stringify(a)
+      expect(text, a.slug).not.toMatch(/[\u2013\u2014]|Nintendo|Jake Paul|Logan Paul/i)
+      expect(a.next.length, a.slug).toBeGreaterThanOrEqual(2)
+      const links = [...a.next, ...[...text.matchAll(/\]\((\/[^)]+)\)/g)].map((m) => m[1]!)]
+      for (const l of links) expect(articleAt(l), `${a.slug} links to ${l}`).toBeDefined()
+      expect(links, a.slug).not.toContain(articlePath(a))
+      for (const b of a.blocks as Block[])
+        if ('table' in b) for (const r of b.table.rows) expect(r.length, `${a.slug}: ${r[0]}`).toBe(b.table.head.length)
+    }
+    const linked = new Set(ARTICLES.flatMap((a) => a.next))
+    for (const a of ARTICLES) expect(linked.has(articlePath(a)) || a.topic === 'For clippers', a.slug).toBe(true)
+  })
+
+  it('states the reel numbers the chart shows', () => {
+    const total = REEL_VIEWS.reduce((x, y) => x + y, 0)
+    expect(REEL_VIEWS).toHaveLength(83)
+    expect(REEL_VIEWS[41]).toBe(1800)
+    expect(Math.round(total / 5000) * 5000).toBe(205000)
+    expect(Math.round((100 * (REEL_VIEWS[0]! + REEL_VIEWS[1]! + REEL_VIEWS[2]!)) / total)).toBe(36)
+    expect(REEL_VIEWS.filter((v) => v < 1000)).toHaveLength(19)
   })
 
   it('claims no address when the brand site has no domain', () => {
