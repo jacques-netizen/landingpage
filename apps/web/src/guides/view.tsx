@@ -1,0 +1,248 @@
+import { brand } from '@mde/config'
+import { Footer, PublicNav } from '@mde/ui'
+import { Fragment, type ReactNode } from 'react'
+import { footerColumns } from '@/components/public-page'
+import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
+import { Calculator } from './calculator'
+import s from './guides.module.css'
+import { ReelsChart } from './reels-chart'
+import { Video } from './video'
+
+export const BOOK_URL = 'https://book.maisondelites.com'
+
+const appUrl = () => process.env.APP_URL ?? ''
+
+const CTAS: Record<Cta, { title: string; text: string; label: string; href: () => string }> = {
+  campaign: {
+    title: 'Want to know what this could do for you?',
+    text: 'Book a call. We look at your content and your goal, and we tell you honestly if clipping is a good idea for you now.',
+    label: 'Book a call',
+    href: () => BOOK_URL,
+  },
+  branding: {
+    title: 'Want help with your own personal brand?',
+    text: 'Book a call. We look at your page together and tell you what we would change first.',
+    label: 'Book a call',
+    href: () => BOOK_URL,
+  },
+  clipper: {
+    title: 'Ready to make your first clip?',
+    text: 'See the open campaigns, with the rate and the rules on every page. Joining is free.',
+    label: 'See the campaigns',
+    href: () => `${appUrl()}/`,
+  },
+}
+
+/** Turns **bold** and [links](url) in the copy into elements. */
+export function rich(text: string): ReactNode {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (link)
+      return (
+        <a key={i} href={link[2]}>
+          {link[1]}
+        </a>
+      )
+    if (part.startsWith('**')) return <strong key={i}>{part.slice(2, -2)}</strong>
+    return <Fragment key={i}>{part}</Fragment>
+  })
+}
+
+const anchor = (text: string) =>
+  text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+
+function BlockView({ block }: { block: Block }) {
+  if ('h' in block) return <h2 id={anchor(block.h)}>{block.h}</h2>
+  if ('p' in block) return <p>{rich(block.p)}</p>
+  if ('ul' in block)
+    return (
+      <ul>
+        {block.ul.map((t) => (
+          <li key={t}>{rich(t)}</li>
+        ))}
+      </ul>
+    )
+  if ('ol' in block)
+    return (
+      <ol>
+        {block.ol.map((t) => (
+          <li key={t}>{rich(t)}</li>
+        ))}
+      </ol>
+    )
+  if ('video' in block) return <Video {...block.video} />
+  if ('chart' in block) return <ReelsChart />
+  if ('calculator' in block) return <Calculator />
+  const { caption, head, rows } = block.table
+  return (
+    <div className={s.scroll}>
+      <table className={s.table}>
+        <caption>{caption}</caption>
+        {head.some(Boolean) ? (
+          <thead>
+            <tr>
+              {head.map((h, i) =>
+                h ? (
+                  <th key={i} scope="col">
+                    {h}
+                  </th>
+                ) : (
+                  <td key={i} />
+                ),
+              )}
+            </tr>
+          </thead>
+        ) : null}
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]}>
+              {r.map((c, i) =>
+                i === 0 ? (
+                  <th key={i} scope="row">
+                    {rich(c)}
+                  </th>
+                ) : (
+                  <td key={i}>{rich(c)}</td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+/** The brand site's nav and footer around the guides and the client results. */
+export function GuidesShell({ active, children }: { active: 'guides' | 'results'; children: ReactNode }) {
+  const b = brand()
+  return (
+    <div className={s.shell}>
+      <PublicNav
+        links={[
+          { label: 'Home', href: '/' },
+          { label: 'Guides', href: '/guides', active: active === 'guides' },
+          { label: 'Results', href: '/results', active: active === 'results' },
+        ]}
+        cta={{ label: 'Book a call', href: BOOK_URL }}
+      />
+      <main className={s.main}>{children}</main>
+      <Footer
+        columns={footerColumns()}
+        legalLine={`© ${new Date().getFullYear()} ${b.legalEntity}. All rights reserved.`}
+      />
+    </div>
+  )
+}
+
+export function CtaBand({ kind }: { kind: Cta }) {
+  const c = CTAS[kind]
+  return (
+    <aside className={s.cta}>
+      <div>
+        <h2>{c.title}</h2>
+        <p>{c.text}</p>
+      </div>
+      <a href={c.href()}>
+        {c.label} <span aria-hidden>↗</span>
+      </a>
+    </aside>
+  )
+}
+
+export function ArticleList({ title, articles }: { title?: string; articles: Article[] }) {
+  return (
+    <section className={s.section}>
+      {title ? <h2>{title}</h2> : null}
+      <ul className={s.list}>
+        {articles.map((a) => (
+          <li key={a.slug}>
+            <a href={articlePath(a)}>
+              <span className={s.listTitle}>{a.title}</span>
+              <span className={s.listText}>{a.description}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+const dateText = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+
+export function ArticleView({ article }: { article: Article }) {
+  const isResult = article.topic === 'Client results'
+  const hub = isResult ? { label: 'Results', href: '/results' } : { label: 'Guides', href: '/guides' }
+  return (
+    <GuidesShell active={isResult ? 'results' : 'guides'}>
+      <article>
+        <nav aria-label="Breadcrumb" className={s.crumbs}>
+          <a href={hub.href}>{hub.label}</a>
+          {isResult ? null : <> / {article.topic}</>}
+        </nav>
+        <h1 className={s.title}>{article.title}</h1>
+        <p className={s.byline}>
+          Maison d&apos;Élites, updated <time dateTime={article.updated}>{dateText(article.updated)}</time>
+        </p>
+        <div className={s.body}>
+          <p className={s.answer}>{rich(article.answer)}</p>
+          {article.blocks.map((b, i) => (
+            <BlockView key={i} block={b} />
+          ))}
+          {article.questions ? (
+            <>
+              <h2 id="questions">Questions people ask</h2>
+              {article.questions.map(([q, a]) => (
+                <Fragment key={q}>
+                  <h3>{q}</h3>
+                  <p>{rich(a)}</p>
+                </Fragment>
+              ))}
+            </>
+          ) : null}
+          {article.sources ? (
+            <>
+              <h2 id="sources">Sources</h2>
+              <ul>
+                {article.sources.map(([label, href]) => (
+                  <li key={href} className={s.sources}>
+                    <a href={href} target="_blank" rel="noopener">
+                      {label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+        </div>
+      </article>
+      <CtaBand kind={article.cta} />
+      <ArticleList title="Read next" articles={article.next.map((p) => articleAt(p)!)} />
+    </GuidesShell>
+  )
+}
+
+export function HubView({
+  active,
+  title,
+  lead,
+  children,
+}: {
+  active: 'guides' | 'results'
+  title: string
+  lead: string
+  children: ReactNode
+}) {
+  return (
+    <GuidesShell active={active}>
+      <h1 className={s.title}>{title}</h1>
+      <p className={s.lead}>{lead}</p>
+      {children}
+      <CtaBand kind="campaign" />
+    </GuidesShell>
+  )
+}

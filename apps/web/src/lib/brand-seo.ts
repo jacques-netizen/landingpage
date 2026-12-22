@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ARTICLES, articlePath, type Article } from '@/guides'
 
 // What search engines and link previews read about the brand site (maisondelites.com). Nothing here
 // shows on the page. The words describe what the page already says; proof numbers stay out of it.
@@ -10,7 +11,7 @@ export function brandOrigin(): string | null {
 }
 
 /** Pages of the brand site that belong in search results. New public pages are added here. */
-export const BRAND_PAGES = [
+export const BRAND_PAGES: { path: string; title: string; description: string; updated?: string }[] = [
   {
     path: '/',
     title: "Clipping Agency for Brands and Artists | Maison d'Élites",
@@ -23,11 +24,28 @@ export const BRAND_PAGES = [
     description:
       'How a clipping campaign with Maison d’Élites works: agree the brief and budget, creators post, every post is reviewed, and you get a private report.',
   },
-] as const
+  {
+    path: '/guides',
+    title: 'Guides to Reach, Personal Brands and Clipping',
+    description:
+      'Plain guides on trial reels, personal branding, going viral and clipping campaigns, with real numbers from our own campaigns and our own account.',
+  },
+  {
+    path: '/results',
+    title: "Client Results and Case Studies | Maison d'Élites",
+    description:
+      'What happened for Hubert, Wale and Mannywellz, Kojo Blak, WYDE, Walmart and Winner Man: views, prices, what we did and what you can learn from it.',
+  },
+  // The guides and client results name themselves in src/guides.
+  ...ARTICLES.map((a) => ({
+    path: articlePath(a),
+    title: a.metaTitle,
+    description: a.description,
+    updated: a.updated,
+  })),
+]
 
-export type BrandPath = (typeof BRAND_PAGES)[number]['path']
-
-export function brandMetadata(path: BrandPath): Metadata {
+export function brandMetadata(path: string): Metadata {
   const page = BRAND_PAGES.find((p) => p.path === path)!
   const origin = brandOrigin()
   const image = { url: '/designed/share-brands.jpg', width: 1200, height: 630, alt: "Maison d'Élites" }
@@ -36,7 +54,7 @@ export function brandMetadata(path: BrandPath): Metadata {
     title: page.title,
     description: page.description,
     openGraph: {
-      type: 'website',
+      type: page.updated ? 'article' : 'website',
       siteName: "Maison d'Élites",
       locale: 'en_US',
       title: page.title,
@@ -64,7 +82,7 @@ export function brandJsonLd(contactEmail: string) {
         url: `${origin}/`,
         logo: `${origin}/designed/logo-nav-clear.png`,
         email: contactEmail,
-        description: BRAND_PAGES[0].description,
+        description: BRAND_PAGES[0]!.description,
         sameAs: ['https://www.instagram.com/maisondelitesagency/'],
       },
       {
@@ -84,6 +102,46 @@ export function brandJsonLd(contactEmail: string) {
         description:
           'A network of clippers turns a brand’s or artist’s content into short videos on TikTok, Instagram Reels and YouTube Shorts, billed on views that pass review.',
         audience: { '@type': 'BusinessAudience', name: 'Brands, artists and record labels' },
+      },
+    ],
+  }
+}
+
+/** schema.org data for one guide or client result: the article and where it sits on the site. */
+export function articleJsonLd(article: Article) {
+  const origin = brandOrigin()
+  if (!origin) return null
+  const url = `${origin}${articlePath(article)}`
+  const publisher = {
+    '@type': 'Organization',
+    '@id': `${origin}/#organization`,
+    name: "Maison d'Élites",
+    url: `${origin}/`,
+    logo: `${origin}/designed/logo-nav-clear.png`,
+  }
+  const hub =
+    article.topic === 'Client results' ? { name: 'Results', path: '/results' } : { name: 'Guides', path: '/guides' }
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        headline: article.title,
+        description: article.description,
+        datePublished: article.published,
+        dateModified: article.updated,
+        inLanguage: 'en',
+        mainEntityOfPage: url,
+        image: `${origin}/designed/share-brands.jpg`,
+        author: publisher,
+        publisher,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: hub.name, item: `${origin}${hub.path}` },
+          { '@type': 'ListItem', position: 2, name: article.title, item: url },
+        ],
       },
     ],
   }

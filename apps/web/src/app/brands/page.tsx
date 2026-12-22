@@ -1,5 +1,6 @@
 import { brand } from '@mde/config'
 import { BrandsClient } from './brands-client'
+import { JsonLd } from '@/components/json-ld'
 import { brandJsonLd, brandMetadata } from '@/lib/brand-seo'
 import { loadContentOverrides } from '@/lib/content'
 
@@ -12,12 +13,7 @@ export default async function BrandsPage() {
   const jsonLd = brandJsonLd(b.contactEmail)
   return (
     <>
-      {jsonLd ? (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
-        />
-      ) : null}
+      <JsonLd data={jsonLd} />
       <BrandsClient
         overrides={overrides}
         contactEmail={b.contactEmail}

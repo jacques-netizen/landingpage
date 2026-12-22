@@ -1,10 +1,19 @@
 import { brand } from '@mde/config'
 import { Footer, PublicNav } from '@mde/ui'
 import type { ReactNode } from 'react'
+import { brandOrigin } from '@/lib/brand-seo'
 
 export function footerColumns() {
   const b = brand()
+  const site = brandOrigin() ?? ''
   return [
+    {
+      title: 'Learn',
+      links: [
+        { label: 'Guides', href: `${site}/guides` },
+        { label: 'Client results', href: `${site}/results` },
+      ],
+    },
     {
       title: 'Legal',
       links: [

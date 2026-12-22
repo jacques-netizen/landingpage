@@ -7,8 +7,8 @@
 
 export type HostRoute = { kind: 'next' } | { kind: 'rewrite'; path: string } | { kind: 'redirect'; url: string }
 
-/** Paths the brand domain serves itself: the brand site, its legal pages and shared files. */
-const BRAND_PATHS = [/^\/$/, /^\/brands$/, /^\/for-clients(\/|$)/, /^\/legal(\/|$)/]
+/** Paths the brand domain serves itself: the brand site, its guides and client results, its legal pages and shared files. */
+const BRAND_PATHS = [/^\/$/, /^\/brands$/, /^\/for-clients(\/|$)/, /^\/(guides|results)(\/|$)/, /^\/legal(\/|$)/]
 const SHARED_PATHS = [
   /^\/_next\//,
   /^\/designed\//,
@@ -86,7 +86,7 @@ export function routeForHost(
     if (BRAND_PATHS.some((r) => r.test(path))) return { kind: 'next' }
     return { kind: 'redirect', url: `https://${app}${path}${search}` }
   }
-  if (h === app && (path === '/brands' || path.startsWith('/for-clients')))
+  if (h === app && (path === '/brands' || /^\/(for-clients|guides|results)(\/|$)/.test(path)))
     return { kind: 'redirect', url: `https://${brand}${path === '/brands' ? '/' : path}${search}` }
   return { kind: 'next' }
 }
