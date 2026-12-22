@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-22
 
+- Show which page a booking came from, and start the homepage research log · Requested by: owner · Made by: Claude Code · 2901b64
 - Add a services page with every offer, not only clipping · Requested by: owner · Made by: Claude Code · 3b1665c
 - Add a free reel checker and the SEO growth plan · Requested by: owner · Made by: Claude Code · 9f60994
 - Add guides and client results to maisondelites.com · Requested by: owner · Made by: Claude Code · bbbe823
