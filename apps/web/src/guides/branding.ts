@@ -173,7 +173,7 @@ export const BRANDING: Article[] = [
         'Fix the page first. It costs little, and every view after that is worth more.',
       ],
     ],
-    next: ['/guides/how-to-build-a-personal-brand', '/guides/clipping-vs-paid-ads', '/results/wyde'],
+    next: ['/guides/views-to-followers-calculator', '/guides/how-to-build-a-personal-brand', '/results/wyde'],
     cta: 'branding',
   },
 ]

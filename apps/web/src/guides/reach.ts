@@ -42,7 +42,109 @@ export const REACH: Article[] = [
         'Because they show that someone wanted another person to see it. On our founder’s account, the breakout reel was shared about 19 times as often per view as an ordinary good one. More in [our trial reels guide](/guides/instagram-trial-reels).',
       ],
     ],
-    next: ['/guides/instagram-trial-reels', '/guides/instagram-followers-but-no-views', '/guides/how-to-go-viral'],
+    next: [
+      '/guides/views-to-followers-calculator',
+      '/guides/instagram-trial-reels',
+      '/guides/instagram-followers-but-no-views',
+    ],
+    cta: 'branding',
+  },
+  {
+    slug: 'views-to-followers-calculator',
+    topic: 'Reach on Instagram',
+    title: 'How many followers does a viral video bring?',
+    metaTitle: 'Views to Followers Calculator With Real Reel Numbers',
+    description:
+      'Work out how many followers your views bring, and how many views your goal takes. Compared with real reels that brought 0.4 to 9.6 followers per 1,000 views.',
+    answer:
+      'Fewer than most people expect. On our founder’s own account, reels brought between 0.4 and 9.6 new followers for every 1,000 views. At those rates, 100,000 views bring somewhere between 40 and 960 followers. Fill in your own numbers to see where you stand.',
+    published: day,
+    updated: day,
+    blocks: [
+      { followers: true },
+      {
+        p: 'Take the numbers from one reel or, better, add up your last ten. The result is a sum and not a promise. Your next video can do much better or much worse.',
+      },
+      { h: 'What real views brought in' },
+      {
+        table: {
+          caption: 'Views and new followers we have measured',
+          head: ['', 'Views', 'New followers', 'Per 1,000 views'],
+          rows: [
+            ['Ordinary good reel, our founder', '23,876', '10', '0.4'],
+            ['Breakout reel, our founder', '181,763', '1,311', '7.2'],
+            ['Hubert, all reels in 30 days', '86 million', '22,028', '0.3'],
+          ],
+        },
+      },
+      {
+        p: 'Look at the last two rows. Hubert had far more views than our founder’s breakout reel, and far fewer followers for each view. He still gained the most people, because the total was so large. Both are good results. They are just different kinds of growth. You can read [how Hubert got there](/results/hubert).',
+      },
+      { h: 'Why a big video can bring few followers' },
+      {
+        p: 'Someone follows you when they expect to want your next video too. A funny or surprising moment can be worth watching once without giving that feeling. The viewer enjoys it, scrolls on and never looks at your name.',
+      },
+      {
+        p: 'So a low number does not always mean the video was bad. It often means the video was about the moment and not about you.',
+      },
+      { h: 'Do not take the average of the averages' },
+      {
+        p: 'This mistake is easy to make when you compare reels. Take the two reels of our founder in the table. Their rates are 0.4 and 7.2, so the middle of the two is 3.8. But together they had 205,639 views and brought in 1,321 followers. That is 6.4 for every 1,000 views.',
+      },
+      {
+        p: 'The second number is the right one, because the bigger reel counts for more. Always add up all the views, add up all the new followers, and only then divide.',
+      },
+      { h: 'How to bring in more followers with the same views' },
+      {
+        ol: [
+          '**Say who you are and what you do early in the video.** One short line is enough.',
+          '**Make the video about your main topic.** A person who likes this one should also like the next five on your page.',
+          '**Give a reason to come back.** Tell people what the next video is about, or make it a series.',
+          '**Fix the first line of your profile.** It should say who you help, because that is where people decide.',
+          '**Make a new version of the reel with the best rate,** and not only of the one with the most views.',
+        ],
+      },
+      { h: 'A ten minute check for your own page' },
+      {
+        ol: [
+          'Open the insights of your last ten reels. Wait until each one has been online for at least three days.',
+          'Write down the topic, the views and the new followers of each reel.',
+          'Work out the followers per 1,000 views for each one.',
+          'Put the best three next to the worst three. Look at the topic first, and then at how soon people learn who you are.',
+          'Choose one difference and test it in your next three reels.',
+        ],
+      },
+      { h: 'Followers are not customers' },
+      {
+        p: 'A follower may see you again, and that is useful. It is still one step away from a message or a sale. If you want clients, count those as well. Our guide on [views but no sales](/guides/views-but-no-sales) shows how one reel with 288,000 views brought in far more leads than another with 762,000.',
+      },
+    ],
+    questions: [
+      [
+        'How many followers do 1 million views bring?',
+        'At the rates we have measured on our founder’s account, between 400 and 9,600. That is a wide range, which is why your own rate is a better guide than anyone’s average.',
+      ],
+      [
+        'Is it normal to get 50,000 views and only 20 followers?',
+        'Yes. That is 0.4 followers for every 1,000 views, the same as an ordinary good reel on our founder’s account.',
+      ],
+      [
+        'What is a good number of followers per 1,000 views?',
+        'Our best reel brought 9.6, and our lowest brought 0.4. Those numbers come from one account about business and content. Compare yourself with your own last ten reels first.',
+      ],
+      [
+        'Do reels only reach people who already follow me?',
+        'No. Instagram says it first shows a new reel to a small group of people who do not follow you, and then shows the best ones to more people. That is why a small page can still get a big video.',
+      ],
+      ['Do you save my numbers?', 'No. The sum happens on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      [
+        'Instagram: how small creators are shown to new people',
+        'https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through',
+      ],
+    ],
+    next: ['/guides/reel-checker', '/guides/views-but-no-sales', '/results/hubert'],
     cta: 'branding',
   },
   {
@@ -136,7 +238,7 @@ export const REACH: Article[] = [
     questions: [
       [
         'How many trial reels can I post a day?',
-        'Instagram has shown creators a notice with a maximum of 20 trial reels a day. You do not need that many. Three to five that are really different will teach you more than 20 that look the same.',
+        'Instagram names no maximum in its own announcement. You do not need many. Three to five that are really different will teach you more than 20 that look the same.',
       ],
       [
         'Can my followers see a trial reel?',
@@ -148,13 +250,12 @@ export const REACH: Article[] = [
       ],
     ],
     sources: [
-      ['Instagram: how trial reels work', 'https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers/'],
+      ['Instagram: how trial reels work', 'https://creators.instagram.com/blog/instagram-trial-reels'],
       ['Instagram Help: about trial reels', 'https://help.instagram.com/1013292530224018/'],
       [
         'Adam Mosseri on watch time, likes and sends',
         'https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/',
       ],
-      ['The notice about 20 trial reels a day', 'https://www.kapwing.com/resources/how-to-use-instagram-trial-reels/'],
     ],
     next: ['/guides/reel-checker', '/guides/instagram-followers-but-no-views', '/guides/how-to-go-viral'],
     cta: 'branding',
@@ -210,6 +311,9 @@ export const REACH: Article[] = [
       {
         p: 'On our founder’s account, more than half of the viewers skip a normal reel in the first seconds. On the reels that broke out, it was between 25 and 30 percent. We have not seen a big reel on that account without that change at the start.',
       },
+      {
+        p: 'Instagram looks at the same moment from the other side. It calls it the **view rate**: the share of people who keep watching after the first three seconds. It first shows a new reel to a small group of people who do not follow you, and then shows the best ones to more people.',
+      },
       { h: 'When something really is wrong' },
       {
         ul: [
@@ -243,6 +347,10 @@ export const REACH: Article[] = [
       ],
     ],
     sources: [
+      [
+        'Instagram: view rate, and how new reels are tested',
+        'https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through',
+      ],
       ['Instagram: ranking explained', 'https://about.instagram.com/blog/announcements/instagram-ranking-explained'],
       [
         'Adam Mosseri on watch time, likes and sends',
@@ -289,6 +397,9 @@ export const REACH: Article[] = [
       {
         p: 'The hook is worth most of your time. If people leave in the first three seconds, the rest of the video does not exist for them.',
       },
+      {
+        p: 'Researchers at Boston University and two other universities took apart 400 TikTok videos in this way. Of the ones that went viral, 67 percent had text on the screen, against 30 percent of the others. Wide shots, where the person is small in the picture, were rare in the viral group: 1 percent against 17. This does not prove that text makes a video travel. It is a cheap thing to test.',
+      },
       { h: 'Step 3: use the reason, not the video' },
       {
         p: 'Copying a video gives you one post. Understanding it gives you a skill. We call it stealing like a surgeon: look under the skin.',
@@ -320,7 +431,12 @@ export const REACH: Article[] = [
         'No. A clip of our founder in Thailand got millions of views and brought in nothing, because nobody had a next step. Business videos with 200,000 views brought in real clients.',
       ],
     ],
-    next: ['/guides/instagram-trial-reels', '/guides/views-but-no-sales', '/guides/how-to-build-a-personal-brand'],
+    sources: [['Ling and others: what 400 TikTok videos have in common (2021)', 'https://arxiv.org/pdf/2111.02452v1']],
+    next: [
+      '/guides/views-to-followers-calculator',
+      '/guides/instagram-trial-reels',
+      '/guides/how-to-build-a-personal-brand',
+    ],
     cta: 'branding',
   },
 ]
