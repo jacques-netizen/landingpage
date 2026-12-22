@@ -19,6 +19,24 @@ Buyers: founders, coaches, educators and brands; managers of streamers, creators
 Artists read and buy too, and are never the only reader. Never write coaching as if we do the work.
 No public prices beyond what the site already shows.
 
+## Bookings come first
+
+Owner, 2026-12-22: 100,000 visitors a month, or at least 100 booked calls a month, worked back from the goal
+until it works. Bookings are the number that decides. Every page here sends its own name to the booking page
+(`web-<page>` as utm_source), so each booking shows which page it came from.
+
+Work back in this order every week: booked calls, then how many people clicked Book a call, then visitors, then
+how often Google shows the page. Fix the weakest step first:
+
+- shown but not clicked: title and description
+- visited but nobody books: the page, the offer or the next step
+- not shown: a better page, a different question, or more links to it from our own pages
+
+Change one thing at a time per page and write down what was expected. Give it at least two weeks, and never
+call a result from a handful of visitors proof.
+
+The home page has its own research rule, see homepage-research.md. Do not touch it.
+
 ## The goal and how we get there
 
 Owner's goal: 100,000 visitors a month to maisondelites.com, and buyers among them. Articles alone will not

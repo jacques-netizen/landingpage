@@ -9,28 +9,32 @@ import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
 import { Video } from './video'
 
-export const BOOK_URL = 'https://book.maisondelites.com'
+/**
+ * The booking page, with the page it was opened from as utm_source, so a booking shows where it came from.
+ * The booking page passes it on to Cal.com; setters use numbers there, so these start with "web-".
+ */
+export const bookUrl = (page: string) => `https://book.maisondelites.com/book?utm_source=web-${page}`
 
 const appUrl = () => process.env.APP_URL ?? ''
 
-const CTAS: Record<Cta, { title: string; text: string; label: string; href: () => string }> = {
+const CTAS: Record<Cta, { title: string; text: string; label: string; href: (page: string) => string }> = {
   general: {
     title: 'Not sure what you need?',
     text: 'Book a call. We look at where you are and where you want to go, and tell you which one fits, or that you do not need us yet.',
     label: 'Book a call',
-    href: () => BOOK_URL,
+    href: bookUrl,
   },
   campaign: {
     title: 'Want to know what this could do for you?',
     text: 'Book a call. We look at your content and your goal, and we tell you honestly if clipping is a good idea for you now.',
     label: 'Book a call',
-    href: () => BOOK_URL,
+    href: bookUrl,
   },
   branding: {
     title: 'Want help with your own personal brand?',
     text: 'Book a call. We look at your page together and tell you what we would change first.',
     label: 'Book a call',
-    href: () => BOOK_URL,
+    href: bookUrl,
   },
   clipper: {
     title: 'Ready to make your first clip?',
@@ -125,7 +129,15 @@ function BlockView({ block }: { block: Block }) {
 }
 
 /** The brand site's nav and footer around the guides and the client results. */
-export function GuidesShell({ active, children }: { active: 'services' | 'guides' | 'results'; children: ReactNode }) {
+export function GuidesShell({
+  active,
+  page,
+  children,
+}: {
+  active: 'services' | 'guides' | 'results'
+  page: string
+  children: ReactNode
+}) {
   const b = brand()
   return (
     <div className={s.shell}>
@@ -136,7 +148,7 @@ export function GuidesShell({ active, children }: { active: 'services' | 'guides
           { label: 'Guides', href: '/guides', active: active === 'guides' },
           { label: 'Results', href: '/results', active: active === 'results' },
         ]}
-        cta={{ label: 'Book a call', href: BOOK_URL }}
+        cta={{ label: 'Book a call', href: bookUrl(page) }}
       />
       <main className={s.main}>{children}</main>
       <Footer
@@ -147,7 +159,7 @@ export function GuidesShell({ active, children }: { active: 'services' | 'guides
   )
 }
 
-export function CtaBand({ kind }: { kind: Cta }) {
+export function CtaBand({ kind, page }: { kind: Cta; page: string }) {
   const c = CTAS[kind]
   return (
     <aside className={s.cta}>
@@ -155,7 +167,7 @@ export function CtaBand({ kind }: { kind: Cta }) {
         <h2>{c.title}</h2>
         <p>{c.text}</p>
       </div>
-      <a href={c.href()}>
+      <a href={c.href(page)}>
         {c.label} <span aria-hidden>↗</span>
       </a>
     </aside>
@@ -188,7 +200,7 @@ export function ArticleView({ article }: { article: Article }) {
   const isServices = article.topic === 'What we do'
   const hub = isResult ? { label: 'Results', href: '/results' } : { label: 'Guides', href: '/guides' }
   return (
-    <GuidesShell active={isServices ? 'services' : isResult ? 'results' : 'guides'}>
+    <GuidesShell active={isServices ? 'services' : isResult ? 'results' : 'guides'} page={article.slug}>
       <article>
         {isServices ? null : (
           <nav aria-label="Breadcrumb" className={s.crumbs}>
@@ -232,7 +244,7 @@ export function ArticleView({ article }: { article: Article }) {
           ) : null}
         </div>
       </article>
-      <CtaBand kind={article.cta} />
+      <CtaBand kind={article.cta} page={article.slug} />
       <ArticleList title="Read next" articles={article.next.map((p) => articleAt(p)!)} />
     </GuidesShell>
   )
@@ -250,11 +262,11 @@ export function HubView({
   children: ReactNode
 }) {
   return (
-    <GuidesShell active={active}>
+    <GuidesShell active={active} page={active}>
       <h1 className={s.title}>{title}</h1>
       <p className={s.lead}>{lead}</p>
       {children}
-      <CtaBand kind="general" />
+      <CtaBand kind="general" page={active} />
     </GuidesShell>
   )
 }
