@@ -464,3 +464,44 @@
     margin-top: 56px;
   }
 }
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 24px;
+  margin: 24px 0 0;
+}
+.fields label {
+  font-size: 16px;
+}
+.fields input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.45);
+  border-radius: 0;
+  background: transparent;
+  color: #f4f1ea;
+  font: 28px var(--font-serif);
+}
+.fields input:focus-visible {
+  outline: 2px solid #d8c58f;
+  outline-offset: 4px;
+}
+.readings {
+  margin: 22px 0 0;
+}
+.readings > div {
+  margin: 16px 0 0;
+}
+.readings dt {
+  font-size: 16px;
+}
+.readings dd {
+  margin: 4px 0 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(244, 241, 234, 0.74);
+}

@@ -464,7 +464,7 @@ export const CLIPPING: Article[] = [
         'Our own platform is for adults. You also have to follow the age rules of TikTok, Instagram and YouTube.',
       ],
     ],
-    next: ['/guides/how-to-go-viral', '/guides/how-to-spot-fake-views', '/guides/what-is-a-clipping-agency'],
+    next: ['/guides/reel-checker', '/guides/how-to-go-viral', '/guides/how-to-spot-fake-views'],
     cta: 'clipper',
   },
 ]
