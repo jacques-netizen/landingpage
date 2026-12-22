@@ -18,7 +18,7 @@ export const homeContent: Record<string, string> = {
   "home.015": "view.",
   "home.016": "Tracked across TikTok, Reels and Shorts.",
   "home.017": "POST MORE · GET PAID · EVERY VIEW ·",
-  "home.018": "1B+ views generated for",
+  "home.018": "500M+ views generated for",
   "home.019": "the biggest brands and",
   "home.020": "artists in the world.",
   "home.021": "Less guessing.",

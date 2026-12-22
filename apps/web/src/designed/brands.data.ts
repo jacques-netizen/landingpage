@@ -67,6 +67,6 @@ export const brandsDataContent: Record<string, string> = {
   'video.frame-3': '',
   'video.frame-4': '',
 
-  // Where the Book a call buttons go. Empty means the contact email from config.
-  'link.book-call': '',
+  // Where every Book a call button goes unless staff save another link at /admin/brand-site.
+  'link.book-call': 'https://book.maisondelites.com',
 }
