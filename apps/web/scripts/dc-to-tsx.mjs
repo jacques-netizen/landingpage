@@ -65,6 +65,15 @@ const marks = Object.entries(replacements.$mark ?? {})
 delete replacements.$mark
 const marksUsed = new Set()
 const attachUsed = new Set()
+// "$tag" gives an element its meaning for search engines and screen readers without changing how it
+// looks: { "<style substring>": "h1" }. The browser's own heading margins are reset.
+const tags = Object.entries(replacements.$tag ?? {})
+delete replacements.$tag
+const tagsUsed = new Set()
+// "$webp": serve these mockup images from their smaller .webp copies in public/designed.
+const webp = new Set(replacements.$webp ?? [])
+delete replacements.$webp
+const webpUsed = new Set()
 
 const src = fs.readFileSync(path.join(HANDOFF, file), 'utf8')
 const tpl = src.slice(src.indexOf('<x-dc>') + 6, src.lastIndexOf('</x-dc>'))
@@ -115,7 +124,12 @@ function valueExpr(raw, scope) {
 function asset(url) {
   if (url.startsWith('assets/')) {
     usedAssets.add(url)
-    return '/designed/' + url.slice('assets/'.length)
+    const name = url.slice('assets/'.length)
+    if (webp.has(name)) {
+      webpUsed.add(name)
+      return '/designed/' + name.replace(/\.png$/, '.webp')
+    }
+    return '/designed/' + name
   }
   return url
 }
@@ -283,12 +297,20 @@ function emitTag(node, scope, depth) {
     childUsed.add(swap[0])
     return `<${node.name}${attrs(node, scope)}>{${swap[1]}}</${node.name}>`
   }
+  const tag = tags.find(([sub]) => style.includes(sub))
+  if (tag) {
+    tagsUsed.add(tag[0])
+    if (!/(^|;)\s*margin:/.test(style)) node.attribs.style = `margin:0;${style}`
+    return `<${tag[1]}${attrs(node, scope)}>${children(node, scope, depth)}</${tag[1]}>`
+  }
   return `<${node.name}${attrs(node, scope)}>${children(node, scope, depth)}</${node.name}>`
 }
 
 const body = children(root, new Set(['copy']), 0)
 for (const k of Object.keys(attach)) if (!attachUsed.has(k)) throw new Error(`$attach key matched nothing: ${k}`)
 for (const [m] of marks) if (!marksUsed.has(m)) throw new Error(`$mark matched nothing: ${m}`)
+for (const [k] of tags) if (!tagsUsed.has(k)) throw new Error(`$tag matched nothing: ${k}`)
+for (const k of webp) if (!webpUsed.has(k)) throw new Error(`$webp matched nothing: ${k}`)
 for (const [k] of conditions) if (!conditionsUsed.has(k)) throw new Error(`$if matched nothing: ${k}`)
 for (const k of hide) if (!hideUsed.has(k)) throw new Error(`$hide matched nothing: ${k}`)
 for (const k of Object.keys(textSwap)) if (!textUsed.has(k)) throw new Error(`$text matched nothing: ${k}`)

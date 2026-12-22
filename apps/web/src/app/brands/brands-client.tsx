@@ -118,7 +118,7 @@ export function BrandsClient({
       const key = `frame-${i}`
       const src = copy(`video.${key}`)
       return {
-        img: `/designed/story-${i}-s.png`,
+        img: `/designed/story-${i}-s.webp`,
         rot: [-2, 1.5, -1.5, 2][i - 1],
         dur: 5 + i,
         delay: -i,

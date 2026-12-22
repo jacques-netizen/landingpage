@@ -1,11 +1,11 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
 import { brand } from '@mde/config'
 import { PageHeading } from '@/components/public-page'
+import { brandMetadata } from '@/lib/brand-seo'
 import { EnquiryForm } from './enquiry-form'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "For clients | Maison d'Élites" }
+export const generateMetadata = () => brandMetadata('/for-clients')
 
 const GETS = [
   [

@@ -2,6 +2,24 @@
   "heroZoom": "\"var(--mde-hero-zoom)\"",
   "wallScale": "\"var(--mde-wall-scale)\"",
   "$authoring": ["Paste link", "Add video", "Add clip", "Add testimonial video"],
+  "$tag": {
+    "font:400 76px/0.96": "h1",
+    "font:400 60px/1.02": "h2",
+    "font:400 64px/1.02": "h2",
+    "font:400 52px/1.05": "h2",
+    "font:400 84px/0.98": "h2",
+    "font:400 44px/1.04": "h3"
+  },
+  "$webp": [
+    "bh-3.png",
+    "bb-b.png",
+    "sky-b.png",
+    "concert-s.png",
+    "story-1-s.png",
+    "story-2-s.png",
+    "story-3-s.png",
+    "story-4-s.png"
+  ],
   "$attach": {
     "div:Book a call": {
       "onClick": "v.bookCall"
