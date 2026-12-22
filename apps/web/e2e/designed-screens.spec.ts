@@ -45,7 +45,7 @@ for (const width of WIDTHS) {
           ...(await rectsOf(page, 'div[style*="width:300px"][style*="height:500px"]')),
           // "Add clip" pickers on the four frames (bottom left of each frame).
           ...(
-            await rectsOf(page, 'img[src^="/designed/story-"][src$="-s.png"]', (r) => ({
+            await rectsOf(page, 'img[src^="/designed/story-"][src$="-s.webp"]', (r) => ({
               x: r.x + 8,
               y: r.y + r.height - 44,
               width: 96,

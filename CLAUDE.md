@@ -31,7 +31,7 @@ Where things live:
 
 ## Approved content
 
-- Everything in the mockups ships as designed, including the brand site, logo wall, case studies (Walmart, Wale, Kojo Blak, Jake & Logan Paul), the Kojo Blak testimonial, "1B+ views", pricing tiers, Book a call, the Dark and Glass themes, tiers, streak and leaderboard. This content is real and approved by the owner. It is not invented.
+- Everything in the mockups ships as designed, including the brand site, logo wall, case studies (Walmart, Wale, Kojo Blak, Jake & Logan Paul), the Kojo Blak testimonial, "500M+ views" (owner, 2026-12-22, was "1B+"), pricing tiers, Book a call, the Dark and Glass themes, tiers, streak and leaderboard. This content is real and approved by the owner. It is not invented.
 - This overrides the out of scope list in `01_PRODUCT.md` and `04_BUILD_PLAN.md` for tiers, streak, leaderboard and the Dark theme. Both themes ship, with the default exactly as the mockups have it.
 - Store marketing content in settings so staff can edit the words and videos without code. The layout stays fixed.
 - Numbers marked "Sample" in the mockups are seed data only. In production those same elements show real data.
