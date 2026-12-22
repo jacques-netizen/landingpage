@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-22
 
+- Add fourteen read sources to the homepage research log · Requested by: owner · Made by: Claude Code session …iEyQzw · dea3b9a
 - Show which page a booking came from, and start the homepage research log · Requested by: owner · Made by: Claude Code · 2901b64
 - Add a services page with every offer, not only clipping · Requested by: owner · Made by: Claude Code · 3b1665c
 - Add a free reel checker and the SEO growth plan · Requested by: owner · Made by: Claude Code · 9f60994
