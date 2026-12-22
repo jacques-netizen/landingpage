@@ -11,6 +11,7 @@ export type Block =
   | { chart: 'reels' }
   | { calculator: true }
   | { checker: true }
+  | { followers: true }
 
 export type Topic =
   'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results' | 'What we do'

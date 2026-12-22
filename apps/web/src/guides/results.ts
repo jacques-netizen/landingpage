@@ -51,6 +51,7 @@ export const RESULTS: Article[] = [
           'Being good at something is not enough. People have to understand it in two seconds.',
           'You can keep your style and still choose topics that people care about.',
           'A big reel is worth much more when the next step is already there.',
+          'Very big views bring fewer followers for each view than you might think. Work out your own number with our [views to followers calculator](/guides/views-to-followers-calculator).',
         ],
       },
       { p: 'Reach like this is rare, and nobody can promise it. The method behind it is something you can copy.' },

@@ -4,6 +4,7 @@ import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
 import { checkReel } from '../src/guides/check-reel'
+import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
 
@@ -68,6 +69,24 @@ describe('what search engines read about the brand site', () => {
     const ordinary = checkReel({ views: 23876, likes: 221, shares: 24, follows: 10 })!
     expect(ordinary.beaten).toBe(82)
     expect(ordinary.readings.map((r) => r.value)).toEqual(['0.1', '0.9', '0.4'])
+  })
+
+  it('turns views into followers per 1,000 and into the views a goal takes', () => {
+    const m = followerMath({ views: 50000, followers: 20, goal: 1000 })
+    expect(m.rate).toBeCloseTo(0.4)
+    expect(m.rows.map((r) => r.views)).toEqual([2500000, 2500000, 100000])
+    // The rates the page prints: the ordinary reel, the breakout, Hubert, and the two reels added up.
+    const rate = (views: number, followers: number) => followerMath({ views, followers, goal: 0 }).rate!.toFixed(1)
+    expect([rate(23876, 10), rate(181763, 1311), rate(86e6, 22028), rate(23876 + 181763, 10 + 1311)]).toEqual([
+      '0.4',
+      '7.2',
+      '0.3',
+      '6.4',
+    ])
+    expect(followerMath({ views: 0, followers: 5, goal: 1000 })).toMatchObject({ rate: null, rows: [{}, {}] })
+    expect(followerMath({ views: 100, followers: 0, goal: 1000 }).rows).toHaveLength(2)
+    expect(followerMath({ views: 23876, followers: 10, goal: 0 }).rows).toEqual([])
+    expect([roundPlan(7), roundPlan(138642), roundPlan(2476190)]).toEqual([7, 140000, 2500000])
   })
 
   it('claims no address when the brand site has no domain', () => {

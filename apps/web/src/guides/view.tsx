@@ -4,6 +4,7 @@ import { Fragment, type ReactNode } from 'react'
 import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
 import { Calculator } from './calculator'
+import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
 import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
@@ -88,6 +89,7 @@ function BlockView({ block }: { block: Block }) {
   if ('chart' in block) return <ReelsChart />
   if ('calculator' in block) return <Calculator />
   if ('checker' in block) return <ReelChecker />
+  if ('followers' in block) return <FollowerCalculator />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>
