@@ -26,7 +26,7 @@ export const BRANDING: Article[] = [
         p: '**Who are you talking to?** Describe one person. If your audience is 50 year old motorcycle riders, dance trends will not bring them to you.',
       },
       {
-        p: 'Try this test. Ask someone who does not know you to look at your page for five seconds. Can they say who you are and who it is for?',
+        p: 'Try this test. Ask someone who does not know you to look at your page for five seconds. Can they say who you are and who it is for? If they cannot, start with [your Instagram bio](/guides/instagram-bio).',
       },
       { h: '2. Pick three topics' },
       {
@@ -91,7 +91,7 @@ export const BRANDING: Article[] = [
         'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working.',
       ],
     ],
-    next: ['/results/hubert', '/guides/how-to-go-viral', '/guides/views-but-no-sales'],
+    next: ['/guides/instagram-bio', '/results/hubert', '/guides/views-but-no-sales'],
     cta: 'branding',
   },
   {
@@ -156,7 +156,7 @@ export const BRANDING: Article[] = [
       { h: 'Check your own page' },
       {
         ul: [
-          'Does the first line of your profile say who you help?',
+          'Does the first line of your profile say who you help? You can write it with our [bio builder](/guides/instagram-bio).',
           'Is there one link, and does it lead to what the video promised?',
           'Do you answer when someone writes to you, on the same day?',
           'Did you write down your numbers before you started? Without a before, you cannot prove an after.',
@@ -173,7 +173,173 @@ export const BRANDING: Article[] = [
         'Fix the page first. It costs little, and every view after that is worth more.',
       ],
     ],
-    next: ['/guides/views-to-followers-calculator', '/guides/how-to-build-a-personal-brand', '/results/wyde'],
+    next: ['/guides/instagram-bio', '/guides/views-to-followers-calculator', '/results/wyde'],
+    cta: 'branding',
+  },
+  {
+    slug: 'instagram-bio',
+    topic: 'Personal branding',
+    title: 'What to put in your Instagram bio',
+    metaTitle: 'What to Put in Your Instagram Bio (Free Bio Builder)',
+    description:
+      'Say who you help, why they can believe you and what to do next, in 150 characters. Write yours in the free bio builder and test it on three strangers.',
+    answer:
+      'Put three things in it: who you help and with what, one reason to believe you, and one next step. Use the name field for your name and your topic. Instagram gives you 150 characters, so every word that fits anyone can go.',
+    published: '2026-12-23',
+    updated: '2026-12-23',
+    blocks: [
+      { bio: true },
+      { h: 'What each part has to do' },
+      {
+        p: 'Someone opens your profile because a video made them curious. They have one question: is this for me? Each part of the bio answers a piece of it.',
+      },
+      {
+        table: {
+          caption: 'The parts of a profile',
+          head: ['Part', 'The question it answers', 'A common mistake'],
+          rows: [
+            ['Name field', 'Who is this, and about what?', 'Your name only, or a joke'],
+            ['First line', 'Is this for me?', 'A list of everything you are'],
+            ['Second line', 'Why should I believe you?', 'A big claim nobody can check'],
+            ['Last line', 'What do I do now?', 'Three requests at once'],
+            ['Link', 'Is this what I was promised?', 'A home page with no sign of the offer'],
+          ],
+        },
+      },
+      { h: 'Four bios, rewritten' },
+      {
+        p: 'We made these people up, so you can see the change without the names getting in the way. The first version could belong to thousands of pages. The second could belong to one.',
+      },
+      {
+        table: {
+          caption: 'Made-up examples, before and after',
+          head: ['Who', 'Before', 'After'],
+          rows: [
+            [
+              'A founder',
+              'Entrepreneur. Dreamer. Building the future of food.',
+              'Lunch for offices without a kitchen. I cooked the first 500 myself. See this week’s menu',
+            ],
+            [
+              'A coach',
+              'Passionate about helping people live their best life',
+              'Run your first 10 km after 40. Former physiotherapist. Send me RUN for the plan',
+            ],
+            [
+              'A singer',
+              'Artist. Singer. Songwriter. Music is life.',
+              'Slow soul songs for the drive home. New song out now, listen below',
+            ],
+            [
+              'A podcast',
+              'The podcast for curious minds. New episodes weekly!',
+              'Farmers explain what your food costs to grow. New episode every Tuesday. Start with number 1',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'Look at what left. "Entrepreneur", "passionate" and "curious minds" are gone, because they do not help a stranger decide. What came in is a person, a situation or a fact.',
+      },
+      { h: 'Help people find you in search' },
+      {
+        p: 'Instagram says its search tries to match what people type with usernames, bios, captions, hashtags and places. It advises a handle and profile name that fit what you post, and words in your bio that say who you are and what the page is about.',
+      },
+      {
+        ul: [
+          '**Put your topic in the name field.** "Sara Lind, sleep coach" says more than "Sara Lind".',
+          '**Use the words your clients use.** Few people type "rest and recovery specialist" when they cannot sleep.',
+          '**Name your city only if you work there.** A hairdresser needs it. An online coach does not.',
+        ],
+      },
+      { h: 'What a bio can do, and what it cannot' },
+      {
+        p: 'A bio does not bring people in. Your videos do. Researchers in Portugal and Spain looked at the bios of 151 large Instagram accounts, all of Brazilian sports journalists. The links between what was in a bio and how the account did were small, and they think any effect is mostly indirect.',
+      },
+      {
+        p: 'So do the bio once, do it well, and go back to your videos. On our founder’s own account, some reels brought 0.4 new followers for every 1,000 views and others brought 9.6. It was the same account each time. You can work out your own rate with the [views to followers calculator](/guides/views-to-followers-calculator).',
+      },
+      {
+        p: 'Being clear about who is talking does seem to matter. In an experiment, 810 people saw a health post. When it came from one clear sender, such as a doctor or a parent, 13 to 17 percentage points more people said they would follow the advice than when it came from an AI chatbot or Wikipedia. That was about health advice and not about bios. It is still a good reason to say plainly who you are.',
+      },
+      { h: 'Test it on three strangers' },
+      {
+        p: 'You know too much about yourself to judge your own bio. Show your profile for five seconds to three people who do not know what you do. Then take the phone back and ask:',
+      },
+      {
+        ol: [
+          'What does this person do?',
+          'Who is it for?',
+          'Why would you believe them, or not?',
+          'What would you tap next?',
+        ],
+      },
+      {
+        p: 'Write down their exact words. If two of the three get the first or second question wrong, change the first line. If they get the last one wrong, change the last line. Leave the rest alone, so you know what helped.',
+      },
+      { h: 'Before you save it' },
+      {
+        ul: [
+          'The first line still makes sense if you cover the rest.',
+          'You can prove every number and every name in it.',
+          'There is one next step, and the first link leads to it.',
+          'The last three videos on your page are about the topic in your bio.',
+          'The profile is public. Instagram only recommends public accounts to new people.',
+        ],
+      },
+      {
+        p: 'Then follow your own link on your phone, as if you had never seen it. If the page does not show what the bio promised, fix that first. Our guide on [views but no sales](/guides/views-but-no-sales) helps with the rest of the way.',
+      },
+    ],
+    questions: [
+      [
+        'How long can an Instagram bio be?',
+        'Instagram allows up to 150 characters. The builder above counts spaces and new lines too.',
+      ],
+      [
+        'How many links can I add?',
+        'Instagram lets you add up to five. One is usually better, because it makes the choice for the visitor. If you need more, put the most important one first.',
+      ],
+      [
+        'Should I use emojis or hashtags in my bio?',
+        'Use an emoji if it replaces words. In the study of 151 accounts nearly everyone used them, so they do not make you stand out. Only five accounts had hashtags, which is too few to learn from.',
+      ],
+      [
+        'Does a blue check make more people follow me?',
+        'Do not count on it. In an experiment with 534 people, a post by a medical expert on X did not make people more likely to follow when it had the check. It was another platform and one kind of post, so take it as a hint.',
+      ],
+      [
+        'What do I write if I have no results yet?',
+        'Say what you are doing and since when, for example "Learning to bake bread, one loaf a day". That is true, people can follow it, and it gets stronger with time. Do not borrow a claim you cannot prove.',
+      ],
+      [
+        'How often should I change my bio?',
+        'Change the next step when your offer changes. Leave the first line alone unless the test with strangers fails or your topic changes.',
+      ],
+    ],
+    sources: [
+      ['Instagram Help: bio length', 'https://help.instagram.com/728994388226960/'],
+      ['Instagram Help: links in your profile', 'https://help.instagram.com/362497417173378'],
+      [
+        'Instagram: how search works (2021)',
+        'https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works',
+      ],
+      [
+        'Instagram: who can be recommended to new people',
+        'https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators',
+      ],
+      ['Marques-Martins and Sixto-García: the bios of 151 accounts (2026)', 'https://www.mdpi.com/2673-5172/7/2/123'],
+      ['Li and Shi: who do we follow online? (2025)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12597950/'],
+      [
+        'Neely and Witkowski: does a verification check matter? (2024)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC11267113/',
+      ],
+    ],
+    next: [
+      '/guides/views-but-no-sales',
+      '/guides/how-to-build-a-personal-brand',
+      '/guides/views-to-followers-calculator',
+    ],
     cta: 'branding',
   },
 ]

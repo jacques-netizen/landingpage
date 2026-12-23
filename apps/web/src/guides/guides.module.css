@@ -505,3 +505,61 @@
   line-height: 1.55;
   color: rgba(244, 241, 234, 0.74);
 }
+
+.words {
+  grid-template-columns: 1fr;
+}
+.words textarea {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.45);
+  border-radius: 0;
+  background: transparent;
+  color: #f4f1ea;
+  font: 22px/1.35 var(--font-serif);
+  resize: vertical;
+}
+.words textarea:focus-visible,
+.copy:focus-visible {
+  outline: 2px solid #d8c58f;
+  outline-offset: 4px;
+}
+.bio {
+  margin: 22px 0 0;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #f4f1ea;
+  color: #1a1510;
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.copy {
+  min-height: 44px;
+  margin: 14px 0 0;
+  padding: 0 20px;
+  border: 1px solid rgba(244, 241, 234, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: #f4f1ea;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.about {
+  margin: 52px 0 0;
+  padding: 22px 0 0;
+  border-top: 1px solid #e0d6c6;
+}
+.body .about p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #6e675c;
+}
