@@ -43,7 +43,7 @@ Owner's goal: 100,000 visitors a month to maisondelites.com, and buyers among th
 do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
-   at least once a week. Done: reel checker, views to followers calculator. Next: likes to views checker, clipping brief builder,
+   at least once a week. Done: reel checker, views to followers calculator, bio builder. Next: likes to views checker, clipping brief builder,
    hook examples that can be filtered, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
@@ -260,3 +260,197 @@ Four short pages in full, video reach. 11 minutes. Evidence: Instagram describin
 - Its view rate is the share of people who keep watching after three seconds.
 - Its announcement of trial reels gives no daily maximum.
 - Use: replaced a source from a software seller in the trial reels guide, and added both points to the guides.
+
+### 2026-12-23
+
+442 minutes counted, 24 sources: 336 minutes on search (17 sources) and 106 on profiles and trust on social media
+(7 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text; the main
+session worked from their notes. Only text that arrived word for word was counted. The word counts are estimates
+from the number of characters, at six characters a word, and lower for pages with a lot of table code. Where only a part
+was read, it says so, and only that part counts.
+
+Left out: "SourceBench" (one author sells an AI search product) and "Optimizing Visibility in Generative Engines"
+(no clear employer). Opened and not counted: the opinion of 5 December 2025 in the same court case. Still to read there:
+https://www.justice.gov/atr/media/1421681/dl?inline= and pages 12 to 64 and 84 to 127 of the opinion below.
+
+#### Search quality rater guidelines
+
+Google, version of 10 December 2026.
+https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf
+Guidelines, pages 5 to 29 and 50 to 65. 73 minutes. Evidence: Google's own instructions to the people who judge its
+results. It shows what Google wants, and it says no single rating moves a page.
+
+- Raters look for who is responsible for a page. On topics where trust matters, a page that hides this can be rated Low.
+- No good name and no type of website makes up for missing experience, expertise and trust.
+- A small company with little written about it is not marked down for that.
+- Pages put together from "People also ask" questions with reworded answers are named as mass-made content.
+- Exaggerated titles are a reason for a Low rating.
+- Use: added "Who made this page" under every guide and client result on 2026-12-23. Pages 30 to 49 and 66 on are left.
+
+#### United States v. Google, opinion on remedies
+
+US District Court for the District of Columbia, 2 September 2025.
+https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03010/pdf/USCOURTS-dcd-1_20-cv-03010-3.pdf
+Court record, pages 1 to 11, 65 to 83 and 128 to 146. 55 minutes. Evidence: strong. Findings after a trial with witnesses
+from both sides. It is about competition law and not about how a small site ranks.
+
+- Signals about quality and popularity help decide how often Google visits a page again.
+- An index that answers about 80 percent of searches can be built. The last 20 percent, the rare questions, is much
+  harder because it needs very specific sources.
+- AI answers are grounded in pages from the search index.
+- Use: very specific questions, answered from our own work, are where a small site has something to offer.
+
+#### Does search engine optimization come along with high-quality content?
+
+Schultheiß, Häußler and Lewandowski (Hamburg University of Applied Sciences), CHIIR 2022. https://arxiv.org/pdf/2301.10105
+Paper, in full. 34 minutes. Evidence: fair. 61 people judged health pages, only the result on expertise was significant.
+
+- Optimized pages ranked higher, and people rated their expertise lower (69.7 against 75.8 of 100 among normal readers).
+- What readers disliked most: advertising and missing sources.
+- Use: keep sources on every page with outside facts. Supports the "Who made this page" note.
+
+#### Human trust in AI search
+
+Li and Aral (MIT), April 2025. https://arxiv.org/pdf/2504.06435v1
+Paper, main text. 25 minutes. Evidence: good design, set up in a survey. 4,927 US adults, preregistered.
+
+- Links under an answer raised trust, even when the links were wrong or did not exist.
+- People who trusted the answer more spent less time checking it.
+- Use: links alone prove nothing. Every source we link must really say what we claim.
+
+#### Source coverage and citation bias
+
+Zhang and others (HKUST Guangzhou, Rutgers), December 2025. https://arxiv.org/html/2512.09483v1
+Paper, main text. 27 minutes. Evidence: fair. 55,936 searches, one period in 2025. Preprint.
+
+- AI engines linked to 4.3 pages on average, normal search to 10.3.
+- 37 percent of the sites showed only in the AI results.
+- The pages AI engines linked to were easier to read (school grade 14.6 against 18.2) and less well known.
+- Use: plain words do no harm. It shows what goes together, not what causes it.
+
+#### Answer bubbles
+
+Huang and others (University of Illinois), March 2026. https://arxiv.org/html/2603.16138v1
+Paper, all but the discussion. 24 minutes. Evidence: fair. 11,000 questions, one place and one moment. Preprint.
+
+- AI Overviews linked to 5.0 sources and used less of each. Short sources were used least.
+- AI answers sounded surer than the sources: words that show doubt fell by 60 percent.
+- Use: say the limit of a number in the same sentence as the number.
+
+#### Position: generative engine optimization creates underexamined risks
+
+Wen and others (Indiana, UNC Charlotte), ICML 2026. https://arxiv.org/html/2606.12439v1
+Position paper, first part. 26 minutes. Evidence: an argument with a small test of 30 pairs of questions.
+
+- Asking the same thing in other words changed which sites were linked, in every pair with Gemini.
+- Most claims about being chosen by AI answers come from companies that sell the service.
+- Use: no work aimed only at AI answers, and no conclusions from a single look at one.
+
+#### Phrasing for UX
+
+Dvir (University at Albany), 2024. https://arxiv.org/pdf/2409.00064
+Paper, first 40 percent. 25 minutes. Evidence: weak. 8,050 students, single words only, and the correlations rest on too
+little to support them.
+
+- Swapping one word for a similar one changed interest in 29 percent of 250 pairs, and did nothing in the rest.
+- Use: background only. No title was changed because of it.
+
+#### Readability and understandability of snippets
+
+Dantas and Maia (Uberlandia), 2021. https://arxiv.org/pdf/2110.07087
+Paper, in full. 16 minutes. Evidence: weak for us. 9,480 searches, all about Java code.
+
+- A higher place in the results did not mean easier text. The site made more difference than the place.
+- Use: background only.
+
+#### Google documentation, eight pages
+
+Google's own rules, with an interest in what it says about ranking. All read in full except the spam policies.
+
+- Title links, updated 2025-12-10, 5 minutes. https://developers.google.com/search/docs/appearance/title-link
+  The main heading should be the most visible title on the page. A new title takes days to weeks to show.
+- Snippets, updated 2026-04-20, 4 minutes. https://developers.google.com/search/docs/appearance/snippet
+  The text under a title mostly comes from the page itself, so the first lines matter as much as the description.
+- Spam policies, first part, 7 minutes. https://developers.google.com/search/docs/essentials/spam-policies
+  Several pages that lead people to the same place, and lists of cities, are spam. Text behind an accordion is fine.
+- How Search works, updated 2025-12-18, 4 minutes. https://developers.google.com/search/docs/fundamentals/how-search-works
+  Not every page is crawled, indexed or shown, even when it follows the rules.
+- Generative AI content, updated 2026-12-01, 3 minutes.
+  https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+  Check every fact, also in titles, descriptions and structured data. Many pages without added value are spam.
+- Visual elements, updated 2026-02-04, 4 minutes.
+  https://developers.google.com/search/docs/appearance/visual-elements-gallery
+  Breadcrumbs come from structured data. We have them.
+- Canonicalization, updated 2026-08-20, 3 minutes.
+  https://developers.google.com/search/docs/crawling-indexing/canonicalization
+  Our choice of main address is a hint to Google and not an order.
+- Site appearance questions, updated 2025-12-10, 1 minute. https://developers.google.com/search/help/site-appearance-faq
+  Titles in the results can also come from the text of links to a page.
+
+Use: the new guide answers in its first lines, has one clear heading, and is linked with the words "bio builder" and
+"Instagram bio".
+
+#### Instagram bios as gateways of virality and influence
+
+Marques-Martins (Setúbal) and Sixto-García (Santiago de Compostela), 2026. https://www.mdpi.com/2673-5172/7/2/123
+Paper, abstract to the start of the methods. 14 minutes. Evidence: fair. 151 accounts of Brazilian sports journalists with
+100,000 followers or more, looked at once.
+
+- The links between what a bio holds and how an account does were small and probably indirect.
+- Nearly all used emojis. Only five used hashtags.
+- Use: the bio guide says plainly that a bio does not bring people in.
+
+#### Who do we follow online?
+
+Li and Shi (Harbin), Frontiers in Public Health, 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12597950/
+Paper, up to the methods. 15 minutes. Evidence: fair. An experiment with 810 people, one health post, what they said they
+would do.
+
+- One clear sender did 13 to 17 points better than a mixed one such as a chatbot or Wikipedia.
+- People close to us did 11 to 16 points better than experts.
+- Use: in the bio guide, and one more reason for the "Who made this page" note.
+
+#### Social media authentication and health information
+
+Neely (South Florida) and Witkowski (Florida Atlantic), 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11267113/
+Paper, up to the methods. 15 minutes. Evidence: fair. 534 people in Florida, posts on X.
+
+- A verification check did not make people trust a post more or follow the author more.
+- Use: answered as a question in the bio guide.
+
+#### The expertise heuristic in social media
+
+Meinert and Krämer (Duisburg-Essen), PLOS ONE, 2022.
+https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0264428
+Paper, abstract and theory. 14 minutes. Evidence: fair. 185 people, an artificial task.
+
+- A sign of expertise made people decide faster, but they still used other information.
+- Use: the bio builder asks for one reason to believe you.
+
+#### Self-presentation and authenticity on Instagram
+
+Zimmermann, Schneider and Kaspar (Cologne), Frontiers in Psychology, 2025.
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1472514/pdf
+Paper, in full. 42 minutes. Evidence: weak. 26 German influencers answered a survey.
+
+- 85 percent called their own account authentic, and 62 percent wanted more interesting and personal content.
+- Use: background only.
+
+#### Instagram on search and on recommendations
+
+Instagram, 2021 and 2023. 6 minutes for both. Evidence: Instagram describing itself, and not new.
+https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works
+https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators
+
+- Search matches what people type with usernames, bios, captions, hashtags and places.
+- Only public accounts are recommended to new people, and a bio that breaks the rules can stop it.
+- Use: the search part of the bio guide.
+
+## What changed and what we expect
+
+- 2026-12-23: new guide /guides/instagram-bio with a bio builder, linked from four older pages. Expected: shown for
+  searches about what to write in a bio. Look at it from 2027-01-10. Large sites hold the first page for the short search,
+  so longer questions should come first.
+- 2026-12-23: "Who made this page" under every guide and result. Expected: no visible effect on clicks. It is there for trust.

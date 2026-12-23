@@ -3,6 +3,7 @@ import { Footer, PublicNav } from '@mde/ui'
 import { Fragment, type ReactNode } from 'react'
 import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
+import { BioBuilder } from './bio-builder'
 import { Calculator } from './calculator'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
@@ -90,6 +91,7 @@ function BlockView({ block }: { block: Block }) {
   if ('calculator' in block) return <Calculator />
   if ('checker' in block) return <ReelChecker />
   if ('followers' in block) return <FollowerCalculator />
+  if ('bio' in block) return <BioBuilder />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>
@@ -197,6 +199,20 @@ export function ArticleList({ title, articles }: { title?: string; articles: Art
 const dateText = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 
+/** Who is behind a guide or result, where its numbers come from and where to report a mistake. */
+function AboutPage() {
+  return (
+    <aside className={s.about} aria-label="Who made this page">
+      <p>
+        <strong>Who made this page.</strong> Maison d&apos;Élites. We coach people on personal branding, make content
+        for them and run clipping campaigns, and we are paid for that. <a href="/services">See what we do</a>. Our
+        numbers come from our campaigns, our clients and our founder&apos;s own account. Numbers from other people link
+        to their source. Found a mistake? <a href={`mailto:${brand().contactEmail}`}>Tell us</a>.
+      </p>
+    </aside>
+  )
+}
+
 export function ArticleView({ article }: { article: Article }) {
   const isResult = article.topic === 'Client results'
   const isServices = article.topic === 'What we do'
@@ -244,6 +260,7 @@ export function ArticleView({ article }: { article: Article }) {
               </ul>
             </>
           ) : null}
+          {isServices ? null : <AboutPage />}
         </div>
       </article>
       <CtaBand kind={article.cta} page={article.slug} />

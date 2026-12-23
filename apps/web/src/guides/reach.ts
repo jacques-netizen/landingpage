@@ -25,7 +25,7 @@ export const REACH: Article[] = [
         ul: [
           '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point.',
           '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line.',
-          '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are.',
+          '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are, in the video and in [your bio](/guides/instagram-bio).',
           '**Many views and many shares:** make a new version this week.',
         ],
       },
@@ -100,7 +100,7 @@ export const REACH: Article[] = [
           '**Say who you are and what you do early in the video.** One short line is enough.',
           '**Make the video about your main topic.** A person who likes this one should also like the next five on your page.',
           '**Give a reason to come back.** Tell people what the next video is about, or make it a series.',
-          '**Fix the first line of your profile.** It should say who you help, because that is where people decide.',
+          '**Fix the first line of your profile.** It should say who you help. Our [bio builder](/guides/instagram-bio) helps you write it.',
           '**Make a new version of the reel with the best rate,** and not only of the one with the most views.',
         ],
       },

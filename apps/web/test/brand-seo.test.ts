@@ -3,6 +3,7 @@ import robots from '../src/app/robots'
 import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
+import { BIO_LIMIT, checkBio } from '../src/guides/bio-check'
 import { checkReel } from '../src/guides/check-reel'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { REEL_VIEWS } from '../src/guides/reels'
@@ -87,6 +88,25 @@ describe('what search engines read about the brand site', () => {
     expect(followerMath({ views: 100, followers: 0, goal: 1000 }).rows).toHaveLength(2)
     expect(followerMath({ views: 23876, followers: 10, goal: 0 }).rows).toEqual([])
     expect([roundPlan(7), roundPlan(138642), roundPlan(2476190)]).toEqual([7, 140000, 2500000])
+  })
+
+  it('puts a bio together, counts it and names what is missing', () => {
+    const text = (r: ReturnType<typeof checkBio>, label: string) => r.readings.find((x) => x.label === label)?.text
+    const good = checkBio({ help: ' Better  sleep\nfor parents ', proof: 'Nurse for 12 years', step: 'Get the plan' })
+    expect(good.bio).toBe('Better sleep for parents\nNurse for 12 years\nGet the plan')
+    expect(good.length).toBe(good.bio.length)
+    expect(text(good, 'Length')).toMatch(/^It fits/)
+    expect(text(good, 'Words to replace')).toBeUndefined()
+    const empty = checkBio({ help: '', proof: ' ', step: '' })
+    expect([empty.bio, empty.length]).toEqual(['', 0])
+    expect(empty.readings.filter((r) => r.text.startsWith('Missing'))).toHaveLength(3)
+    const exact = checkBio({ help: 'a'.repeat(BIO_LIMIT), proof: '', step: '' })
+    expect(text(exact, 'Length')).toMatch(/^It fits/)
+    const bad = checkBio({ help: `I'm a passionate guru ${'a'.repeat(150)}`, proof: '', step: 'Call or write me' })
+    expect(text(bad, 'Length')).toBe(`${bad.length - 150} too many. Cut the line a stranger would miss least.`)
+    expect(text(bad, 'Who it is for')).toMatch(/starts with you/)
+    expect(text(bad, 'The next step')).toMatch(/more than one/)
+    expect(text(bad, 'Words to replace')).toMatch(/^passionate, guru\./)
   })
 
   it('claims no address when the brand site has no domain', () => {
