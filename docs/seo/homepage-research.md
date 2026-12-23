@@ -15,8 +15,8 @@ traffic, booking, client or money figures in here.
 
 | Part                       | Target   | Counted so far              |
 | -------------------------- | -------- | --------------------------- |
-| Aesthetics and page design | 15 hours | 335 minutes (5 h 35)        |
-| Copywriting and persuasion | 15 hours | 337 minutes (5 h 37)        |
+| Aesthetics and page design | 15 hours | 501 minutes (8 h 21)        |
+| Copywriting and persuasion | 15 hours | 520 minutes (8 h 40)        |
 | SEO                        | 20 hours | 308 minutes, study-log.md   |
 
 ## Sources
@@ -465,6 +465,204 @@ Read in full, 2 minutes. Evidence: practice, no figures.
 - A reader reports a bank where one question at a time lowered trust.
 - Use: start a booking form simple, one question per step, and skip the progress bar.
 
+How the minutes of the 2026-12-23 midday run were counted: no cloud browser again. Helper agents paged through the raw
+text by character position up to the reference list and wrote the notes. Summaries added by the tool were ignored.
+Minutes rest on the low end of their estimate of body words, at 240 a minute, rounded down. They are estimates, not
+counts. Two papers were opened and left out because a vendor was involved: one on eye and mouse movement (an advertising
+company paid for it and co-wrote it) and one on a new typeface (requested by the company that designed the letter).
+
+### 2026-12-23, copywriting: Repeating the headline on the button
+
+Kutzner, Ermark, Fornoff and Wänke (Seeburg Castle, Heidelberg, Mannheim), Frontiers in Psychology, 2024.
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1187798/full
+Read in full, 13 minutes. Evidence: fair. A randomised field test with 956 first visits to the live site of a German
+broker for home cleaning. Not preregistered, run with the company, clicks only.
+
+- A button that repeated the exact words of the headline got 58 percent clicks, one with the same idea in other words 48,
+  one with a new message 44.
+- The same button words did better under the matching headline than under another one (odds ratio 1.59), so the match
+  counted and not the words alone.
+- Same idea in other words was not proven better than a new message (p 0.31). Which of the two headlines was used made no
+  difference. The whole model explained about 2 percent of the differences.
+- Use: let the booking button use the key words of the headline. The closest study so far to our case, a service sold by
+  booking, but one small test and no completed bookings. Worth testing on our own page.
+
+### 2026-12-23, copywriting: The buy-in effect
+
+Dykstra, O'Flaherty and Whillans (Konstanz, King's College London, Harvard), working paper, 2026.
+https://hollydykstra.github.io/doc/Buy-In_Effect.pdf
+Main text read in full, appendix not in the file, 54 minutes. Evidence: fair to good, no peer review stated. A field
+experiment with 27,227 people on a carpool platform (registered only after the data were in) and a preregistered online
+study with 496.
+
+- A longer sign-up form lowered sign-ups from 5.1 to 3.8 percent, about a quarter fewer.
+- Those who did the extra work used the platform more afterwards. Total trips were 5,106 against 4,311, but per invited
+  person that gap was not significant (p 0.17), while trips per week were.
+- Online, 50.0 percent came back the next day after answering 15 questions first, against 36.4 after one click.
+- Part of this may simply be that less motivated people drop out. The authors cannot rule that out.
+- Use: every extra field costs bookings, and a few questions may bring people who show up. It qualifies "cut all work":
+  remove pointless fields, keep the few that prepare the call. Carpooling and small online jobs, not sales calls.
+
+### 2026-12-23, copywriting: Price transparency for small firms buying a service
+
+YouGov and Europe Economics for the Solicitors Regulation Authority (UK regulator), 2018.
+https://referral.sra.org.uk/globalassets/documents/sra/research/price-transparency-small-firms.pdf
+Read in full, 20 minutes. Evidence: fair. A survey of 1,004 small business owners and managers, and a randomised online
+choice test with 3,000. Choices were hypothetical.
+
+- When only the solicitor showed a price, the share ranking the solicitor first rose from 42 to 52 percent, although the
+  solicitor was the most expensive option.
+- When all three kinds of provider showed prices, they ended nearly level (35, 34 and 31 percent).
+- Seeing prices lowered what people expected to pay by 22 percent on average.
+- With an existing relationship and a larger sum at stake, prices made no significant difference.
+- About half said a published price would make them more inclined to get in touch. Saying is not doing.
+- Use: for small business buyers a visible price can help, even a higher one, mostly while others hide theirs. The buyers
+  resemble ours, the service (debt recovery, about 500 pounds) does not. Which prices to show is Jacques' decision.
+
+### 2026-12-23, copywriting: Lifting the veil, showing what something costs to make
+
+Mohan, Buell and John (Harvard Business School), working paper, 2014. https://core.ac.uk/download/28952072.pdf
+Read in full, 30 minutes. Evidence: fair in the lab, weak in the field. Six online experiments with 272 to 958 Americans
+and one shop with five wallet colours.
+
+- Showing the separate costs behind a T-shirt raised willingness to buy (4.16 against 3.31 on a scale of 7). Explaining
+  the process without costs did not (3.57, not significant). A bare cost total did nothing either (4.07 against 4.15).
+- The gain faded at higher prices and turned negative when the profit margin stood out as large (2.17 against 3.34).
+- In the shop sales rose 44 percent by the authors' estimate, but that rests on five products and p just under 0.10.
+- Use: say what is included in an offer. Do not publish our costs or margins. Cheap goods, not coaching.
+
+### 2026-12-23, copywriting: You don't have to tell a story
+
+Ecker, Butler and Hamby (Western Australia, Boise State), Cognitive Research, 2020.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7725032/
+Body read in full, 25 minutes. Evidence: strong for its question. A preregistered report, three experiments, 2,279 US adults.
+
+- Facts told as a story corrected a false belief no better than the same facts told plainly. The data favoured "no
+  difference" by 9 to 18 times.
+- Readers did rate the stories as clearly more vivid.
+- It cites studies in both directions. Stories seem to help mainly when feelings run high.
+- Use: a client story is there to be liked and pictured. The facts in it do the convincing. Correcting myths, not selling.
+
+### 2026-12-23, copywriting: The Readability Study
+
+Mac and others (University of Sydney), 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC12119439/
+Read in full, 10 minutes. Evidence: good, registered in advance. 2,235 Australian adults, health texts at four school levels.
+
+- Reading level from grade 8 to 14 made no difference to what people understood (9.0, 9.1, 8.9 and 9.1 out of 14), nor to
+  trust or how easy it felt.
+- How well someone reads mattered far more (about 2 points).
+- Levels below grade 8 were not tested, and the readers were paid to pay attention.
+- Use: disagrees with the idea that a readability score is a goal. Plain words yes, chasing a score no.
+
+### 2026-12-23, copywriting: Reviews, trust and customer experience
+
+Peña-García and others (CESA, Javeriana, Bogotá), Frontiers in Communication, 2024.
+https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1460321/full
+Body read in full, 31 minutes. Evidence: weak. A questionnaire among 326 buyers on one Colombian marketplace, no experiment.
+
+- Useful, detailed reviews went with more trust in the reviews (0.57) and in the rating system (0.66).
+- Suspecting fakes went with only slightly less trust (-0.11 and -0.09), and for the reviews themselves it was not
+  significant.
+- Trust in single reviews did not predict a better experience. Trust in the place that shows them did (0.48).
+- Use: detail makes a review useful. Whether a link to an outside source helps was not tested.
+
+### 2026-12-23, aesthetics: What makes web sites credible?
+
+Fogg and others (Stanford), CHI, 2001. https://credibility.stanford.edu/pdf/p61-fogg.pdf
+Read in full, 16 minutes. Evidence: large but old and about opinions. 1,410 people in Finland and the US rated 51 things
+from -3 to +3, in 1999.
+
+- Best for credibility: a quick reply to questions (2.02), a physical address (1.86), a phone number (1.71), an email
+  address (1.53) and stated credentials (1.49). Photos of the people helped less (0.69).
+- Worst: ads that look like content (-2.08), a site rarely updated (-1.67), pop-up ads (-1.56), a broken link (-1.45),
+  hard to navigate (-1.30), a typing error (-1.28). Slow loading scored -0.94.
+- Having to register was neutral (0.07).
+- Use: visible ways to reach real people, no broken links, no errors, no pop-ups. This is what people say, not what they do.
+
+### 2026-12-23, aesthetics: Race, gender and beauty in online hiring
+
+Leung and others (Rochester, Michigan, Carnegie Mellon and others), CHI, 2020. https://arxiv.org/pdf/2001.09753
+Read in full, 16 minutes. Evidence: fair. 206 US online workers who picked people from photos for maths tasks.
+
+- With only a photo, better looking people were picked about 10 percent more often per step, and Black candidates about 16
+  percent less often than White ones.
+- Showing how each person had performed before removed both effects.
+- The gap was larger when choosing from eight people than from two.
+- Use: put a real result next to every face, so people judge the work. Small online jobs, not choosing a coach.
+
+### 2026-12-23, aesthetics: The halo effect in faces
+
+Gabrieli and others (Nanyang, Trento), Frontiers in Psychology, 2021.
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.631871/xml
+Read in full, 14 minutes. Evidence: fair for faces, nothing about web pages. 380 people rated 64 faces.
+
+- Liking a face and trusting it went together (0.68 overall, 0.53 on average per person for adults).
+- Sex and ethnicity of the face made no difference as main effects. One finding in the text conflicts with its own table.
+- Use: a photo sets a first feeling. Together with Leung 2020: photo for the feeling, result for the judgement.
+
+### 2026-12-23, aesthetics: Visual richness and simplicity in shopping apps
+
+Hu and Zhang (Kookmin University), Behavioral Sciences, 2026. https://www.mdpi.com/2076-328x/16/9/1675
+Body read in full, 37 minutes. Evidence: fair to weak. Two randomised studies, 192 people each, mock clothing and make-up
+apps, opinions only.
+
+- Versions led by images were rated better than versions led by text, in both studies (share of differences explained 5.6
+  and 10 percent).
+- Simpler versions were rated better than busy ones, in both studies (7.4 and 2.9 percent).
+- The two did not influence each other: rich images and simplicity can go together.
+- The versions differed in many things at once, and in the first study people did not clearly notice the difference in
+  complexity.
+- Use: a warning for a page of type alone. Keep it simple, with a few strong real images. Clothes and make-up are bought by
+  eye, coaching less so.
+
+### 2026-12-23, aesthetics: Loading animation and the feeling of waiting
+
+Wang, Si, Ali and Feng (Southwest Jiaotong and others), Journal of Theoretical and Applied Electronic Commerce Research,
+2025. https://www.mdpi.com/0718-1876/20/4/306
+Body read in full, 39 minutes. Evidence: fair, for a case we should never have. 1,409 Americans in four studies, always a
+wait of 15 seconds on a computer.
+
+- A turning icon made the wait feel shorter than a still one (3.12 against 4.02 on a scale of 7).
+- For people who were involved or had a goal the gain almost disappeared (3.05 against 3.25).
+- Use: no loading screen on the homepage. A visitor with a goal hardly benefits, and a page should not take 15 seconds.
+
+### 2026-12-23, aesthetics: Attempts to attract the eye may backfire
+
+Sulikowski and others (Szczecin, University College London), Sensors, 2022. https://www.mdpi.com/1424-8220/22/22/8597
+Body read in full, 15 minutes. Evidence: weak. 30 students aged 19 to 25, most likely the same group as the other
+Sulikowski paper, no significance tests for the main comparisons.
+
+- Of all highlights the faintest background colour was picked most: about half of the 53 highlighted choices.
+- The strongest animation was looked at most and picked only 3 times.
+- Use: being looked at is not being chosen. A quiet accent on the booking button, nothing that blinks or pulses.
+
+### 2026-12-23, aesthetics: Background colours, preference and attention
+
+Lewandowska and Olejnik-Krugly (Szczecin), Applied Sciences, 2021. https://www.mdpi.com/2076-3417/12/1/225
+Read in full, 12 minutes. Evidence: weak. 37 people in a lab, simple icons on nine full colours, a loose significance limit.
+
+- White was liked best and found most readable, grey came last. Green and yellow drew the first look.
+- White won only about 61 percent of its comparisons with yellow and black.
+- The authors say it does not cover backgrounds with several colours, such as web pages. Off-white was not tested.
+- Use: nothing against a very light background. No decision rests on it.
+
+### 2026-12-23, aesthetics: Animated elements during a search task
+
+Uitdenbogerd, Spichkova and Alzahrani (RMIT), ENASE, 2022. https://arxiv.org/html/2211.11993
+Read in full, 10 minutes. Evidence: weak. 38 people, 12 of them autistic, one task beside a turning logo.
+
+- Time (56 and 60 seconds) and success hardly differed with or without movement.
+- Autistic people found it far more tiring with movement (40 against 16 to 23 on a scale of 100).
+- Use: movement can cost some visitors effort that no speed figure shows. Respect the "reduce motion" setting.
+
+### 2026-12-23, aesthetics: Dataset of ratings of homepages
+
+Miniukovich and Figl (Innsbruck, NTNU), Data in Brief, 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10823051/
+Read in full, 7 minutes. Evidence: a data description without results. 2,822 online workers, about 3,100 homepages.
+
+- It shows whole pages instead of only the top, which most earlier datasets did not.
+- Use: no decision. Useful only if we ever want to compare our own page with rated ones.
+
 ### Sources that share data
 
 Four of the copywriting papers above use the same Upworthy archive (2013 to 2015). Their agreement is not four
@@ -472,19 +670,27 @@ independent proofs. Only the Washington Post tests and the separate experiments 
 
 ### To read in full (nothing counted yet)
 
-Tried on 2026-12-23 and stopped by a limit on the number of visits to the site, so try these first:
+The reader refused addresses copied from this list, because only addresses returned by a search in the same run are
+allowed without approval. So search for the title first, then open the result:
 
 - Visual matters, connecting aesthetic appeal, 2026: https://arxiv.org/pdf/2605.26309
-- Cognitive load on mobile and PC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9795953
 - Plain language summaries, systematic review: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0268789&type=printable
+- Correction to the nudging meta-analysis: https://pmc.ncbi.nlm.nih.gov/articles/PMC9171817/
+- Cognitive load on mobile and PC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9795953
+- How to put it plainly, two randomised studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8717946/
+
+Stopped on 2026-12-23 by a limit on visits to the site, so try again:
+
+- Indicators of trustworthiness in lay summaries: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756015/
+- Loading, the influence of download time: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0226112
 
 Then:
 
-- How to put it plainly, two randomised studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8717946/
-- Attention to digital museum homepages, eye tracking: https://pmc.ncbi.nlm.nih.gov/articles/PMC13385742/
-- Dataset of ratings of homepages, trust and aesthetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC10823051/
-- Correction to the nudging meta-analysis: https://pmc.ncbi.nlm.nih.gov/articles/PMC9171817/
-- Still without a good source: motion on homepages, speed measured on real visitors, booking steps, prices of services.
+- Attention to digital museum homepages, eye tracking (the copy at nature.com does not open):
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC13385742/
+- Negative reviews and replies by doctors, an experiment: https://pmc.ncbi.nlm.nih.gov/articles/PMC10966444/
+- Consumer lying in online reviews: https://arxiv.org/pdf/2405.12743
+- Still without a good source: speed measured on real visitors, white space, movement while scrolling, prices of coaching.
 
 ## What this means for the page
 
@@ -495,23 +701,32 @@ agency, so each point is a starting position to check against our own bookings.
    button. (Tuch 2012, Figl 2025)
 2. Few separate text blocks on the first screen, but not an empty page. If in doubt, remove: too busy costs much more
    than too bare. (Reinecke 2013, Reinecke and Gajos 2014)
-3. Headline in everyday words with one concrete promise, details underneath. (Shulman 2024, Aubin Le Quéré 2025, Hu 2025)
+3. Headline in everyday words with one concrete promise, details underneath. Do not chase a readability score. (Shulman
+   2024, Aubin Le Quéré 2025, Hu 2025; Mac 2024 found no effect of reading level)
 4. The visitor's problem may be named. No fear and no hype. (Robertson 2023, GOV.UK 2013)
 5. A real photo of the person they will speak to, near the booking button: face large, natural smile, no sunglasses.
-   (Jaeger 2025, Athey 2026)
+   Put a real result beside every face. (Jaeger 2025, Athey 2026, Leung 2020)
 6. Proof is a result people can check, not a praise quote or a bare count: who, what changed, over which period, then a
-   short story. Clear text matters more than the portrait beside it. (Beshears 2013, Shen 2026, Nowak 2014, Clark 2019,
-   Figl 2025; the exact form is our inference)
+   short story. The facts convince, the story makes it human. (Beshears 2013, Shen 2026, Nowak 2014, Clark 2019, Figl
+   2025, Ecker 2020; the exact form is our inference)
 7. Result numbers exact or as a real range, without vague hedging words. (Van der Bles 2020)
-8. Cut work from booking before adding persuasion, starting with the first step. (Luo 2023 and Mertens 2021, both
-   contested in size; Hoerger 2010, weak; GOV.UK 2015 for one question per step)
+8. Cut pointless work from booking, starting with the first step, and keep only the few questions that prepare the call.
+   Each extra field costs bookings, but those who answer may be more serious. Judge it by calls that take place. (Luo
+   2023 and Mertens 2021, both contested in size; Dykstra 2026; Hoerger 2010, weak; GOV.UK 2015)
 9. Keep all offers visible, and let each buyer recognise their own quickly. (Dean 2026, Lindkvist 2022)
 10. Body text comfortably large, left aligned, with clear headers. Serif or sans is a design choice. (Scaltritti 2019,
     Vecino 2022, Hou 2022)
-11. Order and a flawless finish before more colour or effects. No steady movement beside text or the booking button.
-    (Denison-Day 2023; Pasqualotti 2014, weak)
+11. Order and a flawless finish before more colour or effects: no typing errors, no broken links, no pop-ups. No steady
+    movement beside text or the booking button, no loading screen, and respect the "reduce motion" setting.
+    (Denison-Day 2023, Fogg 2001; Pasqualotti 2014, Sulikowski 2022 and Uitdenbogerd 2022, all weak)
 12. Expect small gains from any wording or design trick, and do not trust our own taste between two headlines. (O'Keefe
     2021, Shulman 2024, Gligorić 2023)
 13. Do not lean on price endings such as 97 or 99. (Fenneman 2022, tiny amounts only)
 14. Large tap targets on phones for the booking button, menu and form. (Antoun 2020, older adults)
 15. Keep the gold accent for the one thing to notice, normally the booking button. (Sulikowski 2022, weak)
+16. The booking button repeats the key words of the headline, exactly. (Kutzner 2024, one field test)
+17. Real contact details in plain sight: address, email and phone where we have them, and a quick reply. (Fogg 2001, old,
+    opinions only)
+18. Showing a price is worth a test for small business buyers, even when it is not the lowest. Say what is included, never
+    our costs or margins. Jacques decides which prices. (SRA 2018, hypothetical choices; Mohan 2014)
+19. Led by type, but not type alone: a few strong real images on a calm page. (Hu and Zhang 2026, shopping apps)
