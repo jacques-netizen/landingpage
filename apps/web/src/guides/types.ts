@@ -13,6 +13,7 @@ export type Block =
   | { checker: true }
   | { followers: true }
   | { bio: true }
+  | { clients: true }
 
 export type Topic =
   'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results' | 'What we do'
