@@ -15,9 +15,9 @@ traffic, booking, client or money figures in here.
 
 | Part                       | Target   | Counted so far              |
 | -------------------------- | -------- | --------------------------- |
-| Aesthetics and page design | 15 hours | 501 minutes (8 h 21)        |
-| Copywriting and persuasion | 15 hours | 520 minutes (8 h 40)        |
-| SEO                        | 20 hours | 308 minutes, study-log.md   |
+| Aesthetics and page design | 15 hours | 647 minutes (10 h 47)       |
+| Copywriting and persuasion | 15 hours | 705 minutes (11 h 45)       |
+| SEO                        | 20 hours | 644 minutes, study-log.md   |
 
 ## Sources
 
@@ -663,6 +663,155 @@ Read in full, 7 minutes. Evidence: a data description without results. 2,822 onl
 - It shows whole pages instead of only the top, which most earlier datasets did not.
 - Use: no decision. Useful only if we ever want to compare our own page with rated ones.
 
+How the minutes of the 2026-12-24 night run were counted: no cloud browser again, so no videos. Helper agents paged
+through the raw text by character position and wrote the notes; the main session worked from those notes. Summaries added
+by the tool were ignored. Minutes are cautious estimates: characters of body text without references and large tables, at
+about 6.6 a word, 240 words a minute, then lowered. They are not exact counts.
+
+### 2026-12-24, aesthetics: How physical text layout affects reading from screen
+
+Dyson (University of Reading), Behaviour & Information Technology, 2004.
+https://gwern.net/doc/design/typography/2004-dyson.pdf
+Read in full, 38 minutes. Evidence: fair but old. A review of small lab studies, 10 to 94 people each, on old screens.
+
+- What counts is the number of characters on a line, not its width. Lines of 55 characters were understood better than
+  lines of 100, and people found 55 the easiest to read.
+- Disagreement: very long lines (100) were read fastest, and one study of 45, 76 and 132 characters found no difference.
+- One column beat three narrow ones, but only for readers of 18 to 24.
+- Use: body text in one column of about 55 to 70 characters a line. It says nothing on trust or bookings.
+
+### 2026-12-24, aesthetics: White space in learning on the web
+
+Bradshaw (Oklahoma) and Johari (Cameron University), Journal of Educational Computing Research, 2002.
+https://core.ac.uk/download/215310607.pdf
+Read in full, 13 minutes. Evidence: weak. 47 design students, one lesson, three layouts.
+
+- Taking the white space out changed neither what people learned (77, 80 and 78 percent, p .795) nor how credible they
+  found the page.
+- Use: white space is a choice of style, not a proven way to gain trust. Too small a study to argue against it.
+
+### 2026-12-24, aesthetics: The influence of download time
+
+Smith and others (University of Waterloo), PLOS ONE, 2019.
+https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0226112
+Read in full, 30 minutes. Evidence: fair. Two experiments, 99 and 91 students choosing short videos.
+
+- With waits of 0, 2 and 30 seconds, people gave up on 54 percent of the 30 second downloads and started far fewer of
+  them. Between 0 and 2 seconds there was no difference in videos started, though a few more were broken off.
+- When every option was slow (5, 15, 30), they gave up on only 12 percent. A wait feels long next to something faster.
+- Disagreement: once a video had started, the wait did not change how many finished it.
+- Use: anything clearly slower than the rest of the page gets left, above all video. It does not show that tenths of a
+  second matter.
+
+### 2026-12-24, aesthetics: Phone or computer and judging product size
+
+Chung and Karampela, Psychology and Marketing, accepted manuscript, 2021.
+https://strathprints.strath.ac.uk/76714/1/Chung_Karampela_PAM_2021_Investigating_the_interplay_of_device_type_product_familiarity.pdf
+Read in full, 27 minutes. Evidence: fair, narrow. Four experiments, 94 to 169 people, mostly online panels.
+
+- For things people did not know, computer users misjudged the size more than phone users (17.6 against 11.9), and they
+  felt more sure of themselves. For familiar things there was no difference.
+- Use: nothing direct for services. It only warns against assuming that a phone always makes people judge worse.
+
+### 2026-12-24, aesthetics: Trust at first sight?
+
+Riegelsberger, Sasse and McCarthy (University College London), 2004.
+https://discovery-pp.ucl.ac.uk/id/eprint/20286/1/Sasse_Riegelsberger%20et%20al%202004_redacted.pdf
+Read in full, 20 minutes. Evidence: weak to fair, old. 39 people, mostly students, three real flower shops, with a prize
+at stake. Paid for by the telecom company BT.
+
+- From the homepage alone people could not tell the good shop from the bad ones (5 of 16, about chance). After two minutes
+  on the site, 13 of 16 could.
+- Stock photos of a person drew the eye of 84 to 96 percent, but changed the first impression for only one of three shops,
+  and changed nothing after two minutes.
+- Disagreement: their own earlier study found that photos did help poorly rated shops.
+- Use: a face gets a look, the pages behind it earn the trust. Proof has to be one click away and hold up. These were
+  stock photos, not the person you will speak to.
+
+### 2026-12-24, aesthetics: Parallax scrolling and eye tracking
+
+Mahardika and others (Universitas Gadjah Mada), 2018. https://core.ac.uk/download/325990502.pdf
+Read in full, 18 minutes. Evidence: very weak. 40 students in four groups, many tests, no correction.
+
+- The text says people found a product almost twice as fast with parallax. Its own averages say the opposite: 23.5 seconds
+  with it and 13.5 without.
+- On a storytelling page parallax was rated more attractive (1.6 against 1.1). The other ratings did not differ clearly.
+- Use: no support for movement while scrolling on a page where people need to find something. Do not cite its conclusion.
+
+### 2026-12-24, copywriting: How to put it plainly
+
+Kerwer and others (Leibniz Institute for Psychology), Frontiers in Psychology, 2021.
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.771399/pdf
+Read in full, 44 minutes. Evidence: good. Two randomised studies with 2,288 and 2,211 German adults, about summaries of
+research.
+
+- Replacing a technical term with ordinary words made the text easier and people felt they understood it better. A glossary
+  did that too, but only replacing helped them know more: 68.8 percent right, against 62.0 with a glossary.
+- Disagreement: compared with no explanation at all (63.6), the gain in knowledge just missed significance (p .051).
+- Extra explanation could hurt. A glossary of statistics and an added section on method both made the text less pleasant.
+- Subheadings helped only when the text was difficult.
+- Use: swap the jargon for plain words in the sentence itself, and do not explain more than the buyer needs.
+
+### 2026-12-24, copywriting: Consumer lying in online reviews
+
+Berry (William Howard Taft University), preprint, 2024. https://arxiv.org/pdf/2405.12743
+Read in full, 14 minutes. Evidence: weak. 351 US online workers about themselves, one author, and some figures in the
+paper contradict each other.
+
+- 16.5 percent admitted having posted an untrue review.
+- Use: only a small extra reason to show results that can be checked. Never quote the figure.
+
+### 2026-12-24, copywriting: Price salience and product choice
+
+Blake, Moshary, Sweeney and Tadelis (eBay Research, Chicago, Instacart, Berkeley), Marketing Science, 2021.
+https://faculty.haas.berkeley.edu/stadelis/AIP.pdf
+Read in full, 44 minutes. Evidence: strong for ticket sales. A field experiment on StubHub with several million visitors,
+with data from the company and an author at eBay.
+
+- Showing the fees only at checkout brought 20.6 percent more revenue per visitor than showing the full price at once.
+  People bought more often (14.1 percent) and chose dearer seats (5.7 percent).
+- People who had bought before fell for it too, though less (15.1 against 21.5 percent for new visitors).
+- An earlier test in 2012 pointed the same way, but was only borderline (p .076).
+- Use: this is what hiding costs a buyer, not advice. A full price up front can lower the number who go on, so expect that
+  if we test prices. We still name everything it costs, because a coach or agency lives on trust after the sale. That last
+  step is our judgement, the study did not measure it.
+
+### 2026-12-24, copywriting: Trust in online financial advice
+
+Agnew and others (William and Mary, New South Wales, Technology Sydney, South Australia), CEPAR working paper, 2014.
+https://www.cepar.edu.au/sites/default/files/individual_judgement_trust_formation.pdf
+Main text read in full, 28 minutes. Evidence: fair to good. 1,274 Australian adults chose four times between two filmed
+advisers. Actors, a made-up setting, no peer review stated. The closest so far to choosing an adviser.
+
+- The quality of the advice decided most: bad advice cut the chance of being chosen by 63 points. A professional title added
+  4.5 points, and age and sex hardly counted.
+- Advisers whose first advice was clear and good were seen as more trustworthy, competent and professional afterwards.
+- Bad advice on difficult subjects was often not noticed: 93 percent chose well on debt, 68 percent on fund fees.
+- Invented titles also scored high in a pretest, so a title mostly shows that people cannot check it.
+- Use: give one clear, useful piece of advice early, so people judge us on it. Badges come far behind.
+
+### 2026-12-24, copywriting: Experts' jargon and credibility
+
+Zimmermann and Jucks (Münster), Journal of Medical Internet Research, 2018. https://www.jmir.org/2018/1/e30
+Read in full, 28 minutes. Evidence: fair, small effects. 98 people, mostly students, reading health posts.
+
+- Jargon made the writer look more expert, but less honest and less well-meaning.
+- It had no effect on how credible the information seemed overall. In a forum made for advice, plain words did slightly
+  better (3.00 against 2.90).
+- Use: plain words for the promise and the offers, and let the results show the expertise. One exact trade word that the
+  buyer uses as well is fine.
+
+### 2026-12-24, copywriting: Scarcity messages and eye tracking
+
+Pal and others (University of York, Sussex), International Journal of Hospitality Management, 2025.
+https://eprints.whiterose.ac.uk/id/eprint/225004/1/IJHM_article.pdf
+Read in full, 27 minutes. Evidence: weak. 60 people in a lab, a made-up budget hotel.
+
+- "Only one left" drew a little more of the looking than "only one day left" (8.1 against 6.4 percent).
+- Looking at the message did not go together with booking. The one link they found depended on how far away the trip was.
+- Every group saw a scarcity message, so it does not show that such a message works at all.
+- Use: no reason to put "only a few places left" on the page.
+
 ### Sources that share data
 
 Four of the copywriting papers above use the same Upworthy archive (2013 to 2015). Their agreement is not four
@@ -673,24 +822,25 @@ independent proofs. Only the Washington Post tests and the separate experiments 
 The reader refused addresses copied from this list, because only addresses returned by a search in the same run are
 allowed without approval. So search for the title first, then open the result:
 
-- Visual matters, connecting aesthetic appeal, 2026: https://arxiv.org/pdf/2605.26309
-- Plain language summaries, systematic review: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0268789&type=printable
 - Correction to the nudging meta-analysis: https://pmc.ncbi.nlm.nih.gov/articles/PMC9171817/
 - Cognitive load on mobile and PC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9795953
-- How to put it plainly, two randomised studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8717946/
 
-Stopped on 2026-12-23 by a limit on visits to the site, so try again:
+Stopped by a limit on visits to the site (the first two on 2026-12-24, the third on 2026-12-23), so try again:
 
+- Visual matters, connecting aesthetic appeal, 2026: https://arxiv.org/pdf/2605.26309
+- Plain language summaries, systematic review:
+  https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0268789&type=printable
 - Indicators of trustworthiness in lay summaries: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756015/
-- Loading, the influence of download time: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0226112
 
 Then:
 
+- Speed on real visitors: https://www.cesifo.org/DocDL/cesifo1_wp10457.pdf (forwards to ifo.de, which needs approval) and
+  "Need for Speed" by Gallino and others in Operations Research (look for a free copy)
 - Attention to digital museum homepages, eye tracking (the copy at nature.com does not open):
   https://pmc.ncbi.nlm.nih.gov/articles/PMC13385742/
 - Negative reviews and replies by doctors, an experiment: https://pmc.ncbi.nlm.nih.gov/articles/PMC10966444/
-- Consumer lying in online reviews: https://arxiv.org/pdf/2405.12743
-- Still without a good source: speed measured on real visitors, white space, movement while scrolling, prices of coaching.
+- Parallax scrolling, a test of the theory of interactive media effects (Penn State): the free copy did not open
+- Still without a good source: speed measured on real visitors, prices of coaching.
 
 ## What this means for the page
 
@@ -702,10 +852,12 @@ agency, so each point is a starting position to check against our own bookings.
 2. Few separate text blocks on the first screen, but not an empty page. If in doubt, remove: too busy costs much more
    than too bare. (Reinecke 2013, Reinecke and Gajos 2014)
 3. Headline in everyday words with one concrete promise, details underneath. Do not chase a readability score. (Shulman
-   2024, Aubin Le Quéré 2025, Hu 2025; Mac 2024 found no effect of reading level)
+   2024, Aubin Le Quéré 2025, Hu 2025; Mac 2024 found no effect of reading level) Swap jargon for plain words in the
+   sentence itself, no glossary. Jargon looks expert but less honest. (Kerwer 2021, Zimmermann 2018)
 4. The visitor's problem may be named. No fear and no hype. (Robertson 2023, GOV.UK 2013)
 5. A real photo of the person they will speak to, near the booking button: face large, natural smile, no sunglasses.
-   Put a real result beside every face. (Jaeger 2025, Athey 2026, Leung 2020)
+   Put a real result beside every face. (Jaeger 2025, Athey 2026, Leung 2020) Expect a look, not trust: stock photos
+   changed nothing after two minutes on a site. (Riegelsberger 2004)
 6. Proof is a result people can check, not a praise quote or a bare count: who, what changed, over which period, then a
    short story. The facts convince, the story makes it human. (Beshears 2013, Shen 2026, Nowak 2014, Clark 2019, Figl
    2025, Ecker 2020; the exact form is our inference)
@@ -714,11 +866,12 @@ agency, so each point is a starting position to check against our own bookings.
    Each extra field costs bookings, but those who answer may be more serious. Judge it by calls that take place. (Luo
    2023 and Mertens 2021, both contested in size; Dykstra 2026; Hoerger 2010, weak; GOV.UK 2015)
 9. Keep all offers visible, and let each buyer recognise their own quickly. (Dean 2026, Lindkvist 2022)
-10. Body text comfortably large, left aligned, with clear headers. Serif or sans is a design choice. (Scaltritti 2019,
-    Vecino 2022, Hou 2022)
+10. Body text comfortably large, left aligned, one column of about 55 to 70 characters a line, with clear headers. Serif
+    or sans is a design choice, and so is the amount of white space. (Scaltritti 2019, Vecino 2022, Hou 2022, Dyson 2004;
+    Bradshaw 2002, weak)
 11. Order and a flawless finish before more colour or effects: no typing errors, no broken links, no pop-ups. No steady
-    movement beside text or the booking button, no loading screen, and respect the "reduce motion" setting.
-    (Denison-Day 2023, Fogg 2001; Pasqualotti 2014, Sulikowski 2022 and Uitdenbogerd 2022, all weak)
+    movement beside text or the booking button, no parallax, no loading screen, and respect the "reduce motion" setting.
+    (Denison-Day 2023, Fogg 2001; Pasqualotti 2014, Sulikowski 2022, Uitdenbogerd 2022 and Mahardika 2018, all weak)
 12. Expect small gains from any wording or design trick, and do not trust our own taste between two headlines. (O'Keefe
     2021, Shulman 2024, Gligorić 2023)
 13. Do not lean on price endings such as 97 or 99. (Fenneman 2022, tiny amounts only)
@@ -728,5 +881,11 @@ agency, so each point is a starting position to check against our own bookings.
 17. Real contact details in plain sight: address, email and phone where we have them, and a quick reply. (Fogg 2001, old,
     opinions only)
 18. Showing a price is worth a test for small business buyers, even when it is not the lowest. Say what is included, never
-    our costs or margins. Jacques decides which prices. (SRA 2018, hypothetical choices; Mohan 2014)
+    our costs or margins. Jacques decides which prices. (SRA 2018, hypothetical choices; Mohan 2014) Name the full price
+    including anything extra, and expect fewer people to go on than when extras are hidden. (Blake 2021, tickets)
 19. Led by type, but not type alone: a few strong real images on a calm page. (Hu and Zhang 2026, shopping apps)
+20. Give one clear, useful piece of advice high on the page, so people can judge our work before they book. Titles and
+    badges count far less. (Agnew 2014, filmed financial advisers)
+21. No "only a few places left" and no countdown. The one study read found no link between looking at such a line and
+    booking. (Pal 2025, weak)
+22. No part of the page may load clearly slower than the rest, video first of all. (Smith 2019, students)
