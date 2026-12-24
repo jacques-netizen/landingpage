@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-24
 
+- Add a guide on getting clients from Instagram with a client planner · Requested by: owner · Made by: Claude Code session …nqjPYy · e90259d
 - Homepage research 2026-12-24 midday: 338 minutes on design and copy · Requested by: owner · Made by: Claude Code session …xDXwif · 63ea75e
 - Add 331 minutes of homepage research on design and copy · Requested by: owner · Made by: Claude Code session …UEdY5a · 65ab560
 

@@ -69,7 +69,7 @@ export const BRANDING: Article[] = [
       },
       { h: 'What this looks like in real life' },
       {
-        p: 'Hubert is an AI creative director. He says his reels used to get around 500 views, because he only made what he liked. He learned to study the best people in his field and to post for an audience. One of his reels has now passed 62 million views, and he does this full time. Read [the full story](/results/hubert).',
+        p: 'Hubert is an AI creative director. He says his reels used to get around 500 views, because he only made what he liked. He learned to study the best people in his field and to post for an audience. One of his reels has now passed 62 million views, and he does this full time. Read [how Hubert went from 500 views to 62 million](/results/hubert).',
       },
       { video: { id: 'VHNt8ZRDwlE', title: 'The full course: how to start a personal brand (18 minutes)' } },
     ],
@@ -91,7 +91,7 @@ export const BRANDING: Article[] = [
         'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working.',
       ],
     ],
-    next: ['/guides/instagram-bio', '/results/hubert', '/guides/views-but-no-sales'],
+    next: ['/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/hubert'],
     cta: 'branding',
   },
   {
@@ -133,7 +133,7 @@ export const BRANDING: Article[] = [
         },
       },
       {
-        p: 'Put your own numbers in. If you want 500 sales and have never had more than 20 in a month, the first job is to find out where people drop out.',
+        p: 'Put your own numbers in. If you want 500 sales and have never had more than 20 in a month, the first job is to find out where people drop out. The [client planner](/guides/get-clients-from-instagram) does this sum for you.',
       },
       { h: 'The topic decides who comes' },
       {
@@ -173,7 +173,7 @@ export const BRANDING: Article[] = [
         'Fix the page first. It costs little, and every view after that is worth more.',
       ],
     ],
-    next: ['/guides/instagram-bio', '/guides/views-to-followers-calculator', '/results/wyde'],
+    next: ['/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/wyde'],
     cta: 'branding',
   },
   {
@@ -340,6 +340,179 @@ export const BRANDING: Article[] = [
       '/guides/how-to-build-a-personal-brand',
       '/guides/views-to-followers-calculator',
     ],
+    cta: 'branding',
+  },
+  {
+    slug: 'get-clients-from-instagram',
+    topic: 'Personal branding',
+    title: 'How to get clients from Instagram',
+    metaTitle: 'How to Get Clients From Instagram (Free Client Planner)',
+    description:
+      'Work back from the clients you want to calls, messages and views. With a free planner, message examples and a four week plan for small accounts.',
+    answer:
+      'Make videos about one problem your clients have, ask viewers for one simple thing, answer the people who write, and offer a call to those you can help. Then count each step. The step where most people drop out is the one to fix, and it is often not your views.',
+    published: '2026-12-24',
+    updated: '2026-12-24',
+    blocks: [
+      {
+        p: 'This page is for people who sell their time or knowledge: coaches, consultants, designers, studios and founders who talk to a buyer before a sale. If you sell something people buy without talking to you, start with [views but no sales](/guides/views-but-no-sales).',
+      },
+      { clients: true },
+      { h: 'The four steps from a view to a client' },
+      {
+        p: 'A client passes four points on the way to you. Each one has its own job, so more views only help when the next three work.',
+      },
+      {
+        table: {
+          caption: 'What each step needs',
+          head: ['Step', 'What has to happen', 'If people stop here'],
+          rows: [
+            ['They watch', 'The video is about a problem they have', 'Change the topic or the first line'],
+            ['They ask', 'They know who you help and what to do next', 'Ask for one thing, and fix your bio'],
+            [
+              'They talk to you',
+              'You answer and offer a call to the right people',
+              'Answer sooner and ask better questions',
+            ],
+            ['They buy', 'The offer solves the problem from the video', 'Listen to why people say no'],
+          ],
+        },
+      },
+      {
+        p: 'Take the made-up example in the planner. 40,000 views bring 20 questions, 8 calls and 2 clients. To get 4 clients, this person can look for 80,000 views. Or they can win 4 of the same 8 calls. The second way needs no new viewers at all.',
+      },
+      { h: 'Make three kinds of videos' },
+      {
+        p: 'Many accounts only make the first kind. They get seen, and then nothing happens.',
+      },
+      {
+        table: {
+          caption: 'Three kinds of videos, with made-up examples',
+          head: ['Kind', 'A sleep coach for parents', 'A designer for restaurants'],
+          rows: [
+            [
+              'To be found',
+              'Why your baby wakes up at 4 in the morning',
+              'Three menu mistakes that make people order less',
+            ],
+            [
+              'To be believed',
+              'What I changed in one family’s evening, step by step',
+              'I redo one page of a real menu and explain each choice',
+            ],
+            [
+              'To be asked',
+              'I have two places in March. Here is who it is for and who it is not for',
+              'I am looking for one café to redo in spring. This is how it works',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'The topic decides who writes to you. In three reels from one account with the same free guide, one brought 11 requests for every 1,000 views and another brought 0.5. The one with the most views brought the fewest. You can see the full comparison in [views but no sales](/guides/views-but-no-sales).',
+      },
+      { h: 'Start with their problem and show your face' },
+      {
+        p: '**Say the problem before you say your name.** Researchers at the University of Michigan studied 1,620 YouTube videos by 33 well-known creators. When a brand name came up in the first 30 seconds, the comments tended to be less positive. This was mostly seen with electronics and video games, and it does not prove that the name was the cause. It is still a good reason to open with the viewer and not with yourself.',
+      },
+      {
+        p: '**Let people see who they will talk to.** In an experiment, 769 people read about a short product video and saw a picture of the presenter. They gave a person 4.6 out of 7 for trust and a computer-made presenter 3.8. Nobody bought anything in this test, so read it as a hint. For someone who sells their own time it makes sense, because the client will meet you anyway.',
+      },
+      { h: 'Ask for one thing' },
+      {
+        p: 'End the video with one small step that fits the topic. "Book a call" is a big step for someone who met you 30 seconds ago. A question or a short guide is easier.',
+      },
+      {
+        table: {
+          caption: 'From a vague request to a clear one',
+          head: ['Instead of', 'Say'],
+          rows: [
+            ['Contact me for more information', 'Send me the word SLEEP and tell me how old your baby is'],
+            ['Link in bio', 'The checklist from this video is the first link on my page'],
+            ['Follow, like, share and save', 'Tell me in a comment which of the three you do now'],
+          ],
+        },
+      },
+      {
+        p: 'Make sure your page repeats the same promise. Our [Instagram bio builder](/guides/instagram-bio) helps you write it in 150 characters.',
+      },
+      { h: 'What to write when someone asks' },
+      {
+        p: 'Give them what you promised first. Then ask about their situation. Offer a call only if you think you can help. Here is an example you can change:',
+      },
+      {
+        ol: [
+          '**Give.** "Here is the checklist. The second point is the one most parents skip."',
+          '**Ask.** "How old is your baby, and what have you tried so far?"',
+          '**Say it back.** "So she falls asleep fine, but wakes up at 4 and wants to play. Is that right?"',
+          '**Offer, or be honest.** "I can help with that. Shall we talk for 20 minutes on Thursday?" Or: "I would see a doctor about this first."',
+        ],
+      },
+      {
+        p: 'Do not send this to people who never wrote to you. They did not ask, and it is not the same as answering a question.',
+      },
+      { h: 'A four week plan for a small account' },
+      {
+        p: 'You do not need a big account to begin, because one good conversation can become a client. You do need to start counting now.',
+      },
+      {
+        ol: [
+          '**Week 1: listen.** Write down ten questions your last clients asked before they bought. If you have no clients yet, ask five people who have the problem. Fix your bio.',
+          '**Week 2: be found.** Turn three of those questions into three short videos. One question for each video.',
+          '**Week 3: be believed.** Show your work in two videos: one thing you changed for someone, with their permission, and one mistake you made and what you do now.',
+          '**Week 4: ask.** Make one video that says what you offer, who it is for and who it is not for. Answer every message yourself.',
+        ],
+      },
+      {
+        p: 'Four weeks will not tell you if Instagram works for you. It gives you your first real numbers and the words your clients use. Keep going for at least 60 days before you judge it, as we explain in [how to build a personal brand](/guides/how-to-build-a-personal-brand).',
+      },
+      { h: 'Count these five things every week' },
+      {
+        ul: [
+          'Views on all your videos together.',
+          'People who asked about your offer. Do not count "nice video".',
+          'Calls you had.',
+          'New clients.',
+          'The video each person came from. Ask them: "Which video made you write to me?"',
+        ],
+      },
+      {
+        p: 'The last one is easy to forget, and it tells you what to make next. After a month, put the first four into the planner at the top of this page.',
+      },
+    ],
+    questions: [
+      [
+        'How many followers do I need to get clients?',
+        'There is no fixed number. New people can see your videos without following you. What you need is a clear offer and enough of the right people watching. Count the people who ask, not your followers.',
+      ],
+      [
+        'How many views does it take to get one client?',
+        'It depends on your topic, your offer and your price, so be careful with anyone who gives you one number. Divide your views by your new clients over three months. That is your own number, and it is the only one you can plan with.',
+      ],
+      [
+        'Should I send messages to strangers?',
+        'We would start with people who already reacted to you: they commented, asked something or replied to a story. They know who you are, so the talk starts in a better place.',
+      ],
+      [
+        'Should I put my price in a video?',
+        'Say it if a clear price saves both sides time. If the price depends on the work, say what the smallest project costs. People who cannot pay that will know before the call.',
+      ],
+      [
+        'Is it better to pay for ads?',
+        'Ads can bring more people to an offer that already sells. If nobody buys after a call yet, ads bring you more of the same. Get your first clients by hand, learn what they say, and then decide.',
+      ],
+    ],
+    sources: [
+      [
+        'Rajaram and Manchanda, University of Michigan: 1,620 videos by 33 creators (2020)',
+        'https://arxiv.org/pdf/2012.12311v1',
+      ],
+      [
+        'Yang: people and computer-made presenters in short video ads (2026)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC12938081/',
+      ],
+    ],
+    next: ['/guides/views-but-no-sales', '/guides/instagram-bio', '/guides/how-to-build-a-personal-brand'],
     cta: 'branding',
   },
 ]

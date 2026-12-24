@@ -5,6 +5,7 @@ import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
 import { BIO_LIMIT, checkBio } from '../src/guides/bio-check'
 import { checkReel } from '../src/guides/check-reel'
+import { clientMath } from '../src/guides/client-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
@@ -107,6 +108,31 @@ describe('what search engines read about the brand site', () => {
     expect(text(bad, 'Who it is for')).toMatch(/starts with you/)
     expect(text(bad, 'The next step')).toMatch(/more than one/)
     expect(text(bad, 'Words to replace')).toMatch(/^passionate, guru\./)
+  })
+
+  it('works back from clients to calls, enquiries and views, and names the first empty step', () => {
+    const month = { views: 40000, asked: 20, calls: 8, clients: 2, goal: 4 }
+    // The example the guide prints: 80,000 views, or 4 clients from the same 8 calls.
+    expect(clientMath(month)).toMatchObject({
+      need: { views: 80000, asked: 40, calls: 16 },
+      range: { more: 53000, fewer: 160000 },
+    })
+    expect(clientMath({ ...month, clients: 4 }).need?.views).toBe(40000)
+    expect(clientMath({ ...month, clients: 1 }).range?.fewer).toBeNull()
+    expect(clientMath(month).text).toMatch(/very few clients/)
+    expect(clientMath({ ...month, clients: 5 }).text).toMatch(/not a promise/)
+    const empty = {
+      views: /views first/,
+      asked: /nobody asks/,
+      calls: /nobody books/,
+      clients: /nobody buys/,
+      goal: /want/,
+    }
+    for (const [step, text] of Object.entries(empty)) {
+      const r = clientMath({ ...month, [step]: 0 })
+      expect(r.need, step).toBeNull()
+      expect(r.text, step).toMatch(text)
+    }
   })
 
   it('claims no address when the brand site has no domain', () => {

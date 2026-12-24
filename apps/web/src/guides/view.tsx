@@ -5,6 +5,7 @@ import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
 import { BioBuilder } from './bio-builder'
 import { Calculator } from './calculator'
+import { ClientPlanner } from './client-planner'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
 import { ReelChecker } from './reel-checker'
@@ -92,6 +93,7 @@ function BlockView({ block }: { block: Block }) {
   if ('checker' in block) return <ReelChecker />
   if ('followers' in block) return <FollowerCalculator />
   if ('bio' in block) return <BioBuilder />
+  if ('clients' in block) return <ClientPlanner />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

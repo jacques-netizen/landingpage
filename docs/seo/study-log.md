@@ -43,7 +43,7 @@ Owner's goal: 100,000 visitors a month to maisondelites.com, and buyers among th
 do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
-   at least once a week. Done: reel checker, views to followers calculator, bio builder. Next: likes to views checker, clipping brief builder,
+   at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner. Next: likes to views checker, clipping brief builder,
    hook examples that can be filtered, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
@@ -448,8 +448,142 @@ https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-c
 - Only public accounts are recommended to new people, and a bio that breaks the rules can stop it.
 - Use: the search part of the bio guide.
 
+### 2026-12-24
+
+486 minutes counted, 14 sources: 246 minutes on search and web pages (9 sources) and 240 on what makes viewers trust, react
+and buy (5 sources).
+
+How it was counted: no cloud browser again, so no videos. Helper agents read the raw text and wrote the notes; the main session
+worked from those notes. Minutes are estimates from the number of characters, at six characters a word and 240 words a
+minute, set lower where the text held references, menus or tables. Parts that came back as a summary were not counted.
+
+Left out: "Perceived Performance of Webpages In the Wild" (all authors at a company that sold web performance). Read in part
+and not counted: the opinion of 5 December 2025 in the Google case (legal terms, nothing for us) and Google's short overview
+of its rater guidelines (repeats the full version). Could not be opened: https://arxiv.org/html/2605.03687v1 on answer times in
+chats, try again. Instagram's help pages on action buttons and business chats came back without their text, so the new guide
+says nothing about those features.
+
+#### United States v. Google, opinion on remedies, second part
+
+Same document as on 2026-12-23. https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03010/pdf/USCOURTS-dcd-1_20-cv-03010-3.pdf
+Court record, pages 15 to 64 (read to 74, the rest was counted before). 66 minutes. Evidence: strong for what was found, and
+several figures are blacked out.
+
+- AI answers are made by turning a question into searches and giving the results to the model. This makes them more accurate.
+- Language models do well on common facts and badly on little-known ones that were not in their training text.
+- A Google witness said searches in the US rose 1.5 to 2 percent after AI Overviews. Some evidence suggests fewer clicks on
+  normal results.
+- Use: facts only we have are the ones an answer machine cannot fill in alone. Pages 84 to 127 are left.
+
+#### Clicks, attention and satisfaction
+
+Chuklin (Google Research Europe, Amsterdam) and de Rijke (Amsterdam), CIKM 2016. https://arxiv.org/pdf/1609.00552v1
+Paper, in full. 50 minutes. Evidence: fair and small. 12 people, 199 search sessions. One author works at Google.
+
+- People can be satisfied by the results page alone, without a click.
+- What raters called relevant hardly told clicked results (2.29) from skipped ones (2.19).
+- Use: a page shown often with few clicks is not always a bad title. Look at the search first.
+
+#### Behavior-based evaluation of session satisfaction
+
+Liu, Zheng and Jia (Baidu), 2018. https://arxiv.org/pdf/1806.08130
+Paper, first three quarters. 25 minutes. Evidence: fair. 601 search sessions in China. The authors work at a search engine.
+
+- Visits of 60 seconds or more went together with satisfaction most strongly (0.46). The number of clicks said little (0.15).
+- Use: give people a reason to stay and do something, such as a planner at the top.
+
+#### User satisfaction with AI overviews
+
+Wang and others (Renmin University, Baidu), 2026. https://arxiv.org/pdf/2611.10715
+Paper, first half. 25 minutes. Evidence: weak to fair. 31 people. Four of six authors work at Baidu. Preprint.
+
+- A long look at an AI answer can mean interest or trouble. Time alone predicted satisfaction poorly (0.20).
+- Use: background only. It limits the lesson from the paper above.
+
+#### Non-engagement signals in content ranking
+
+Cunningham and others (Integrity Institute, Berkeley, Cornell Tech, USC, Pinterest, LinkedIn), 2024.
+https://arxiv.org/pdf/2402.06831
+Report of a workshop, in full. 25 minutes. Evidence: fair. 18 people from platforms and universities, partly internal papers.
+
+- Ranking on quality can cost use at first and win it back after months.
+- Few people use controls: hiding like counts was chosen by 0.72 percent when they had to switch it on.
+- Use: put what matters in view and do not count on people to look for it.
+
+#### Eyeorg, how people judge loading time
+
+Varvello and others (Telefonica Research, Carnegie Mellon, Google), CoNEXT 2016. https://arxiv.org/html/1902.02865v1
+Paper, in full. 36 minutes. Evidence: good for its time. 100 sites, 1,000 paid people for each test, desktop only.
+
+- When people felt a page was ready matched the first change on the screen and the load event (about 0.85), and matched
+  the last change much less (0.47).
+- Use: show the main text and the tool early. The guides are sent as finished pages, so nothing was changed.
+
+#### Google documentation, three pages
+
+Google's own rules, with an interest in what it says about ranking. All updated 2025-12-10 and read in full. 19 minutes.
+
+- Links. https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+  Every page that matters needs a link from another page of ours, with words that say what is behind it.
+- Traffic drops. https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+  Shown as often but clicked less points to title and text. Do not make big changes to a page that does well.
+- Search Console. https://developers.google.com/search/docs/monitor-debug/search-console-start
+  Checking about once a month, or after changes, is enough.
+- Use: one vague link ("the full story") now says what it leads to, and older guides link to the new one by name.
+
+#### Video influencers
+
+Rajaram and Manchanda (University of Michigan), December 2020. https://arxiv.org/pdf/2012.12311v1
+Paper, main text up to the conclusions. 75 minutes. Evidence: fair. 1,620 YouTube videos by 33 large creators. It shows what
+goes together and not what causes it, and the authors say so.
+
+- A brand name in the first 30 seconds went with less positive comments, mostly for electronics and video games.
+- Talking without music at the start went with slightly more views. Music without talking went with slightly less reaction.
+- The first 30 seconds told as much about a video's result as the middle or the end.
+- Use: in the new guide: say the problem before your own name.
+
+#### Human presence in short video advertising
+
+Yang (Hankuk University of Foreign Studies), February 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC12938081/
+Paper, main text in full. 40 minutes. Evidence: fair. Two online experiments, 656 and 769 people, with a described video and
+one picture. No real purchases. Two tests report the same averages for intention to buy, which may be a mistake, so not used.
+
+- People trusted a human presenter more than a computer-made one (4.63 against 3.78 of 7).
+- A person against captions only made no clear difference to trust (4.53 against 4.35).
+- Use: in the new guide, with its limits.
+
+#### Self-disclosure and trust on TikTok
+
+Ruangkanjanases and others (Chulalongkorn, Mahidol and others), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9435465
+Paper, main text in full. 35 minutes. Evidence: weak. A survey of 395 people in China, mostly students, at one moment.
+
+- About 73 percent of the link between sharing and trust ran through "this person is like me".
+- Use: background for the listening week in the new guide.
+
+#### Do flops enhance authenticity?
+
+Ye and Li (Northwest University, Xi'an), 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12292181/
+Paper, main text in full. 40 minutes. Evidence: weak. Three experiments, 94 to 238 people, and some results in the text and
+the tables contradict each other.
+
+- Showing failures made a creator seem more real and moved the wish to buy only a little (5.47 against 5.25).
+- Use: background only. No numbers from it on the site.
+
+#### Spreading attention across platforms
+
+Wang, Bart, Netessine and Wu (Purdue, Northeastern, Pennsylvania), 2025. https://arxiv.org/pdf/2503.09083
+Paper, main text. 50 minutes. Evidence: fair. About 2,000 large US web shops, 2012 to 2019. The authors call it suggestive.
+
+- Likes spread over different kinds of platforms went with 3.5 to 4.3 percent more web sales, through more buyers among the
+  visitors and not through more visitors.
+- Two platforms of the same kind did not help.
+- Use: idea for a later guide on posting the same idea in more than one place. Too far from small businesses to quote now.
+
 ## What changed and what we expect
 
+- 2026-12-24: new guide /guides/get-clients-from-instagram with a client planner, linked from two older guides. Expected:
+  shown for longer questions from coaches and other people who sell their time. Look at it from 2027-01-11. What counts is
+  bookings with web-get-clients-from-instagram.
 - 2026-12-23: new guide /guides/instagram-bio with a bio builder, linked from four older pages. Expected: shown for
   searches about what to write in a bio. Look at it from 2027-01-10. Large sites hold the first page for the short search,
   so longer questions should come first.
