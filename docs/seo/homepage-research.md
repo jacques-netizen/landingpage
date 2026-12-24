@@ -15,8 +15,8 @@ traffic, booking, client or money figures in here.
 
 | Part                       | Target   | Counted so far              |
 | -------------------------- | -------- | --------------------------- |
-| Aesthetics and page design | 15 hours | 647 minutes (10 h 47)       |
-| Copywriting and persuasion | 15 hours | 705 minutes (11 h 45)       |
+| Aesthetics and page design | 15 hours | 832 minutes (13 h 52)       |
+| Copywriting and persuasion | 15 hours | 858 minutes (14 h 18)       |
 | SEO                        | 20 hours | 644 minutes, study-log.md   |
 
 ## Sources
@@ -812,6 +812,158 @@ Read in full, 27 minutes. Evidence: weak. 60 people in a lab, a made-up budget h
 - Every group saw a scarcity message, so it does not show that such a message works at all.
 - Use: no reason to put "only a few places left" on the page.
 
+How the minutes of the 2026-12-24 midday run were counted: no cloud browser again, so no videos. Helper agents paged
+through the raw text by character position to the end and wrote the notes; the main session worked from those notes.
+Summaries added by the tool were ignored. Minutes are estimates, not counts: the low end of the helper's estimate of body
+characters without references, at 6.6 a word and 240 words a minute, rounded down.
+
+### 2026-12-24, aesthetics: Web site delays, how tolerant are users?
+
+Galletta, Henry, McCoy and Polak (Pittsburgh, Clemson, William and Mary, Miami), Journal of the Association for
+Information Systems, 2004. https://www.gwern.net/doc/economics/advertising/2004-galletta.pdf
+Read in full, 34 minutes. Evidence: fair but old. A lab experiment with 196 business students, every page delayed by the
+same 0 to 12 seconds, intentions only.
+
+- Slower pages went with a worse attitude and less intention to return (5.2 and 7.9 percent of the differences explained).
+- The authors say the loss flattens around 4 seconds for intention and 8 for attitude. That rests on leaving out groups
+  until nothing was significant, so the exact limits are not proven. Without the 0 and 2 second groups no overall effect
+  was left.
+- On a site people already knew, delay did not change how well they did the task.
+- Disagreement: it cites a study where satisfaction stayed flat up to 9 seconds and dropped at 12.
+- Use: the first seconds seem to matter most, so the first screen should appear at once. It gives no reliable limit.
+
+### 2026-12-24, aesthetics: Where text sits next to an image
+
+Zhu and others (Kookmin, Hanshan Normal, Beijing Institute of Fashion Technology), Journal of Eye Movement Research, 2026.
+https://mdpi-res.com/d_attachment/jemr/jemr-19-00084/article_deploy/jemr-19-00084.pdf
+Read in full, 34 minutes. Evidence: weak. 38 young adults with eye tracking in a virtual museum.
+
+- Text that turned along with the viewer was looked at longer than text fixed in the field of view (11.2 against 8.9
+  seconds), and cost far more effort than text fixed like a wall label (162 against 108 on a summed effort scale).
+- Only the effort result is large enough to survive a strict correction for many tests (our reading). Place and movement
+  changed together, so the cause is unclear. Nobody was tested on what they understood.
+- Use: captions and headings stay still beside their image. More looking can mean more work, not more interest.
+
+### 2026-12-24, aesthetics: Attractive faces and choosing a psychotherapist
+
+Olivera-La Rosa, Ansani, Viola and Marini (Luis Amigó, Jyväskylä, Roma Tre, CNR), Psychotherapy Research, 2025.
+https://jyx.jyu.fi/bitstreams/9f99fde9-522a-4dbc-8ece-dfc5b5e07263/download
+Read in full, 31 minutes. Evidence: fair. 108 people, mostly students in Colombia and Peru, each rating 48 invented
+profiles. Not preregistered. One of the closest so far to choosing a coach.
+
+- A high rating from clients counted most: 55.7 against 24.3 on a scale of 100 (d 0.95).
+- An attractive face scored 45.3, a less attractive one 35.2 and no photo 31.2. The gap between the last two was not
+  significant.
+- Disagreement: Jaeger 2025 did find that no photo costs more than an unattractive one. This paper also cites a study where
+  attractive doctors were seen as less competent.
+- Use: visible results from clients weigh about three times as much as looks (d 0.95 against 0.29). The photo supports,
+  the proof decides.
+
+### 2026-12-24, aesthetics: Looks and gender in choosing an online doctor
+
+Wei, Yu and Li (Shenzhen, BI Norwegian, KU Leuven), Journal of Medical Internet Research, 2024.
+https://jmir.org/2024/1/e46551/PDF
+Read in full, 27 minutes. Evidence: weak. Three experiments in China with 282, 158 and 150 people, and several statistics
+that cannot be right.
+
+- A more attractive photo raised the intention to choose a little (5.49 against 5.10 on a scale of 7), but only for a doctor
+  of the other sex. For the same sex there was no difference (5.31 and 5.27).
+- Men and women chose differently from photos alone. With a short text on qualifications under the photo that difference was
+  no longer found (p .56). The two cases were separate groups and never compared directly.
+- Use: never a face alone. Put one line on what the person has done below it. Agrees with Leung 2020.
+
+### 2026-12-24, aesthetics: How psychologists present themselves online
+
+Jørgensen and Makransky (Copenhagen), BMC Health Services Research, 2022.
+https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/s12913-022-08356-w.pdf
+Read in full, 22 minutes. Evidence: fair to weak. 187 UK residents rated 22 invented profiles in April 2020. Some reported
+numbers do not add up, so only the order is used here.
+
+- Years of experience counted most (28.8 percent of the choice), then the field of expertise (22.8). Sex of the
+  psychologist 14.7, own story about mental health 11.4, training institution 11.1, a trustworthy looking face 10.6.
+- Whether the psychologist shared a personal struggle made almost no difference to the rating.
+- People with a strong fear rated the specialist who named it higher than a generalist (7.0 against 5.6). Naming it did not
+  clearly beat a specialist in the same field (p .42).
+- Use: say early how long we have done this and for whom. That counts for more than a personal story or a certificate.
+  Judging a profile is close to our case, but it was therapy and nobody really chose.
+
+### 2026-12-24, aesthetics: Design elements and trust in an online shop
+
+Shaouf and Lu (Zintan, Brunel), International Journal of Technology and Human Interaction, volume 18.
+https://bura.brunel.ac.uk/bitstream/2438/25003/1/FullText.pdf
+Read in full, 37 minutes. Evidence: weak. A questionnaire among 532 people at two British universities about one camera shop,
+nothing was varied.
+
+- Clear navigation went with trust most (0.37), then the look (0.30), then the information (0.24).
+- The look counted about equally for men and women, against the authors' expectation. Other differences between the two were
+  claimed without a direct test.
+- Use: a simple menu is part of looking reliable. Do not design by sex.
+
+### 2026-12-24, copywriting: Web links in invitations to book
+
+Oakley and others (Essex, Bristol, Southern California, Kingston, UK Health Security Agency), Journal of Medical Internet
+Research, 2026. https://www.jmir.org/2026/1/e85480/PDF
+Read in full, appendix not, 34 minutes. Evidence: good for trust, intention only. Three randomised studies with 569, 596 and
+1,993 UK adults and an invented vaccine invitation. The links could not be clicked.
+
+- With a link that clearly named the organisation, 92 and 81 percent knew who was behind it. With an unclear one 36 and 26
+  percent did.
+- That clear link raised trust (0.26 and 0.24, small). A "book here" link inside the text helped less (0.18 and 0.17), and
+  a shortened link did not help at all (0.01).
+- In the largest study the clear link also beat "book here" on the intention to book. The numbers are only in the appendix.
+- Use: booking happens on our own named address, not behind a shortened or unknown one, and the page says who the call is
+  with. The comparison link was unusually bad, so expect less on a page that already carries our name.
+
+### 2026-12-24, copywriting: Bad reviews and the reply to them
+
+Han and others (Guangdong and Shandong finance universities, Xiangyang hospital), Journal of Medical Internet Research, 2024.
+https://jmir.org/2024/1/e46713/PDF
+Read in full, 32 minutes. Evidence: fair to weak. 459 Chinese adults, one invented doctor, intention only.
+
+- Three bad reviews out of ten lowered the intention to choose more than one out of ten (3.76 against 5.05 on a scale of 7).
+- Bad reviews with facts hurt more than bad reviews with only an opinion (3.81 against 5.02). They were also more detailed.
+- A reply raised it (4.77 against 4.07). No group saw only good reviews, so nothing says a single bad one is harmless.
+- Disagreement: it cites a study in which replies lowered the intention.
+- Use: facts carry weight, also in praise, which is our inference. Answer criticism in public. Not a homepage matter itself.
+
+### 2026-12-24, copywriting: Concrete wording and truth, a failed replication
+
+Henderson, Vallée-Tourangeau and Simons (Kingston, Illinois), Collabra: Psychology, 2019.
+https://eprints.kingston.ac.uk/id/eprint/43028/1/Henderson-E-L-43028-VoR.pdf
+Read in full, 31 minutes. Evidence: strong for its question. A preregistered report, 246 and 220 people analysed.
+
+- The original study of 46 people said concrete sentences are believed more (d 0.48). The repeat found next to nothing
+  (d 0.06 to 0.11, none significant).
+- The authors had help from an author of the original with the material.
+- Use: concrete words are for being understood and remembered. They do not make a claim more believable, proof has to do
+  that. Trivia sentences, not selling text.
+
+### 2026-12-24, copywriting: Exact, just-below and round prices
+
+Escher, Troll, Henjes and Loschelder (Leuphana), Frontiers in Behavioral Economics, 2026.
+https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2026.1828446/full
+Read in full, 22 minutes. Evidence: fair to good, preregistered. 284 and 417 analysed, German students, imagined purchases.
+
+- The kind of price made no difference to the intention to buy in either study (p .907 in the second), nor to how good the
+  product seemed.
+- Exact prices were seen as somewhat fairer or cheaper than round ones (d 0.40 and 0.55).
+- Round prices were remembered correctly far more often (84 and 65 percent) than just-below ones (13 and 26) or exact ones
+  (4 and 1).
+- Use: a second source for plain round prices. They stick, and the intention to buy is the same, though
+  an exact price looks slightly better value. High prices for services were not tested.
+
+### 2026-12-24, copywriting: Rating scales that tell people apart
+
+Garg and Johari (Stanford), preprint, first version of 2018. https://arxiv.org/pdf/1810.13028v1
+Main text read in full, 34 minutes; the appendices were read too and not counted. Evidence: strong for its question. A
+randomised field test on a marketplace for freelancers, about 65,700 clients.
+
+- Asked for a number, 80.6 percent of clients gave five out of five. With worded answers that compare ("better than I
+  expected", "best I have hired") no version put more than 35.8 percent in the top answer.
+- Which rating best matched the quality of the work was not measured in the field test.
+- Use: five stars says little, because nearly everyone gets them. Ask clients a comparing question, such as how it went
+  against what they expected, and quote that answer. That visitors trust it more is our inference.
+
 ### Sources that share data
 
 Four of the copywriting papers above use the same Upworthy archive (2013 to 2015). Their agreement is not four
@@ -829,7 +981,8 @@ Stopped by a limit on visits to the site (the first two on 2026-12-24, the third
 
 - Visual matters, connecting aesthetic appeal, 2026: https://arxiv.org/pdf/2605.26309
 - Plain language summaries, systematic review:
-  https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0268789&type=printable
+  https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0268789&type=printable (on 2026-12-24 at midday
+  the PubMed Central copy, PMC9170105, asked for approval and was not read)
 - Indicators of trustworthiness in lay summaries: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756015/
 
 Then:
@@ -838,7 +991,9 @@ Then:
   "Need for Speed" by Gallino and others in Operations Research (look for a free copy)
 - Attention to digital museum homepages, eye tracking (the copy at nature.com does not open):
   https://pmc.ncbi.nlm.nih.gov/articles/PMC13385742/
-- Negative reviews and replies by doctors, an experiment: https://pmc.ncbi.nlm.nih.gov/articles/PMC10966444/
+- Field tests of booking messages for vaccines, 314,824 patients:
+  https://www.nature.com/articles/s41562-023-01813-4.pdf (opens, not read yet)
+- Reputation inflation, ratings that rise over time: https://www.nber.org/papers/w25857.pdf (opens, not read yet)
 - Parallax scrolling, a test of the theory of interactive media effects (Penn State): the free copy did not open
 - Still without a good source: speed measured on real visitors, prices of coaching.
 
@@ -853,14 +1008,18 @@ agency, so each point is a starting position to check against our own bookings.
    than too bare. (Reinecke 2013, Reinecke and Gajos 2014)
 3. Headline in everyday words with one concrete promise, details underneath. Do not chase a readability score. (Shulman
    2024, Aubin Le Quéré 2025, Hu 2025; Mac 2024 found no effect of reading level) Swap jargon for plain words in the
-   sentence itself, no glossary. Jargon looks expert but less honest. (Kerwer 2021, Zimmermann 2018)
+   sentence itself, no glossary. Jargon looks expert but less honest. (Kerwer 2021, Zimmermann 2018) Concrete words help
+   people understand, they do not make a claim more believable. (Henderson 2019)
 4. The visitor's problem may be named. No fear and no hype. (Robertson 2023, GOV.UK 2013)
 5. A real photo of the person they will speak to, near the booking button: face large, natural smile, no sunglasses.
    Put a real result beside every face. (Jaeger 2025, Athey 2026, Leung 2020) Expect a look, not trust: stock photos
-   changed nothing after two minutes on a site. (Riegelsberger 2004)
+   changed nothing after two minutes on a site. (Riegelsberger 2004) When people choose a professional, visible ratings
+   weigh about three times as much as an attractive face. (Olivera-La Rosa 2025) So never a face without a line on what that
+   person has done. (Wei 2024, weak)
 6. Proof is a result people can check, not a praise quote or a bare count: who, what changed, over which period, then a
    short story. The facts convince, the story makes it human. (Beshears 2013, Shen 2026, Nowak 2014, Clark 2019, Figl
-   2025, Ecker 2020; the exact form is our inference)
+   2025, Ecker 2020; the exact form is our inference) No bare five stars: nearly everyone gets them. Quote how it went
+   against what the client expected. (Garg 2018; the second half is our inference)
 7. Result numbers exact or as a real range, without vague hedging words. (Van der Bles 2020)
 8. Cut pointless work from booking, starting with the first step, and keep only the few questions that prepare the call.
    Each extra field costs bookings, but those who answer may be more serious. Judge it by calls that take place. (Luo
@@ -874,10 +1033,12 @@ agency, so each point is a starting position to check against our own bookings.
     (Denison-Day 2023, Fogg 2001; Pasqualotti 2014, Sulikowski 2022, Uitdenbogerd 2022 and Mahardika 2018, all weak)
 12. Expect small gains from any wording or design trick, and do not trust our own taste between two headlines. (O'Keefe
     2021, Shulman 2024, Gligorić 2023)
-13. Do not lean on price endings such as 97 or 99. (Fenneman 2022, tiny amounts only)
+13. No price endings such as 97 or 99. Plain round prices are remembered far better, and people are as willing to
+    buy. (Escher 2026, imagined purchases; Fenneman 2022, tiny amounts)
 14. Large tap targets on phones for the booking button, menu and form. (Antoun 2020, older adults)
 15. Keep the gold accent for the one thing to notice, normally the booking button. (Sulikowski 2022, weak)
-16. The booking button repeats the key words of the headline, exactly. (Kutzner 2024, one field test)
+16. The booking button repeats the key words of the headline, exactly. (Kutzner 2024, one field test) Booking stays on our
+    own named address, never a shortened link, and says who the call is with. (Oakley 2026, intention only)
 17. Real contact details in plain sight: address, email and phone where we have them, and a quick reply. (Fogg 2001, old,
     opinions only)
 18. Showing a price is worth a test for small business buyers, even when it is not the lowest. Say what is included, never
@@ -888,4 +1049,7 @@ agency, so each point is a starting position to check against our own bookings.
     badges count far less. (Agnew 2014, filmed financial advisers)
 21. No "only a few places left" and no countdown. The one study read found no link between looking at such a line and
     booking. (Pal 2025, weak)
-22. No part of the page may load clearly slower than the rest, video first of all. (Smith 2019, students)
+22. No part of the page may load clearly slower than the rest, video first of all. (Smith 2019, students) The first
+    screen appears at once: the first seconds of delay seem to cost most. (Galletta 2004, old, students)
+23. Say near the top how long we have done this and for whom. In choosing a professional, experience and specialism counted
+    more than a personal story, a training institution or a face. (Jørgensen 2022, therapists, invented profiles)
