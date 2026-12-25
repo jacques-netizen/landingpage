@@ -4,6 +4,7 @@ import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
 import { BIO_LIMIT, checkBio } from '../src/guides/bio-check'
+import { briefMoney, checkBrief, EXAMPLE } from '../src/guides/brief-check'
 import { checkReel } from '../src/guides/check-reel'
 import { clientMath } from '../src/guides/client-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
@@ -133,6 +134,27 @@ describe('what search engines read about the brand site', () => {
       expect(r.need, step).toBeNull()
       expect(r.text, step).toMatch(text)
     }
+  })
+
+  it('writes a clipping brief, does its sum and names what can be read in two ways', () => {
+    const text = (r: ReturnType<typeof checkBrief>, label: string) => r.readings.find((x) => x.label === label)?.text
+    // The sum the guide prints for its example.
+    expect(briefMoney(EXAMPLE)).toEqual({ views: 1500000, full: 150000, clips: 10 })
+    const good = checkBrief(EXAMPLE)
+    expect(good.brief).toMatch(/^WHAT THIS IS FOR\n/)
+    expect(good.brief).toContain('EVERY CLIP MUST HAVE\n- The name of the podcast in text on the screen\n- At least 15')
+    expect(good.brief).toContain('- One clip can earn $300 at most')
+    expect(text(good, 'The rules')).toMatch(/^5 in total/)
+    expect(text(good, 'The paid label')).toMatch(/plain word/)
+    expect(text(good, 'Words to replace')).toBeUndefined()
+    const bad = checkBrief({ ...EXAMPLE, must: 'High quality, engaging clips', label: '#partner', limit: '1500' })
+    expect(text(bad, 'Words to replace')).toMatch(/^high quality, engaging\./)
+    expect(text(bad, 'The paid label')).toMatch(/unclear: partner/)
+    expect(text(bad, 'The money')).toMatch(/2 clips at the limit.*That is few/)
+    const none = checkBrief(Object.fromEntries(Object.keys(EXAMPLE).map((k) => [k, ' '])) as typeof EXAMPLE)
+    expect(none.brief).toBe('')
+    expect(none.readings.filter((r) => r.text.startsWith('Missing'))).toHaveLength(3)
+    expect(text(none, 'The money')).toMatch(/^Fill in/)
   })
 
   it('claims no address when the brand site has no domain', () => {

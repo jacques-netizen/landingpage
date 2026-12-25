@@ -43,8 +43,8 @@ Owner's goal: 100,000 visitors a month to maisondelites.com, and buyers among th
 do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
-   at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner. Next: likes to views checker, clipping brief builder,
-   hook examples that can be filtered, a yearly report on real reel numbers with the full table.
+   at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
+   builder. Next: likes to views checker, hook examples that can be filtered, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -579,8 +579,237 @@ Paper, main text. 50 minutes. Evidence: fair. About 2,000 large US web shops, 20
 - Two platforms of the same kind did not help.
 - Use: idea for a later guide on posting the same idea in more than one place. Too far from small businesses to quote now.
 
+### 2026-12-25
+
+696 minutes counted, 26 sources: 345 minutes on search (15 sources) and 351 on paid posts, briefs, forms and writing
+(11 sources).
+
+How it was counted: no cloud browser again, so no videos. Helper agents read the raw text and wrote the notes; the main session
+worked from those notes. Minutes are estimates from the number of characters, at six characters a word and 240 words a
+minute, set lower where the text held references, tables or many links. Parts that came back as a summary were not counted.
+
+Could not be opened: the rater guidelines and the court opinion (both asked for an approval nobody could give), and "What
+makes a link successful on Wikipedia?", https://arxiv.org/html/1611.02508.pdf (rate limit). Still to read. Two pages of
+companies with a brief template were opened to see what already exists. They are not study sources and are not counted.
+
+#### Google: list of changes to its search documentation
+
+Google, updated 2026-12-11. https://developers.google.com/search/updates
+Documentation, in full, back to 2020. 60 minutes, set at less than half of the text because of the many links. Evidence:
+Google's own rules, with an interest in what it says about ranking.
+
+- Since 15 June 2026 Google no longer shows question and answer blocks (FAQ rich results).
+- Since 24 July 2026 its review rules name fake reviews and paid reviews that are not marked.
+- Use: no FAQ markup on our pages. We have none. The questions stay, because readers use them.
+
+#### Google documentation, four pages
+
+Google's own rules, as above. All read in full. 33 minutes.
+
+- Video, updated 2025-12-18, 17 minutes. https://developers.google.com/search/docs/appearance/video
+  A video needs its own page to show as a video result, and should not need a click before it loads.
+- Maintaining a site, updated 2026-11-27, 5 minutes. https://developers.google.com/search/docs/fundamentals/get-started
+  Pages in the sitemap are crawled first, but others are crawled too. Key facts belong in text and not in pictures.
+- Guide for developers, updated 2025-12-10, 4 minutes.
+  https://developers.google.com/search/docs/fundamentals/get-started-developers
+  Google reads every address as if it were the first it sees, and cannot read words inside a video.
+- Structured data rules, updated 2026-07-10, 7 minutes.
+  https://developers.google.com/search/docs/appearance/structured-data/sd-policies
+  Only mark up what readers can see. Marking it up does not promise anything in the results.
+- Use: the example brief is on the page as text from the start, so it can be read without using the tool. Idea for later: a
+  page of its own for the Kojo Blak video, with what he says written out.
+
+#### Navigating the shift, web search against AI answers
+
+Chen and others (University of Toronto), workshop at EDBT/ICDT 2026. https://arxiv.org/html/2601.16858
+Paper, in full. 20 minutes. Evidence: fair. 1,000 ranking questions on ten consumer topics. No dates of collection.
+
+- The sites AI answers used overlapped with Google's first ten by 4 to 15 percent.
+- One AI engine linked to newer pages: a middle age of 62 days against 130 at Google, for electronics.
+- Social media made up 34 percent of Google's links and 1 to 8 percent at two AI engines.
+- Use: being written about by others counts there more than our own pages. We cannot buy or ask for that.
+
+#### Generative engine optimization: how to dominate AI search
+
+Chen and others (University of Toronto), September 2025. https://arxiv.org/pdf/2509.08919
+Paper, first third. 27 minutes. Evidence: fair on the counts, weak on the advice, which was argued and not tested. Another AI
+sorted the sites into groups. Same team as above, so not a second proof.
+
+- For cars in the US, 82 percent of the links in AI answers went to independent sites, against 45 percent at Google.
+- Use: background only. It gives one more reason to publish numbers others can quote.
+
+#### Becoming visible with limited resources
+
+Schultheiß and Lewandowski (Hamburg University of Applied Sciences), PLOS ONE, 2025.
+https://reposit.haw-hamburg.de/bitstream/20.500.12738/17798/1/Schulthei%c3%9f%20-%20Becoming%20visible%20with%20limited%20resources%20Non-profit%20journalists%27%20perspectives%20on%20search%20engine%20optim.pdf
+Paper, up to the discussion. 27 minutes. Evidence: weak to fair. Seven interviews in Germany.
+
+- All seven small magazines worked on search, and only one could clearly say that it helped.
+- The others did not know, because they could not connect visitors to what they had changed.
+- Use: keep writing down what changed and what we expect, below. Without it we would be one of the six.
+
+#### Data set of a survey on search engines and optimization
+
+Schultheiß and Lewandowski (Hamburg), F1000Research, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9551386
+Data note, text before the questionnaire. 24 minutes. Evidence: good sample (2,012 people in Germany, 2020), but the note gives
+the method and no results.
+
+- Use: none. It is listed so that nobody reads it again.
+
+#### Detecting the intent of search missions
+
+Yu, Limock and Dietze (Bonn, GESIS, Hannover), 2022. https://arxiv.org/pdf/2207.01256
+Paper, in full. 29 minutes. Evidence: fair and old. 913 search missions from 124 people.
+
+- Half of the missions were to learn something, 30 percent to reach a known site and 20 percent to do or get something.
+- Two people who judged the same mission agreed 66 percent of the time.
+- Use: "clipping brief" can mean learn or get. The page does both: the tool first and the explanation under it.
+
+#### Why people search for images
+
+Xie and others (Tsinghua, CWI, Amsterdam), WSDM 2018. https://arxiv.org/pdf/1711.09559
+Paper, first two thirds. 26 minutes. Evidence: fair. 211 survey answers, 475 search sessions, 35 students in a lab, China.
+
+- In the survey 66 percent wanted to find or save one image. In the search logs 56 percent were only looking around.
+- What people say they do and what they do differed.
+- Use: background only.
+
+#### A click sequence model for web search
+
+Borisov (Yandex, Amsterdam) and others (Amsterdam), SIGIR 2018. https://arxiv.org/pdf/1805.03411
+Paper, in full. 33 minutes. Evidence: fair and old. 100,000 sessions from Yandex, 2011. One author works at a search engine.
+
+- In 93 percent of the sessions people clicked from top to bottom.
+- Use: a high place matters because people go down the list. No change follows from it.
+
+#### CWRCzech, clicks and what people call relevant
+
+Vonášek and others (Seznam.cz, Charles University), SIGIR 2024. https://arxiv.org/pdf/2405.20994
+Paper, in full. 30 minutes. Evidence: good size (100 million pairs of search and page), Czech only. Most authors work at a search
+engine. The gain from clicks differs between two places in the paper.
+
+- Clicks and time on a page agreed only weakly with what people judged relevant (0.08 to 0.15).
+- It took about 20 million click records to teach as much as 1 million human judgements.
+- Use: never read anything into a few clicks in Search Console.
+
+#### The archive query log
+
+Reimer and others (Jena, Leipzig, Weimar), SIGIR 2023. https://arxiv.org/pdf/2304.00413v1
+Paper, first part. 20 minutes. Evidence: good size (356 million searches in 25 years), no clicks and no people behind them.
+
+- Use: background only.
+
+#### Predicting links on Wikipedia
+
+Brochier and Béchet (Aix-Marseille), SIGIR 2021. https://arxiv.org/pdf/2105.11734
+Paper, in full. 16 minutes. Evidence: fair. 4,000 articles.
+
+- Linking every place where the words match finds all useful links, but only about one in five of them was a real one.
+- Use: links by hand, where a reader would want one. Three older guides link to the new one.
+
+#### FTC: what people are asking about the endorsement guides
+
+Federal Trade Commission, changed 2025-07-15.
+https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
+Guidance of the US regulator, in full. 60 minutes. Evidence: strong for the US, and it does not name pay per view.
+
+- A label in the description of a video is not enough. It belongs in the video.
+- "Ad" is clear. "Ambassador", "partner" and "gifted" alone are not.
+- A company stays responsible for what others do for it, and should check their posts.
+- Use: the part on paid posts in the new guide, and the label check in the brief builder.
+
+#### FTC: disclosures 101 for social media influencers
+
+Federal Trade Commission, November 2019. https://www.bulkorder.ftc.gov/system/files/publications/1001a-influencer-guide-508_0.pdf
+Brochure, in full. 3 minutes. Evidence: as above.
+
+- Avoid "sp", "spon" and "collab", and do not hide the label between hashtags.
+- Use: as above.
+
+#### Influencer self-disclosure on Instagram
+
+Bertaglia and others (Utrecht, Maastricht), July 2024. https://arxiv.org/pdf/2407.09202
+Paper, first half. 24 minutes. Evidence: fair. A million posts by 400 creators in four countries. Only posts with a label could
+be found, so hidden ads are missing.
+
+- 3.45 percent of the posts were marked as paid.
+- The app's own label was used in 31 percent of marked posts in Brazil and 3 percent in Germany.
+- Use: background for naming the exact words in a brief.
+
+#### Creative and technical constraints in an online community
+
+Seidel (Babson College) and Riedl (Northeastern), 2023. https://arxiv.org/pdf/2303.15163
+Paper, in full, without its tables. 26 minutes. Evidence: good size, 136,989 designs for T-shirts over ten years. It shows what
+goes together, and the names of the hypotheses are mixed up in places.
+
+- Contests with a theme got higher average scores and less spread in the votes than open contests.
+- Use: in the new guide, with its limits: one clear theme, and freedom in how to get there.
+
+#### Creativity on paid crowdsourcing platforms
+
+Oppenlaender and others (Oulu, Toronto, New York University), CHI 2020. https://arxiv.org/html/2001.06798v1
+Paper, in full. 47 minutes. Evidence: fair. A survey of 215 workers who chose to take part.
+
+- 89 percent would rather do creative work alone than with others.
+- Use: background for clippers. Not quoted.
+
+#### Drivers of engagement with sponsored videos
+
+Yang and Wang (Fudan, East China University of Science and Technology), July 2026. https://www.mdpi.com/0718-1876/21/7/212
+Paper, nearly all of the main text. 38 minutes. Evidence: fair. 457 fashion videos on one Chinese platform, one week in 2022.
+
+- Entertaining videos did best. Naming both good and bad sides went with more reaction.
+- How tightly the brand controlled the message made no clear difference, and neither did discounts.
+- Use: not quoted, because how control was measured could not be read.
+
+#### Comparing single-page, multipage and conversational forms
+
+Iftikhar and others (Ulster and hospitals), JMIR Human Factors, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8190652/
+Paper, in full. 38 minutes. Evidence: weak to fair. 20 hospital workers, 60 tests on a tablet.
+
+- One page was fastest, was rated best (76 against 67 and 57 of 100) and gave the fewest mistakes (21 against 35 and 83).
+- Use: the brief builder has all its fields on one page and no steps.
+
+#### Helping respondents provide good answers in web surveys
+
+Couper (Michigan) and Zhang (Fudan), 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC6003713/
+Paper, main text. 38 minutes. Evidence: good. Three studies with 2,410 to 5,809 people, about naming medicines.
+
+- In the first study 3 percent gave up with a plain text box, and 14 to 16 percent with long lists to choose from.
+- After a better design the difference was gone.
+- Use: plain text boxes in the brief builder, already filled in.
+
+#### Causal effects of brevity
+
+Gligorić, Anderson and West (EPFL, Toronto), 2019. https://arxiv.org/html/1909.02565.pdf
+Paper, first part. 24 minutes. Evidence: fair. 60 tweets, 27,000 votes on which version would be shared more, no real shares.
+
+- Cutting 10 to 20 percent of a text made it do best. Cutting more than 30 to 40 percent made it worse.
+- Use: cut each new text once before publishing.
+
+#### Controlling unwanted content on TikTok
+
+Vera and Ghosh (University of Washington), CHI 2025. https://arxiv.org/pdf/2504.13895
+Paper, in full. 27 minutes. Evidence: weak. 14 people told what they remember.
+
+- Several said that one search filled their feed for weeks.
+- Use: idea for a later reach guide on how searching steers a feed. Too small to state as a fact.
+
+#### Young news audiences
+
+Reuters Institute, Oxford, March 2026.
+https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-03/Young_people_and_the_news.pdf
+Report, first two fifths. 26 minutes. Evidence: good. Large surveys, 48 markets in 2025.
+
+- For 39 percent of people from 18 to 24 social media is the main source of news, against 21 percent in 2015.
+- Use: a good number for a later guide on why brands need short video.
+
 ## What changed and what we expect
 
+- 2026-12-25: new guide /guides/clipping-campaign-brief with a brief builder, linked from three older guides. Expected:
+  shown for searches about a clipping brief or template, from brands and creators who plan a campaign. At least two companies
+  with their own template are there already; neither had a tool to fill in on the page. Look at it from 2027-01-12. What
+  counts is bookings with web-clipping-campaign-brief.
 - 2026-12-24: new guide /guides/get-clients-from-instagram with a client planner, linked from two older guides. Expected:
   shown for longer questions from coaches and other people who sell their time. Look at it from 2027-01-11. What counts is
   bookings with web-get-clients-from-instagram.
