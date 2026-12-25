@@ -15,9 +15,9 @@ traffic, booking, client or money figures in here.
 
 | Part                       | Target   | Counted so far              |
 | -------------------------- | -------- | --------------------------- |
-| Aesthetics and page design | 15 hours | 832 minutes (13 h 52)       |
-| Copywriting and persuasion | 15 hours | 858 minutes (14 h 18)       |
-| SEO                        | 20 hours | 644 minutes, study-log.md   |
+| Aesthetics and page design | 15 hours | 921 minutes (15 h 21), done |
+| Copywriting and persuasion | 15 hours | 920 minutes (15 h 20), done |
+| SEO                        | 20 hours | 890 minutes, study-log.md   |
 
 ## Sources
 
@@ -964,12 +964,93 @@ randomised field test on a marketplace for freelancers, about 65,700 clients.
 - Use: five stars says little, because nearly everyone gets them. Ask clients a comparing question, such as how it went
   against what they expected, and quote that answer. That visitors trust it more is our inference.
 
+How the minutes of the 2026-12-25 run were counted: no cloud browser again, so no videos. Helper agents paged through the
+raw text by character position to the reference list and wrote the notes; the main session worked from those notes.
+Summaries added by the tool were ignored. Minutes are estimates, not counts: the low end of the helper's estimate of body
+words, without references, appendices and large tables, at 240 a minute, rounded down.
+
+### 2026-12-25, aesthetics: How quickly people judge the look of a page
+
+Jokinen, Silvennoinen and Kujala (Aalto, Jyväskylä), Interacting with Computers, accepted version, no reliable year on it.
+https://userinterfaces.aalto.fi/emotion/resources/iwc-accepted.pdf
+Read in full, 41 minutes. Evidence: weak. 40 volunteers comparing seven page designs with the same text, 525 choices each.
+Each link between speed and preference rests on seven points, without p values.
+
+- For "beautiful", "familiar" and "fascinating" the best liked pages were also chosen fastest (r -0.77, -0.71, -0.70).
+- "Cheap" and "old-fashioned" were judged just as fast (r -0.65 and -0.62). For "professional" and "clear" speed and
+  preference hardly went together (0.08 and 0.25).
+- People needed fewer looks as they got used to the pages: from 8.4 to 4.8 per pair.
+- Use: a cheap or dated impression lands as fast as a beautiful one, so check the first screen for that first. The authors
+  say their results are no design rules, and trust was not tested.
+
+### 2026-12-25, aesthetics: Predicting appeal from colour and texture
+
+Uribe, Alvarez and Menéndez, no journal or year on the copy, 2017 or later. https://core.ac.uk/download/148687905.pdf
+Read in full, 29 minutes. Evidence: weak. A computer model of existing ratings: 430 sites from Reinecke and Gajos, 42 other
+sites and 6 search engines. Several figures contradict each other, such as 110 or 120 raters.
+
+- Ten measures of light, colour and texture explained about 40 percent of the differences in appeal, on the pages the model
+  was built on. An older model with 17 measures explained 27 percent.
+- Colour that runs on calmly across the page, and how much the main colours differ, counted most. Many edges and lines
+  lowered the score. The authors also ask for medium complexity.
+- Use: a few calm areas of colour and few lines or boxes. It shares its main data with Reinecke, so it is not a separate
+  proof. Off-white and typefaces were not tested.
+
+### 2026-12-25, aesthetics: Eye tracking in a gallery on the phone
+
+Tupikovskaja-Omovie (Manchester Metropolitan University), ETRA conference, 2025.
+https://e-space.mmu.ac.uk/640139/1/3715669.3725874.pdf
+Read in full, figures not seen, 20 minutes. Evidence: very weak. 10 people aged 18 to 25 in a virtual world, no statistics,
+and one statement about how many saw everything contradicts another.
+
+- Five of the ten looked longer at the text label than at the artwork, and two never opened a label.
+- Works in the middle of the room were visited most, the one nearest the entrance and the last two least.
+- Use: no decision. It was not a web page.
+
+### 2026-12-25, copywriting: Booking messages, what people say and what they do
+
+Saccardo, Dai and others (Carnegie Mellon, UCLA), Nature Human Behaviour, 2024.
+https://www.nature.com/articles/s41562-023-01813-4.pdf
+Read in full with methods, 29 minutes. Evidence: strong for its setting. Three preregistered field trials, 314,824 patients
+analysed, real vaccinations within four weeks. Text messages from their own health system, not a homepage.
+
+- Any reminder added 1.13 percentage points to the 12.39 percent without one. The best added 1.93: wording that the dose is
+  already yours, plus a link straight to one place to book.
+- A link to one place beat a link to a general list by 0.51 points, only just significant (p .043). A doctor's
+  recommendation on top added nothing measurable (0.09, p .72).
+- Extra information and appeals to act consistently scored higher on persuasion and intention online. In the field none
+  of them changed anything (p .30 to .78).
+- 85 percent of experts and 93 percent of laypeople picked a combined offer as the winner. It did not beat the simple reminder.
+- Disagreement: it cites a study in which a reminder with a general link did nothing.
+- Use: the button goes straight to the calendar, not to a page with more choices. Never pick a version because people say it
+  convinces them. Only calls booked and held decide.
+
+### 2026-12-25, copywriting: Reputation inflation
+
+Filippas, Horton and Golden (Fordham, New York University, Collage.com), NBER working paper, 2019.
+https://www.nber.org/papers/w25857.pdf
+Main text read in full, 33 minutes; the appendices were read too and not counted. Evidence: good, not peer reviewed. About
+ten years of ratings on one large marketplace for freelance work. One author works at a company outside this field.
+
+- Contracts with five stars rose from 33 to 85 percent between 2007 and 2016, the average from 3.74 to 4.85.
+- Going by what clients wrote, more than half of that rise is inflation and not better work.
+- Of the clients who said in private that they would definitely not hire the person again, 28.4 percent still gave more than
+  four stars in public.
+- Disagreement: on sites that review products, averages are lower and sometimes fall.
+- Use: a second source against bare stars. Written words hold up better, though they drift too. Put a date next to a result,
+  so visitors see it is recent (our inference).
+
 ### Sources that share data
+
+The colour and texture model by Uribe uses the ratings of Reinecke and Gajos. Garg 2018 and Filippas 2019 both studied
+freelance marketplaces, perhaps the same one.
 
 Four of the copywriting papers above use the same Upworthy archive (2013 to 2015). Their agreement is not four
 independent proofs. Only the Washington Post tests and the separate experiments add new readers.
 
 ### To read in full (nothing counted yet)
+
+Both parts passed 15 hours on 2026-12-25, so this list is only for later.
 
 The reader refused addresses copied from this list, because only addresses returned by a search in the same run are
 allowed without approval. So search for the title first, then open the result:
@@ -991,16 +1072,14 @@ Then:
   "Need for Speed" by Gallino and others in Operations Research (look for a free copy)
 - Attention to digital museum homepages, eye tracking (the copy at nature.com does not open):
   https://pmc.ncbi.nlm.nih.gov/articles/PMC13385742/
-- Field tests of booking messages for vaccines, 314,824 patients:
-  https://www.nature.com/articles/s41562-023-01813-4.pdf (opens, not read yet)
-- Reputation inflation, ratings that rise over time: https://www.nber.org/papers/w25857.pdf (opens, not read yet)
 - Parallax scrolling, a test of the theory of interactive media effects (Penn State): the free copy did not open
 - Still without a good source: speed measured on real visitors, prices of coaching.
 
 ## What this means for the page
 
-Provisional until the 50 hours are done. None of these studies measured booked calls or people choosing a coach or
-agency, so each point is a starting position to check against our own bookings.
+Provisional until the 50 hours are done; aesthetics and copywriting are complete, SEO is still running. None of these
+studies measured booked calls or people choosing a coach or agency, so each point is a starting position to check
+against our own bookings.
 
 1. Familiar skeleton, distinctive type and colour: logo and menu on top, one clear headline, proof, offers, a booking
    button. (Tuch 2012, Figl 2025)
@@ -1019,7 +1098,7 @@ agency, so each point is a starting position to check against our own bookings.
 6. Proof is a result people can check, not a praise quote or a bare count: who, what changed, over which period, then a
    short story. The facts convince, the story makes it human. (Beshears 2013, Shen 2026, Nowak 2014, Clark 2019, Figl
    2025, Ecker 2020; the exact form is our inference) No bare five stars: nearly everyone gets them. Quote how it went
-   against what the client expected. (Garg 2018; the second half is our inference)
+   against what the client expected, with a date. (Garg 2018, Filippas 2019; the second half is our inference)
 7. Result numbers exact or as a real range, without vague hedging words. (Van der Bles 2020)
 8. Cut pointless work from booking, starting with the first step, and keep only the few questions that prepare the call.
    Each extra field costs bookings, but those who answer may be more serious. Judge it by calls that take place. (Luo
@@ -1028,17 +1107,20 @@ agency, so each point is a starting position to check against our own bookings.
 10. Body text comfortably large, left aligned, one column of about 55 to 70 characters a line, with clear headers. Serif
     or sans is a design choice, and so is the amount of white space. (Scaltritti 2019, Vecino 2022, Hou 2022, Dyson 2004;
     Bradshaw 2002, weak)
-11. Order and a flawless finish before more colour or effects: no typing errors, no broken links, no pop-ups. No steady
+11. Order and a flawless finish before more colour or effects: no typing errors, no broken links, no pop-ups. A cheap or
+    dated look is judged as fast as a beautiful one. (Jokinen, weak) No steady
     movement beside text or the booking button, no parallax, no loading screen, and respect the "reduce motion" setting.
     (Denison-Day 2023, Fogg 2001; Pasqualotti 2014, Sulikowski 2022, Uitdenbogerd 2022 and Mahardika 2018, all weak)
 12. Expect small gains from any wording or design trick, and do not trust our own taste between two headlines. (O'Keefe
-    2021, Shulman 2024, Gligorić 2023)
+    2021, Shulman 2024, Gligorić 2023) What people call convincing did not predict what they did, for experts either. Decide
+    on calls booked and held. (Saccardo 2024)
 13. No price endings such as 97 or 99. Plain round prices are remembered far better, and people are as willing to
     buy. (Escher 2026, imagined purchases; Fenneman 2022, tiny amounts)
 14. Large tap targets on phones for the booking button, menu and form. (Antoun 2020, older adults)
 15. Keep the gold accent for the one thing to notice, normally the booking button. (Sulikowski 2022, weak)
 16. The booking button repeats the key words of the headline, exactly. (Kutzner 2024, one field test) Booking stays on our
-    own named address, never a shortened link, and says who the call is with. (Oakley 2026, intention only)
+    own named address, never a shortened link, and says who the call is with. (Oakley 2026, intention only) It leads straight
+    to the calendar, not to a page with more choices. (Saccardo 2024, text messages, small gain)
 17. Real contact details in plain sight: address, email and phone where we have them, and a quick reply. (Fogg 2001, old,
     opinions only)
 18. Showing a price is worth a test for small business buyers, even when it is not the lowest. Say what is included, never
