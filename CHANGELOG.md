@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-25
 
+- Add a clipping brief guide with a brief builder · Requested by: owner · Made by: Claude Code session …xtkhi1 · 078c42e
 - Homepage research 2026-12-25: 151 minutes, design and copy complete · Requested by: owner · Made by: Claude Code session …u7d47h · fc4011d
 
 ## 2026-12-24

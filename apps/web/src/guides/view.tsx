@@ -4,6 +4,7 @@ import { Fragment, type ReactNode } from 'react'
 import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
 import { BioBuilder } from './bio-builder'
+import { BriefBuilder } from './brief-builder'
 import { Calculator } from './calculator'
 import { ClientPlanner } from './client-planner'
 import { FollowerCalculator } from './follower-calculator'
@@ -94,6 +95,7 @@ function BlockView({ block }: { block: Block }) {
   if ('followers' in block) return <FollowerCalculator />
   if ('bio' in block) return <BioBuilder />
   if ('clients' in block) return <ClientPlanner />
+  if ('brief' in block) return <BriefBuilder />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>
