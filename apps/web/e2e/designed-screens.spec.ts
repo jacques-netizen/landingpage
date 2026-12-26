@@ -35,7 +35,7 @@ for (const width of WIDTHS) {
       ['Jake & Logan Paul', 'jake-logan-paul'],
     ] as const) {
       test(`brand site with the ${tab} case study matches the locked design`, async ({ page }) => {
-        await page.goto('/brands')
+        await page.goto('/design-states/brands')
         await page.waitForLoadState('networkidle') // a click before hydration is lost
         await page.getByText(tab, { exact: true }).first().click()
         await settle(page)

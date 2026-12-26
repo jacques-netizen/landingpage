@@ -3,6 +3,7 @@ import { Footer, PublicNav } from '@mde/ui'
 import { Fragment, type ReactNode } from 'react'
 import { footerColumns } from '@/components/public-page'
 import { articleAt, articlePath, type Article, type Block, type Cta } from '.'
+import { anchor } from './anchor'
 import { BioBuilder } from './bio-builder'
 import { BriefBuilder } from './brief-builder'
 import { Calculator } from './calculator'
@@ -62,12 +63,6 @@ export function rich(text: string): ReactNode {
     return <Fragment key={i}>{part}</Fragment>
   })
 }
-
-const anchor = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '')
 
 function BlockView({ block }: { block: Block }) {
   if ('h' in block) return <h2 id={anchor(block.h)}>{block.h}</h2>

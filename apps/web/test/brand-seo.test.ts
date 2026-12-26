@@ -1,8 +1,10 @@
+import { readFileSync } from 'node:fs'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import robots from '../src/app/robots'
 import sitemap from '../src/app/sitemap'
 import { BRAND_PAGES, brandJsonLd, brandMetadata } from '../src/lib/brand-seo'
 import { ARTICLES, articleAt, articlePath, type Block } from '../src/guides'
+import { anchor } from '../src/guides/anchor'
 import { BIO_LIMIT, checkBio } from '../src/guides/bio-check'
 import { briefMoney, checkBrief, EXAMPLE } from '../src/guides/brief-check'
 import { checkReel } from '../src/guides/check-reel'
@@ -53,6 +55,19 @@ describe('what search engines read about the brand site', () => {
     const linked = new Set(ARTICLES.flatMap((a) => a.next))
     for (const a of ARTICLES)
       expect(linked.has(articlePath(a)) || ['For clippers', 'What we do'].includes(a.topic), a.slug).toBe(true)
+  })
+
+  it('keeps the home page honest: working links, tagged bookings and nothing the owner ruled out', () => {
+    const home = readFileSync(new URL('../src/app/brands/home.tsx', import.meta.url), 'utf8')
+    expect(home).not.toMatch(/[\u2013\u2014]|Nintendo|Jake|Logan/)
+    expect(home).toContain("bookUrl('home')")
+    for (const [, path] of home.matchAll(/['"(](\/(?:guides|results)\/[a-z-]+)/g))
+      expect(articleAt(path!), path).toBeDefined()
+    const anchors = articleAt('/services')!.blocks.flatMap((b) => ('h' in b ? [anchor(b.h)] : []))
+    const linked = [...home.matchAll(/^ {8}'([a-z]+(?:-[a-z]+)+)',$/gm)].map((m) => m[1]!)
+    expect(linked).toHaveLength(6)
+    for (const id of linked) expect(anchors).toContain(id)
+    for (const id of ['case-studies', 'pricing']) expect(home).toContain(`id="${id}"`)
   })
 
   it('states the reel numbers the chart shows', () => {

@@ -14,9 +14,9 @@ export function brandOrigin(): string | null {
 export const BRAND_PAGES: { path: string; title: string; description: string; updated?: string }[] = [
   {
     path: '/',
-    title: "Clipping Agency for Brands and Artists | Maison d'Élites",
+    title: "Personal Branding and Clipping Agency | Maison d'Élites",
     description:
-      'Maison d’Élites runs clipping campaigns for brands, artists and labels. Clippers post your best moments on TikTok, Reels and Shorts. Pay for counted views.',
+      'Get seen by the people you want to reach. Personal branding coaching, done-for-you short videos and clipping campaigns for founders, brands and artists.',
   },
   {
     path: '/for-clients',
@@ -118,7 +118,7 @@ export function brandJsonLd(contactEmail: string) {
         '@type': 'Service',
         name: 'Clipping campaigns',
         serviceType: 'Clipping agency',
-        url: `${origin}/`,
+        url: `${origin}/services`,
         provider: { '@id': org },
         description:
           'A network of clippers turns a brand’s or artist’s content into short videos on TikTok, Instagram Reels and YouTube Shorts, billed on views that pass review.',

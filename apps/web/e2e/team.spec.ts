@@ -59,6 +59,6 @@ test('staff upload a large video for the brand site, and it plays in pieces like
   await page.getByLabel('Walmart: case study video link').fill(url)
   await page.getByRole('button', { name: 'Save brand site' }).click()
   await expect(page.getByText('Saved. The brand site shows the new videos now.')).toBeVisible()
-  await page.goto('/brands')
+  await page.goto('/design-states/brands')
   await expect(page.locator(`video[src="${url}"]`).first()).toBeAttached()
 })

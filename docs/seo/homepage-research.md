@@ -13,11 +13,11 @@ traffic, booking, client or money figures in here.
   organisations. Never vendors, agencies, tool sellers or influencers.
 - SEO minutes in `study-log.md` count towards the SEO part.
 
-| Part                       | Target   | Counted so far              |
-| -------------------------- | -------- | --------------------------- |
-| Aesthetics and page design | 15 hours | 921 minutes (15 h 21), done |
-| Copywriting and persuasion | 15 hours | 920 minutes (15 h 20), done |
-| SEO                        | 20 hours | 890 minutes, study-log.md   |
+| Part                       | Target   | Counted so far                              |
+| -------------------------- | -------- | ------------------------------------------- |
+| Aesthetics and page design | 15 hours | 921 minutes (15 h 21), done                 |
+| Copywriting and persuasion | 15 hours | 920 minutes (15 h 20), done                 |
+| SEO                        | 20 hours | 1,235 minutes (20 h 35), done, study-log.md |
 
 ## Sources
 
@@ -617,8 +617,7 @@ apps, opinions only.
 
 ### 2026-12-23, aesthetics: Loading animation and the feeling of waiting
 
-Wang, Si, Ali and Feng (Southwest Jiaotong and others), Journal of Theoretical and Applied Electronic Commerce Research,
-2025. https://www.mdpi.com/0718-1876/20/4/306
+Wang, Si, Ali and Feng (Southwest Jiaotong and others), Journal of Theoretical and Applied Electronic Commerce Research, 2025. https://www.mdpi.com/0718-1876/20/4/306
 Body read in full, 39 minutes. Evidence: fair, for a case we should never have. 1,409 Americans in four studies, always a
 wait of 15 seconds on a computer.
 
@@ -1077,7 +1076,7 @@ Then:
 
 ## What this means for the page
 
-Provisional until the 50 hours are done; aesthetics and copywriting are complete, SEO is still running. None of these
+The 50 hours were complete on 2026-12-25 (51 h 16) and the home page was rebuilt from this list on 2026-12-26. None of these
 studies measured booked calls or people choosing a coach or agency, so each point is a starting position to check
 against our own bookings.
 
@@ -1135,3 +1134,19 @@ against our own bookings.
     screen appears at once: the first seconds of delay seem to cost most. (Galletta 2004, old, students)
 23. Say near the top how long we have done this and for whom. In choosing a professional, experience and specialism counted
     more than a personal story, a training institution or a face. (Jørgensen 2022, therapists, invented profiles)
+
+## What the home page does with it (2026-12-26)
+
+Code: `apps/web/src/app/brands/home.tsx`. The page before it comes back with `BRAND_HOME=classic`.
+
+- One plain headline, and the booking button repeats its words. It opens the calendar directly. (3, 8, 16)
+- First screen: headline, two sentences, one button, one real picture of the founder with a client, with the client's
+  result under it and his own words on video. (1, 2, 5, 19)
+- All six offers in plain sight, split into "with you" and "for you". (9)
+- Results as who, what changed and over which period, each with its own story behind it. No praise quotes, no stars. (6, 7)
+- One piece of advice from our own reels, with the numbers. (20)
+- Nothing moves by itself, no pop-up, no countdown, and the video loads only after a click. (11, 21, 22)
+- Not done yet: how long we have done this (23), and a price for coaching (18, the owner decides).
+
+Look at it from 2027-01-16. What counts is bookings with `web-home`, then clicks on the button, then visits. Change one
+thing at a time.

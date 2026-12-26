@@ -9,6 +9,10 @@ Who made it: "Claude Code session …xxxxxx" is the Claude Code session that wro
 link is in the commit's Claude-Session trailer); a GitHub name is a person committing directly. Who
 asked: the commit's Requested-by trailer, "not recorded" for changes made before 2026-11-09.
 
+## 2026-12-26
+
+- Rebuild the maisondelites.com home page from 50 hours of research · Requested by: owner · Made by: Claude Code · 1db5a9a
+
 ## 2026-12-25
 
 - Add a clipping brief guide with a brief builder · Requested by: owner · Made by: Claude Code session …xtkhi1 · 078c42e

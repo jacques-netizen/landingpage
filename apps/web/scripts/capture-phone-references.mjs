@@ -34,7 +34,7 @@ for (const [tab, slug] of [
   ['Kojo Blak', 'kojo-blak'],
   ['Jake & Logan Paul', 'jake-logan-paul'],
 ]) {
-  await shot('/brands', `platform-brands-${slug}`, tab)
+  await shot('/design-states/brands', `platform-brands-${slug}`, tab)
 }
 // The campaigns screen and the wallet are captured from the product at every width: on 2026-10-07 the
 // owner asked in writing for the creator app's one menu on both and the wallet inside the campaigns
