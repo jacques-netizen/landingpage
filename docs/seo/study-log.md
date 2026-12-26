@@ -35,7 +35,8 @@ how often Google shows the page. Fix the weakest step first:
 Change one thing at a time per page and write down what was expected. Give it at least two weeks, and never
 call a result from a handful of visitors proof.
 
-The home page has its own research rule, see homepage-research.md. Do not touch it.
+The home page was rebuilt on 2026-12-26 after its 50 hours of research, see homepage-research.md. Leave it alone until
+2027-01-16, so there is something to measure. Broken links and wrong facts are fixed straight away.
 
 ## The goal and how we get there
 
@@ -805,6 +806,10 @@ Report, first two fifths. 26 minutes. Evidence: good. Large surveys, 48 markets 
 - Use: a good number for a later guide on why brands need short video.
 
 ## What changed and what we expect
+
+- 2026-12-26: home page rebuilt from the 50 hours of research. It now covers all six offers and links to services, results,
+  guides and tools. Expected: shown for searches about personal branding and clipping help as well as our name. What counts is
+  bookings with web-home. Look at it from 2027-01-16.
 
 - 2026-12-25: new guide /guides/clipping-campaign-brief with a brief builder, linked from three older guides. Expected:
   shown for searches about a clipping brief or template, from brands and creators who plan a campaign. At least two companies
