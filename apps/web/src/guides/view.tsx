@@ -10,6 +10,7 @@ import { Calculator } from './calculator'
 import { ClientPlanner } from './client-planner'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
+import { HookBuilder } from './hook-builder'
 import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
 import { Video } from './video'
@@ -91,6 +92,7 @@ function BlockView({ block }: { block: Block }) {
   if ('bio' in block) return <BioBuilder />
   if ('clients' in block) return <ClientPlanner />
   if ('brief' in block) return <BriefBuilder />
+  if ('hooks' in block) return <HookBuilder />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

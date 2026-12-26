@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder. Next: likes to views checker, hook examples that can be filtered, a yearly report on real reel numbers with the full table.
+   builder, hook builder. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -805,8 +805,213 @@ Report, first two fifths. 26 minutes. Evidence: good. Large surveys, 48 markets 
 - For 39 percent of people from 18 to 24 social media is the main source of news, against 21 percent in 2015.
 - Use: a good number for a later guide on why brands need short video.
 
+### 2026-12-26
+
+401 minutes counted, 23 sources: 152 minutes on search (13 sources) and 249 on openings, curiosity and how short videos are
+watched (10 sources).
+
+How it was counted: no cloud browser again, so no videos. Helper agents read the raw text and wrote the notes; the main session
+worked from those notes. Minutes are the agents' low estimates of the words of main text that arrived word for word, at 240
+words a minute, rounded down for each source. Parts that came back as a summary were not counted.
+
+Opened again and not counted: "When curiosity gaps backfire" (Cornell, already in homepage-research.md), used in the new guide.
+Read and not counted: "Decoding the Hook", https://arxiv.org/html/2602.22299v1 (three of four authors work at Meta, which sells
+ads). Could not be read: https://www.science.org/doi/10.1126/sciadv.adn2555, https://www.nature.com/articles/s41598-026-77133-0_reference.pdf,
+the text of Google's post on crawling of December 2024, and the transcript of Search Off the Record 108
+(https://goo.gle/sotr108-transcript, asked for an approval nobody could give). Still to read.
+
+#### Investigating click behaviors on result pages with an AI Overview
+
+Chapekis and others (Pew Research Center), IC2S2, July 2026. https://arxiv.org/pdf/2608.04831v1
+Paper (long abstract), in full. 5 minutes. Evidence: good. Real browsing of 900 US adults in March 2025, 91,121 searches. It shows
+what goes together, and the pages were looked up again in April.
+
+- People clicked a normal result on 8 percent of pages with an AI answer and on 15 percent of pages without one.
+- They clicked a source inside the AI answer on 1 percent of those pages.
+- Use: being named in an AI answer is no plan for visitors. Every guide needs something to use on the page itself.
+
+#### Generative AI search boosts perceived result quality
+
+Aubin Le Quéré (Illinois) and others (Cornell Tech), December 2026. https://arxiv.org/html/2612.08402v1
+Paper, main text. 18 minutes. Evidence: fair. 361,444 searches with 115 local questions, and 1,971 people who said what they would
+click. No real clicks. Preprint.
+
+- An AI answer showed for 90.7 percent of these questions, up from 67.3 percent earlier in 2025.
+- People rated the same information better when it came as an AI answer, and 33 to 36 percent wanted to click on, against 62 to
+  68 percent with normal results.
+- Use: same as above.
+
+#### How generative AI disrupts search
+
+Grossman and others (New Jersey Institute of Technology, Indiana, Nanyang), SIGIR 2026. https://arxiv.org/pdf/2604.27790v1
+Paper, in full. 22 minutes. Evidence: good description, 11,500 searches on two days in December 2025, one place.
+
+- "Explain this to me" questions got an AI answer 94.6 percent of the time, and shopping searches 17.4 percent.
+- Only about 18 percent of the sources were in both the AI answer and the normal results.
+- The same search twice gave clearly different sources. Small changes in the words changed them more.
+- Sites that block Google-Extended were used less.
+- Use: robots.txt stays open. Never report one look at an AI answer.
+
+#### Free to leave, choosing to stay
+
+Liu (Washington University in St. Louis), December 2026. https://arxiv.org/pdf/2611.37645v2
+Paper, in full. 18 minutes. Evidence: fair. 129,057 searches, eleven weeks, leaving is guessed from missing links. It uses data
+bought from companies that sell search data.
+
+- Since 31 August 2026 a site can leave Google's AI features in Search Console. More than 99.5 percent of the sites that block AI
+  crawlers were still linked a week later.
+- Use: leave that setting alone.
+
+#### The impact of AI search on the online content ecosystem
+
+Zhang, Cui (Emory) and Zhang (Washington University in St. Louis), 2026. https://arxiv.org/pdf/2605.16428
+Paper, main text. 27 minutes. Evidence: fair. 105,012 Reddit groups, compared with groups Google leaves out. Not about websites, and
+some checks before the change are not clean.
+
+- Reddit groups got about 12 percent more comments after AI Overviews. The gain was 2.3 times larger for topics where experience
+  counts than for topics with one plain answer.
+- With the chat version of AI search most of that extra gain was gone.
+- Use: lead with what we lived through and measured, and not with definitions.
+
+#### Can AI labels replace user clicks for learning to rank?
+
+Yu and others (Chinese Academy of Sciences, Baidu), CIKM 2026. https://arxiv.org/html/2511.06635v2
+Paper, in full. 18 minutes. Evidence: fair. Two Chinese search data sets. Three authors work at a search engine.
+
+- Rankers taught by clicks did better on common searches. Rankers taught by an AI's reading did as well or better overall.
+- Use: background only. It fits the plan of answering rare, exact questions.
+
+#### On search engine evaluation metrics
+
+Sirotkin (Düsseldorf), dissertation, 2012. https://arxiv.org/pdf/1302.2318
+Dissertation, chapters 1 to 3 and most of 4. 29 minutes. Evidence: a review of older work, figures from 2009 and 2010.
+
+- Several well-known measures of search quality hardly matched how well people did their task.
+- Decide what you want to know before you choose the number.
+- Use: bookings stay the number that decides.
+
+#### Google documentation, five pages
+
+Google's own rules, with an interest in what it says about ranking. 15 minutes for all, each read in full.
+
+- Ask Google to recrawl, updated 2025-12-10. https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+  Crawling takes from days to weeks, and asking again does not make it faster.
+- Core Web Vitals, updated 2025-12-10. https://developers.google.com/search/docs/appearance/core-web-vitals
+  Main content within 2.5 seconds, reaction under 200 milliseconds, layout shift under 0.1.
+- Crawling and indexing questions, updated 2026-12-07. https://developers.google.com/search/help/crawling-index-faq
+  The most common reason a site is not in Google is that it is too new.
+- About crawling, updated 2026-03-03. https://developers.google.com/crawling/docs/about-crawling
+  Google slows down when a site slows down or returns errors.
+- Crawling errors, updated 2026-12-07.
+  https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors
+  A missing page must answer with 404 and not with a normal page.
+- Use: do not ask for a new crawl again and again. Check that an unknown guide address gives a 404.
+
+#### Engagement with TikTok's recommendations
+
+Zannettou (Delft) and others (Max Planck, Georgetown, Washington), CHI 2024. https://arxiv.org/pdf/2301.04945
+Paper, main text. 41 minutes. Evidence: good. 347 people gave their own data, 9.2 million views, 2020 to 2022. Not a random group,
+and watch time was worked out from times in the data.
+
+- 24 percent of the views stopped before a fifth of the video, 40 percent before half, and 45 percent reached the end.
+- Only about 10 percent of the views were of people they followed.
+- Use: in the new guide.
+
+#### Short-form video viewing behavior
+
+Vu and others (Hanoi, Tohoku), March 2026. https://arxiv.org/pdf/2603.22663
+Paper, in full. 13 minutes. Evidence: weak to fair. 50 people from 18 to 30, 100 YouTube Shorts in a copy of the app. Preprint.
+
+- About 70 percent of the views stopped before a fifth of the video.
+- Use: in the new guide, next to the larger study.
+
+#### TikTok and the art of personalization
+
+Vombatkere (Boston) and others (Max Planck, Delft, Washington), WWW 2024. https://arxiv.org/pdf/2403.12410
+Paper, main text. 26 minutes. Evidence: fair. Same people as in the study above, so not a second proof.
+
+- TikTok used what it knew of someone for 30 to 50 percent of the first 1,000 videos. The rest was trying things out.
+- Liking and following shaped the feed most.
+- Use: idea for a later reach guide.
+
+#### Engagement prediction of short videos
+
+Li (Chinese University of Hong Kong) and others (Snap), 2024. https://arxiv.org/html/2410.00289v1
+Paper, main text. 19 minutes. Evidence: fair. 90,000 Snapchat videos with 2,000 views or more. Most authors work at Snap, and two
+tables do not agree.
+
+- Videos were either left quickly or watched long, with little between.
+- Picture quality told little about how long people watched.
+- Use: background only.
+
+#### Do text-based hooks predict engagement?
+
+Xu (Southeast University, Nanjing) and Wang (Rotterdam), August 2026.
+https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1863794/pdf
+Paper, in full. 33 minutes. Evidence: fair, and honest about finding little. 3,392 Chinese videos with speech. No numbers on views.
+
+- 24 features of the words could not predict likes, shares or comments of videos the model had not seen.
+- Titles that stick to one subject went with more likes and comments.
+- Use: in the new guide, as the reason not to promise anything about a hook.
+
+#### Rhetorical moves in product review videos
+
+Gong and others (Xi'an), August 2026. https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1876890/xml
+Paper, in full. 20 minutes. Evidence: weak. 54 long phone reviews by six creators.
+
+- More time on tests and numbers went with less reaction. More honest criticism went with more.
+- How long the opening was made no clear difference.
+- Use: background only.
+
+#### Temporal trends in engagement with e-learning
+
+Freesmeyer and others (Jena), July 2026. https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1879790/xml
+Paper, in full. 10 minutes. Evidence: weak for us. One course for medical students.
+
+- On average 27 percent of the video was watched, with a drop in the first seconds.
+- Use: background only.
+
+#### Did clickbait crack the code on virality?
+
+Mukherjee (Bangalore), Dutta (Delhi) and De Bruyn (ESSEC), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8799425/
+Paper, main text. 27 minutes. Evidence: fair to good. 19,386 articles posted by 27 publishers on Twitter, and a test with 150 people.
+Clicks were not measured.
+
+- Headlines that hold back information were shared and liked less, also when similar ones were compared.
+- People felt tricked, thought less of the sender and shared less.
+- Use: in the new guide.
+
+#### When does a recommendation spark curiosity?
+
+Li (Georgia Tech) and Tuzhilin (New York University), November 2026. https://arxiv.org/pdf/2611.14938v1
+Paper, main text. 22 minutes. Evidence: good size, a test with 516,201 users of a video platform in Asia. Preprint.
+
+- Curiosity was highest when something was partly known and partly new, and low with no link to what people know.
+- Use: supports the advice to name the subject and keep only the answer open. Not quoted.
+
+#### Knowledge gap illustrations spark curiosity
+
+Frede and others (Halle, Giessen, Princeton), May 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC13155094/
+Paper, in full. 20 minutes. Evidence: fair. Two experiments planned in advance, 235 and 229 people, one subject. People who read
+everything or nothing were left out.
+
+- People shown that they knew a third of a chapter chose to read it more often. Those shown that they knew all of it, less often.
+- Use: in the new guide.
+
+#### Clickbait in Spanish news
+
+Mordecki, Moncecchi and Couto (Uruguay), 2025. https://arxiv.org/pdf/2507.09777
+Paper, in full. 18 minutes. Evidence: fair. 3,500 posts of 18 news sites, labelled by three people.
+
+- It calls a line clickbait when it leaves out a piece of information on purpose. A line that answers its own question is not.
+- Use: the hook builder names words that promise something without saying what.
+
 ## What changed and what we expect
 
+- 2026-12-26: new guide /guides/instagram-reel-hooks with a hook builder, linked from four older guides. Expected: shown for longer
+  questions about hooks for reels. Companies that sell tools hold the first page with long lists of hooks; the ones we saw in a
+  search had lists, and we have our own numbers and the studies. Look at it from 2027-01-13. What counts is bookings with
+  web-instagram-reel-hooks.
 - 2026-12-26: home page rebuilt from the 50 hours of research. It now covers all six offers and links to services, results,
   guides and tools. Expected: shown for searches about personal branding and clipping help as well as our name. What counts is
   bookings with web-home. Look at it from 2027-01-16.

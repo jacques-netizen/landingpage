@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-26
 
+- Add a reel hooks guide with a hook builder · Requested by: owner · Made by: Claude Code session …bfmMDA · 909fb27
 - Rebuild the maisondelites.com home page from 50 hours of research · Requested by: owner · Made by: Claude Code · 1db5a9a
 
 ## 2026-12-25

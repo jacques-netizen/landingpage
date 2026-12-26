@@ -10,6 +10,7 @@ import { briefMoney, checkBrief, EXAMPLE } from '../src/guides/brief-check'
 import { checkReel } from '../src/guides/check-reel'
 import { clientMath } from '../src/guides/client-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
+import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
 
@@ -170,6 +171,30 @@ describe('what search engines read about the brand site', () => {
     expect(none.brief).toBe('')
     expect(none.readings.filter((r) => r.text.startsWith('Missing'))).toHaveLength(3)
     expect(text(none, 'The money')).toMatch(/^Fill in/)
+  })
+
+  it('writes opening lines from four facts and reads the line someone already has', () => {
+    const text = (own: string, label: string) => checkHook(own).find((x) => x.label === label)?.text
+    expect(WORDS_IN_THREE_SECONDS).toBe(Math.ceil((150 / 60) * 3))
+    const lines = hookLines(HOOK_EXAMPLE).map((l) => l.line)
+    expect(lines).toHaveLength(6)
+    expect(lines[0]).toBe('Your baby wakes up at 4 in the morning. Here is the first thing I would change.')
+    expect(hookLines({ ...HOOK_EXAMPLE, problem: ' You wait too long?! ' })[0]!.line).toMatch(
+      /^You wait too long\. Here/,
+    )
+    expect(hookLines({ who: '', problem: ' ', usual: '', proof: '.', own: '' })).toEqual([])
+    expect(checkHook('  ')).toEqual([])
+    expect(text(HOOK_EXAMPLE.own, 'Length')).toMatch(
+      /^13 words, about 5 seconds.*“Hi guys, welcome back, today I want to”/,
+    )
+    expect(text(HOOK_EXAMPLE.own, 'The start')).toMatch(/greeting/)
+    expect(text(HOOK_EXAMPLE.own, 'Words to replace')).toMatch(/^secret\./)
+    expect(text("You won't believe this game-changer", 'Words to replace')).toMatch(
+      /^game changer, you won’t believe\./,
+    )
+    expect(text('Stop', 'Length')).toMatch(/^1 word, about 1 second at/)
+    expect(text('I sold this cake for $40 and lost money on it', 'The start')).toMatch(/without a greeting/)
+    expect(text('Hidden costs of a cheap cake', 'The start')).toMatch(/without a greeting/)
   })
 
   it('claims no address when the brand site has no domain', () => {

@@ -413,7 +413,7 @@ export const BRANDING: Article[] = [
       },
       { h: 'Start with their problem and show your face' },
       {
-        p: '**Say the problem before you say your name.** Researchers at the University of Michigan studied 1,620 YouTube videos by 33 well-known creators. When a brand name came up in the first 30 seconds, the comments tended to be less positive. This was mostly seen with electronics and video games, and it does not prove that the name was the cause. It is still a good reason to open with the viewer and not with yourself.',
+        p: '**Say the problem before you say your name.** Researchers at the University of Michigan studied 1,620 YouTube videos by 33 well-known creators. When a brand name came up in the first 30 seconds, the comments tended to be less positive. This was mostly seen with electronics and video games, and it does not prove that the name was the cause. It is still a good reason to open with the viewer and not with yourself. You can [write that first line here](/guides/instagram-reel-hooks).',
       },
       {
         p: '**Let people see who they will talk to.** In an experiment, 769 people read about a short product video and saw a picture of the presenter. They gave a person 4.6 out of 7 for trust and a computer-made presenter 3.8. Nobody bought anything in this test, so read it as a hint. For someone who sells their own time it makes sense, because the client will meet you anyway.',
