@@ -15,6 +15,7 @@ export type Block =
   | { bio: true }
   | { clients: true }
   | { brief: true }
+  | { hooks: true }
 
 export type Topic =
   'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results' | 'What we do'

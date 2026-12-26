@@ -23,7 +23,7 @@ export const REACH: Article[] = [
       { h: 'How to read the result' },
       {
         ul: [
-          '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point.',
+          '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point. Our [hook builder](/guides/instagram-reel-hooks) gives you six new first lines.',
           '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line.',
           '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are, in the video and in [your bio](/guides/instagram-bio).',
           '**Many views and many shares:** make a new version this week.',
@@ -261,6 +261,197 @@ export const REACH: Article[] = [
     cta: 'branding',
   },
   {
+    slug: 'instagram-reel-hooks',
+    topic: 'Reach on Instagram',
+    title: 'Reel hooks: examples, and how to write your own',
+    metaTitle: 'Instagram Reel Hooks: Examples and a Free Hook Builder',
+    description:
+      'Fill in four facts and get six opening lines for your reel. With weak hooks rewritten, real numbers from our own reels and what research says about openings.',
+    answer:
+      'A hook is the first thing people hear and see in a video. A good one makes clear in about three seconds who the video is for and what they will find out. Say the problem, leave one thing open, and answer it in the video. Skip the greeting.',
+    published: '2026-12-26',
+    updated: '2026-12-26',
+    blocks: [
+      { hooks: true },
+      { h: 'Why the first line decides so much' },
+      {
+        p: 'On our founder’s account, more than half of the viewers skip a normal reel in the first seconds. On the reels that broke out, it was between 25 and 30 percent.',
+      },
+      {
+        p: 'Here is what that does. Say 1,000 people see your reel. If half of them skip, 500 are left to hear your point. If a quarter skip, 750 are left. The video after the opening is the same, and half as many people more get to see it.',
+      },
+      {
+        p: 'Other people measured the same thing. Researchers looked at 9.2 million video views from 347 TikTok users who shared their own data. Of all views, 24 percent stopped before a fifth of the video had played, and 45 percent reached the end. In a smaller test with 50 people and 100 YouTube Shorts, about 70 percent of the views stopped before a fifth.',
+      },
+      { h: 'Six kinds of hooks' },
+      {
+        table: {
+          caption: 'When to use each kind of opening',
+          head: ['Kind', 'Good for', 'What goes wrong'],
+          rows: [
+            [
+              'Name the problem',
+              'Nearly every topic. Start here',
+              'The problem is too general, such as “sleep is hard”',
+            ],
+            [
+              'Ask what they do now',
+              'Things people do every day without thinking',
+              'A question everyone answers with no. Then they scroll on',
+            ],
+            [
+              'Start with the mistake',
+              'Topics where most advice is the same',
+              'You call people stupid, or you never say what to do instead',
+            ],
+            ['Show a test', 'Things you can film, with a result', 'You did not really do the test'],
+            [
+              'Say who it is for',
+              'A small group that is rarely spoken to',
+              'The group is everyone, so nobody feels meant',
+            ],
+            [
+              'Start with your work',
+              'Advice that people have to trust',
+              'It turns into a list of titles, and the viewer is not in it',
+            ],
+          ],
+        },
+      },
+      { h: 'Weak hooks, rewritten' },
+      {
+        p: 'These examples are made up. In each one, the second line says something the first line only promised.',
+      },
+      {
+        table: {
+          caption: 'The same video with a better first line',
+          head: ['Who', 'Weak', 'Better'],
+          rows: [
+            [
+              'A bakery owner',
+              'Hi everyone, today I want to talk about pricing',
+              'I sold this cake for $40 and lost money on it',
+            ],
+            [
+              'A personal trainer',
+              'This one tip will change your life',
+              'Your knees hurt on the stairs. Try this for ten seconds',
+            ],
+            [
+              'A designer',
+              'Three secrets of good menus',
+              'People read this corner of a menu first, and yours is empty',
+            ],
+            ['A singer', 'My new song is out now, link in bio', 'I wrote this line the night my father called me back'],
+            [
+              'A software founder',
+              'We are excited to launch our new app',
+              'You type the same address 20 times a week. Watch this',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'Three things changed. The greetings and announcements are gone. There is something you can picture: a cake, a staircase, a corner of a page. And one question stays open, so there is a reason to keep watching.',
+      },
+      { h: 'How much should you leave open?' },
+      {
+        p: 'You often hear that a hook must hide something. Research gives a more careful answer: leave one thing open, and make the rest clear.',
+      },
+      {
+        ul: [
+          '**Too vague does not work, and too complete does not either.** Researchers at Cornell went through 8,977 headline tests from one news site. When all the headlines in a test were vague, a more specific one got more clicks. When they were already very specific, saying even more got fewer.',
+          '**People want the missing piece when they already know a part.** In two experiments with 235 and 229 people, readers saw how much they already knew about a chapter. Those who knew about a third chose to read it more often than people who were shown nothing. Those who knew all of it chose it less often.',
+          '**Hiding too much can cost you shares.** In a study of 19,386 articles that news sites posted on Twitter, headlines that held back information to get a click were shared and liked less, also when similar ones were compared.',
+        ],
+      },
+      {
+        p: 'These studies were about text and not about reels, so use them as a direction. For a video we would do it like this: name the subject and the person it is for, and keep only the answer for later.',
+      },
+      { h: 'The hook is also a picture' },
+      {
+        p: 'The first picture arrives before the first word does, and some viewers have the sound off. Check three things before you post.',
+      },
+      {
+        ol: [
+          '**Watch the first three seconds without sound.** Can a stranger say what the video is about? If not, put the first line on the screen as text.',
+          '**Start inside the action.** Cut the part where you sit down, breathe in or reach for the camera.',
+          '**Show the thing you talk about.** If the line is about a cake, the cake is in the first picture.',
+        ],
+      },
+      { h: 'A good hook does not save a weak video' },
+      {
+        p: 'Two reels on our founder’s account opened with the same line. One got 117,000 views and the other 765,000. Only the part after the opening was different. A hook buys you a few seconds, and then the video has to keep its promise.',
+      },
+      {
+        p: 'Be careful with anyone who sells you a list of hooks that always work. Researchers in Nanjing and Rotterdam measured 24 things about the words in 3,392 short videos and their titles. Together, those could not predict how many likes, shares or comments a new video would get. One small pattern was left: titles that stick to one subject got more likes. They did not measure the first picture, the music or the editing.',
+      },
+      { h: 'How to test a hook' },
+      {
+        ol: [
+          'Write six openings for one video with the builder above. Say them out loud and cut every word you do not miss.',
+          'Pick the two that are most different from each other.',
+          'Film both and keep everything after the opening the same.',
+          'Post them as [trial reels](/guides/instagram-trial-reels), so people who do not follow you see them first.',
+          'After three days, compare how many people skipped at the start. Look at the views second.',
+          'Keep the better opening and test a new middle part under it.',
+        ],
+      },
+      {
+        p: 'Instagram shows a number for this in the insights of a reel. It calls it the **view rate**: the share of people who keep watching after the first three seconds. Compare it between your own reels. One test with two videos can still be luck, so look for the kind of opening that wins again and again.',
+      },
+    ],
+    questions: [
+      [
+        'How long should a hook be?',
+        'Short enough to make sense in about three seconds. If you speak 150 words a minute, that is seven or eight words. The sentence can go on after that, as long as the first words work alone.',
+      ],
+      [
+        'Can I use a hook from someone else?',
+        'Use the idea behind it and not the exact words. Ask what made you stop: a question, a number, a face you know. Then write your own line about your own subject. Our guide on [how to go viral](/guides/how-to-go-viral) shows how to take a video apart.',
+      ],
+      [
+        'Should I say my name first?',
+        'No. Start with the viewer, and say who you are once they have a reason to care. One short line a little later is enough.',
+      ],
+      [
+        'Are question hooks good?',
+        'They work when the viewer does not know the answer yet and wants it. “Do you want more clients?” is easy to scroll past, because the answer is always yes. “What do you say when a client asks for a discount?” makes someone think.',
+      ],
+      [
+        'Can I use the same hook again?',
+        'Yes. When an opening keeps people watching, put a new middle part under it. Do not upload the same video again.',
+      ],
+      ['Do you save what I type?', 'No. The lines are made on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      ['Zannettou and others: 9.2 million TikTok views shared by 347 users (2024)', 'https://arxiv.org/pdf/2301.04945'],
+      ['Vu and others: how long 50 people watched 100 YouTube Shorts (2026)', 'https://arxiv.org/pdf/2603.22663'],
+      [
+        'Aubin Le Quéré and Matias, Cornell: when curiosity gaps backfire (2025)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC11704130/',
+      ],
+      [
+        'Frede and others: showing people what they do not know yet (2026)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC13155094/',
+      ],
+      [
+        'Mukherjee, Dutta and De Bruyn: clickbait, likes and shares (2022)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC8799425/',
+      ],
+      [
+        'Xu and Wang: do the words of a hook predict reactions? (2026)',
+        'https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1863794/pdf',
+      ],
+      [
+        'Instagram: view rate, and how new reels are tested',
+        'https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through',
+      ],
+    ],
+    next: ['/guides/how-to-go-viral', '/guides/instagram-trial-reels', '/guides/reel-checker'],
+    cta: 'branding',
+  },
+  {
     slug: 'instagram-followers-but-no-views',
     topic: 'Reach on Instagram',
     title: 'You have followers, but nobody sees your posts',
@@ -325,7 +516,7 @@ export const REACH: Article[] = [
       { h: 'What to do this week' },
       {
         ol: [
-          'Write down the first sentence of your last ten reels. Would you stop for it if you did not know yourself?',
+          'Write down the first sentence of your last ten reels. Would you stop for it if you did not know yourself? If not, look at [weak hooks and better ones](/guides/instagram-reel-hooks).',
           'Find three videos in your field that did far better than the rest of that page. Study only the first three seconds.',
           'Remake your best old idea with a new opening and post it as a trial reel.',
           'Compare the skip numbers after three days.',
@@ -357,7 +548,7 @@ export const REACH: Article[] = [
         'https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/',
       ],
     ],
-    next: ['/guides/reel-checker', '/guides/instagram-trial-reels', '/guides/how-to-go-viral'],
+    next: ['/guides/instagram-reel-hooks', '/guides/reel-checker', '/guides/instagram-trial-reels'],
     cta: 'branding',
   },
   {
@@ -395,7 +586,7 @@ export const REACH: Article[] = [
         },
       },
       {
-        p: 'The hook is worth most of your time. If people leave in the first three seconds, the rest of the video does not exist for them.',
+        p: 'The hook is worth most of your time. If people leave in the first three seconds, the rest of the video does not exist for them. Our guide on [reel hooks](/guides/instagram-reel-hooks) has examples and a tool to write your own.',
       },
       {
         p: 'Researchers at Boston University and two other universities took apart 400 TikTok videos in this way. Of the ones that went viral, 67 percent had text on the screen, against 30 percent of the others. Wide shots, where the person is small in the picture, were rare in the viral group: 1 percent against 17. This does not prove that text makes a video travel. It is a cheap thing to test.',
@@ -432,11 +623,7 @@ export const REACH: Article[] = [
       ],
     ],
     sources: [['Ling and others: what 400 TikTok videos have in common (2021)', 'https://arxiv.org/pdf/2111.02452v1']],
-    next: [
-      '/guides/views-to-followers-calculator',
-      '/guides/instagram-trial-reels',
-      '/guides/how-to-build-a-personal-brand',
-    ],
+    next: ['/guides/instagram-reel-hooks', '/guides/instagram-trial-reels', '/guides/how-to-build-a-personal-brand'],
     cta: 'branding',
   },
 ]
