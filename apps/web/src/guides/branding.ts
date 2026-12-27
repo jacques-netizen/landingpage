@@ -13,7 +13,7 @@ export const BRANDING: Article[] = [
     answer:
       'Start with two answers: why you do this, and who it is for. Choose three topics you want to be known for. Study videos that already work, make your own versions, and post for at least 60 days. Give people one clear next step from the first day.',
     published: day,
-    updated: day,
+    updated: '2026-12-27',
     blocks: [
       {
         p: 'Most people post when they have an idea or when they have time. They get stuck under 10,000 views. When one video finally does well, nobody follows and nobody buys. The missing part is a plan.',
@@ -30,7 +30,7 @@ export const BRANDING: Article[] = [
       },
       { h: '2. Pick three topics' },
       {
-        p: 'Think of how you introduce yourself to a stranger. You say two or three main things. You do not list what you ate this week. A page works the same way. There is room for extras, but people should meet your main topics again and again.',
+        p: 'Think of how you introduce yourself to a stranger. You say two or three main things. You do not list what you ate this week. A page works the same way. There is room for extras, but people should meet your main topics again and again. Our [content pillar planner](/guides/content-pillars) turns three topics into your first twelve posts.',
       },
       {
         table: {
@@ -91,7 +91,7 @@ export const BRANDING: Article[] = [
         'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working.',
       ],
     ],
-    next: ['/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/hubert'],
+    next: ['/guides/content-pillars', '/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/hubert'],
     cta: 'branding',
   },
   {
@@ -352,7 +352,7 @@ export const BRANDING: Article[] = [
     answer:
       'Make videos about one problem your clients have, ask viewers for one simple thing, answer the people who write, and offer a call to those you can help. Then count each step. The step where most people drop out is the one to fix, and it is often not your views.',
     published: '2026-12-24',
-    updated: '2026-12-24',
+    updated: '2026-12-27',
     blocks: [
       {
         p: 'This page is for people who sell their time or knowledge: coaches, consultants, designers, studios and founders who talk to a buyer before a sale. If you sell something people buy without talking to you, start with [views but no sales](/guides/views-but-no-sales).',
@@ -383,7 +383,7 @@ export const BRANDING: Article[] = [
       },
       { h: 'Make three kinds of videos' },
       {
-        p: 'Many accounts only make the first kind. They get seen, and then nothing happens.',
+        p: 'Many accounts only make the first kind. They get seen, and then nothing happens. If you do not know what to talk about yet, [choose your three topics](/guides/content-pillars) first.',
       },
       {
         table: {
@@ -513,6 +513,156 @@ export const BRANDING: Article[] = [
       ],
     ],
     next: ['/guides/views-but-no-sales', '/guides/instagram-bio', '/guides/how-to-build-a-personal-brand'],
+    cta: 'branding',
+  },
+  {
+    slug: 'content-pillars',
+    topic: 'Personal branding',
+    title: 'Content pillars: what to post when you are starting',
+    metaTitle: 'Content Pillars: What to Post When Starting (Free Planner)',
+    description:
+      'Choose three topics, turn real questions into your first twelve posts, and learn which topic to keep. With a free planner and a worked example.',
+    answer:
+      'Content pillars are the two or three topics you want to be known for. Choose three that your viewer has questions about. Post about each one once a week for four weeks. Then keep the topic that brings the right people, even if another one has more views.',
+    published: '2026-12-27',
+    updated: '2026-12-27',
+    blocks: [
+      {
+        p: 'Most advice on content pillars stops when the list is ready. The hard part comes after that: you have posted for a month, one video did well, and you do not know which topic to go on with. This page helps you with both.',
+      },
+      { pillars: true },
+      { h: 'How to choose your three topics' },
+      {
+        p: 'A good topic is where three things meet. Leave a topic out if one of them is missing.',
+      },
+      {
+        ul: [
+          '**Your viewer asks about it.** You have heard the question in a call, a comment or a message.',
+          '**You have lived it.** You did the work, made the mistake or helped someone through it.',
+          '**It leads to what you offer.** Someone who cares about this topic could need your help one day.',
+        ],
+      },
+      {
+        p: 'Then write down four questions for each topic. Use the words people use when they ask you. If you cannot find four, the topic is too small for now, or it is not really yours.',
+      },
+      { h: 'Give each topic a name people care about' },
+      {
+        p: '"Education, inspiration, behind the scenes" is a common list of pillars. These words say how you talk, and they do not say what you talk about. A stranger cannot follow you for "inspiration". Give every topic a name that someone could be interested in.',
+      },
+      {
+        table: {
+          caption: 'From a wide topic to a clear one, with made-up examples',
+          head: ['You are', 'Too wide', 'Clear'],
+          rows: [
+            ['A bookkeeper for cafés', 'Business tips', 'Why a full café can still lose money'],
+            ['The founder of a running app', 'Motivation', 'Running again after a long break'],
+            ['A wedding photographer', 'Behind the scenes', 'How to look relaxed if you hate photos'],
+            ['A career coach', 'Mindset', 'Asking for more pay without a new job offer'],
+          ],
+        },
+      },
+      { h: 'Does it pay to stay on a few topics?' },
+      {
+        p: 'We know of no study that settles this for a new account on Instagram. Two studies on other platforms help a little.',
+      },
+      {
+        p: '**Repeat the topic of your best video.** An economist at Southern Illinois University looked at what channels on YouTube did after their first big hit. Later videos that stayed closer to the topic of that hit got more views. Making them look the same had no effect that the study could measure. The study covers two kinds of vlogs, it is new, and other researchers have not reviewed it yet as far as we can see.',
+      },
+      {
+        p: '**Try a few topics while you are small.** Researchers at Indiana University compared people on Twitter in 2013. Among people who were not very active, those who talked about more topics tended to have more followers. Among active people it was the other way round: those with a clear focus had more. It is an old study of one platform, and it does not prove that the topics were the cause.',
+      },
+      {
+        p: 'Our advice fits both. Start with three topics, give each one a fair try, and then go deeper into the one that works.',
+      },
+      { h: 'One big video can fool you' },
+      {
+        p: 'Views are very uneven. On our founder’s account, the best three of 83 reels brought in 36 percent of all the views, and the one in the middle got 1,800. So if you add up the views for each topic, one lucky video can make its topic look like the winner. You can see [all 83 reels here](/guides/instagram-trial-reels).',
+      },
+      {
+        p: 'Here is a made-up example. The sleep coach from the planner posted four videos on each topic. She counts the views, and then she counts them again without the best video of each topic. She also counts the parents who wrote to her about their own child.',
+      },
+      {
+        table: {
+          caption: 'Three topics after four weeks, made-up numbers',
+          head: ['Topic', 'All views', 'Without the best video', 'Parents who wrote', 'For every 1,000 views'],
+          rows: [
+            ['Early mornings', '9,400', '1,500', '4', '0.4'],
+            ['A calm evening', '2,600', '1,700', '6', '2.3'],
+            ['Families I helped', '3,000', '1,900', '1', '0.3'],
+          ],
+        },
+      },
+      {
+        p: 'Early mornings seems to win by far. Without its one big video, it is the smallest of the three. A calm evening has the fewest views and brought the most parents. She should make more of those, and she should make a new version of the one early morning video that took off.',
+      },
+      {
+        p: 'We have seen the same thing in real life. Three reels from one account offered the same free guide. One brought 11 requests for every 1,000 views, and another brought 0.5. The one with the most views brought the fewest. The comparison is in [views but no sales](/guides/views-but-no-sales).',
+      },
+      { h: 'What to do after four weeks' },
+      {
+        p: 'Twelve videos are a small test, so look for big differences and ignore small ones. Then use this table.',
+      },
+      {
+        table: {
+          caption: 'Keep, change or stop',
+          head: ['What you see', 'What to do'],
+          rows: [
+            ['People ask about your work', 'Keep it. Make two videos a week on this topic'],
+            ['Many views, and nobody asks', 'Keep the topic and move it closer to the problem you solve'],
+            [
+              'Few views, and the right people ask',
+              'Keep the topic and [change the first line](/guides/instagram-reel-hooks)',
+            ],
+            ['Few views, and nobody asks', 'Try four new questions. If that changes nothing, replace the topic'],
+            ['You do not enjoy making them', 'Replace it. You will not keep it up for a year'],
+          ],
+        },
+      },
+      {
+        p: 'Change one topic at a time. If you replace all three, you start from zero and cannot compare anything. Give the whole plan at least 60 days, as we explain in [how to build a personal brand](/guides/how-to-build-a-personal-brand).',
+      },
+      { h: 'Your first post' },
+      {
+        p: 'You do not need a video that introduces you. Nobody is waiting for it yet. Start with the question you hear most, and answer it as you would answer a friend. Say who you are in [your bio](/guides/instagram-bio), where people look when they want to know more.',
+      },
+    ],
+    questions: [
+      [
+        'How many content pillars should I have?',
+        'We suggest three. With one topic you have nothing to compare. With six topics and three posts a week, you would need two weeks to post about each one once.',
+      ],
+      [
+        'Can I post about something else?',
+        'Yes. Keep most of your posts on your topics and use the rest for things you want to try. If a new subject works twice, it may deserve the place of your weakest topic.',
+      ],
+      [
+        'Do I need a separate topic for my personal life?',
+        'No. Put your life into the topics you have. A coach who talks about her own bad nights is still talking about sleep, and people get to know her.',
+      ],
+      [
+        'How often should I post?',
+        'As often as you can keep up for 60 days. The plan above uses three posts a week, so that every topic gets one. A plan you can keep is better than a week of seven posts and a month of none.',
+      ],
+      [
+        'I run a company. Is this different for us?',
+        'The method is the same. Take the questions from sales calls and from customer support. Choose one person to be on camera, so that viewers get to know someone.',
+      ],
+    ],
+    sources: [
+      [
+        'Tariq, Southern Illinois University: what pays in creator markets, a study of YouTube channels (2026)',
+        'https://arxiv.org/pdf/2609.32925',
+      ],
+      [
+        'Weng and Menczer, Indiana University: diverse messages but focused messengers (2014)',
+        'https://arxiv.org/pdf/1402.5443v1',
+      ],
+    ],
+    next: [
+      '/guides/get-clients-from-instagram',
+      '/guides/instagram-reel-hooks',
+      '/guides/how-to-build-a-personal-brand',
+    ],
     cta: 'branding',
   },
 ]

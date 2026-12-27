@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1006,8 +1006,271 @@ Paper, in full. 18 minutes. Evidence: fair. 3,500 posts of 18 news sites, labell
 - It calls a line clickbait when it leaves out a piece of information on purpose. A line that answers its own question is not.
 - Use: the hook builder names words that promise something without saying what.
 
+### 2026-12-27
+
+585 minutes counted, 29 sources: 334 minutes on search (17 sources) and 251 on topics, hits and what lasts for people
+who post (12 sources).
+
+How it was counted: no cloud browser again, so no videos. Helper agents read the raw text and wrote the notes; the main session
+worked from those notes and had the sentences behind the new guide sent word for word. Minutes are the agents' low estimates,
+made from the length of the text, at 240 words a minute. References and parts that came back as a summary were not counted.
+
+Read and not counted: "SourceBench", https://arxiv.org/html/2602.16942 (one author's company sells a product it ranks), "Bayesian
+Rational Search Engine User", https://arxiv.org/html/2605.24233 (no institute behind it), a paper on self-branding,
+https://arxiv.org/pdf/2007.04113 (no affiliation given, eight contests), and three Google pages counted before. Could not be read:
+https://arxiv.org/html/0708.0741.pdf (rate limit).
+
+#### Public awareness of search engine optimization
+
+Lewandowski and Schultheiß (Hamburg University of Applied Sciences), Behaviour & Information Technology, 2022. https://arxiv.org/pdf/2204.10078
+Paper, main text. 37 minutes. Evidence: good for Germany. Online survey of 2,012 people in early 2020, what they say and not what they do.
+
+- 8.9 percent know the term search engine optimization. 43 percent know that a place in the results can be improved without paying Google.
+- People found about every second ad on a results page, and only one in ten results that had been worked on.
+- Use: readers do not know why we rank. Saying who made a page and what we sell stays on every guide.
+
+#### Misplaced trust?
+
+Schultheiß and Lewandowski (Hamburg). https://arxiv.org/pdf/2101.09159
+Paper, main text. 22 minutes. Evidence: fair. Same survey as the one above, so not separate evidence.
+
+- People who trust Google more are a little worse at telling paid from normal results.
+- About 46 percent call Google's results correct and trustworthy.
+- Use: background only.
+
+#### Is googling risky?
+
+Häußler, Schultheiß and Lewandowski (Hamburg), JASIST. https://arxiv.org/pdf/2305.16990
+Paper, main text. 33 minutes. Evidence: fair. Survey of 3,884 German internet users in 2022, partly recruited through pop-ups.
+
+- 50.5 percent see a risk of not finding what they look for, 45.2 percent of wrong information and 43.1 percent of hidden interests.
+- Those who had failed to find something before saw that risk far more often.
+- Use: answer the question first, and name what a study cannot prove. The new guide does both.
+
+#### Credibility in web search engines
+
+Lewandowski (Hamburg), book chapter, 2012. https://arxiv.org/pdf/1208.1011
+Chapter, main text. 25 minutes. Evidence: an argument without own data, and old.
+
+- Clicks are a poor sign of quality, because most people click the first results anyway.
+- Popularity and credibility are different things, and search engines mostly measure the first.
+- Use: never call a page good because it is clicked.
+
+#### How search engine marketing influences knowledge gain
+
+Schultheiß (Hamburg), CHIIR 2023. https://arxiv.org/pdf/2301.10086
+Research plan, main text. 10 minutes. Evidence: none yet, it only describes a planned study.
+
+- It expects worked-on pages to be easier to read but weaker in content. Not tested yet.
+- Use: look for the results later.
+
+#### Retrieval effectiveness of web search engines
+
+Lewandowski (Hamburg), 2011 data. https://arxiv.org/pdf/1405.2210
+Paper, main text. 25 minutes. Evidence: good method, old. 2,000 real searches, one judge for each result.
+
+- For searches for a certain site, Google's first result was right in 95.3 percent of cases, Bing's in 76.6.
+- For questions, 82 percent of the top ten were relevant on Google and 79.3 on Bing.
+- Use: many good pages compete for every question, so ours needs something the others lack.
+
+#### Does it matter which search engine is used?
+
+Sünkler and Lewandowski (Hamburg), ASIST 2017. https://arxiv.org/pdf/1710.08390
+Paper, main text. 20 minutes. Evidence: weak to fair, 64 people in a lab.
+
+- About 80 percent of clicked results were relevant, against 57 percent of all results.
+- So the short text under a title helps people to choose well.
+- Use: the description has to say what the page really gives. Ours names the planner and the example.
+
+#### Why don't you click?
+
+Ye and others (Tsinghua University). https://arxiv.org/pdf/2109.10560
+Paper, main text. 25 minutes. Evidence: small lab study, 18 students, results shown one at a time.
+
+- About 86 percent of results were not clicked, and only 46.8 percent of those were called useless.
+- Use: a page shown without a click is not always a bad page. Judge it over weeks.
+
+#### Explaining search result stances
+
+Wu, Draws, Cau, Barile, Rieger and Tintarev, universities, EU funded. https://arxiv.org/pdf/2309.08460
+Paper, main text. 25 minutes. Evidence: good. Experiment planned in advance, 203 people, not a real search engine.
+
+- Labels that said for or against made people click on more varied results. A longer explanation added nothing to the label.
+- Opinions did not change.
+- Use: short labels do the work. Table captions say made-up where numbers are made up.
+
+#### Auditing AI Overviews and featured snippets
+
+Hu and others (Zurich, Stanford, Northeastern). https://arxiv.org/html/2511.12920v3
+Paper, first part word for word, rest not counted. 25 minutes. Evidence: good description, 1,508 health searches on two days in one city.
+
+- AI answers showed for 84 percent of the searches and featured snippets for 32.5.
+- When both showed, they disagreed in 33 percent of cases.
+- Use: never report one look at an AI answer.
+
+#### Retrieval collapses when AI pollutes the web
+
+Yu, Kim and Kim (NAVER, a search engine), The Web Conference 2026. https://arxiv.org/pdf/2602.16136
+Paper, in full. 10 minutes. Evidence: weak to fair. A simulation, and two figures in it do not agree.
+
+- When two thirds of the pages were written by AI for ranking, they took about 80 percent of the top ten.
+- The answers stayed about as accurate, but came from fewer kinds of sources.
+- Use: our own numbers and cases are what such pages lack.
+
+#### Finding documents in web archives without their contents
+
+Vo and others (L3S, Hannover), WebSci 2016. https://arxiv.org/pdf/1701.03942
+Paper, main text. 20 minutes. Evidence: fair, small samples, archive searches only.
+
+- The words in a page's address helped more to find it than the words in links to it.
+- Use: short addresses that name the subject. The new one is /guides/content-pillars.
+
+#### LISP, a data set of search sessions
+
+Friese and others (Duisburg-Essen, Cologne, Padua). https://arxiv.org/html/2601.09366
+Paper, main text. 18 minutes. Evidence: weak to fair, 61 students.
+
+- People search more often when a subject interests them: 3.82 searches a session against 2.95.
+- Use: link small questions to each other, because an interested reader has a second one.
+
+#### HTML metadata growth
+
+Jones and others (Los Alamos National Laboratory, Old Dominion University). https://arxiv.org/pdf/2104.04116
+Paper, main text. 16 minutes. Evidence: good count of 277,724 news pages, 1998 to 2016. It measures no clicks.
+
+- Fields for social cards went from 20 to 95 percent of pages in six years, faster than those for search.
+- Use: background only.
+
+#### Google: canonical addresses
+
+Google, updated 2026-07-10. https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+Documentation, in full. 7 minutes. Evidence: Google's own rules.
+
+- A redirect is the strongest sign, then the canonical tag, and the sitemap is a weak one.
+- Every page should name itself.
+- Use: already so on every page.
+
+#### Google: mobile-first indexing
+
+Google. https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
+Documentation, without the list of errors at the end. 7 minutes. Evidence: Google's own rules.
+
+- Google reads the phone version, and does not load what only shows after a tap or a swipe.
+- Use: nothing in the guides is hidden behind a tap. The planner's example is in the page from the start.
+
+#### Google: JavaScript basics
+
+Google, updated 2026-03-04. https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
+Documentation, in full. 9 minutes. Evidence: Google's own rules.
+
+- Links need a real address in the page. Scripts should not change the canonical tag.
+- Use: already so.
+
+#### Skill, luck, or imitation?
+
+Tariq (Southern Illinois University), September 2026. https://arxiv.org/pdf/2609.32925
+Paper, main text. 37 minutes. Evidence: fair. 56,419 videos of 420 YouTube channels, two kinds of vlogs. Big hits are not handed out by chance. Preprint.
+
+- After its first big hit, a channel's later videos had 164 percent more views on average.
+- Later videos closer to the topic of that hit got more views. A similar look had no measurable effect.
+- 36 measures of picture, speech and text explained at most 1.1 percent of the differences inside a channel.
+- Use: led to the new guide: keep the topic of the best video, and let no tool here predict views.
+
+#### Diverse messages but focused messengers
+
+Weng and Menczer (Indiana University), 2014. https://arxiv.org/pdf/1402.5443v1
+Paper, main text. 20 minutes. Evidence: fair, old. Twitter in early 2013, shows what goes together.
+
+- Among less active people, those with more topics had more followers. Among active people, those with a clear focus did.
+- For the most active accounts the topics did not matter, many of those were spam.
+- Use: led to the new guide: start with three topics, then go deeper into one.
+
+#### Viral news and engagement
+
+Sangiorgio and others (Sapienza, Angers), 2024. https://arxiv.org/pdf/2407.13549
+Paper, main text. 25 minutes. Evidence: good, but news outlets only. 1,126 Facebook pages and 758 YouTube channels.
+
+- In about half of the cases the effect of a viral post was gone within a week or never came.
+- Use: does not fit Tariq's result, and may not apply to creators. Both are reasons not to promise what follows a hit.
+
+#### Persistence and success in the attention economy
+
+Wu and Huberman (HP Laboratories), 2009. https://arxiv.org/pdf/0904.0489
+Paper, in full. 9 minutes. Evidence: fair, very old. 9.9 million YouTube videos up to 2008.
+
+- The more someone had uploaded without a hit, the smaller the chance that the next one was a hit.
+- Use: posting more of the same is no plan. The new guide says when to change a topic.
+
+#### Hot streaks in careers
+
+Liu and others (Northwestern, Penn State and others), 2018. https://arxiv.org/pdf/1712.01804
+Paper, main text. 18 minutes. Evidence: good. Artists, film directors and scientists, not creators.
+
+- The best works of a career come close together far more often than by chance, without more work being made.
+- Use: when something works, make the next version at once.
+
+#### Good question! The effect of positive feedback
+
+Wachs and others (Corvinus, Zurich, ETH), 2026. https://arxiv.org/pdf/2604.10360
+Paper, main text. 18 minutes. Evidence: strong. Experiment with 22,856 questions on Stack Overflow.
+
+- One anonymous upvote made people 6.3 percent more likely to ask again within four weeks. A second one added nothing.
+- Use: background only.
+
+#### Popularity of influencers, a model
+
+Galante and others (Turin), 2025. https://arxiv.org/pdf/2507.03448
+Paper, main text. 16 minutes. Evidence: a model, compared with 111 Facebook accounts.
+
+- Popular accounts post more, and long memory for old success helps those already on top.
+- Use: background only.
+
+#### Personalization in social networks, a model
+
+Galante and others (Turin), 2023. https://arxiv.org/html/2301.01478
+Paper, first half word for word, rest not counted. 20 minutes. Evidence: a model. 649 Italian accounts.
+
+- On average almost 90 percent of an influencer's posts were about one main subject.
+- Use: fits the advice to keep a main topic. It does not show that this made them big.
+
+#### The informal labor of content creators
+
+Yi and Xian (Michigan), 2024. https://arxiv.org/pdf/2409.08360
+Paper, main text. 50 minutes. Evidence: rich but small: 16 creators and 8 people from the business in China.
+
+- Brands look for small accounts that keep to one subject. One hit was often not planned.
+- Use: background only.
+
+#### Success in show business
+
+Williams, Lacasa and Latora (London), 2019. https://arxiv.org/pdf/1901.01392
+Paper, in full. 18 minutes. Evidence: good count, but of film credits.
+
+- Most careers have one credit only, and the best year tends to come early.
+- Use: background only.
+
+#### Online popularity under promotion
+
+Rizoiu and Xie (Australian National University), 2017. https://arxiv.org/pdf/1703.01012
+Paper, main text. 18 minutes. Evidence: fair. 13,738 YouTube videos of 2014, unpaid sharing only.
+
+- Some videos keep growing when they are shared on, and about 27 percent do not react at all.
+- Use: fits what we tell clients: a few clips carry a campaign.
+
+#### Instagram: getting started with posts
+
+Meta, no date. https://business.instagram.com/a/instagram-onboarding/create-content
+Company page, in full. 2 minutes. Evidence: advice without data, from a company that sells ads.
+
+- It advises at least two or three posts a week.
+- Use: three posts a week in the new plan. Not quoted as proof.
+
 ## What changed and what we expect
 
+- 2026-12-27: new guide /guides/content-pillars with a planner for the first twelve posts, linked from two older guides. Expected:
+  shown for longer questions about content pillars and what to post when starting. Large marketing companies hold the short search.
+  Of three of their guides, none gives (in the parts we read) a rule with numbers for dropping a topic, and ours does. Look at it from 2027-01-14.
+  What counts is bookings with web-content-pillars.
 - 2026-12-26: new guide /guides/instagram-reel-hooks with a hook builder, linked from four older guides. Expected: shown for longer
   questions about hooks for reels. Companies that sell tools hold the first page with long lists of hooks; the ones we saw in a
   search had lists, and we have our own numbers and the studies. Look at it from 2027-01-13. What counts is bookings with
