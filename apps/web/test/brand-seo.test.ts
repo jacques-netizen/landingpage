@@ -11,6 +11,7 @@ import { checkReel } from '../src/guides/check-reel'
 import { clientMath } from '../src/guides/client-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
+import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { routeForHost } from '../src/server/hosts'
 
@@ -195,6 +196,29 @@ describe('what search engines read about the brand site', () => {
     expect(text('Stop', 'Length')).toMatch(/^1 word, about 1 second at/)
     expect(text('I sold this cake for $40 and lost money on it', 'The start')).toMatch(/without a greeting/)
     expect(text('Hidden costs of a cheap cake', 'The start')).toMatch(/without a greeting/)
+  })
+
+  it('lays three topics out over four weeks and names what is missing', () => {
+    const text = (r: ReturnType<typeof planPillars>, label: string) => r.readings.find((x) => x.label === label)?.text
+    const good = planPillars(PILLAR_EXAMPLE)
+    expect(good.plan).toHaveLength(12)
+    expect(good.plan.slice(0, 4).map((p) => [p.week, p.topic])).toEqual([
+      [1, 'Early mornings'],
+      [1, 'A calm evening'],
+      [1, 'Families I helped'],
+      [2, 'Early mornings'],
+    ])
+    expect(text(good, 'Enough to say')).toMatch(/^Every topic/)
+    expect(text(good, 'Too wide')).toBeUndefined()
+    const thin = planPillars({ who: ' ', topics: [{ name: ' Mindset ', questions: 'One?\n\n One? \nTwo?' }] })
+    expect(thin.plan.map((p) => p.question)).toEqual(['One?', 'Two?'])
+    expect(text(thin, 'Who it is for')).toMatch(/^Missing/)
+    expect(text(thin, 'Enough to say')).toMatch(/^Mindset needs 2 more\./)
+    expect(text(thin, 'Too wide')).toMatch(/^Mindset\./)
+    expect(text(thin, 'Something to compare')).toBeDefined()
+    expect(planPillars({ who: 'x', topics: [{ name: '', questions: ' \n' }] })).toEqual({ plan: [], readings: [] })
+    // The sums in the guide's made-up table.
+    expect([4 / 9.4, 6 / 2.6, 1 / 3].map((x) => x.toFixed(1))).toEqual(['0.4', '2.3', '0.3'])
   })
 
   it('claims no address when the brand site has no domain', () => {
