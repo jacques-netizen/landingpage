@@ -6,7 +6,7 @@ import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
-  title: "Campaigns | Maison d'Élites",
+  title: "Campaigns | Awakening",
   description: 'Open campaigns, their rate and the budget left.',
 }
 

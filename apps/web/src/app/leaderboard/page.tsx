@@ -9,7 +9,7 @@ import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Leaderboard | Maison d'Élites" }
+export const metadata: Metadata = { title: "Leaderboard | Awakening" }
 
 const count = (n: number) => n.toLocaleString('en-US')
 

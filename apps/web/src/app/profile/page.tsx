@@ -16,7 +16,7 @@ import { getViewer } from '@/server/viewer'
 import { ProfileForms } from './profile-forms'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Profile | Maison d'Élites" }
+export const metadata: Metadata = { title: "Profile | Awakening" }
 
 // The creator's profile: picture, username, Discord username and password (owner request,
 // 2026-10-07). Not in the mockups, so it is built in the app screens' style.

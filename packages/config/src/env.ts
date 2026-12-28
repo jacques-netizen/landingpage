@@ -58,7 +58,7 @@ export const envSchema = z.object({
   SENTRY_DSN: optional,
   // Claude writes and edits the campaign reports (owner brief, 2026-10-26).
   ANTHROPIC_API_KEY: optional,
-  BRAND_NAME: z.string().default('BRAND_NAME'),
+  BRAND_NAME: z.string().default('Awakening'),
   LEGAL_ENTITY: z.string().default('LEGAL_ENTITY'),
   // The company's postal address, printed in every email's footer (2026-11-09: the US CAN-SPAM Act asks
   // for one in commercial email, such as new campaign alerts). One line; empty prints none.
@@ -71,7 +71,7 @@ export const envSchema = z.object({
   // The one person who gives final approval to every payout (owner, 2026-12-02: "the final approval sits
   // with me personally and literally only me"). Unset: the first address in ADMIN_EMAIL.
   PAYOUT_APPROVER_EMAIL: optional,
-  // The brand site's domain (maisondelites.com); the app runs on APP_URL's domain. Unset: no routing.
+  // The brand site's domain (awakening.example); the app runs on APP_URL's domain. Unset: no routing.
   BRAND_HOST: optional,
 })
 
@@ -98,7 +98,7 @@ export function brand() {
     legalEntity: e.LEGAL_ENTITY,
     businessAddress: e.BUSINESS_ADDRESS ?? null,
     contactEmail: e.CONTACT_EMAIL,
-    // The Maison d'Élites Discord (owner, 2026-12-01: support goes to Discord, not email). SUPPORT_DISCORD_URL overrides it.
-    supportDiscordUrl: e.SUPPORT_DISCORD_URL ?? 'https://discord.gg/zqCtfqgrcw',
+    // Support goes to a Discord server when SUPPORT_DISCORD_URL is set; otherwise the help page.
+    supportDiscordUrl: e.SUPPORT_DISCORD_URL ?? null,
   }
 }

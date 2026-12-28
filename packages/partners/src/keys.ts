@@ -3,7 +3,7 @@ import { tables, writeAudit, type DbOrTx } from '@mde/db'
 import { and, desc, eq, isNull } from 'drizzle-orm'
 
 // Partner API keys (owner decision, 2026-10-28): made by staff for partners they approve, shown once,
-// stored only as a SHA-256 hash. "mde_live_" keys see live campaigns, "mde_test_" keys demo campaigns.
+// stored only as a SHA-256 hash. "awk_live_" keys see live campaigns, "awk_test_" keys demo campaigns.
 
 export type PartnerKey = typeof tables.partnerKeys.$inferSelect
 export type KeyMode = 'live' | 'sandbox'
@@ -22,7 +22,7 @@ export async function createPartnerKey(
 ): Promise<{ key: string; row: PartnerKey }> {
   const partner = input.partner.trim().slice(0, 80)
   if (!partner) throw new Error('Give the partner a name.')
-  const key = `mde_${input.mode === 'live' ? 'live' : 'test'}_${random(32)}`
+  const key = `awk_${input.mode === 'live' ? 'live' : 'test'}_${random(32)}`
   const [row] = await db
     .insert(tables.partnerKeys)
     .values({
@@ -68,7 +68,7 @@ export async function revokePartnerKey(db: DbOrTx, actorId: string, id: string) 
 
 /** The key behind an Authorization header, or null when it is missing, unknown or revoked. */
 export async function keyFromHeader(db: DbOrTx, header: string | null): Promise<PartnerKey | null> {
-  const m = header?.match(/^Bearer\s+(mde_(?:live|test)_[A-Za-z0-9]{32})$/)
+  const m = header?.match(/^Bearer\s+(awk_(?:live|test)_[A-Za-z0-9]{32})$/)
   if (!m) return null
   const [row] = await db
     .select()

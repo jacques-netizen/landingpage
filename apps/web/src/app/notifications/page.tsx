@@ -15,7 +15,7 @@ import { savePreferencesAction } from './actions'
 import { PrefsForm } from './prefs-form'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Notifications | Maison d'Élites" }
+export const metadata: Metadata = { title: "Notifications | Awakening" }
 
 // Every notification, newest first, and the email preferences (03_SYSTEMS.md section 9). Opening the
 // page marks them read; the ones that were new keep a dot for this visit. Not in the mockups, so it is

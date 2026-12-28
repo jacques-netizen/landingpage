@@ -9,7 +9,7 @@ export const runtime = 'nodejs'
 
 // A published client report (owner brief, 2026-10-26): /reports/<artist>-week-<n> and
 // /reports/<artist>-final, public with no login, never indexed. Add .pdf for the PDF.
-const NOT_FOUND = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Report not found</title></head><body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#15120D;color:#EFE7D5;font-family:Georgia,serif;text-align:center;padding:24px"><div><p style="letter-spacing:.04em">Maison <b style="color:#EBD69E;font-weight:500">d'&Eacute;lites</b></p><h1 style="font-weight:400">This report is not available.</h1><p style="color:#A09379">Ask your contact at Maison d'&Eacute;lites for the link.</p></div></body></html>`
+const NOT_FOUND = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Report not found</title></head><body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#15120D;color:#EFE7D5;font-family:Georgia,serif;text-align:center;padding:24px"><div><p style="letter-spacing:.04em">Awakening</p><h1 style="font-weight:400">This report is not available.</h1><p style="color:#A09379">Ask your contact at Awakening for the link.</p></div></body></html>`
 
 const HEADERS = { 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'no-store' }
 

@@ -1,4 +1,4 @@
-// The reference reports' stylesheet, copied unchanged from reports.maisondelites.com/marrz-final (which
+// The reference reports' stylesheet, copied unchanged from reports.awakening.example/marrz-final (which
 // holds every rule of /winnerman-week-1 plus its additions). Owner brief, 2026-10-26: match them exactly.
 export const REPORT_CSS = String.raw`
   :root{

@@ -10,7 +10,7 @@ import { ManageBillingButton } from './forms'
 import { dayLabel, glassButton, goldButton, hairTop, Headline, muted, Page, sectionTitle } from './ui'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Campaigns | Maison d'Élites", robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: "Campaigns | Awakening", robots: { index: false, follow: false } }
 
 // The member's campaigns (owner, 2026-12-06): their own campaigns and done-for-you applications, each with
 // its status in plain words, and the two ways to start one.

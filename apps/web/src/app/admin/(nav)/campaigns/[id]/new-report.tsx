@@ -102,7 +102,7 @@ export function NewReport({
         ) : null}
       </div>
       <p className="m-0 text-[12px] text-muted">
-        Address: app.maisondelites.com/reports/{slug}. Claude writes it from this campaign&apos;s data; it stays a draft
+        Address: app.awakening.example/reports/{slug}. Claude writes it from this campaign&apos;s data; it stays a draft
         until you publish it.
       </p>
       {error ? (

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { AuthShell } from '../shell'
 
-export const metadata: Metadata = { title: "Sign-in problem | Maison d'Élites" }
+export const metadata: Metadata = { title: "Sign-in problem | Awakening" }
 
 const MESSAGES: Record<string, string> = {
   Verification: 'This link has expired or was already used. Ask for a new one.',

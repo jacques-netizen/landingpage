@@ -105,7 +105,7 @@ export function createTransfer(i: { withdrawalId: string; destinationId: string;
     amount: Number((i.netCents / 100).toFixed(2)),
     currency: 'usd',
     idempotence_key: `withdrawal:${i.withdrawalId}`,
-    notes: 'Maison d’Élites earnings',
+    notes: 'Awakening earnings',
     metadata: { withdrawal_id: i.withdrawalId },
   })
 }

@@ -5,7 +5,7 @@ import { AuthForm } from '../auth-form'
 import { AuthShell } from '../shell'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Create an account | Maison d'Élites" }
+export const metadata: Metadata = { title: "Create an account | Awakening" }
 
 const ERRORS: Record<string, string> = {
   consent: 'Tick both boxes to create an account, then continue.',

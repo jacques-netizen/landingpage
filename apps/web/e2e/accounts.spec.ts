@@ -17,7 +17,7 @@ test('a creator links an account by bio code', async ({ page }) => {
   await page.getByLabel('Handle').fill(`@${handle}`)
   await page.getByRole('button', { name: 'Get a code' }).click()
   await expect(page.getByText('Waiting for the code')).toBeVisible()
-  const code = (await page.getByText(/^MDE-[A-Z0-9]{4}$/).textContent())!.trim()
+  const code = (await page.getByText(/^AWK-[A-Z0-9]{4}$/).textContent())!.trim()
 
   // Not in the bio yet.
   writeMockState({ profiles: { [`tiktok:${handle}`]: { bio: 'daily clips', followers: 12400 } } })

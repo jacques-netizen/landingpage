@@ -11,7 +11,7 @@ export default function Sandbox() {
       lead="Build and test against demo campaigns, with the same endpoints and the same answers as live."
     >
       <P>
-        A sandbox key (<C>mde_test_...</C>) sees our demo campaigns: campaigns built from public clips that look and
+        A sandbox key (<C>awk_test_...</C>) sees our demo campaigns: campaigns built from public clips that look and
         behave like real ones. Use it to build your integration end to end, webhooks included, before you get a live
         key.
       </P>

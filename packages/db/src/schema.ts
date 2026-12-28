@@ -609,7 +609,7 @@ export const viewProofs = pgTable(
     creatorId: uuid('creator_id')
       .notNull()
       .references(() => users.id),
-    // The one-time code the recording must show, like MDE-7K4Q. Expires 24 hours after it was issued.
+    // The one-time code the recording must show, like AWK-7K4Q. Expires 24 hours after it was issued.
     code: text('code').notNull(),
     status: text('status').notNull().default('requested'),
     claimedViews: bigint('claimed_views', { mode: 'number' }),

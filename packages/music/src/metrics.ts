@@ -94,9 +94,9 @@ export const SOURCE_LINE: Record<Source, string> = {
   scrapecreators: 'Source: TikTok public sound page',
   spotify_for_artists_manual: 'Source: Spotify for Artists',
   apple_music_for_artists_manual: 'Source: Apple Music for Artists',
-  manual: "Source: entered by Maison d'Élites",
-  tiktok_page_manual: "Source: TikTok public sound page, read by Maison d'Élites",
-  shazam_page_manual: "Source: Shazam public song page (shazam.com), read by Maison d'Élites",
+  manual: "Source: entered by Awakening",
+  tiktok_page_manual: "Source: TikTok public sound page, read by Awakening",
+  shazam_page_manual: "Source: Shazam public song page (shazam.com), read by Awakening",
 }
 
 export const SOURCE_LABEL: Record<Source, string> = {

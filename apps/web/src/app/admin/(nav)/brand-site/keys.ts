@@ -11,7 +11,7 @@ export const BRAND_SITE_SLOTS = [
       group: 'Case studies',
     },
   ]),
-  { key: 'video.kojo-testimonial', label: 'Kojo Blak testimonial video', kind: 'video' as const, group: 'Testimonial' },
+  { key: 'video.kojo-testimonial', label: 'Testimonial video', kind: 'video' as const, group: 'Testimonial' },
   ...[1, 2, 3, 4].map((i) => ({
     key: `video.frame-${i}`,
     label: `Frame ${i}`,

@@ -1,5 +1,5 @@
-// One deployment, two addresses: the brand site on the main domain (maisondelites.com) and the creator
-// app with staff admin on its own subdomain (app.maisondelites.com). The main domain shows the brand
+// One deployment, two addresses: the brand site on the main domain (awakening.example) and the creator
+// app with staff admin on its own subdomain (app.awakening.example). The main domain shows the brand
 // site at "/" and sends everything that belongs to the app across; the app sends "/brands" back.
 // With no BRAND_HOST set (previews, tests) nothing is routed and every page is served everywhere, except
 // that Railway's own address always moves to the app address. developers.<main domain> shows the
@@ -64,7 +64,7 @@ export function routeForHost(
   if (!app || !host) return { kind: 'next' }
   const h = host.toLowerCase().replace(/:\d+$/, '')
   // Railway's own address (web-production-....up.railway.app) moves to the app's address, so people
-  // always see app.maisondelites.com. Health checks are answered where they land.
+  // always see app.awakening.example. Health checks are answered where they land.
   if (h.endsWith('.up.railway.app') && h !== app) {
     if (path === '/api/health') return { kind: 'next' }
     return { kind: 'redirect', url: `https://${app}${path}${search}` }

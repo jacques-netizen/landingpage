@@ -10,7 +10,7 @@ test('an admin makes a partner key that reads campaigns through the API, and rev
   await page.getByLabel('Kind of key').selectOption('live')
   await page.getByRole('button', { name: 'Create key' }).click()
   const key = await page.getByRole('textbox', { name: 'New API key' }).inputValue()
-  expect(key).toMatch(/^mde_live_[A-Za-z0-9]{32}$/)
+  expect(key).toMatch(/^awk_live_[A-Za-z0-9]{32}$/)
 
   const auth = { Authorization: `Bearer ${key}` }
   const me = await request.get('/api/v1/me', { headers: auth })
@@ -49,7 +49,7 @@ test('an admin makes a partner key that reads campaigns through the API, and rev
 
 test('the developer docs are public, with a reference page for every endpoint', async ({ page, request }) => {
   await page.goto('/developers')
-  await expect(page.getByRole('heading', { name: "Build on Maison d'Élites" })).toBeVisible()
+  await expect(page.getByRole('heading', { name: "Build on Awakening" })).toBeVisible()
   const spec = await (await request.get('/api/v1/openapi.json')).json()
   const ids = Object.values(spec.paths as Record<string, Record<string, { operationId: string }>>).flatMap((m) =>
     Object.values(m).map((o) => o.operationId),

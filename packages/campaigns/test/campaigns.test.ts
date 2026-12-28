@@ -376,7 +376,7 @@ describe('joining', () => {
       serviceFeeBps: 0,
       notes: null,
     })
-    const c = await createDraft(db, actor, form(client.id, { visibility: 'private', accessCode: 'MDE-7K4Q' }))
+    const c = await createDraft(db, actor, form(client.id, { visibility: 'private', accessCode: 'AWK-7K4Q' }))
     await recordClientFunding(db, actor, { clientId: client.id, amountCents: 100_000, reference: `INV-${c.id}` })
     await fundCampaign(db, actor, c.id)
     await publishCampaign(db, actor, c.id)
@@ -384,8 +384,8 @@ describe('joining', () => {
 
     const me = await creator()
     await expect(joinCampaign(db, me, c.id, 'WRONG')).rejects.toMatchObject({ code: 'access_code' })
-    await joinCampaign(db, me, c.id, 'mde-7k4q')
-    await joinCampaign(db, me, c.id, 'MDE-7K4Q') // joining twice is fine
+    await joinCampaign(db, me, c.id, 'awk-7k4q')
+    await joinCampaign(db, me, c.id, 'AWK-7K4Q') // joining twice is fine
     const rows = await db
       .select()
       .from(tables.campaignMembers)

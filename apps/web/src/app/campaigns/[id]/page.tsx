@@ -33,7 +33,7 @@ const count = (n: number) => n.toLocaleString('en-US')
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params
   const data = await getPublicCampaign(db(), id)
-  return { title: data ? `${data.campaign.title} | Maison d'Élites` : "Campaign | Maison d'Élites" }
+  return { title: data ? `${data.campaign.title} | Awakening` : "Campaign | Awakening" }
 }
 
 function Rule({ label, children }: { label: string; children: ReactNode }) {

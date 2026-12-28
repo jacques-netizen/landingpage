@@ -9,7 +9,7 @@ import { nextMemberCall } from '@/server/member-calls'
 import { CallTime } from './calls/calendar'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Member home | Maison d'Élites", robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: "Member home | Awakening", robots: { index: false, follow: false } }
 
 const day = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
 

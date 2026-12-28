@@ -124,7 +124,7 @@ describe('view verification', () => {
     const later = new Date(t.t0.getTime() + 49 * HOUR)
     expect((await verifyOptions(db, t.creator, [s], later)).get(t.id)?.why).toBe('stale')
     const p = await requestViewProof(db, { submissionId: t.id, creatorId: t.creator, now: later })
-    expect(p.code).toMatch(/^MDE-[34679ACDEFGHJKMNPQRTUVWXY]{4}$/)
+    expect(p.code).toMatch(/^AWK-[34679ACDEFGHJKMNPQRTUVWXY]{4}$/)
     // Asking again gives the same open one back.
     expect((await requestViewProof(db, { submissionId: t.id, creatorId: t.creator, now: later })).id).toBe(p.id)
     const stranger = await user('other')

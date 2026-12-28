@@ -9,7 +9,7 @@ import { BackLink, LessonList, lessonsDone, PrimaryLink, ProgressLine } from '..
 export const dynamic = 'force-dynamic'
 
 // One fixed title: a signed-out visitor is redirected, and must not learn a lesson's name from the tab.
-export const metadata: Metadata = { title: "Modules | Maison d'Élites" }
+export const metadata: Metadata = { title: "Modules | Awakening" }
 
 // One module: its lessons with done marks, and a button to start or carry on.
 export default async function ModulePage({ params }: { params: Promise<{ module: string }> }) {

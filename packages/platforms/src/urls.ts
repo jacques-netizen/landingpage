@@ -116,7 +116,7 @@ export async function resolvePostUrl(input: string, http: typeof fetch = fetch):
         method: 'GET',
         redirect: 'manual',
         signal: AbortSignal.timeout(10_000),
-        headers: { 'user-agent': 'Mozilla/5.0 (compatible; MaisonDElites/1.0)' },
+        headers: { 'user-agent': 'Mozilla/5.0 (compatible; Awakening/1.0)' },
       })
       next = res.status >= 300 && res.status < 400 ? res.headers.get('location') : null
     } catch {

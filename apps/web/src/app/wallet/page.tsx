@@ -10,7 +10,7 @@ import { getViewer } from '@/server/viewer'
 import { loadWallet } from '@/server/wallet'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Wallet | Maison d'Élites" }
+export const metadata: Metadata = { title: "Wallet | Awakening" }
 
 // The creator's wallet and overview, built from "Creator Site v1" (screen wallet) with real data.
 export default async function WalletPage() {

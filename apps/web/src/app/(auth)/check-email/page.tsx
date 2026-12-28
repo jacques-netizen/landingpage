@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { AuthShell } from '../shell'
 
-export const metadata: Metadata = { title: "Check your email | Maison d'Élites" }
+export const metadata: Metadata = { title: "Check your email | Awakening" }
 
 export default function CheckEmailPage() {
   return (

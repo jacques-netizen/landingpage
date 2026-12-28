@@ -8,7 +8,7 @@ import { ModuleCover } from './covers'
 import { lessonsDone, PrimaryLink, ProgressLine } from './ui'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Modules | Maison d'Élites" }
+export const metadata: Metadata = { title: "Modules | Awakening" }
 
 // Every module in order, with the member's progress in each and overall (owner, 2026-12-06).
 export default async function ModulesPage() {

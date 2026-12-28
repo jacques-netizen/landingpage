@@ -10,7 +10,7 @@ import { saveLinkedPreferencesAction } from '../notifications/actions'
 import { PrefsForm } from '../notifications/prefs-form'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Email preferences | Maison d'Élites", robots: { index: false } }
+export const metadata: Metadata = { title: "Email preferences | Awakening", robots: { index: false } }
 
 // Reached from the link at the foot of every notification email, without signing in.
 export default async function EmailPreferencesPage({

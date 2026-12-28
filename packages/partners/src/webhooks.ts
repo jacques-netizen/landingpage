@@ -282,10 +282,10 @@ export async function deliverWebhooks(db: DbOrTx, opts: { now?: Date; send?: Sen
           redirect: 'manual',
           headers: {
             'content-type': 'application/json',
-            'user-agent': 'MaisonDElites-Webhooks/1.0',
-            'mde-event': d.event,
-            'mde-delivery': d.id,
-            'mde-signature': sign(hook.secret, body, now),
+            'user-agent': 'Awakening-Webhooks/1.0',
+            'awk-event': d.event,
+            'awk-delivery': d.id,
+            'awk-signature': sign(hook.secret, body, now),
           },
         })
       ).status

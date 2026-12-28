@@ -4,7 +4,7 @@ import { PageHeading } from '@/components/public-page'
 import { publicNumbers } from '@/server/public-settings'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Fees | Maison d'Élites" }
+export const metadata: Metadata = { title: "Fees | Awakening" }
 
 type Fee = { name: string; who: string; amount: string; when: string }
 

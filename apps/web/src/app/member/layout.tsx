@@ -6,7 +6,7 @@ import { requireMember } from '@/server/member'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
-  title: "Members | Maison d'Élites",
+  title: "Members | Awakening",
   robots: { index: false, follow: false },
 }
 

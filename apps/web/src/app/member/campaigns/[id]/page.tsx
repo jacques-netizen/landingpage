@@ -24,7 +24,7 @@ import {
 } from '../ui'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Campaign | Maison d'Élites", robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: "Campaign | Awakening", robots: { index: false, follow: false } }
 
 const isId = z.uuid()
 

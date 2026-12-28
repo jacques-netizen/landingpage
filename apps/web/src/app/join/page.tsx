@@ -12,7 +12,7 @@ import { CheckoutButton } from './checkout-button'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
-  title: "Join the membership | Maison d'Élites",
+  title: "Join the membership | Awakening",
   description: 'Written modules, your own campaigns and a door to coaching, for one monthly price.',
 }
 

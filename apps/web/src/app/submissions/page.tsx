@@ -14,7 +14,7 @@ import { getViewer } from '@/server/viewer'
 import { SubmissionsTable } from './submissions-table'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Submissions | Maison d'Élites" }
+export const metadata: Metadata = { title: "Submissions | Awakening" }
 
 // Every post the creator submitted, filterable by state; a row opens the detail drawer (01_PRODUCT.md 8.2).
 // Not in the mockups, so it is built in the campaign page's style.

@@ -106,7 +106,7 @@ function AdminSideNav({ email, role, open }: { email: string; role: string; open
       <a href="/admin" className="mb-5 block px-3">
         <img
           src="/designed/logo-nav-clear.png"
-          alt="Maison d'Élites"
+          alt="Awakening"
           className="block h-auto w-[136px]"
           style={{ filter: 'invert(1) brightness(1.6)' }}
         />

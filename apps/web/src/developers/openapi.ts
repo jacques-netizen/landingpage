@@ -12,7 +12,7 @@ export const EXAMPLES = {
     title: 'Summer single launch',
     status: 'live',
     platforms: ['tiktok', 'instagram'],
-    cover_url: 'https://app.maisondelites.com/files/2d1c.../cover.jpg',
+    cover_url: 'https://app.awakening.example/files/2d1c.../cover.jpg',
     client_id: '1c7e5a2b-0f4d-4b9a-8e36-5d2f1a7c9b03',
     starts_at: '2026-10-16T09:00:00.000Z',
     ends_at: null,
@@ -57,8 +57,8 @@ export const EXAMPLES = {
     object: 'report',
     kind: 'weekly',
     week: 1,
-    url: 'https://app.maisondelites.com/reports/artist-week-1',
-    pdf_url: 'https://app.maisondelites.com/reports/artist-week-1.pdf',
+    url: 'https://app.awakening.example/reports/artist-week-1',
+    pdf_url: 'https://app.awakening.example/reports/artist-week-1.pdf',
     published_at: '2026-10-26T15:00:00.000Z',
   },
   webhook: {
@@ -73,7 +73,7 @@ export const EXAMPLES = {
     id: '2c8f0a6e-1d3b-4f97-a5e2-9b7c4d0e6f18',
     partner: 'Example Partner',
     livemode: false,
-    prefix: 'mde_test_Ab3K',
+    prefix: 'awk_test_Ab3K',
     client_ids: null,
     created_at: '2026-10-28T09:00:00.000Z',
   },
@@ -126,13 +126,13 @@ const paging = [
 export const OPENAPI = {
   openapi: '3.1.0',
   info: {
-    title: "Maison d'Élites API",
+    title: "Awakening API",
     version: '2026-10-28',
     description:
-      "Read campaign results from Maison d'Élites: campaigns, the clips posted for them with their views and engagement, views per day, and published client reports. Webhooks tell your system when clips are approved, views change and campaigns start or end.",
-    contact: { name: "Maison d'Élites", url: 'https://maisondelites.com' },
+      "Read campaign results from Awakening: campaigns, the clips posted for them with their views and engagement, views per day, and published client reports. Webhooks tell your system when clips are approved, views change and campaigns start or end.",
+    contact: { name: "Awakening", url: 'https://awakening.example' },
   },
-  servers: [{ url: 'https://app.maisondelites.com/api/v1', description: 'Live and sandbox (the key decides)' }],
+  servers: [{ url: 'https://app.awakening.example/api/v1', description: 'Live and sandbox (the key decides)' }],
   security: [{ bearer: [] }],
   tags: [
     { name: 'Campaigns', description: 'Campaigns that have gone live, with their totals.' },
@@ -324,7 +324,7 @@ export const OPENAPI = {
       bearer: {
         type: 'http',
         scheme: 'bearer',
-        description: 'Your API key: `mde_live_...` for live campaigns, `mde_test_...` for the sandbox.',
+        description: 'Your API key: `awk_live_...` for live campaigns, `awk_test_...` for the sandbox.',
       },
     },
     responses: {

@@ -11,7 +11,7 @@ export default function Authentication() {
       title="Authentication"
       lead="Every request carries an API key as a bearer token."
     >
-      <Code title="Header" code={`Authorization: Bearer mde_live_...`} />
+      <Code title="Header" code={`Authorization: Bearer awk_live_...`} />
       <P>
         Requests without a key, with a wrong key or with a revoked key get <C>401 unauthorized</C>. All requests go over
         HTTPS to <C>{apiUrl()}</C>.
@@ -20,8 +20,8 @@ export default function Authentication() {
       <Table
         head={['Key starts with', 'Sees', 'Use it for']}
         rows={[
-          [<C key="t">mde_test_</C>, 'Our demo campaigns only', 'Building and testing'],
-          [<C key="l">mde_live_</C>, 'Your real campaigns', 'Production'],
+          [<C key="t">awk_test_</C>, 'Our demo campaigns only', 'Building and testing'],
+          [<C key="l">awk_live_</C>, 'Your real campaigns', 'Production'],
         ]}
       />
       <P>

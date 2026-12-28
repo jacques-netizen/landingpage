@@ -43,7 +43,7 @@ function MemberMenu({ active, clipper }: { active: MemberSection | 'profile' | n
       <a href="/member" className="mx-[6px] mt-1 mb-[22px] block max-sm:mb-3 max-sm:basis-full">
         <img
           src="/designed/logo-nav-clear.png"
-          alt="Maison d'Élites"
+          alt="Awakening"
           className="block h-6 w-auto max-w-full object-contain object-left"
           style={{ filter: 'var(--t-logo-filter)' }}
         />

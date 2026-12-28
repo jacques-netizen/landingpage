@@ -16,7 +16,7 @@ import { youtubeLogin } from '@/server/youtube'
 import { AccountActions, AddAccount } from './account-forms'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Accounts | Maison d'Élites" }
+export const metadata: Metadata = { title: "Accounts | Awakening" }
 
 const count = (n: number) => n.toLocaleString('en-US')
 

@@ -12,7 +12,7 @@ import { REPORT_CSS } from './styles'
 import { REPORT_SCRIPT } from './script'
 
 // The client report page, written out from the report's figures and its spec. The markup, classes and
-// script are the reference reports' own (reports.maisondelites.com/winnerman-week-1 for a weekly report,
+// script are the reference reports' own (reports.awakening.example/winnerman-week-1 for a weekly report,
 // /marrz-final for a final one), with the reference's hand-typed numbers replaced by the app's data.
 
 export type RenderOptions = {
@@ -139,7 +139,7 @@ export function renderReport(data: ReportData, spec: ReportSpec, o: RenderOption
         : ''
     return `<header class="hero" id="s0">
   <div class="hero-top">
-    <a class="mark" href="https://maisondelites.com" target="_blank" rel="noopener">Maison <b>d'&Eacute;lites</b></a>
+    <a class="mark" href="https://awakening.example" target="_blank" rel="noopener">Awakening</a>
     <div class="label" style="color:var(--mute)">${label}</div>
   </div>
   <div class="hero-body">
@@ -366,8 +366,8 @@ export function renderReport(data: ReportData, spec: ReportSpec, o: RenderOption
 
   const signoff = sections.includes('signoff')
     ? `<div class="signoff rv d2">
-      <div class="s-mark">Maison <b>d'&Eacute;lites</b></div>
-      <div class="s-r">Jacques &middot; Founder<br><a href="https://maisondelites.com" target="_blank" rel="noopener">maisondelites.com</a></div>
+      <div class="s-mark">Awakening</div>
+      <div class="s-r">The Awakening team<br><a href="https://awakening.example" target="_blank" rel="noopener">awakening.example</a></div>
     </div>`
     : ''
   const blocks = body.map((k, i) => {
@@ -418,7 +418,7 @@ export function renderReport(data: ReportData, spec: ReportSpec, o: RenderOption
 <meta charset="UTF-8">
 ${o.baseHref ? `<base href="${esc(o.baseHref)}">\n` : ''}<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>${esc(spec.artist)} &middot; ${title} &middot; Maison d'&Eacute;lites</title>
+<title>${esc(spec.artist)} &middot; ${title} &middot; Awakening</title>
 <link href="/fonts/report-fonts.css" rel="stylesheet">
 <style>
 ${REPORT_CSS}

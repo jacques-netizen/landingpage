@@ -54,7 +54,7 @@ export function JoinPanel({ campaignId, state, isPrivate, opensLabel }: Props) {
               aria-describedby={p.describedBy}
               name="accessCode"
               autoComplete="off"
-              placeholder="MDE-7K4Q"
+              placeholder="AWK-7K4Q"
             />
           )}
         </Field>

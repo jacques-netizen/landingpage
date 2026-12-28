@@ -5,7 +5,7 @@ import { AuthForm } from '../auth-form'
 import { AuthShell } from '../shell'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Sign in | Maison d'Élites" }
+export const metadata: Metadata = { title: "Sign in | Awakening" }
 
 export default async function SignInPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
   const { next = '/campaigns' } = await searchParams

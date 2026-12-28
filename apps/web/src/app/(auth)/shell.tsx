@@ -15,7 +15,7 @@ export function AuthShell({
   return (
     <main className="box-border min-h-screen bg-page px-6 pt-10 pb-24 font-sans text-ink">
       <a href="/" className="mx-auto block w-max">
-        <img src="/designed/logo-nav-clear.png" alt="Maison d'Élites" className="block h-[22px] w-auto" />
+        <img src="/designed/logo-nav-clear.png" alt="Awakening" className="block h-[22px] w-auto" />
       </a>
       <div className="mx-auto mt-20 w-full max-w-[420px]">
         <h1 className="m-0 font-serif text-[40px] leading-[1.05] font-normal tracking-[-0.02em]">{title}</h1>

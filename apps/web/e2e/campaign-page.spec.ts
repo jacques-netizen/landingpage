@@ -54,7 +54,7 @@ test('a creator joins a public campaign', async ({ page }) => {
 
 test('a private campaign is not listed and needs its access code to join', async ({ page }) => {
   const id = await campaignId('Sample UGC')
-  await sql`update campaigns set visibility = 'private', access_code = 'MDE-7K4Q' where id = ${id}`
+  await sql`update campaigns set visibility = 'private', access_code = 'AWK-7K4Q' where id = ${id}`
   try {
     await page.goto('/campaigns')
     await expect(page.getByText('Sample UGC', { exact: true })).toHaveCount(0)
@@ -63,7 +63,7 @@ test('a private campaign is not listed and needs its access code to join', async
     await page.getByLabel('Access code').fill('WRONG')
     await page.getByRole('button', { name: 'Join campaign' }).click()
     await expect(page.getByText('That access code is not right.')).toBeVisible()
-    await page.getByLabel('Access code').fill('mde-7k4q')
+    await page.getByLabel('Access code').fill('awk-7k4q')
     await page.getByRole('button', { name: 'Join campaign' }).click()
     await expect(page.getByText('You have joined this campaign.')).toBeVisible()
   } finally {

@@ -5,7 +5,7 @@ import { PageHeading } from '@/components/public-page'
 import { publicNumbers } from '@/server/public-settings'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "How it works | Maison d'Élites" }
+export const metadata: Metadata = { title: "How it works | Awakening" }
 
 // Five short steps from sign-up to payout, with review and appeal included (01_PRODUCT.md 8.1).
 export default async function HowItWorksPage() {

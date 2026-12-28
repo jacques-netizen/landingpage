@@ -115,7 +115,7 @@ const TYPE: [string, string, string][] = [
   ['App title', "700 44px/1.05 'Plus Jakarta Sans'", 'Sample clipping campaign'],
   ['App heading', "700 22px 'Plus Jakarta Sans'", 'Active campaigns'],
   ['App body', "500 15px/1.5 'Plus Jakarta Sans'", 'Cut the best moments and post on your own account.'],
-  ['Mono', "400 12px 'Geist Mono'", 'MDE-7K4Q · not_linked_account'],
+  ['Mono', "400 12px 'Geist Mono'", 'AWK-7K4Q · not_linked_account'],
 ]
 
 type TxRow = {
@@ -649,7 +649,7 @@ export function StyleguideClient() {
           </Section>
         </PageContainer>
         <Footer
-          legalLine="© 2026 Maison d’Élites. All rights reserved."
+          legalLine="© 2026 Awakening. All rights reserved."
           columns={[
             {
               title: 'Legal',

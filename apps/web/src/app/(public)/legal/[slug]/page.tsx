@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   if (!isLegalSlug(slug)) return {}
-  return { title: `${LEGAL_WORKING_TEXT[slug].title} | Maison d'Élites` }
+  return { title: `${LEGAL_WORKING_TEXT[slug].title} | Awakening` }
 }
 
 const dateFmt = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })

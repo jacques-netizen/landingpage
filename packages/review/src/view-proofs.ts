@@ -121,7 +121,7 @@ const link = (submissionId: string) => `/submissions?open=${submissionId}`
 function newCode() {
   let s = ''
   for (let i = 0; i < 4; i++) s += ALPHABET[crypto.randomInt(ALPHABET.length)]
-  return `MDE-${s}`
+  return `AWK-${s}`
 }
 
 async function ownPost(d: DbOrTx, submissionId: string, creatorId: string) {

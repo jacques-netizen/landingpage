@@ -38,7 +38,7 @@ describe('YouTube provider', () => {
           items: [
             {
               id: 'UC123',
-              snippet: { description: 'bio MDE-7K4Q', publishedAt: '2019-02-03T00:00:00Z', customUrl: '@MayaClips' },
+              snippet: { description: 'bio AWK-7K4Q', publishedAt: '2019-02-03T00:00:00Z', customUrl: '@MayaClips' },
               statistics: { subscriberCount: '15300', hiddenSubscriberCount: false },
             },
           ],
@@ -51,7 +51,7 @@ describe('YouTube provider', () => {
       platformUserId: 'UC123',
       handle: 'mayaclips',
       followers: 15300,
-      bio: 'bio MDE-7K4Q',
+      bio: 'bio AWK-7K4Q',
       isPublic: true,
       createdAt: new Date('2019-02-03T00:00:00Z'),
     })

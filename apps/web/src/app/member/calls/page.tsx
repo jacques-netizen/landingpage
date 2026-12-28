@@ -7,7 +7,7 @@ import { Headline, Page } from '../campaigns/ui'
 import { CallsCalendar, type CallView } from './calendar'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Calls | Maison d'Élites", robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: "Calls | Awakening", robots: { index: false, follow: false } }
 
 const view = (c: MemberCall): CallView => ({ ...c, startsAt: c.startsAt.toISOString() })
 

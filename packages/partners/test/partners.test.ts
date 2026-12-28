@@ -179,7 +179,7 @@ beforeAll(async () => {
 describe('partner keys', () => {
   it('opens with a valid key only, and never after it is revoked', async () => {
     const { key, row } = await createPartnerKey(db, staffId, { partner: 'Wyde', mode: 'live', clientIds: null })
-    expect(key).toMatch(/^mde_live_[A-Za-z0-9]{32}$/)
+    expect(key).toMatch(/^awk_live_[A-Za-z0-9]{32}$/)
     expect(row.keyHash).not.toContain(key.slice(9))
     expect((await keyFromHeader(db, `Bearer ${key}`))?.id).toBe(row.id)
     expect(await keyFromHeader(db, `Bearer ${key.slice(0, -1)}x`)).toBeNull()
@@ -327,7 +327,7 @@ describe('webhooks', () => {
       data: { clip: { id: a.id }, campaign: { id: live.id } },
     })
     // The signature checks out with the webhook's secret.
-    const [, t, v1] = last.headers['mde-signature']!.match(/^t=(\d+),v1=([0-9a-f]{64})$/)!
+    const [, t, v1] = last.headers['awk-signature']!.match(/^t=(\d+),v1=([0-9a-f]{64})$/)!
     expect(createHmac('sha256', secret).update(`${t}.${last.body}`).digest('hex')).toBe(v1)
     expect(last.url).toBe(webhook.url)
 

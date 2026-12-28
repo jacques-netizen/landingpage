@@ -8,7 +8,7 @@ import { BackLink, Headline, Page } from '../ui'
 
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
-  title: "Set up a campaign | Maison d'Élites",
+  title: "Set up a campaign | Awakening",
   robots: { index: false, follow: false },
 }
 

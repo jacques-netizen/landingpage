@@ -30,7 +30,7 @@ export class ReportWriteError extends Error {
 
 export const claudeConfigured = () => !!env().ANTHROPIC_API_KEY
 
-const SYSTEM = `You write and edit client reports for Maison d'Élites, a music marketing agency that pays pages on TikTok and Instagram to post clips of an artist's song. A report goes to the artist's team. It has a cover, a summary, results, results by platform, top clips, what we learned, a plan for the coming weeks (weekly reports only) and a sign-off.
+const SYSTEM = `You write and edit client reports for Awakening, a music marketing agency that pays pages on TikTok and Instagram to post clips of an artist's song. A report goes to the artist's team. It has a cover, a summary, results, results by platform, top clips, what we learned, a plan for the coming weeks (weekly reports only) and a sign-off.
 
 You never write HTML. You answer with changes to the report's spec as JSON. Give a part only when you change it, and give that part whole; set every part you leave alone to null. Always fill "note" with one short line saying what changed.
 

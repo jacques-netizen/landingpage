@@ -73,7 +73,7 @@ test('a partner app runs a creator from sign-up to a tracked submission through 
   const handle = `appclip${u}`
   const acc = await call(request, 'POST', `creators/${creator}/accounts`, auth, { platform: 'tiktok', handle })
   expect(acc.status).toBe(201)
-  expect(acc.body.bio_code).toMatch(/^MDE-[A-Z0-9]{4}$/)
+  expect(acc.body.bio_code).toMatch(/^AWK-[A-Z0-9]{4}$/)
   const notYet = await call(request, 'POST', `accounts/${acc.body.id}/verify`, auth)
   expect(notYet.body.verification_error).not.toBeNull()
   writeMockState({ profiles: { [`tiktok:${handle}`]: { bio: acc.body.bio_code, followers: 8000 } } })

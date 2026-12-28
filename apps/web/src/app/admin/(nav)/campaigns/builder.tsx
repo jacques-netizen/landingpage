@@ -254,7 +254,7 @@ export function CampaignBuilder({
           </div>
         </fieldset>
         {visibility === 'private' ? (
-          text('accessCode', 'Access code', { placeholder: 'MDE-7K4Q' })
+          text('accessCode', 'Access code', { placeholder: 'AWK-7K4Q' })
         ) : (
           <input type="hidden" name="accessCode" value="" />
         )}

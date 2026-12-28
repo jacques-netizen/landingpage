@@ -5,7 +5,7 @@ import { AuthShell } from '../../shell'
 import { CodeForm } from './code-form'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Enter your code | Maison d'Élites", robots: { index: false } }
+export const metadata: Metadata = { title: "Enter your code | Awakening", robots: { index: false } }
 
 const hide = (email: string) => {
   const [name = '', domain = ''] = email.split('@')

@@ -44,7 +44,7 @@ export default async function ReportEditorPage({
           </a>
           <h1 className="m-0 mt-1 font-app text-[22px] font-semibold">{title}</h1>
           <p className="m-0 mt-1 text-[13px] text-muted">
-            app.maisondelites.com{reportPath(s.r.slug)} ·{' '}
+            app.awakening.example{reportPath(s.r.slug)} ·{' '}
             {s.r.status === 'published'
               ? `Published version ${s.published?.number ?? ''}${kind === 'week' ? ', frozen' : ', live numbers'}`
               : 'Draft, not public'}

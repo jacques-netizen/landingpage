@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { signOutAction } from '../actions'
 import { AuthShell } from '../shell'
 
-export const metadata: Metadata = { title: "Sign out | Maison d'Élites" }
+export const metadata: Metadata = { title: "Sign out | Awakening" }
 
 export default function SignOutPage() {
   return (

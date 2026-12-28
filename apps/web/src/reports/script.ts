@@ -1,4 +1,4 @@
-// The reference reports' script (reports.maisondelites.com/winnerman-week-1 and /marrz-final), with the
+// The reference reports' script (reports.awakening.example/winnerman-week-1 and /marrz-final), with the
 // numbers they had typed in read from window.__R instead. In the PDF every figure, ring and bar is set to
 // its final value at once.
 export const REPORT_SCRIPT = String.raw`(function(){

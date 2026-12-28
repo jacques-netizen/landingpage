@@ -21,7 +21,7 @@ export default function Access() {
               Email <a href={`mailto:${email}?subject=${subject}`}>{email}</a>
             </>
           ) : (
-            'Write to your contact at Maison d’Élites'
+            'Write to your contact at Awakening'
           )}{' '}
           with your company, what you want to build, and which campaigns or clients it is for.
         </li>

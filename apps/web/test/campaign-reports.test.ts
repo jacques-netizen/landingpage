@@ -108,7 +108,7 @@ describe('weekly report', () => {
     expect(html).toContain('<span class="live rv"><i></i>Live since 16 October</span>')
     expect(html).toContain('<div class="rt"><b>9%</b><span>of 1M views</span></div>')
     expect(html).toContain('Prepared for @winnermanuniverse')
-    expect(html).toContain("<title>Winnerman &middot; Week 1 Report &middot; Maison d'&Eacute;lites</title>")
+    expect(html).toContain("<title>Winnerman &middot; Week 1 Report &middot; Awakening</title>")
   })
 
   it('shows the figures from the data', () => {

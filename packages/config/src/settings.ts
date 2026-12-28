@@ -72,7 +72,7 @@ export const SETTINGS_DEFAULTS: Settings = {
     follower_drop_bps: 5000,
     velocity_new_account_posts_first_hour: 5,
   },
-  bio_code_prefix: 'MDE',
+  bio_code_prefix: 'AWK',
   require_staff_2fa: true,
   music_client_display_allowed: { soundcharts: false },
   // $50 a month and a $500 minimum are the owner's (2026-12-06). 20% is the figure the owner floated on

@@ -55,7 +55,7 @@ export function callIcs(call: IcsCall, opts: { host: string; now?: Date }): stri
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    "PRODID:-//Maison d'Elites//Member calls//EN",
+    "PRODID:-//Awakening//Member calls//EN",
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',

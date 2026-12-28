@@ -14,11 +14,11 @@ export default function Quickstart() {
     >
       <H2 id="key">1. Get a key</H2>
       <P>
-        Keys are issued by Maison d&apos;Élites. <a href="/developers/access">Ask for access</a> and you will get a
-        sandbox key (<C>mde_test_...</C>) to build with, then a live key (<C>mde_live_...</C>) when you are ready. Keep
+        Keys are issued by Awakening. <a href="/developers/access">Ask for access</a> and you will get a
+        sandbox key (<C>awk_test_...</C>) to build with, then a live key (<C>awk_live_...</C>) when you are ready. Keep
         keys on your server: never put one in a browser or an app.
       </P>
-      <CodeBlock tabs={[{ label: 'Terminal', code: `export MDE_API_KEY="mde_test_..."` }]} />
+      <CodeBlock tabs={[{ label: 'Terminal', code: `export MDE_API_KEY="awk_test_..."` }]} />
       <H2 id="first">2. Check the key</H2>
       <P>Ask the API who you are. A working key answers with its partner name and mode.</P>
       <CodeBlock

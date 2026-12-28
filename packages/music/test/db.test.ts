@@ -582,12 +582,12 @@ describe('more Soundcharts numbers (soundcharts-more)', () => {
     const client = await musicReport(db, c.id, { audience: 'client', clientDisplay: { soundcharts: false } })
     const t = client!.tracks[0]!
     expect(t.sound!.total).toEqual({ date: '2026-11-18', value: 310 })
-    expect(t.sound!.sourceLines).toEqual(["Source: TikTok public sound page, read by Maison d'Élites"])
+    expect(t.sound!.sourceLines).toEqual(["Source: TikTok public sound page, read by Awakening"])
     const shazam = t.attribution.find((b) => b.metric === 'shazam_total')!
     expect(shazam.kind).toBe('level')
     expect(shazam.label).toBe('Shazams so far')
     expect(shazam.during.level).toEqual({ date: '2026-11-18', value: 15619 })
-    expect(shazam.sourceLines).toEqual(["Source: Shazam public song page (shazam.com), read by Maison d'Élites"])
+    expect(shazam.sourceLines).toEqual(["Source: Shazam public song page (shazam.com), read by Awakening"])
     expect(t.attribution.map((b) => b.metric)).toEqual(['tiktok_sound_video_count', 'shazam_total'])
   })
 })

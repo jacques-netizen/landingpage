@@ -54,18 +54,18 @@ describe('post links', () => {
 describe('bio codes', () => {
   it('uses the prefix and four characters with no look-alikes', () => {
     for (let i = 0; i < 500; i++) {
-      const code = generateBioCode('MDE')
-      expect(code).toMatch(/^MDE-[A-Z0-9]{4}$/)
+      const code = generateBioCode('AWK')
+      expect(code).toMatch(/^AWK-[A-Z0-9]{4}$/)
       for (const ch of code.slice(4)) expect(BIO_CODE_ALPHABET).toContain(ch)
     }
     for (const ch of '0O1IL5S2Z8B') expect(BIO_CODE_ALPHABET).not.toContain(ch)
   })
 
   it('finds the code in a bio regardless of case and spacing', () => {
-    expect(bioHasCode('clips daily | mde-7k4q', 'MDE-7K4Q')).toBe(true)
-    expect(bioHasCode('MDE - 7K4Q', 'MDE-7K4Q')).toBe(true)
-    expect(bioHasCode('MDE-7K4R', 'MDE-7K4Q')).toBe(false)
-    expect(bioHasCode(null, 'MDE-7K4Q')).toBe(false)
+    expect(bioHasCode('clips daily | awk-7k4q', 'AWK-7K4Q')).toBe(true)
+    expect(bioHasCode('AWK - 7K4Q', 'AWK-7K4Q')).toBe(true)
+    expect(bioHasCode('AWK-7K4R', 'AWK-7K4Q')).toBe(false)
+    expect(bioHasCode(null, 'AWK-7K4Q')).toBe(false)
   })
 })
 

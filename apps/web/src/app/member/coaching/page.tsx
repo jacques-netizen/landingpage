@@ -3,9 +3,9 @@ import { MemberFrame } from '@/member/frame'
 import { requireMember } from '@/server/member'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Coaching | Maison d'Élites", robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: "Coaching | Awakening", robots: { index: false, follow: false } }
 
-const BOOK_URL = 'https://book.maisondelites.com'
+const BOOK_URL = 'https://book.awakening.example'
 
 const OPTIONS = [
   {

@@ -4,7 +4,7 @@ import { BrandsClient } from './brands-client'
 import { loadContentOverrides } from '@/lib/content'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "For brands | Maison d'Élites" }
+export const metadata: Metadata = { title: "For brands | Awakening" }
 
 export default async function BrandsPage() {
   const overrides = await loadContentOverrides('brands')

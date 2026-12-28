@@ -6,7 +6,7 @@ import { publicNumbers } from '@/server/public-settings'
 import { HelpSearch, type Question } from './help-search'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "Help | Maison d'Élites" }
+export const metadata: Metadata = { title: "Help | Awakening" }
 
 // Questions and answers, search, and a contact link (01_PRODUCT.md 8.1). Numbers come from settings.
 export default async function HelpPage() {
@@ -90,7 +90,7 @@ export default async function HelpPage() {
         <div>
           <h2 className="m-0 font-sans text-[20px] font-semibold">Stuck? Open a ticket in our Discord.</h2>
           <p className="mt-2 mb-0 max-w-[560px] text-[15px] leading-[1.5] text-muted">
-            Join the Maison d&apos;Élites Discord and open a ticket in the support channel. The team replies there.
+            Join the Awakening Discord and open a ticket in the support channel. The team replies there.
           </p>
         </div>
         {b.supportDiscordUrl ? (

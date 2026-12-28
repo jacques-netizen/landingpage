@@ -5,7 +5,7 @@ import { PageHeading } from '@/components/public-page'
 import { EnquiryForm } from './enquiry-form'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "For clients | Maison d'Élites" }
+export const metadata: Metadata = { title: "For clients | Awakening" }
 
 const GETS = [
   [

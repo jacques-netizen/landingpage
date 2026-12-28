@@ -11,7 +11,7 @@ import { keepMembersInMemberArea } from '@/server/member'
 import { getViewer } from '@/server/viewer'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: "My campaigns | Maison d'Élites" }
+export const metadata: Metadata = { title: "My campaigns | Awakening" }
 
 const count = (n: number) => n.toLocaleString('en-US')
 const ACTIVE = ['live', 'closing']

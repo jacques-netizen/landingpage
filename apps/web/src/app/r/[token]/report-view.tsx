@@ -432,7 +432,7 @@ export function ReportView({
       >
         <img
           src="/designed/logo-nav-clear.png"
-          alt="Maison d'Élites"
+          alt="Awakening"
           style={{ height: 24, width: 'auto', objectFit: 'contain', objectPosition: 'left', display: 'block' }}
         />
         <nav
@@ -488,7 +488,7 @@ export function ReportView({
                   alt=""
                   style={{ width: 30, height: 30, borderRadius: 8, objectFit: 'cover', border: `1px solid ${C.line}` }}
                 />
-                <span style={{ fontWeight: 600 }}>Maison d’Élites</span>
+                <span style={{ fontWeight: 600 }}>Awakening</span>
                 <span style={{ color: C.muted }}>Campaign Report</span>
               </div>
               <h1

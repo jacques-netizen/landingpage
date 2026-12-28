@@ -407,6 +407,13 @@
       "when": 1797896358979,
       "tag": "0057_partner_links",
       "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "7",
+      "when": 1797896359979,
+      "tag": "0058_awakening_legal_documents",
+      "breakpoints": true
     }
   ]
 }

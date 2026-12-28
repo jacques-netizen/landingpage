@@ -61,9 +61,9 @@ export default function Webhooks() {
       <Table
         head={['Header', 'Holds']}
         rows={[
-          [<C key="1">MDE-Event</C>, 'The event type.'],
-          [<C key="2">MDE-Delivery</C>, 'The id of this delivery.'],
-          [<C key="3">MDE-Signature</C>, 'The signature, as t=<time>,v1=<signature>.'],
+          [<C key="1">AWK-Event</C>, 'The event type.'],
+          [<C key="2">AWK-Delivery</C>, 'The id of this delivery.'],
+          [<C key="3">AWK-Signature</C>, 'The signature, as t=<time>,v1=<signature>.'],
         ]}
       />
       <H2 id="verify">Check the signature</H2>

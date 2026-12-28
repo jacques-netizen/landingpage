@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import '../styles/globals.css'
 
 export const metadata: Metadata = {
-  title: "Maison d'Élites",
+  title: "Awakening",
   description: 'Join a campaign, post on your own account, and earn for every view that counts.',
 }
 

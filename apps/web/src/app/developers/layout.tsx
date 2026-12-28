@@ -5,14 +5,14 @@ import { navGroups } from '@/developers/nav'
 import { SideNav } from './side-nav'
 
 // The public developer docs (owner decision, 2026-10-28): how partners read campaign results through
-// the API. Open to everyone; using the API needs a key from Maison d'Élites.
+// the API. Open to everyone; using the API needs a key from Awakening.
 // Rendered per request: the pages read APP_URL and CONTACT_EMAIL, which only exist at runtime, so
 // prerendering them during the Docker build fails the env check.
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: { default: "Developers | Maison d'Élites", template: "%s | Maison d'Élites Developers" },
-  description: "Build on Maison d'Élites: read campaign results, clip stats and reports, and get webhooks.",
+  title: { default: "Developers | Awakening", template: "%s | Awakening Developers" },
+  description: "Build on Awakening: read campaign results, clip stats and reports, and get webhooks.",
 }
 
 export default function DevelopersLayout({ children }: { children: ReactNode }) {
@@ -22,7 +22,7 @@ export default function DevelopersLayout({ children }: { children: ReactNode }) 
       <header className="dx-top">
         <a href="/developers" className="dx-brand">
           <span className="m">
-            Maison <b>d&apos;Élites</b>
+            Awakening
           </span>
           <span className="d">Developers</span>
         </a>

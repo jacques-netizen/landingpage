@@ -52,7 +52,7 @@ export async function readyCreator(page: Page, sql: Sql) {
   await page.goto('/accounts')
   await page.getByLabel('Handle').fill(handle)
   await page.getByRole('button', { name: 'Get a code' }).click()
-  const code = (await page.getByText(/^MDE-[A-Z0-9]{4}$/).textContent())!.trim()
+  const code = (await page.getByText(/^AWK-[A-Z0-9]{4}$/).textContent())!.trim()
   writeMockState({ profiles: { [`tiktok:${handle}`]: { bio: code, followers: 8000 } } })
   await page.getByRole('button', { name: 'Verify' }).click()
   await expect(page.getByText('Verified', { exact: true })).toBeVisible()

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { AuthShell } from '../(auth)/shell'
 
-export const metadata: Metadata = { title: "No access | Maison d'Élites", robots: { index: false } }
+export const metadata: Metadata = { title: "No access | Awakening", robots: { index: false } }
 
 export default function ForbiddenPage() {
   return (

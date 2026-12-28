@@ -8,7 +8,7 @@ export default function Introduction() {
     <Page
       href="/developers"
       eyebrow="Developers"
-      title="Build on Maison d'Élites"
+      title="Build on Awakening"
       lead="Read campaign results straight from the source: every campaign, every clip, its views and engagement, day by day. Get told the moment a clip is approved or its views move."
     >
       <Cards

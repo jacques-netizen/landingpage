@@ -38,7 +38,7 @@ describe('bio code linking', () => {
     const h = handle()
     const acc = await addBioCodeAccount(db, me, { platform: 'tiktok', handle: `@${h.toUpperCase()}` })
     expect(acc).toMatchObject({ status: 'pending', handle: h, linkMethod: 'bio_code' })
-    expect(acc.verificationCode).toMatch(/^MDE-[A-Z0-9]{4}$/)
+    expect(acc.verificationCode).toMatch(/^AWK-[A-Z0-9]{4}$/)
     expect(acc.verificationExpiresAt!.getTime() - acc.createdAt.getTime()).toBeGreaterThan(6.9 * 86_400_000)
 
     bio('tiktok', h, 'daily clips')

@@ -23,7 +23,7 @@ export const dynamic = 'force-dynamic'
 type Params = { params: Promise<{ module: string; lesson: string }> }
 
 // One fixed title: a signed-out visitor is redirected, and must not learn a lesson's name from the tab.
-export const metadata: Metadata = { title: "Modules | Maison d'Élites" }
+export const metadata: Metadata = { title: "Modules | Awakening" }
 
 function Neighbour({
   dir,

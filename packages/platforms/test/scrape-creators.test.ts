@@ -30,7 +30,7 @@ describe('Scrape Creators provider', () => {
         user: {
           id: '6789',
           uniqueId: 'Maya.Clips',
-          signature: 'clips daily MDE-7K4Q',
+          signature: 'clips daily AWK-7K4Q',
           privateAccount: false,
           createTime: 1609459200,
         },
@@ -42,7 +42,7 @@ describe('Scrape Creators provider', () => {
       platformUserId: '6789',
       handle: 'Maya.Clips',
       followers: 12400,
-      bio: 'clips daily MDE-7K4Q',
+      bio: 'clips daily AWK-7K4Q',
       isPublic: true,
       createdAt: new Date('2021-01-01T00:00:00Z'),
     })
@@ -66,7 +66,7 @@ describe('Scrape Creators provider', () => {
       rest_id: '221838349',
       legacy: {
         screen_name: 'Maya',
-        description: 'MDE-7K4Q',
+        description: 'AWK-7K4Q',
         followers_count: 377608,
         created_at: 'Wed Dec 01 19:13:23 +0000 2010',
       },
@@ -75,7 +75,7 @@ describe('Scrape Creators provider', () => {
       platformUserId: '221838349',
       handle: 'Maya',
       followers: 377608,
-      bio: 'MDE-7K4Q',
+      bio: 'AWK-7K4Q',
       isPublic: true,
       createdAt: new Date('2010-12-01T19:13:23Z'),
     })

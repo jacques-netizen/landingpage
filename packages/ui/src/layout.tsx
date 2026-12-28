@@ -22,7 +22,7 @@ export function PublicNav({
       <a href="/" className="justify-self-start">
         <img
           src={logoSrc}
-          alt="Maison d'Élites"
+          alt="Awakening"
           className="block h-[26px] w-auto max-w-full object-contain object-left"
         />
       </a>
@@ -90,7 +90,7 @@ export function Footer({
     <footer className="bg-night font-sans text-cream">
       <div className="mx-auto max-w-[1240px] px-6 pt-16 pb-10">
         <div className="flex flex-wrap justify-between gap-12">
-          <img src={logoSrc} alt="Maison d'Élites" className="h-[26px] w-auto brightness-0 invert" />
+          <img src={logoSrc} alt="Awakening" className="h-[26px] w-auto brightness-0 invert" />
           <div className="flex flex-wrap gap-24 text-[15px] text-[rgba(244,241,234,0.7)]">
             {columns.map((c) => (
               <div key={c.title} className="flex flex-col gap-[14px]">
@@ -126,7 +126,7 @@ export function AdminNav({ links, logoSrc = '/designed/logo-nav-clear.png' }: { 
       className="box-border flex w-[200px] flex-none flex-col gap-[14px] border-0 border-r border-solid border-line px-6 py-8 font-sans text-[15px] text-muted-2"
     >
       <a href="/admin" className="mb-3 block">
-        <img src={logoSrc} alt="Maison d'Élites" className="block h-auto w-[152px]" />
+        <img src={logoSrc} alt="Awakening" className="block h-auto w-[152px]" />
       </a>
       {links.map((l) => (
         <a

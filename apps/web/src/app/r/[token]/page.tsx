@@ -13,10 +13,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const campaign = await campaignForReportToken(token)
   const title = campaign ? `${campaign.title} Campaign Report` : 'Campaign Report'
   return {
-    title: `${title} | Maison d'Élites`,
-    description: "Campaign performance on Maison d'Élites",
+    title: `${title} | Awakening`,
+    description: "Campaign performance on Awakening",
     robots: { index: false, follow: false },
-    openGraph: { title, description: "Campaign performance on Maison d'Élites", type: 'website' },
+    openGraph: { title, description: "Campaign performance on Awakening", type: 'website' },
   }
 }
 
@@ -30,9 +30,9 @@ export default async function ReportPage({ params, searchParams }: Params) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-page px-6 font-sans text-ink">
         <div className="text-center">
-          <img src="/designed/logo-nav-clear.png" alt="Maison d'Élites" className="mx-auto mb-8 h-[26px] w-auto" />
+          <img src="/designed/logo-nav-clear.png" alt="Awakening" className="mx-auto mb-8 h-[26px] w-auto" />
           <h1 className="m-0 font-serif text-[32px] font-normal">This report link is no longer active.</h1>
-          <p className="mt-3 mb-0 text-[15px] text-muted">Ask your contact at Maison d'Élites for a new one.</p>
+          <p className="mt-3 mb-0 text-[15px] text-muted">Ask your contact at Awakening for a new one.</p>
         </div>
       </main>
     )
