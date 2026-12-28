@@ -11,7 +11,7 @@ export const SERVICES: Article = {
   answer:
     'We help people and companies get attention and turn it into business. You can learn to do it with us, or we can do it for you. We work on your personal brand, on your content and on clipping.',
   published: '2026-12-22',
-  updated: '2026-12-22',
+  updated: '2026-12-28',
   blocks: [
     {
       table: {
@@ -26,6 +26,9 @@ export const SERVICES: Article = {
           ['You want to start small and at your own pace', 'The member platform'],
         ],
       },
+    },
+    {
+      p: 'Not sure if you should pay for coaching at all? Our guide [do you need a personal branding coach?](/guides/personal-branding-coach) says when to keep your money, and it has a sum to do first.',
     },
     { h: 'Personal branding coaching, in a group' },
     {

@@ -91,6 +91,8 @@ export function brandJsonLd(contactEmail: string) {
         '@id': `${origin}/#website`,
         url: `${origin}/`,
         name: "Maison d'Élites",
+        // Names Google may show instead when it does not pick the first one; the domain is its advised last choice.
+        alternateName: ['MDE', 'maisondelites.com'],
         inLanguage: 'en',
         publisher: { '@id': org },
       },

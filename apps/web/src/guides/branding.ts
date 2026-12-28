@@ -13,10 +13,10 @@ export const BRANDING: Article[] = [
     answer:
       'Start with two answers: why you do this, and who it is for. Choose three topics you want to be known for. Study videos that already work, make your own versions, and post for at least 60 days. Give people one clear next step from the first day.',
     published: day,
-    updated: '2026-12-27',
+    updated: '2026-12-28',
     blocks: [
       {
-        p: 'Most people post when they have an idea or when they have time. They get stuck under 10,000 views. When one video finally does well, nobody follows and nobody buys. The missing part is a plan.',
+        p: 'Most people post when they have an idea or when they have time. They get stuck under 10,000 views. When one video finally does well, nobody follows and nobody buys. The missing part is a plan. You can follow this one on your own. If you are thinking about paying for help, first read [do you need a personal branding coach?](/guides/personal-branding-coach)',
       },
       { h: '1. Answer the two questions' },
       {
@@ -88,7 +88,7 @@ export const BRANDING: Article[] = [
       ],
       [
         'Should I hire someone or do it myself?',
-        'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working.',
+        'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working. [Ten questions to ask before you hire a coach](/guides/personal-branding-coach) help you choose.',
       ],
     ],
     next: ['/guides/content-pillars', '/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/hubert'],
@@ -663,6 +663,201 @@ export const BRANDING: Article[] = [
       '/guides/instagram-reel-hooks',
       '/guides/how-to-build-a-personal-brand',
     ],
+    cta: 'branding',
+  },
+  {
+    slug: 'personal-branding-coach',
+    topic: 'Personal branding',
+    title: 'Do you need a personal branding coach?',
+    metaTitle: 'Do You Need a Personal Branding Coach? Free Cost Check',
+    description:
+      'When a coach helps, when to keep your money, and ten questions to ask before you pay. With a free sum that shows how many clients it has to bring back.',
+    answer:
+      'A coach helps when you are ready to make content every week and do not know what to change. Keep your money if you have not tried yet, if you have no time to make content, or if you have nothing to offer people who like you. Before you pay, work out how many extra clients it has to bring back.',
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    blocks: [
+      {
+        p: 'We sell this kind of coaching, so read this page with that in mind. We wrote it for the moment before you pay anyone, and that includes us. If you want to see what we offer, it is on [our services page](/services).',
+      },
+      { coach: true },
+      {
+        p: 'In the example the price is $2,000. The hours of the person who gets coached are worth another $2,400. Three extra clients cover the price, and six cover everything. It is easy to forget your own hours, and they can cost more than the coach.',
+      },
+      { h: 'Four ways to get there' },
+      {
+        table: {
+          caption: 'What fits, and what it asks of you',
+          head: ['Your situation', 'What fits', 'What you have to give'],
+          rows: [
+            ['You are just starting, or money is tight', 'Do it yourself', 'Time, and patience with mistakes'],
+            [
+              'You post, and you want a plan and feedback',
+              'Group coaching',
+              'Hours every week, and calls at set times',
+            ],
+            [
+              'Your name brings in your income, and you are stuck',
+              'One-to-one coaching',
+              'Hours every week, and a larger budget',
+            ],
+            [
+              'You have a business that runs and no hours left',
+              'Someone makes it for you',
+              'A budget, time to film, and your own opinions',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'The line that matters runs between the third row and the last one. A coach does not make your videos. If you know now that you will not find the hours, coaching is the wrong thing to buy, however good the coach is.',
+      },
+      { h: 'When to keep your money' },
+      {
+        ul: [
+          '**You have not posted yet.** Make twelve videos first. Our [content pillar planner](/guides/content-pillars) gives you the first four weeks. After that you know where you are stuck, and a coach can start there.',
+          '**You have nothing to offer yet.** More attention will not help until people can buy, book or ask for something. Start with [how to get clients](/guides/get-clients-from-instagram).',
+          '**You would have to borrow the money.** Nobody can tell you when a personal brand will pay, and a loan has fixed dates.',
+          '**You hope someone will make you do it.** A call twice a month can help you keep going. It cannot replace the days in between.',
+        ],
+      },
+      { h: 'What research says about coaching' },
+      {
+        p: 'We know of no good study on personal branding coaches. Be careful with anyone who says there is proof. Studies on other kinds of coaching and advice do teach us three things.',
+      },
+      {
+        p: '**Working alone is hard to keep up.** Researchers in Salzburg took students who kept putting off their work. Some got a coach, some had a group training and some worked through it alone. The people with a coach came closer to their goal than those who got no help. The people who worked alone did not. The group learned the most facts. It was a small study with 84 people in the results, and 20 of the 33 who were meant to work alone are missing from them.',
+      },
+      {
+        p: '**More calls are not always better.** A review of 20 controlled studies on coaching for managers found a positive effect. The number of sessions made no clear difference. The people in those studies judged their own progress, and the effect looks smaller once you allow for studies that may never have been published. So ask what happens in a call before you compare how many you get.',
+      },
+      {
+        p: '**It can take longer than you hope.** In Mexico, 432 small and medium companies asked for help from a consultant, and 150 of them were chosen by chance to get it. In the first year the researchers found no clear rise in sales or profit, though companies did get more out of what they had. Years later, the companies that were offered help had more employees. That was business advice and not content, and the later figures cover only a little over half of the companies.',
+      },
+      { h: 'Ten questions to ask before you pay' },
+      {
+        p: 'In a study in Athens, researchers took 174 taxi rides. Drivers charged too much in 5 percent of the rides with someone who seemed to know the city, and in 19 percent of the rides with someone who seemed to be a foreigner. Coaching is not a taxi ride, but the lesson is useful: people who can follow what is being done are safer. These questions help you follow it.',
+      },
+      {
+        table: {
+          caption: 'What to ask, and what to listen for',
+          head: ['Ask', 'A good answer', 'Be careful if'],
+          rows: [
+            [
+              'Who will I talk to on the calls?',
+              'A name, and it is the person you are talking to now or you can meet them',
+              'You find out after you pay',
+            ],
+            [
+              'What will I do in the first four weeks?',
+              'Steps you can picture, with the hours they take',
+              '“It depends” and nothing more',
+            ],
+            [
+              'Who did you help that started where I am?',
+              'A person you can look up, with numbers from before',
+              'Only screenshots without names',
+            ],
+            ['Who did it not work for, and why?', 'An honest story', '“It always works”'],
+            [
+              'What do you think of my page?',
+              'One thing they would change first, and why',
+              'Praise, and then the price',
+            ],
+            ['What happens between the calls?', 'How you send work, and when you hear back', 'Nothing is written down'],
+            ['How will we see if it works?', 'Two or three numbers you can check yourself', 'Only followers'],
+            ['What do you need from me?', 'Hours, content and honest answers', '“Nothing, we handle everything”'],
+            [
+              'How do I stop, and what do I get back?',
+              'It is in the contract, and you read it first',
+              'You hear it only when you ask twice',
+            ],
+            ['What can you not promise?', 'Views, sales and dates', 'They promise one of these'],
+          ],
+        },
+      },
+      {
+        p: 'Write the answers down and sleep on them. Then ask one person who has nothing to gain from it what they think.',
+      },
+      { h: 'Signs that you should walk away' },
+      {
+        p: 'The Federal Trade Commission, which protects buyers in the United States, warns about bad business coaching. These signs come from its advice:',
+      },
+      {
+        ul: [
+          'They guarantee an income or talk about a “proven system”.',
+          'They want your card or bank details first and let you ask questions later.',
+          'They push you to decide quickly.',
+          'After you pay, they say you need something more expensive to make it work.',
+        ],
+      },
+      {
+        p: 'It also advises you to search for the name of the company together with words like “complaint” or “scam”, and to be careful with success stories, because they can be made up.',
+      },
+      { h: 'How we answer four of them ourselves' },
+      {
+        ul: [
+          '**Who will you talk to?** In one-to-one coaching you work with our founder, in two or four calls a month. The group has live calls, templates and feedback on your content.',
+          '**What do we need from you?** You make the content. If you want us to make it, that is a different service.',
+          '**Who did we help?** [Hubert](/results/hubert) got around 500 views on a reel before. One of his reels has passed 62 million. That is rare, and we do not use it as a forecast for anyone.',
+          '**What can we not promise?** Views, followers, clients and a date. On our founder’s own account, the reel in the middle of 83 got 1,800 views and the best ones got far more. You can see [all of them](/guides/instagram-trial-reels).',
+        ],
+      },
+      { h: 'If you do hire someone, start like this' },
+      {
+        ol: [
+          '**Before the first call,** write down your views, the people who asked about your work and your new clients in the last three months.',
+          '**In the first call,** agree on one thing to change and how you will both see if it worked.',
+          '**In the first month,** make every video you agreed on. Otherwise you cannot tell if the advice was wrong or the work was not done.',
+          '**After a month,** ask yourself what you can do now that you could not do before. You may not have new clients yet. You should be able to name a skill.',
+        ],
+      },
+    ],
+    questions: [
+      [
+        'What does a personal branding coach cost?',
+        'Prices are far apart, and a high price does not prove quality. Use the sum at the top of this page to see what a price means for you. We give you our price on a call, once we know your goal.',
+      ],
+      [
+        'Is one-to-one coaching better than a group?',
+        'Not for everyone. In the Salzburg study the people with their own coach were the most satisfied on average, and the group learned more facts. The difference between the two in reaching the goal was too small to be sure of. Choose a group if you want a method and other people around you. Choose one to one if your situation is unusual.',
+      ],
+      [
+        'What is the difference between a coach and an agency?',
+        'A coach helps you do the work and get better at it. An agency does the work for you. When the coaching ends you keep the skill, and when the agency stops you keep the videos.',
+      ],
+      [
+        'Can I learn it without paying?',
+        'Yes. Start with [how to build a personal brand](/guides/how-to-build-a-personal-brand) and give it 60 days. If you are stuck after that, you will know what to ask for, and you will need less help.',
+      ],
+      [
+        'How long should I work with a coach?',
+        'We know of no number that fits everyone. Start with a short period and an end date. Then decide again, with your own numbers from before and after next to each other.',
+      ],
+    ],
+    sources: [
+      [
+        'Losch and others, University of Salzburg: individual coaching, self-coaching and group training (2016)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC4853380/',
+      ],
+      [
+        'Nicolau and others, universities of Iasi and Eindhoven: a review of 20 studies on executive coaching (2023)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC10272735/',
+      ],
+      [
+        'Bruhn, Karlan and Schoar: consulting for small and medium companies in Mexico, World Bank (2013)',
+        'https://documents1.worldbank.org/curated/en/516471468278741470/pdf/WPS6508.pdf',
+      ],
+      [
+        'Balafoutas and others, University of Innsbruck: what drives taxi drivers? (2011)',
+        'https://docs.iza.org/dp5700.pdf',
+      ],
+      [
+        'Federal Trade Commission: when a business offer or coaching program is a scam',
+        'https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam',
+      ],
+    ],
+    next: ['/services', '/guides/how-to-build-a-personal-brand', '/results/hubert'],
     cta: 'branding',
   },
 ]
