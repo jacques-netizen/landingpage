@@ -36,9 +36,6 @@ const SECTIONS: { title?: string; links: [string, string, keyof typeof I][] }[] 
     title: 'Business',
     links: [
       ['Clients', '/admin/clients', 'clients'],
-      ['Members', '/admin/members', 'creators'],
-      ['Member campaigns', '/admin/member-campaigns', 'campaigns'],
-      ['Member calls', '/admin/calls', 'calls'],
       ['Ledger', '/admin/ledger', 'ledger'],
       ['Payouts', '/admin/payouts', 'payouts'],
       ['Partner links', '/admin/partner-links', 'clients'],
