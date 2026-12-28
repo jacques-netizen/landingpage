@@ -11,6 +11,7 @@ asked: the commit's Requested-by trailer, "not recorded" for changes made before
 
 ## 2026-12-28
 
+- Hide the placeholder logo wall, case studies and testimonial on the Awakening copy · Requested by: owner · Made by: Claude Code session …oZc8T8 · d677c0d
 - Make an Awakening copy of the platform · Requested by: owner · Made by: Claude Code session …oZc8T8 · d8a2307
 
 ## 2026-12-21
