@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1265,8 +1265,233 @@ Company page, in full. 2 minutes. Evidence: advice without data, from a company 
 - It advises at least two or three posts a week.
 - Use: three posts a week in the new plan. Not quoted as proof.
 
+### 2026-12-28
+
+432 minutes counted, 23 sources: 229 minutes on search (14 sources) and 203 on paying for advice, trust and reviews
+(9 sources).
+
+How it was counted: no cloud browser again, so no videos. Helper agents read the raw text and wrote the notes; the main session
+worked from those notes and had the facts behind the new guide checked a second time. Minutes are the agents' low estimates of
+the words of main text that arrived word for word, at 240 words a minute. References and parts that came back as a summary were
+not counted.
+
+Read and not counted: "Search Engines in an AI Era", https://arxiv.org/html/2410.22349v1 (four authors at Salesforce, which sells
+marketing software), and "Query Intent Detection from the SEO Perspective", https://arxiv.org/pdf/2006.09119v1 (a company that
+seems to work in search optimization). Could not be read: five transcripts of Search Off the Record (goo.gle links ask for an
+approval nobody could give), two papers on credence goods at econstor.eu (a check for robots), and https://arxiv.org/pdf/1903.00213
+and https://arxiv.org/html/1806.07158.pdf (rate limit). Of Google's post on page experience of April 2023 only a summary came.
+Four pages about hiring a coach were opened to see what exists. They are not study sources.
+
+#### What makes a link successful on Wikipedia?
+
+Dimitrov and others (GESIS, Koblenz-Landau), WWW 2017. https://arxiv.org/html/1611.02508v2
+Paper, in full. 22 minutes. Evidence: good for Wikipedia. About a billion moves between pages in a month, desktop only.
+
+- Only about 4 percent of all links were clicked more than 10 times in a month.
+- A link in the opening part was followed 26.6 times on average, one in the body 9.2 and one in the boxes at the bottom 0.2.
+- Use: the new guide is linked in the first paragraph of the main branding guide and near the top of /services, and not only
+  under "Read next".
+
+#### Random surfers on a web encyclopedia
+
+Geigl and others (Graz, GESIS, Koblenz-Landau), i-KNOW 2015. https://arxiv.org/pdf/1507.04489
+Paper, in full. 18 minutes. Evidence: fair. One Austrian site, 59 days.
+
+- A visit was 1.95 clicks long on average. Most people came from a search engine and left after the first page.
+- Use: every guide has to stand on its own and name the next step on the page itself.
+
+#### How Web 1.0 fails
+
+Wu (City University of Hong Kong) and Ackland (Australian National University), about 2012. https://arxiv.org/pdf/1201.6095
+Paper, in full. 10 minutes. Evidence: fair and old. 980 large sites, estimated traffic.
+
+- Only 2,580 of 15,907 links between sites were also a path that many people took.
+- Use: a link is no visitor. Count bookings and not links.
+
+#### Interest indicators from reading on the web
+
+Augstein and others (University of Applied Sciences Upper Austria), about 2022. https://arxiv.org/pdf/2207.06837
+Paper, in full. 12 minutes. Evidence: weak to fair. 96 people, 20 news texts.
+
+- How long something stayed in view told a little about interest (0.37 at best), and it differed a lot between people.
+- Use: no conclusions from time on a page.
+
+#### Timely crawling of new content
+
+Lefortier and others (Yandex, Moscow), about 2013. https://arxiv.org/html/1307.6080
+Paper, in full. 22 minutes. Evidence: fair. Logs of a search engine, Russian news sites and blogs.
+
+- About 3,000 source pages were enough to find 80 percent of the new pages. 86 percent of those sources were the main page of a
+  site or one click away from it.
+- Use: the overview at /guides links every guide and is one click from the home page. Keep it so.
+
+#### Look back, look around: predicting new links
+
+Dang and others (Twente, Bogazici, Eindhoven, Babbar, Exensa), about 2021. https://arxiv.org/pdf/2111.05062
+Paper, in full. 39 minutes. Evidence: fair. Ten weekly crawls of 384,323 pages by one company.
+
+- In one week 68 to 75 percent of pages had no new link to a page of the same site.
+- What a page did before, and what similar pages did, predicts new links best. Changing the text of a page says little.
+- Use: adding real pages in a steady rhythm is a better sign than editing old text.
+
+#### Crawling with noisy signals of change
+
+Busa-Fekete and others (Google), 2025. https://ar5iv.labs.arxiv.org/html/2502.02430
+Paper, first part, mostly formulas. 4 minutes. Evidence: good for this one point. Google has an interest here.
+
+- Sitemaps are a noisy sign that a page changed: right in fewer than 1 of 5 cases.
+- Use: our sitemap only changes a date when the page really changed. That stays a rule.
+
+#### Updates of scholarly web pages
+
+Jayawardana and others (Old Dominion, Indiana, Penn State), 2020. https://arxiv.org/html/2012.03397v1
+Paper, in full. 17 minutes. Evidence: fair. 19,977 home pages of researchers in a web archive.
+
+- Use: background only. The two parts of the paper give different averages, so no number is taken over.
+
+#### Commercial intent and perceived relevance
+
+Lewandowski (Hamburg), 2011. https://arxiv.org/pdf/1511.05810
+Paper, in full. 10 minutes. Evidence: weak and old. 50 German searches, judged by students.
+
+- Pages of companies were judged as relevant as others (59.4 against 58.7 percent at Google).
+- Use: a company page can answer a question well. Say that we sell something, and still answer.
+
+#### Product intents in web search
+
+Rao and others (Microsoft Research), 2020. https://arxiv.org/pdf/2005.08591
+Paper, in full. 8 minutes. Evidence: fair. One week of searches in 2019. Microsoft runs a search engine.
+
+- People who wanted to compare found what they needed least often: 61.3 percent, against 77.3 for people looking for a known site.
+- Use: led to the new guide. It compares doing it yourself, a group, a coach and having it done.
+
+#### Design challenges for a multi-perspective search engine
+
+Chen and others (University of Pennsylvania), 2021. https://arxiv.org/pdf/2112.08357
+Paper, main text. 14 minutes. Evidence: weak to fair. The makers tested their own prototype, 30 searches.
+
+- In 63 percent of the answers people preferred results grouped by point of view.
+- Use: the new guide says when to pay and when not to.
+
+#### Biased or not? The story of two search engines
+
+Gezici (Sabanci University, Huawei), about 2021. https://arxiv.org/pdf/2112.12802
+Paper, in full. 20 minutes. Evidence: weak to fair. 62 disputed topics in 2018, and a text and a table disagree.
+
+- Google and Bing did not clearly differ in how one-sided their news results were.
+- Use: background only.
+
+#### Web search by AI assistants
+
+Amani and others (Max Planck Institute for Software Systems, Bochum, Microsoft and others), September 2026. https://arxiv.org/pdf/2609.19244
+Paper, main text. 20 minutes. Evidence: fair. 171,264 talks from 613 people, partly judged by AI. Preprint.
+
+- For the same 1,000 questions one assistant searched the web 140 times and another 825 times.
+- Use: no work aimed at one assistant.
+
+#### Google documentation, six pages
+
+Google's own rules, with an interest in what it says about ranking. 13 minutes for all.
+
+- Site names, updated 2025-12-10, in full. https://developers.google.com/search/docs/appearance/site-names
+  Other names go in alternateName, with the plain domain as a fallback. Led to a change in the data of the home page on
+  2026-12-28. Nothing shows on the page itself.
+- Dates, updated 2025-12-10, in full. https://developers.google.com/search/docs/appearance/publication-dates
+  Show one clear date, the same as in the data. We do.
+- Page experience, updated 2026-09-22, in full. https://developers.google.com/search/docs/appearance/page-experience
+  There is no single signal, and a perfect speed score is not worth chasing.
+- Search essentials, updated 2025-12-10, in full. https://developers.google.com/search/docs/essentials
+  Following every rule does not promise a place in the results.
+- Article data, first part. https://developers.google.com/search/docs/appearance/structured-data/article
+  Pictures should fit the article and not be a logo. Ours all share one picture. Idea for later.
+- Organization data, first part. https://developers.google.com/search/docs/appearance/structured-data/organization
+  No field is required. Add what is true and useful.
+
+#### Individual coaching, self-coaching and group training
+
+Losch and others (Salzburg), 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4853380/
+Paper, in full. 25 minutes. Evidence: weak to fair. 84 students who put off study tasks. Many dropped out.
+
+- With a coach people came closer to their goal than without help (4.04 against 2.43). Alone they did not (2.00).
+- Coach against group was not clearly different for the goal. The group knew more afterwards.
+- Use: in the new guide, with its limits.
+
+#### Executive coaching, a review of 20 studies
+
+Nicolau and others (Iasi, Eindhoven), 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10272735/
+Paper, main text. 18 minutes. Evidence: fair. All results are what people said about themselves, and one figure is given in two ways.
+
+- A positive effect (0.43), which shrinks to 0.27 when missing studies are allowed for.
+- The number of sessions made no clear difference.
+- Use: in the new guide.
+
+#### Workplace coaching, a review of 11 studies
+
+Cannon-Bowers (own consulting firm) and others (Central Florida), 2023.
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1204166/xml
+Paper, in full. 20 minutes. Evidence: weak to fair. Mixed designs, and one author has a consulting firm.
+
+- About the same effect (0.43), and again no clear link with the number of sessions.
+- Use: supports the review above. Not quoted.
+
+#### Consulting for small companies in Mexico
+
+Bruhn (World Bank), Karlan (Yale) and Schoar (MIT), 2013.
+https://documents1.worldbank.org/curated/en/516471468278741470/pdf/WPS6508.pdf
+Paper, main text. 29 minutes. Evidence: good. 432 companies, 150 chosen by chance, 80 of them used the offer.
+
+- No clear effect on sales or profit in the first year. Years later about 44 percent more employees, for the 57 percent of
+  companies that could be followed.
+- Use: in the new guide: do not count on a quick return.
+
+#### When does advice help a startup?
+
+Chatterji, Hasan (Duke), Delecourt (Stanford) and Koning (Harvard), 2018. https://www.nber.org/system/files/working_papers/w24789/w24789.pdf
+Paper, main text. 33 minutes. Evidence: fair to good. 100 founders in India, put in pairs by chance.
+
+- Founders who were paired with someone who manages people actively had companies that were 28 percent larger two years later.
+- Founders with a business degree gained nothing.
+- Use: who gives the advice matters. Not quoted, because it is about running a team.
+
+#### What drives taxi drivers?
+
+Balafoutas and others (Innsbruck), 2011. https://docs.iza.org/dp5700.pdf
+Paper, in full. 29 minutes. Evidence: good for its setting. 174 rides in Athens.
+
+- Overcharged: 5 percent of the rides with a local, 19 percent with a foreigner. Few cases in total.
+- Use: in the new guide, as the reason to ask questions until you can follow the work.
+
+#### Consumer suspicion about reviews
+
+Kollmer, Eckhardt (Innsbruck) and Reibenspiess (Washington State), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9169021/
+Paper, in full. 20 minutes. Evidence: fair. 155 people, made-up shop pages.
+
+- The more suspicious people were of the reviews, the less they wanted to buy.
+- Use: only results of people who can be looked up. No loose praise.
+
+#### Negative reviews and answers to them
+
+Han and others (Guangdong, Shandong, Xiangyang hospital), 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC10966444/
+Paper, in full. 20 minutes. Evidence: fair. 459 people in China, made-up doctors.
+
+- A complaint with facts hurt more than one with only an opinion. An answer from the doctor helped a little.
+- Use: say openly what we cannot promise. The new guide does.
+
+#### FTC on business coaching
+
+Federal Trade Commission, five short pages, 2022 to 2026. https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam
+Guidance of the US regulator, in full. 9 minutes. Evidence: strong for the US.
+
+- Signs of a bad offer: guaranteed income, a "proven system", pressure, and a second, larger payment.
+- Use: the list of signs in the new guide.
+
 ## What changed and what we expect
 
+- 2026-12-28: new guide /guides/personal-branding-coach with a sum for what paid help has to bring back, linked from the main
+  branding guide, /services and Hubert. Expected: few visitors, but people who are close to buying. Of the four pages we opened
+  on the subject one said who should not hire a coach, and none had a calculator or a study. Look at it from 2027-01-15. What
+  counts is bookings with web-personal-branding-coach.
+- 2026-12-28: the home page's data names "MDE" and the domain as other site names. Expected: no effect on clicks.
 - 2026-12-27: new guide /guides/content-pillars with a planner for the first twelve posts, linked from two older guides. Expected:
   shown for longer questions about content pillars and what to post when starting. Large marketing companies hold the short search.
   Of three of their guides, none gives (in the parts we read) a rule with numbers for dropping a topic, and ours does. Look at it from 2027-01-14.

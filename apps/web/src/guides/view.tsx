@@ -8,6 +8,7 @@ import { BioBuilder } from './bio-builder'
 import { BriefBuilder } from './brief-builder'
 import { Calculator } from './calculator'
 import { ClientPlanner } from './client-planner'
+import { CoachCalculator } from './coach-calculator'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
 import { HookBuilder } from './hook-builder'
@@ -95,6 +96,7 @@ function BlockView({ block }: { block: Block }) {
   if ('brief' in block) return <BriefBuilder />
   if ('hooks' in block) return <HookBuilder />
   if ('pillars' in block) return <PillarPlanner />
+  if ('coach' in block) return <CoachCalculator />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

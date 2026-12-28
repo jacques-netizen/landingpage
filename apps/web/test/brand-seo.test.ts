@@ -9,6 +9,7 @@ import { BIO_LIMIT, checkBio } from '../src/guides/bio-check'
 import { briefMoney, checkBrief, EXAMPLE } from '../src/guides/brief-check'
 import { checkReel } from '../src/guides/check-reel'
 import { clientMath } from '../src/guides/client-math'
+import { coachMath } from '../src/guides/coach-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
@@ -219,6 +220,19 @@ describe('what search engines read about the brand site', () => {
     expect(planPillars({ who: 'x', topics: [{ name: '', questions: ' \n' }] })).toEqual({ plan: [], readings: [] })
     // The sums in the guide's made-up table.
     expect([4 / 9.4, 6 / 2.6, 1 / 3].map((x) => x.toFixed(1))).toEqual(['0.4', '2.3', '0.3'])
+  })
+
+  it('works out what paid help has to bring back, with the reader’s own hours in it', () => {
+    const example = { price: 2000, weeks: 12, hours: 4, hour: 50, client: 800, now: 24 }
+    // The sum the guide prints: $2,400 of own time, three clients for the price, six for everything.
+    expect(coachMath(example).cost).toEqual({ time: 2400, full: 4400, forFee: 3, forAll: 6 })
+    expect(coachMath(example).text).toMatch(/need 30, which is 25 percent more/)
+    expect(coachMath({ ...example, now: 5 }).text).toMatch(/more than double/)
+    expect(coachMath({ ...example, now: 6 }).text).toMatch(/need 12, which is 100 percent more/)
+    expect(coachMath({ ...example, now: 0 }).text).toMatch(/no clients yet/)
+    expect(coachMath({ ...example, hours: 0 }).text).toMatch(/no hours of your own/)
+    expect(coachMath({ ...example, client: 0 }).cost).toBeNull()
+    expect(coachMath({ ...example, price: 0, hours: 0 }).cost).toBeNull()
   })
 
   it('claims no address when the brand site has no domain', () => {

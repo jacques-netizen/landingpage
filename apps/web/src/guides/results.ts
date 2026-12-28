@@ -56,7 +56,7 @@ export const RESULTS: Article[] = [
       },
       { p: 'Reach like this is rare, and nobody can promise it. The method behind it is something you can copy.' },
     ],
-    next: ['/guides/how-to-build-a-personal-brand', '/guides/how-to-go-viral', '/guides/views-but-no-sales'],
+    next: ['/guides/how-to-build-a-personal-brand', '/guides/personal-branding-coach', '/guides/how-to-go-viral'],
     cta: 'branding',
   },
   {
