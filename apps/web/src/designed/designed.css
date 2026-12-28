@@ -104,3 +104,10 @@
     display: none;
   }
 }
+
+/* Awakening copy (owner, 2026-12-28): the logo wall, case studies and testimonial stay hidden until
+   Awakening sends its own; placeholders there looked templated. */
+[data-m~="b-2col"]:has([data-m="b-wall"]),
+[data-m~="b-sec130"]:has([data-m="b-case"]),
+[data-m~="b-sec130"]:has([data-m="b-testi"]) { display: none !important; }
+[data-awk="logos"] { display: none !important; }
