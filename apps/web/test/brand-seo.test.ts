@@ -14,6 +14,7 @@ import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
 import { REEL_VIEWS } from '../src/guides/reels'
+import { checkStuck, luck, readViews, STUCK_EXAMPLE } from '../src/guides/stuck-check'
 import { routeForHost } from '../src/server/hosts'
 
 describe('what search engines read about the brand site', () => {
@@ -233,6 +234,25 @@ describe('what search engines read about the brand site', () => {
     expect(coachMath({ ...example, hours: 0 }).text).toMatch(/no hours of your own/)
     expect(coachMath({ ...example, client: 0 }).cost).toBeNull()
     expect(coachMath({ ...example, price: 0, hours: 0 }).cost).toBeNull()
+  })
+
+  it('tells luck from a pattern in the last reels, with the numbers the guide prints', () => {
+    const between = (a: number, b: number) => REEL_VIEWS.filter((v) => v >= a && v <= b).length
+    expect([between(0, 21), between(128, 366), between(367, 889), between(890, 4500), between(5400, 1e9)]).toEqual([
+      7, 10, 0, 62, 4,
+    ])
+    expect([2, 3, 4, 5].map((k) => Math.round(100 * luck(k, 10)))).toEqual([62, 32, 12, 3])
+    expect(luck(0, 10)).toBe(1)
+    expect(readViews('1,900 240\n2.1K; 1.2m, 300 x')).toEqual([1900, 240, 2100, 1200000, 300])
+    expect(readViews('300,240,180')).toEqual([300, 240, 180])
+    expect(readViews(STUCK_EXAMPLE)).toHaveLength(10)
+    const text = (v: number[]) => JSON.stringify(checkStuck(v)!.readings)
+    expect(checkStuck([200, 300, 1000, 900])).toBeNull()
+    expect(checkStuck(readViews(STUCK_EXAMPLE))).toMatchObject({ stalled: 3, total: 10 })
+    expect(text(readViews(STUCK_EXAMPLE))).toMatch(/plain luck.*32 out of 100/)
+    expect(text([200, 210, 220, 230, 240, 1500, 1600, 1700, 1800, 1900])).toMatch(/more than luck/)
+    expect(text([200, 210, 0, 230, 240])).toMatch(/All of them stalled.*1 of them has 21/)
+    expect(text([900, 1000, 1100, 1200, 9000])).toMatch(/None of them stalled.*8 times the middle/)
   })
 
   it('claims no address when the brand site has no domain', () => {

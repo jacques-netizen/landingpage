@@ -11,6 +11,7 @@ export type Block =
   | { chart: 'reels' }
   | { calculator: true }
   | { checker: true }
+  | { stuck: true }
   | { followers: true }
   | { bio: true }
   | { clients: true }

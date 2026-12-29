@@ -23,7 +23,7 @@ export const REACH: Article[] = [
       { h: 'How to read the result' },
       {
         ul: [
-          '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point. Our [hook builder](/guides/instagram-reel-hooks) gives you six new first lines.',
+          '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point. Our [hook builder](/guides/instagram-reel-hooks) gives you six new first lines. If many of your reels end here, see [reels stuck at 200 views](/guides/reels-stuck-at-200-views).',
           '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line.',
           '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are, in the video and in [your bio](/guides/instagram-bio).',
           '**Many views and many shares:** make a new version this week.',
@@ -172,7 +172,7 @@ export const REACH: Article[] = [
         ],
       },
       {
-        p: 'So if you post ten trial reels and nine of them stop at 1,500, nothing is broken. That is what posting looks like, even on an account that has had reels with hundreds of thousands of views.',
+        p: 'So if you post ten trial reels and nine of them stop at 1,500, nothing is broken. That is what posting looks like, even on an account that has had reels with hundreds of thousands of views. If yours stop at a few hundred, check if it is [luck or a pattern](/guides/reels-stuck-at-200-views).',
       },
       { h: 'Trial reels stuck at 0 views' },
       {
@@ -452,6 +452,154 @@ export const REACH: Article[] = [
     cta: 'branding',
   },
   {
+    slug: 'reels-stuck-at-200-views',
+    topic: 'Reach on Instagram',
+    title: 'Reels stuck at 200 views: is it the video or the account?',
+    metaTitle: 'Reels Stuck at 200 Views? Check the Video or the Account',
+    description:
+      'Paste the views of your last ten reels and see if it is luck or a pattern. With the real numbers of 83 reels and the order in which to check things.',
+    answer:
+      'If a few of your reels stop at 200 views and others do not, the account is most likely fine and those videos did not catch on. If nearly all of them stop there, open Account Status first. On our founder’s own account, 17 of 83 reels stayed under 400 views.',
+    published: '2026-12-29',
+    updated: '2026-12-29',
+    blocks: [
+      { stuck: true },
+      { h: 'What stuck looks like in real numbers' },
+      {
+        p: 'We wrote down the views of every reel Instagram listed for our founder’s account over 90 days, up to 22 December 2026. When we sorted them for this page, we found a gap. Not one of the 83 reels stood between 367 and 889 views.',
+      },
+      {
+        table: {
+          caption: 'Where the 83 reels stood when we counted',
+          head: ['Views', 'Reels'],
+          rows: [
+            ['21 or fewer', '7'],
+            ['128 to 366', '10'],
+            ['367 to 889', '0'],
+            ['890 to 4,500', '62'],
+            ['5,400 or more', '4'],
+          ],
+        },
+      },
+      {
+        p: 'So on this account a reel either stopped early or went on to about a thousand views and more. Some of the 17 low ones had only just been posted, so a few of them may have grown later. It is also one account about business and content. Yours can have its gap in another place, or no gap at all.',
+      },
+      { h: 'Is there a 200 view limit on Instagram?' },
+      {
+        p: 'We found no such limit in the pages Instagram has written for creators. They do explain why many reels stop early. Next to your followers, Instagram first shows a new reel to a small group of people who do not follow you. The reels that do best go to a slightly larger group, and then to a larger one again. Instagram does not say how large the first group is.',
+      },
+      {
+        p: 'A reel that stops at 200 was probably shown to its first group and did not go further. That is a result, and not a punishment.',
+      },
+      {
+        p: 'Low numbers are common on other apps too. Researchers at McGill University and two other universities collected more than five million TikTok videos posted within one hour in April 2024. The average was about 2,500 views, but the most common result was close to 100. A few big videos pull the average up.',
+      },
+      { h: 'Luck or a pattern?' },
+      {
+        p: 'About one in five of our reels stalled. Say that every reel has that same chance, and that one reel does not change the next. Then this is how often you would see it in ten reels:',
+      },
+      {
+        table: {
+          caption: 'Ten reels, when one in five stalls',
+          head: ['Stalled reels', 'How often you would see this many or more'],
+          rows: [
+            ['2 of 10', '62 times in 100'],
+            ['3 of 10', '32 times in 100'],
+            ['4 of 10', '12 times in 100'],
+            ['5 of 10', '3 times in 100'],
+          ],
+        },
+      },
+      {
+        p: 'Three bad reels out of ten can simply happen. Five out of ten is a reason to look for a cause. The tool at the top does this sum with your own numbers.',
+      },
+      { h: 'Check these things in this order' },
+      {
+        ol: [
+          '**The age of the reel.** Give it three days. Several of our best reels only took off on the second day.',
+          '**Account Status.** You find it in your settings. It shows if Instagram may recommend your posts to people who do not follow you. Your account also has to be public.',
+          '**Who made the video.** Instagram stops recommending accounts that mostly post work of other people. A border, a watermark, subtitles or a credit does not make a copied video yours. You can come back when most of your posts from the last 30 days are original.',
+          '**Views from people who do not follow you.** Open the insights of the reel. If there are nearly none, go back to the two points above. If there are some, new people saw it and the video has to do better.',
+          '**The first seconds.** On our founder’s normal reels, more than half of the viewers skip at the start. On his breakouts it was 25 to 30 percent.',
+        ],
+      },
+      { h: 'What the pattern tells you' },
+      {
+        table: {
+          caption: 'Three patterns and the next step',
+          head: ['What you see', 'What it most likely means', 'Do this next'],
+          rows: [
+            [
+              'A few stalled reels between normal ones',
+              'Those videos did not catch on',
+              'Test a [new first line](/guides/instagram-reel-hooks) on the best idea',
+            ],
+            [
+              'One format always stalls',
+              'The format is the problem. For us it was plain text cards with no face and no movement',
+              'Stop that format for ten reels',
+            ],
+            [
+              'Everything stalls, and it did not before',
+              'Something changed in the account or in what you post',
+              'Account Status first, then reused videos',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'If your page is new, there is a fourth case. Everything is low because Instagram and your viewers do not know you yet. Then 200 is your starting point. Count the middle reel of every ten, and try to raise that number.',
+      },
+      { h: 'Should you delete the reel and post it again?' },
+      {
+        p: 'We would not. Instagram advises creators not to upload reels again that are already on Instagram, and the same video gives you the same opening. Make a new version with one clear change. You can post it as a [trial reel](/guides/instagram-trial-reels), so that only people who do not follow you see it first.',
+      },
+      {
+        p: 'Do not buy views to get past 200 either. Bought viewers do not watch and do not share, so you learn nothing about the video. Our guide on [fake views](/guides/how-to-spot-fake-views) shows how easy they are to see.',
+      },
+    ],
+    questions: [
+      [
+        'Why do my reels get 0 views?',
+        'A reel that was just posted can show 0 for a while. If it still does after a day, check that your account is public, look at Account Status and ask yourself if the same video was posted before.',
+      ],
+      [
+        'Does a reel with 200 views hurt my next one?',
+        'We found no page where Instagram says so. On our founder’s account, reels that stalled and reels that did well appeared in the same 90 days.',
+      ],
+      [
+        'Can a reel stuck at 200 views still take off?',
+        'Yes, it can happen in the first days. After three days we would put the time into a new version.',
+      ],
+      [
+        'Am I shadowbanned?',
+        'Account Status is the place to check, because Instagram shows there if your posts can be recommended. If it is clear, look at the opening of your videos next.',
+      ],
+      [
+        'I run a company page. Does this work for us?',
+        'Yes. The sum is the same. Company pages often repeat one format, so look first at whether the stalled reels all have the same form.',
+      ],
+      ['Do you save my numbers?', 'No. The sum happens on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      [
+        'Instagram: how new reels are shown to a small group first (2025)',
+        'https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through',
+      ],
+      [
+        'Instagram: the rule on original posts and the last 30 days (2026)',
+        'https://creators.instagram.com/blog/rewarding-original-creators-on-instagram',
+      ],
+      [
+        'Instagram: what can be recommended, and where to check it (2023)',
+        'https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators',
+      ],
+      ['Steel and others: five million TikTok videos from one hour (2024 data)', 'https://arxiv.org/pdf/2504.13279v3'],
+    ],
+    next: ['/guides/instagram-reel-hooks', '/guides/reel-checker', '/guides/instagram-trial-reels'],
+    cta: 'branding',
+  },
+  {
     slug: 'instagram-followers-but-no-views',
     topic: 'Reach on Instagram',
     title: 'You have followers, but nobody sees your posts',
@@ -464,7 +612,7 @@ export const REACH: Article[] = [
     updated: day,
     blocks: [
       {
-        p: 'We hear this on many calls. Someone has 100,000 followers, and the last 20 posts barely passed 5,000 views. The first thought is a shadowban. Most of the time the reason is simpler.',
+        p: 'We hear this on many calls. Someone has 100,000 followers, and the last 20 posts barely passed 5,000 views. The first thought is a shadowban. Most of the time the reason is simpler. If your reels stop much earlier, start with [reels stuck at 200 views](/guides/reels-stuck-at-200-views).',
       },
       { h: 'How Instagram decides who sees a reel' },
       {
@@ -548,7 +696,7 @@ export const REACH: Article[] = [
         'https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/',
       ],
     ],
-    next: ['/guides/instagram-reel-hooks', '/guides/reel-checker', '/guides/instagram-trial-reels'],
+    next: ['/guides/reels-stuck-at-200-views', '/guides/instagram-reel-hooks', '/guides/reel-checker'],
     cta: 'branding',
   },
   {
