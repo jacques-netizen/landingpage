@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner, coaching cost check. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check, stalled reels check. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1485,8 +1485,164 @@ Guidance of the US regulator, in full. 9 minutes. Evidence: strong for the US.
 - Signs of a bad offer: guaranteed income, a "proven system", pressure, and a second, larger payment.
 - Use: the list of signs in the new guide.
 
+### 2026-12-29
+
+353 minutes counted, 22 sources: 201 minutes on search (12 sources) and 152 on how short videos and other things spread
+(10 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text; the main
+session worked from their notes. Long papers came through word for word up to about 40,000 characters and as a summary
+after that. Only the word for word part counts, at six characters a word and 240 words a minute, without references.
+
+Opened and not counted: Instagram's page on what can be recommended (counted on 2026-12-23), its help page on trial reels
+(came without text), and three pages that rank for "reels stuck at 200 views" (looked at only to see what is missing there).
+
+#### Improving website hyperlink structure using server logs
+
+Paranjape, West, Leskovec (Stanford) and Zia (Wikimedia), WSDM 2016. https://arxiv.org/pdf/1512.07258
+Paper, first part, up to where the full text stopped. 25 minutes. Evidence: good for Wikipedia, early 2015. Our site is much smaller.
+
+- Of about 800,000 links added in one month, 66 percent got no click in the next month.
+- Links at the top of a page were clicked about 1.6 times as often as links in the middle and 3.7 times as often as links at the bottom.
+- Use: the new guide is linked from the first paragraphs of older guides, and not only from the list at the end.
+
+#### Modeling perceived relevance for rare searches
+
+Kang and others (Yahoo Labs, Kansas), about 2011. https://arxiv.org/pdf/1110.1112
+Paper, first part, up to where the full text stopped. 25 minutes. Evidence: fair and old. Logs of one search engine that is not named.
+
+- When two results differed in how many of the searched words their title missed, the one missing fewer was clicked more often in 74 percent of cases, and in 83 percent when the difference was larger.
+- Use: the new title has the words people type: reels, stuck, 200 views.
+
+#### Agentic search in the wild
+
+Ning and others (Carnegie Mellon, Lisbon), SIGIR 2026. https://arxiv.org/pdf/2601.17617
+Paper, first part, up to where the full text stopped. 25 minutes. Evidence: good size (14.4 million searches by AI agents), one research tool and not Google.
+
+- About half of the visits were a single search, and more than half of all searches came at most three times.
+- Use: many different, specific questions. No page made for one wording.
+
+#### Navigating knowledge, how people read Wikipedia
+
+Piccardi (Stanford) and West (EPFL), 2025. https://arxiv.org/pdf/2501.00939
+Paper, first part, up to where the full text stopped. 25 minutes. Evidence: good, a review of large studies, Wikipedia only.
+
+- 78 percent of visits end after one page. About 78 percent of visitors come from search engines.
+- Readers clicked a source once in 340 page views.
+- Use: the first screen has to answer the question and hold the tool, because most people see nothing else.
+
+#### Data voids and warning banners on Google
+
+Robertson, Thiel (Stanford), Williams and Carley (Carnegie Mellon), February 2025. https://arxiv.org/pdf/2502.17542
+Paper, first part, up to where the full text stopped. 24 minutes. Evidence: good size, 1.4 million searches taken from social media. Preprint.
+
+- Google showed a warning about its results on about 1 percent of the searches, nearly always because few good matches existed.
+- Use: background only. It confirms that there are questions without good pages.
+
+#### Algorithmic misjudgement in Google results
+
+Perreault and others (Wellesley College), FAccT 2024. https://arxiv.org/pdf/2404.04684
+Paper, first part, up to where the full text stopped. 24 minutes. Evidence: good, one subject: 3.5 million result pages on the 2022 US elections.
+
+- 71 percent of the local government results were for the wrong place.
+- Use: background only. Say clearly on a page who it is for and where it applies.
+
+#### Source distribution and overlap in search engines
+
+Yagci and others (Hamburg), 2022. https://arxiv.org/pdf/2207.07330
+Paper, in full. 23 minutes. Evidence: fair. Popular searches of four days in April 2022.
+
+- Google and Bing shared only 25 percent of their top ten addresses in the US and 28 percent in Germany.
+- Use: a place in one search engine says little about the other.
+
+#### Google documentation, five pages
+
+Google's own rules, with an interest in what it says about ranking. 30 minutes for all.
+
+- Images, updated 2026-03-02, in full. https://developers.google.com/search/docs/appearance/google-images
+  The preview picture should fit the page, and should not be a general one such as a logo. All our guides share one
+  picture. Idea for a coming run: one picture for each guide, made from its own chart or tool.
+- Robots tags, updated 2026-03-24, most of it. https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag
+  Without a rule Google chooses the length of the text and the size of the picture. We set no limits, and that is fine.
+- Sitelinks, updated 2025-12-10, in full. https://developers.google.com/search/docs/appearance/sitelinks
+  Automatic. Clear titles, short link words and no repetition help.
+- Crawl budget, updated 2026-07-22, in full.
+  https://developers.google.com/search/docs/advanced/crawling/large-site-managing-crawl-budget
+  Written for sites with 10,000 pages or more. For us a correct sitemap and the page report are enough.
+- Structured data gallery, updated 2026-10-16. https://developers.google.com/search/docs/appearance/structured-data/search-gallery
+  We already have the types that fit a guide: article, breadcrumb and organization.
+
+#### Just another hour on TikTok
+
+Steel, Ruths (McGill), Schirmer (Northwestern) and Pfeffer (Munich), data of April 2024. https://arxiv.org/pdf/2504.13279v3
+Paper, first part, up to where the full text stopped. 26 minutes. Evidence: good. Nearly every post of one hour, 5.16 million. No middle value is given in the part we read.
+
+- The average was about 2,500 views, and the most common number was around 100.
+- Use: in the new guide. Never tell people that an average is what they should expect.
+
+#### What we can learn from TikTok through its research access
+
+Corso, Pierri (Milan) and De Francisci Morales (CENTAI), 2024. https://arxiv.org/pdf/2402.13855
+Paper, in full. 16 minutes. Evidence: fair. TikTok delivered 65 percent of the videos it was asked for.
+
+- Even official data has holes that nobody explains. Use: background only.
+
+#### Prediction in an experimental music market
+
+Colbaugh (Sandia), Glass (New Mexico Tech) and Ormerod (Volterra Consulting), about 2009. https://arxiv.org/pdf/0912.5240
+Paper, in full. 13 minutes. Evidence: fair. A model on the data of one known experiment, 14,000 people and 48 songs.
+
+- How good people found a song explained less than half of its success. The first 15 percent of the run explained about 80 percent.
+- Use: judge a reel by its first days, and make new versions of what starts well.
+
+#### How many others have shared this?
+
+Epstein, Lin, Rand (MIT) and Pennycook (Regina), about 2022. https://arxiv.org/pdf/2207.07562
+Paper, first part, up to where the full text stopped. 23 minutes. Evidence: good design, 628 people in a made-up feed, small effects.
+
+- Showing how many people shared a post made it harder to predict which posts would do well.
+- Use: supports the part on luck in the new guide. Not quoted.
+
+#### Best order and predictability in cultural markets
+
+Van Hentenryck and others (NICTA, Melbourne, Canberra), 2018 version. https://arxiv.org/pdf/1505.02469
+Paper, first part, up to where the full text stopped. 19 minutes. Evidence: mathematics and simulations, no real platform.
+
+- When a market sorts by quality, the best product wins in the end. When it sorts by popularity, chance plays a larger part. Use: background only.
+
+#### Not all videos become outdated
+
+Dong, He (East China Normal) and Sun (Nanyang), RecSys 2024. https://arxiv.org/pdf/2408.17332
+Paper, first part, up to where the full text stopped. 21 minutes. Evidence: fair. Records of Kuaishou, spring 2022.
+
+- Most videos are shown less as they get older, but some subjects gain interest later. No number in the part we read. Use: background only.
+
+#### Black creators and resistance on TikTok
+
+Williams (Northeastern), December 2023. https://arxiv.org/pdf/2312.12727
+Paper, in full. 24 minutes. Evidence: weak for numbers. 11 accounts, and the paper gives two different counts.
+
+- Creators often think they are held back and have no way to check it.
+- Use: the new guide names the one place where Instagram shows it, and does not wave the worry away.
+
+#### Instagram on original posts, three pages
+
+Instagram (Meta), 2024 to 2026, in full. 10 minutes. Evidence: Instagram describing its own rules.
+https://creators.instagram.com/blog/rewarding-original-creators-on-instagram,
+https://creators.instagram.com/original-content-guidelines and
+https://creators.instagram.com/blog/recommendations-and-originality
+
+- Accounts that mostly post unoriginal work are not recommended. They can come back when most posts of the last 30 days are original.
+- A border, watermark, subtitles or a credit is not enough.
+- None of the pages names a number of views or the size of the first group.
+- Use: in the new guide. Idea: add the 30-day rule to the guide for clippers, because it concerns them most.
+
 ## What changed and what we expect
 
+- 2026-12-29: new guide /guides/reels-stuck-at-200-views with a check that tells luck from a pattern, linked from the first
+  part of three older guides. Expected: shown for longer questions about reels that stop at a few hundred views. Of three pages that
+  rank there, two sell or point to bought views and none has a tool. One has its own figures. We have the gap in our 83
+  reels. Look at it from 2027-01-16. What counts is bookings with web-reels-stuck-at-200-views.
 - 2026-12-28: new guide /guides/personal-branding-coach with a sum for what paid help has to bring back, linked from the main
   branding guide, /services and Hubert. Expected: few visitors, but people who are close to buying. Of the four pages we opened
   on the subject one said who should not hire a coach, and none had a calculator or a study. Look at it from 2027-01-15. What

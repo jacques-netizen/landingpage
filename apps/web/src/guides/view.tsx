@@ -15,6 +15,7 @@ import { HookBuilder } from './hook-builder'
 import { PillarPlanner } from './pillar-planner'
 import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
+import { StuckChecker } from './stuck-checker'
 import { Video } from './video'
 
 /**
@@ -90,6 +91,7 @@ function BlockView({ block }: { block: Block }) {
   if ('chart' in block) return <ReelsChart />
   if ('calculator' in block) return <Calculator />
   if ('checker' in block) return <ReelChecker />
+  if ('stuck' in block) return <StuckChecker />
   if ('followers' in block) return <FollowerCalculator />
   if ('bio' in block) return <BioBuilder />
   if ('clients' in block) return <ClientPlanner />
