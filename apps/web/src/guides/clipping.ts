@@ -84,7 +84,7 @@ export const CLIPPING: Article[] = [
     answer:
       'A clipping agency gives your content to many editors, called clippers. They cut it into short videos and post them on their own pages. They are paid for views, not for posting. The agency writes the brief, checks every clip and reports to you.',
     published: day,
-    updated: day,
+    updated: '2026-12-30',
     blocks: [
       {
         p: 'You have seen it work, even if you did not notice. You know a streamer’s best moments although you do not follow him. You saw them on five different pages. Those pages were clippers.',
@@ -92,7 +92,7 @@ export const CLIPPING: Article[] = [
       { h: 'How a campaign runs' },
       {
         ol: [
-          '**You hand over the content.** A podcast, a show, a music video, a launch. Usually you do not need to film anything new.',
+          '**You hand over the content.** A podcast, a show, a music video, a launch. Usually you do not need to film anything new. See [how to find the best moments of a podcast](/guides/how-to-clip-a-podcast).',
           '**The brief is written.** What must be in the clip, what is not allowed, which countries and which kind of page. See [a filled-in clipping brief](/guides/clipping-campaign-brief).',
           '**Clippers post.** Each of them makes a version and posts it on their own page on TikTok, Instagram or YouTube Shorts.',
           '**Every clip is checked.** Does it follow the brief? Do the views look real?',
@@ -170,7 +170,7 @@ export const CLIPPING: Article[] = [
     answer:
       'A clipping brief answers seven questions: what the campaign is for, who should see it, where the footage is, what every clip must have, what is not allowed, how the post is marked as paid, and what clippers earn. Write each rule so that a clipper and the person who checks the clip would give the same answer.',
     published: '2026-12-25',
-    updated: '2026-12-25',
+    updated: '2026-12-30',
     blocks: [
       { brief: true },
       { h: 'Why the brief decides so much' },
@@ -185,7 +185,7 @@ export const CLIPPING: Article[] = [
         ol: [
           '**What it is for.** The example wants people to look up one podcast. It does not also ask for followers, a newsletter and sales. Choose the one thing a viewer should do or remember.',
           '**Who should see it.** This decides which pages fit. “People who bake at home and think about selling” tells a clipper with a football page to skip this one, and that saves you both time.',
-          '**Where the footage is, and which moment first.** Nobody watches twelve episodes to find a good minute. Name the first moment yourself. The month the oven broke is a story, and a clipper can see it at once.',
+          '**Where the footage is, and which moment first.** Nobody watches twelve episodes to find a good minute. Name the first moment yourself. The month the oven broke is a story, and a clipper can see it at once. Our [moment finder](/guides/how-to-clip-a-podcast) helps you choose.',
           '**What every clip must have.** Three rules in the example, and each can be checked by looking: the name is on the screen or it is not.',
           '**What is not allowed.** Write down what would really hurt you. Here that is changing the host’s words, and her children.',
           '**How the post is marked as paid.** Give the exact words and the exact place.',
@@ -305,7 +305,176 @@ export const CLIPPING: Article[] = [
         'https://arxiv.org/pdf/2303.15163',
       ],
     ],
-    next: ['/guides/clipping-campaign-cost', '/guides/how-to-spot-fake-views', '/guides/what-is-a-clipping-agency'],
+    next: ['/guides/how-to-clip-a-podcast', '/guides/clipping-campaign-cost', '/guides/what-is-a-clipping-agency'],
+    cta: 'campaign',
+  },
+  {
+    slug: 'how-to-clip-a-podcast',
+    topic: 'Clipping campaigns',
+    title: 'How to clip a podcast: find the moments worth cutting',
+    metaTitle: 'How to Clip a Podcast: Find the Moments Worth Cutting',
+    description:
+      'Paste a transcript and find the parts that work as short clips. With one episode taken apart, a check for lost context, and what clips can and cannot do.',
+    answer:
+      'Look for a part of 15 to 45 seconds that a stranger understands without the rest of the episode. It starts with a full thought, it is about one thing, and it ends when the point is made. Read the transcript first, choose three moments, and make several versions of each.',
+    published: '2026-12-30',
+    updated: '2026-12-30',
+    blocks: [
+      { moments: true },
+      {
+        p: 'Use the transcript from your podcast host or your editing app. One with full stops works best. An hour of talking is roughly 11,000 words, so reading it is much faster than watching the episode again.',
+      },
+      { h: 'What makes a moment work alone' },
+      {
+        p: 'You know the whole conversation. The person who sees the clip knows nothing. That is why the part the two of you loved can fall flat on a phone.',
+      },
+      {
+        ol: [
+          '**The first sentence stands alone.** “And then he called me” needs the minute before it. “My landlord called me on Christmas Eve” does not.',
+          '**It is about one thing.** If you need the word “also” to describe the clip, you have two clips.',
+          '**Somebody says something they know from their own life.** A price, a mistake, a rule they follow.',
+          '**It ends when the point is made.** Stop there. The nice sentence after it makes the clip weaker.',
+        ],
+      },
+      {
+        p: 'The first point is the easiest to miss, and it is not only a problem of spoken words. Researchers at the University of Texas and Google took single sentences from Wikipedia and asked if they made sense alone. Only 20 to 31 percent did without any change. Often the missing part was who or what a word like “he” or “it” stood for.',
+      },
+      {
+        p: 'There is a second hint from films. Researchers at Cornell compared about 2,200 famous movie lines with other lines of the same length, by the same character. When the two differed in how often they used words like “he”, “she” and “they”, the famous line had fewer of them in 64 percent of the pairs. A line travels better when it does not point back at something you missed.',
+      },
+      { h: 'One episode taken apart' },
+      {
+        p: 'This is the made-up bakery podcast from the finder above. Three parts could become a clip, and one of them is a trap.',
+      },
+      {
+        table: {
+          caption: 'Three moments from the same conversation',
+          head: ['Moment', 'What we see', 'What we would do'],
+          rows: [
+            [
+              '“That was the week everything went wrong”',
+              'It sounds dramatic. But who called, what could not be fixed, and who wanted money? A stranger cannot follow it',
+              'Leave it, or ask the guest to tell it again from the start',
+            ],
+            [
+              '“My first shop cost me $31,000”',
+              'A clear amount, a mistake and a lesson. Every sentence is about the shop',
+              'Cut the question of the host and start with the amount. End on “Rent is what closes a bakery”',
+            ],
+            [
+              '“Most people open a bakery because they love baking”',
+              'It starts with what people believe and then shows the real day',
+              'Use it as the second clip. Try “I bake for about two hours a day” as another first line',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'The finder shows the first one nowhere, because its sentences lean on something we never heard. That does not make it a bad story. It belongs in the full episode.',
+      },
+      { h: 'From one episode to a set of clips' },
+      {
+        ol: [
+          '**Mark everything that could work.** Use the finder, and add the parts where somebody laughs or goes quiet. A transcript does not show those.',
+          '**Choose three moments that differ.** One number, one story and one opinion is a good mix.',
+          '**Write three first lines for each.** You can start at another sentence, or put a line of text on the screen. The [hook builder](/guides/instagram-reel-hooks) helps.',
+          '**Cut greetings, ads and “um”.** Nobody misses them.',
+          '**Post the versions and compare.** You now have nine clips from one conversation.',
+        ],
+      },
+      {
+        p: 'Why so many? In our campaigns about 10 of every 100 clips bring in around 80 percent of the views, and we cannot say beforehand which ten. On our founder’s account, two reels with the same opening got 117,000 and 765,000 views. Only the part after it was different.',
+      },
+      { h: 'Does it still mean what the guest meant?' },
+      {
+        p: 'A short cut can turn a careful answer into a wild claim. That may bring views, and it can cost you the guest. Before you post, go through this list:',
+      },
+      {
+        ul: [
+          'Listen to the full minute before and after the clip. Does the speaker take something back?',
+          'Is it clear when someone is joking, or repeating what another person said?',
+          'Does the text on the screen say the same as the voice?',
+          'Would you show the clip to the guest before it goes online? If not, do not post it.',
+          'Did you agree before the recording that clips will be made, and who may post them?',
+        ],
+      },
+      { h: 'Put the words on the screen' },
+      {
+        p: 'Some people watch with the sound off. In a study with 168 viewers, people who saw subtitled videos without sound understood less and enjoyed them less than with sound. So subtitles help, but they do not replace the voice. Check that the clip makes sense when you read it, and that it is worth turning the sound on.',
+      },
+      {
+        p: 'You do not have to slow the text down much. In another study with 74 viewers, most could follow subtitles of up to 20 characters a second and still watch the picture. Make sure the words appear at the moment they are said.',
+      },
+      { h: 'What clips can do for a podcast' },
+      {
+        p: 'Clips let people meet you who would never have searched for your show. Do not expect every viewer to become a listener. The Reuters Institute spoke to 13 publishers for a report on podcasts in 2026. Several use short clips to be discovered, and in the parts we read, none gives a number for how many viewers go on to the full episode.',
+      },
+      {
+        p: 'So measure it yourself. Say the name of the show in the clip or put it on the screen, and write down your followers and plays before you start. Compare again after four weeks. A video with 50,000 views that brings in 20 followers is normal, as our [followers calculator](/guides/views-to-followers-calculator) shows.',
+      },
+      { h: 'Do it yourself, or let clippers do it?' },
+      {
+        table: {
+          caption: 'Which way fits your show now?',
+          head: ['Do it yourself', 'Work with clippers'],
+          rows: [
+            ['You do not know yet which moments people like', 'Some clips have already worked on your own page'],
+            ['You have an hour or two for each episode', 'You have many episodes and nobody to cut them'],
+            ['You want the clips on your own page only', 'You want many pages to post you, each in its own way'],
+          ],
+        },
+      },
+      {
+        p: 'If you choose clippers, name the best three moments in [your brief](/guides/clipping-campaign-brief), with the times. Clippers are paid per view, so look at [what a campaign costs](/guides/clipping-campaign-cost) first.',
+      },
+    ],
+    questions: [
+      [
+        'How long should a podcast clip be?',
+        'As long as the point needs. Start with 15 to 45 seconds, because that is enough for one thought. A strong story can take longer. Watch where people stop and cut there next time.',
+      ],
+      [
+        'How many clips can you get from one episode?',
+        'It depends on the conversation. Three good moments with three openings each give you nine. An episode where nobody says anything clear alone may give you none, and that is useful to know before the next recording.',
+      ],
+      [
+        'What if my podcast has no video?',
+        'You can use the sound with subtitles and a photo, but a face gives people more to look at. If you can, film the next recording with a phone next to each speaker.',
+      ],
+      [
+        'Can I clip someone else’s podcast?',
+        'Only when the owner agrees. Some shows run campaigns that allow it and pay for views. Our guide on [how to start clipping](/guides/how-to-start-clipping) explains how that works.',
+      ],
+      [
+        'How do I get better moments next time?',
+        'Ask the guest for one example, one number and one mistake. When an answer starts with “that” or “he”, ask them to say it again as a full sentence. It takes ten seconds and saves the clip.',
+      ],
+      ['Do you save my transcript?', 'No. The finder works on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      ['Choi and others: which sentences can stand alone (2021)', 'https://arxiv.org/pdf/2102.05169'],
+      [
+        'Danescu-Niculescu-Mizil and others, Cornell: what makes a line memorable (2012)',
+        'https://arxiv.org/pdf/1203.6360',
+      ],
+      [
+        'Szarkowska and others: subtitled videos with the sound off (2024)',
+        'https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0306251',
+      ],
+      [
+        'Szarkowska and Gerber-Morón: viewers can keep up with fast subtitles (2018)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC6007935/',
+      ],
+      [
+        'Reuters Institute: the changing shape of news podcasting (2026)',
+        'https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-04/Changing_Shape_of_News_Podcasting.pdf',
+      ],
+      [
+        'Clifton and others, Spotify: length and words of 100,000 podcast episodes (2020)',
+        'https://arxiv.org/pdf/2004.04270',
+      ],
+    ],
+    next: ['/guides/clipping-campaign-brief', '/guides/instagram-reel-hooks', '/guides/clipping-campaign-cost'],
     cta: 'campaign',
   },
   {
@@ -537,7 +706,7 @@ export const CLIPPING: Article[] = [
     answer:
       'Choose a campaign, read the rules, make a clip, post it on your own page and send in the link. You earn an amount for every 1,000 views that count. You do not need many followers for most campaigns, and you should never pay to join one.',
     published: day,
-    updated: day,
+    updated: '2026-12-30',
     blocks: [
       { h: 'How the pay works' },
       { p: 'Every campaign has a page with four numbers. Read them before you make anything:' },
@@ -571,7 +740,7 @@ export const CLIPPING: Article[] = [
           '**Post a few clips without a campaign.** A page that was made yesterday and only posts paid clips looks strange, to people and to reviewers.',
           '**Choose one campaign that fits your page.** One you understand is better than five you do not.',
           '**Look at clips that already did well in that campaign.** Write down how they open.',
-          '**Make three clips that really differ.** Change the opening, not only the caption.',
+          '**Make three clips that really differ.** Change the opening, not only the caption. If the material is a long conversation, see [how to clip a podcast](/guides/how-to-clip-a-podcast).',
         ],
       },
       { h: 'Why clips get rejected' },

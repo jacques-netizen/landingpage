@@ -11,7 +11,7 @@ export const SERVICES: Article = {
   answer:
     'We help people and companies get attention and turn it into business. You can learn to do it with us, or we can do it for you. We work on your personal brand, on your content and on clipping.',
   published: '2026-12-22',
-  updated: '2026-12-28',
+  updated: '2026-12-30',
   blocks: [
     {
       table: {
@@ -53,7 +53,7 @@ export const SERVICES: Article = {
     },
     { h: 'Clipping campaigns' },
     {
-      p: 'Many creators cut your best moments into short videos and post them on their own pages. They are paid for the views, and every clip is checked first. It works for brands, shows, podcasts, apps, artists and labels.',
+      p: 'Many creators cut your best moments into short videos and post them on their own pages. They are paid for the views, and every clip is checked first. It works for brands, shows, [podcasts](/guides/how-to-clip-a-podcast), apps, artists and labels.',
     },
     {
       p: '**Good for you if** people like what you make and far too few of them have seen it. Look at [Walmart](/results/walmart), [WYDE](/results/wyde) and [Wale and Mannywellz](/results/wale-mannywellz), or work out [what a campaign costs](/guides/clipping-campaign-cost).',
