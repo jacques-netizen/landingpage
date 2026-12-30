@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner, coaching cost check, stalled reels check. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1637,8 +1637,206 @@ https://creators.instagram.com/blog/recommendations-and-originality
 - None of the pages names a number of views or the size of the first group.
 - Use: in the new guide. Idea: add the 30-day rule to the guide for clippers, because it concerns them most.
 
+### 2026-12-30
+
+458 minutes counted, 23 sources: 100 minutes on search (6 sources) and 358 on podcasts, clips, wording and subtitles
+(17 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text; the main
+session worked from their notes. Long papers came through word for word up to about 40,000 characters and as a summary
+after that. Only the word for word part counts, at six characters a word and 240 words a minute, without references where
+we could see their length. Minutes for the papers are estimates.
+
+Opened and not counted: "From long videos to engaging clips" (authors at ByteDance, which sells an editing app), "PodReels"
+(authors at Adobe, which sells editing software), two Google blog posts that came without their text, and three pages that
+rank for "how to clip a podcast", by companies that sell tools (looked at only to see what is missing there).
+Still to read, blocked by a rate limit today: https://arxiv.org/html/2612.44610 (Zero-click news) and
+https://arxiv.org/html/2601.22493v1 (Do AI Overviews benefit search engines).
+
+Several papers are by Spotify, which sells podcast hosting and advertising. They are used for descriptions of data, not advice.
+
+#### How Americans use search engines to get news
+
+Wang and Reed, Pew Research Center, December 2026. https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/
+Report, main page. 5 minutes. Evidence: good. Survey of 5,166 US adults in August 2026. People report their own habits, and it is about news.
+
+- 61 percent of those who get news from search call learning more about something they heard elsewhere a major reason.
+- 82 percent at least sometimes get it from website links and 53 percent from AI summaries.
+- 54 percent say they often notice the original source.
+- Use: people search after they heard of something. Clips and our name bring searches, so pages should answer what someone asks after seeing a clip.
+
+#### Google documentation, three pages
+
+- Video structured data, first half, prose only. 6 minutes. https://developers.google.com/search/docs/appearance/structured-data/video
+- Video indexing report, whole page. 16 minutes. https://support.google.com/webmasters/answer/9495631
+- Vimeo case study (2023), about a video host. 3 minutes. https://developers.google.com/search/case-studies/vimeo-case-study
+
+Evidence: official, and Google is a party with its own interests.
+
+- A video is only indexed from a page whose main purpose is that one video. A guide with a video next to the text does not count.
+- Without a thumbnail that can be found, a video cannot be indexed.
+- For videos on YouTube, key moments can be set with times in the YouTube description.
+- Use: do not add video markup to guides and do not expect video results from them. Times in the descriptions on YouTube are a job for whoever runs the channel.
+
+#### Current challenges in podcast information access
+
+Jones, Zamani, Schedl and others (Spotify, Massachusetts Amherst, Linz), SIGIR 2021. https://arxiv.org/pdf/2106.09227
+Paper, first half, up to where the full text stopped. 27 minutes. Evidence: overview without new experiments.
+
+- What makers write about their own episodes is often too thin for search.
+- In one episode shown, most listeners left at the start and at the end, with dips at the ads.
+- Use: a guide needs words that say what is in it. A clip should start after the greeting.
+
+#### Podcast metadata and content
+
+Carterette and others (Spotify, Dublin City University, NIST), SIGIR 2021. https://arxiv.org/pdf/2108.11460
+Paper, whole text. 16 minutes. Evidence: fair. 50 topics, and the authors judged how attractive titles were themselves.
+
+- Searching the full transcript found more fitting episodes than searching titles and descriptions.
+- The episodes found that way had less attractive titles and descriptions.
+- Use: being found and being chosen are two jobs. The body answers the question and the title has to win the click.
+
+#### TREC 2020 podcasts track
+
+Jones and others (Spotify, CLARIN, Dublin City University), 2021. https://arxiv.org/pdf/2103.15953
+Report, whole text. 27 minutes. Evidence: good description of a shared test, 179 episodes judged by people.
+
+- The best passage was defined as a good place for a listener to start and fully on topic. Passages that start in the middle without context scored lower.
+- Fewer than half of the judged descriptions by the makers themselves were rated good or excellent.
+- Use: this is the rule behind the moment finder. A passage must start cleanly.
+
+#### Language and listener engagement in podcasts
+
+Reddy, Lazarova, Yu and Jones (Spotify), 2021. https://arxiv.org/pdf/2106.06605
+Paper, first 70 percent. 27 minutes. Evidence: fair. 5,371 episodes, first-time listeners only, no proof of cause.
+
+- Episodes that kept more first-time listeners had faster speech, more varied words and fewer fillers and swear words.
+- Many ads went with fewer people staying, except among the least popular shows.
+- Several of these patterns were not found in TED talks.
+- Use: cut ads and fillers. Do not turn the rest into rules.
+
+#### Finding the introduction in podcast episodes
+
+Jing and others (Sirius XM), about 2021. https://ar5iv.labs.arxiv.org/html/2110.07096
+Paper, whole text. 23 minutes. Evidence: fair, 417 episodes, volunteers marked them.
+
+- People agreed on where an introduction starts in 97 of 100 episodes and on where it ends in 94.
+- Programs had more trouble than people, above all with shows they had not seen.
+- Use: the finder shows its reasons and leaves the choice to the reader.
+
+#### The Spotify podcast dataset
+
+Clifton and others (Spotify), 2020. https://arxiv.org/pdf/2004.04270
+Paper, whole text. 8 minutes. Evidence: good description of 100,000 episodes from 2019 and 2020.
+
+- The average episode has 5,728 words in 31.6 minutes, about 180 words a minute.
+- The automatic transcripts got 18.1 percent of the words wrong.
+- Use: 180 words a minute is the speed in the finder. Always listen before cutting.
+
+#### Automatic summaries of podcast episodes
+
+Song and others (Central Florida, Tencent), 2020. https://arxiv.org/pdf/2011.04132
+Report, whole text. 18 minutes. Evidence: fair, 179 episodes judged by people.
+
+- They took 33 passages of 30 seconds from the start of each episode and 7 from the end. That covered 81 percent of what the descriptions talk about.
+- Use: descriptions are about the start. Good moments can be anywhere, so the finder reads the whole transcript.
+
+#### Podcast summaries by genre
+
+Rezapour and others (Illinois, Spotify), 2021. https://arxiv.org/pdf/2104.03343
+Report, whole text. 17 minutes. Evidence: fair, same 179 episodes. Two figures differ between text and tables.
+
+- Passages picked from different places and put next to each other often did not hold together.
+- Use: the finder only offers passages in one piece.
+
+#### Learning highlights from how long a video is
+
+Xiong and others (Texas at Austin, Facebook AI), 2019. https://arxiv.org/pdf/1903.00859
+Paper, first 78 percent. 27 minutes. Evidence: good for its task, about ten million Instagram videos by hashtag.
+
+- A model that learned from short videos of 8 to 15 seconds found highlights better than several trained in other ways.
+- Use: people already cut to the best part when they make something short. It says nothing about views.
+
+#### Finding moments in videos with a question
+
+Lei, Berg and Bansal (North Carolina), 2021. https://arxiv.org/pdf/2107.09609v2
+Paper, first 65 percent. 27 minutes. Evidence: good, 10,148 videos marked by people.
+
+- The average marked moment was 24.6 seconds, and 38 percent were 10 seconds or shorter.
+- When the question was clear, three people nearly always marked the same moment.
+- Use: say what you look for first, then look for the moment. Our range of 15 to 45 seconds fits, but it is our choice.
+
+#### Making sentences stand alone
+
+Choi and others (Texas at Austin, Google), 2021. https://arxiv.org/pdf/2102.05169
+Paper, first two thirds. 27 minutes. Evidence: good for Wikipedia. Speech was not tested.
+
+- Only 20 to 31 percent of the sentences could be understood without any change.
+- The change needed most often was to replace a word like "he" or "it" with a name.
+- Use: led to the check on the first sentence. It holds for our own pages too: every heading and first sentence has to make sense alone.
+
+#### How phrasing affects memorability
+
+Danescu-Niculescu-Mizil, Cheng, Kleinberg and Lee (Cornell), ACL 2012. https://arxiv.org/pdf/1203.6360
+Paper, whole text. 25 minutes. Evidence: good for films. About 2,200 pairs of lines.
+
+- Famous lines use less usual words in a normal sentence form.
+- When the two lines of a pair differed in words like "he" and "they", the famous one had fewer in 64 percent of cases.
+- Use: in the guide.
+
+#### Quotes in headlines that change the meaning
+
+Song and others (Soongsil University, KAIST), 2023. https://arxiv.org/pdf/2302.04465
+Paper, whole text. 19 minutes. Evidence: fair, Korean news. The sample does not say how common it is.
+
+- About half of 1,600 marked headline quotes that differed from the text also changed its meaning.
+- Use: the list of questions about what the guest meant.
+
+#### The changing shape of news podcasting
+
+Newman, Reuters Institute, 2026. https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-04/Changing_Shape_of_News_Podcasting.pdf
+Report, all but the last eighth. 53 minutes. Evidence: fair. Interviews with 13 publishers and a group of 50 listeners. Supported by Google's news programme.
+
+- Publishers use short clips to be discovered, while most of the listening stays with the full show.
+- The part we read has no figure for how many people go from a clip to an episode.
+- Use: the guide says so and tells people to measure it. We could publish such a figure ourselves once a podcast client agrees.
+
+#### Subtitled videos with the sound off
+
+Szarkowska and others (Warsaw, East Anglia, Warwick, Macquarie), PLOS ONE 2024. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0306251
+Paper, first part, results only from the abstract. 25 minutes. Evidence: good, eye tracking, 168 viewers, clips from a series.
+
+- Without sound people understood less, had to work harder and enjoyed it less.
+- Use: subtitles help and do not replace the voice.
+
+#### Fast subtitles
+
+Szarkowska and Gerber-Morón, PLOS ONE 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC6007935/
+Paper, first and last part, results in the middle not read. 40 minutes. Evidence: good, 74 viewers, with sound.
+
+- Most viewers could follow up to 20 characters a second and still see the picture. Slow subtitles made them read twice.
+- Being in time with the voice mattered more to them than speed.
+- Use: in the guide.
+
+#### Pew on podcasts and on how people like their news, three pages
+
+- Podcasts and news fact sheet (2025). 4 minutes. https://www.pewresearch.org/journalism/fact-sheet/podcasts-and-news-fact-sheet/
+- Watching, reading or listening (2025). 4 minutes. https://www.pewresearch.org/short-reads/2025/11/20/more-americans-prefer-to-watch-the-news-than-read-or-listen-to-it/
+- Young adults and the future of news (2025). 14 minutes. https://www.pewresearch.org/journalism/2025/12/03/young-adults-and-the-future-of-news/
+
+Evidence: good, large surveys of US adults, about news only.
+
+- 54 percent of US adults listened to a podcast in the past year, and 67 percent of those under 30.
+- 44 percent like to watch the news best, 37 percent to read it. Under 30, more prefer reading (45) than watching (31).
+- 70 percent of those under 30 mostly get political news because they come across it.
+- Use: keep strong text next to every video. Young people read too.
+
 ## What changed and what we expect
 
+- 2026-12-30: new guide /guides/how-to-clip-a-podcast with a finder for passages that can stand alone, linked from /services and
+  three older guides. Expected: shown for longer questions from podcast makers about which moments to cut. Companies that sell
+  editing tools hold the first page. Of three of their pages, none shows how to choose between moments of one episode, has its
+  own campaign numbers, or has a finder on the page. Look at it from 2027-01-17. What counts is bookings with web-how-to-clip-a-podcast.
 - 2026-12-29: new guide /guides/reels-stuck-at-200-views with a check that tells luck from a pattern, linked from the first
   part of three older guides. Expected: shown for longer questions about reels that stop at a few hundred views. Of three pages that
   rank there, two sell or point to bought views and none has a tool. One has its own figures. We have the gap in our 83

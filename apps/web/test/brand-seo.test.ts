@@ -12,6 +12,7 @@ import { clientMath } from '../src/guides/client-math'
 import { coachMath } from '../src/guides/coach-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
+import { findMoments, MOMENT_EXAMPLE } from '../src/guides/moment-check'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { checkStuck, luck, readViews, STUCK_EXAMPLE } from '../src/guides/stuck-check'
@@ -253,6 +254,34 @@ describe('what search engines read about the brand site', () => {
     expect(text([200, 210, 220, 230, 240, 1500, 1600, 1700, 1800, 1900])).toMatch(/more than luck/)
     expect(text([200, 210, 0, 230, 240])).toMatch(/All of them stalled.*1 of them has 21/)
     expect(text([900, 1000, 1100, 1200, 9000])).toMatch(/None of them stalled.*8 times the middle/)
+  })
+
+  it('finds the parts of a transcript that can stand alone, with the example the guide takes apart', () => {
+    const shown = findMoments(MOMENT_EXAMPLE).moments
+    expect(shown.map((m) => [m.at, m.first])).toEqual([
+      ['00:24', 'What did your first shop cost you before you sold one loaf?'],
+      ['01:06', 'Most people open a bakery because they love baking.'],
+    ])
+    expect(shown[0]!.text).toMatch(/Rent is what closes a bakery\.$/)
+    expect(shown[1]!.check).toEqual([])
+    const talk = 'My team asked on day one and it worked. '.repeat(6)
+    // A row with a name and a time, and a listener who only says "Right."
+    const rows = findMoments(
+      `Anna Smith  0:12\nAsk for the price first. ${talk}\nBob: Right.\nAnna Smith  1:04\nThe rest came later.`,
+    )
+    expect(rows.moments).toHaveLength(1)
+    expect(rows.moments[0]).toMatchObject({ at: '0:12', first: 'Ask for the price first.' })
+    // A subtitle file, and a time inside a sentence that has to stay there.
+    const subs = findMoments(
+      `1\n00:00:01,000 --> 00:00:04,000\nBakers wake up at 4:30 and\n\n2\n00:00:04,000 --> 00:00:09,000\nhate it. ${talk}`,
+    )
+    expect(subs.moments[0]).toMatchObject({ at: '00:00:01', first: 'Bakers wake up at 4:30 and hate it.' })
+    expect(findMoments(`He told me she would come. ${'They said no to that. '.repeat(20)}`).problem).toMatch(
+      /no passage/,
+    )
+    expect(findMoments('no stops here '.repeat(80)).problem).toMatch(/full stops/)
+    expect(findMoments('Short one.').problem).toMatch(/longer piece/)
+    expect(findMoments(' ')).toMatchObject({ words: 0, moments: [], problem: null })
   })
 
   it('claims no address when the brand site has no domain', () => {

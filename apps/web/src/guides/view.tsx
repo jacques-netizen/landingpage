@@ -12,6 +12,7 @@ import { CoachCalculator } from './coach-calculator'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
 import { HookBuilder } from './hook-builder'
+import { MomentFinder } from './moment-finder'
 import { PillarPlanner } from './pillar-planner'
 import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
@@ -99,6 +100,7 @@ function BlockView({ block }: { block: Block }) {
   if ('hooks' in block) return <HookBuilder />
   if ('pillars' in block) return <PillarPlanner />
   if ('coach' in block) return <CoachCalculator />
+  if ('moments' in block) return <MomentFinder />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>
