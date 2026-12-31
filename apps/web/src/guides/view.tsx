@@ -14,6 +14,7 @@ import s from './guides.module.css'
 import { HookBuilder } from './hook-builder'
 import { MomentFinder } from './moment-finder'
 import { PillarPlanner } from './pillar-planner'
+import { QuietPlanner } from './quiet-planner'
 import { ReelChecker } from './reel-checker'
 import { ReelsChart } from './reels-chart'
 import { StuckChecker } from './stuck-checker'
@@ -101,6 +102,7 @@ function BlockView({ block }: { block: Block }) {
   if ('pillars' in block) return <PillarPlanner />
   if ('coach' in block) return <CoachCalculator />
   if ('moments' in block) return <MomentFinder />
+  if ('quiet' in block) return <QuietPlanner />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

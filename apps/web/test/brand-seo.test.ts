@@ -14,6 +14,7 @@ import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
 import { findMoments, MOMENT_EXAMPLE } from '../src/guides/moment-check'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
+import { minutesText, quietPlan } from '../src/guides/quiet-plan'
 import { REEL_VIEWS } from '../src/guides/reels'
 import { checkStuck, luck, readViews, STUCK_EXAMPLE } from '../src/guides/stuck-check'
 import { routeForHost } from '../src/server/hosts'
@@ -282,6 +283,38 @@ describe('what search engines read about the brand site', () => {
     expect(findMoments('no stops here '.repeat(80)).problem).toMatch(/full stops/)
     expect(findMoments('Short one.').problem).toMatch(/longer piece/)
     expect(findMoments(' ')).toMatchObject({ words: 0, moments: [], problem: null })
+  })
+
+  it('fits a month of posts to the talking someone can do, with the example the guide prints', () => {
+    const example = { posts: 3, film: 20, limit: 60, days: 2, write: 60, replies: 15 }
+    expect(quietPlan(example)).toMatchObject({
+      total: 12,
+      camera: 6,
+      quiet: 6,
+      perDay: 3,
+      week: { camera: 30, replies: 75, alone: 180 },
+    })
+    expect(quietPlan({ ...example, posts: 0 })).toBeNull()
+    expect(quietPlan({ ...example, film: 0 })).toBeNull()
+    expect(quietPlan({ ...example, days: 0 })).toMatchObject({ camera: 0, quiet: 12 })
+    expect(quietPlan({ ...example, days: 0 })!.text).toMatch(/no filming days/)
+    expect(quietPlan({ ...example, limit: 10 })!.text).toMatch(/longer than you can talk/)
+    expect(quietPlan({ ...example, days: 6 })).toMatchObject({ camera: 12, quiet: 0 })
+    expect(quietPlan({ ...example, days: 6 })!.text).toMatch(/4 of your filming days/)
+    expect(quietPlan({ ...example, days: 1 })!.text).toMatch(/^Most of your posts will be quiet/)
+    expect([0, 1, 45, 60, 75, 180].map(minutesText)).toEqual([
+      '0 minutes',
+      '1 minute',
+      '45 minutes',
+      '1 hour',
+      '1 hour 15 minutes',
+      '3 hours',
+    ])
+  })
+
+  it('allows a large picture for articles and leaves the home page as it is', () => {
+    expect(brandMetadata('/guides/instagram-bio').robots).toEqual({ 'max-image-preview': 'large' })
+    expect(brandMetadata('/').robots).toBeUndefined()
   })
 
   it('claims no address when the brand site has no domain', () => {
