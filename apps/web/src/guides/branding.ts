@@ -13,7 +13,7 @@ export const BRANDING: Article[] = [
     answer:
       'Start with two answers: why you do this, and who it is for. Choose three topics you want to be known for. Study videos that already work, make your own versions, and post for at least 60 days. Give people one clear next step from the first day.',
     published: day,
-    updated: '2026-12-28',
+    updated: '2026-12-31',
     blocks: [
       {
         p: 'Most people post when they have an idea or when they have time. They get stuck under 10,000 views. When one video finally does well, nobody follows and nobody buys. The missing part is a plan. You can follow this one on your own. If you are thinking about paying for help, first read [do you need a personal branding coach?](/guides/personal-branding-coach)',
@@ -84,14 +84,20 @@ export const BRANDING: Article[] = [
       ],
       [
         'I am an introvert. Can I still do this?',
-        'Yes. Our founder used to be very shy. You can start with your voice over what you are making, or answer one question per video. People follow a clear idea more than a loud person.',
+        'Yes. Our founder used to be very shy. You can start with your voice over what you are making, or answer one question per video. People follow a clear idea more than a loud person. Our plan for [personal branding for introverts](/guides/personal-branding-for-introverts) shows how much talking you really need.',
       ],
       [
         'Should I hire someone or do it myself?',
         'Do it yourself first if you have more time than money. Get help when you know who it is for and cannot keep up, or when you have posted for months and do not know why it is not working. [Ten questions to ask before you hire a coach](/guides/personal-branding-coach) help you choose.',
       ],
     ],
-    next: ['/guides/content-pillars', '/guides/get-clients-from-instagram', '/guides/instagram-bio', '/results/hubert'],
+    next: [
+      '/guides/content-pillars',
+      '/guides/personal-branding-for-introverts',
+      '/guides/get-clients-from-instagram',
+      '/guides/instagram-bio',
+      '/results/hubert',
+    ],
     cta: 'branding',
   },
   {
@@ -525,7 +531,7 @@ export const BRANDING: Article[] = [
     answer:
       'Content pillars are the two or three topics you want to be known for. Choose three that your viewer has questions about. Post about each one once a week for four weeks. Then keep the topic that brings the right people, even if another one has more views.',
     published: '2026-12-27',
-    updated: '2026-12-27',
+    updated: '2026-12-31',
     blocks: [
       {
         p: 'Most advice on content pillars stops when the list is ready. The hard part comes after that: you have posted for a month, one video did well, and you do not know which topic to go on with. This page helps you with both.',
@@ -641,7 +647,7 @@ export const BRANDING: Article[] = [
       ],
       [
         'How often should I post?',
-        'As often as you can keep up for 60 days. The plan above uses three posts a week, so that every topic gets one. A plan you can keep is better than a week of seven posts and a month of none.',
+        'As often as you can keep up for 60 days. The plan above uses three posts a week, so that every topic gets one. A plan you can keep is better than a week of seven posts and a month of none. If being on camera is what wears you out, [plan your filming days first](/guides/personal-branding-for-introverts).',
       ],
       [
         'I run a company. Is this different for us?',
@@ -858,6 +864,179 @@ export const BRANDING: Article[] = [
       ],
     ],
     next: ['/services', '/guides/how-to-build-a-personal-brand', '/results/hubert'],
+    cta: 'branding',
+  },
+  {
+    slug: 'personal-branding-for-introverts',
+    topic: 'Personal branding',
+    title: 'Personal branding for introverts: a plan with less talking',
+    metaTitle: 'Personal Branding for Introverts: A Plan With Less Talking',
+    description:
+      'See how much time on camera your plan really needs, which posts you can make alone, and what studies say about being tired after time with people.',
+    answer:
+      'You can build a personal brand as an introvert. Most of the work is done alone: thinking, writing and editing. Put the talking into one or two short filming days a month, make the other posts without speaking to a camera, and answer people at a fixed time of the day.',
+    published: '2026-12-31',
+    updated: '2026-12-31',
+    blocks: [
+      {
+        p: 'Much of the advice on personal branding sounds like it was written for people who love a full room. Post every day, go live, talk to everyone. If that wears you out, you will stop after three weeks, and then none of it helps. So start with the amount of talking you can do, and build the plan around that.',
+      },
+      { quiet: true },
+      {
+        p: 'In the example, someone wants three posts a week and can film for an hour on two days a month. That gives six talking videos and leaves six posts to make in a quiet way. It comes to 30 minutes a week on camera, and three hours a week working alone. Answering people takes 1 hour 15 minutes, which is more than twice as long as the filming. Many plans forget that part.',
+      },
+      { h: 'Introvert or shy?' },
+      {
+        p: 'People mix these up, and they need different help. We use the words like this. Being an introvert is about energy: you like people, and after a few hours with them you want to be alone. Being shy is about fear: you worry what people will think of you. You can be one of them, both or neither.',
+      },
+      {
+        ul: [
+          '**If it is energy,** change the calendar. Film several videos in one go and keep the rest of that day free.',
+          '**If it is fear,** change the size of the step. Record one answer and show it to one person you trust. Then post it.',
+        ],
+      },
+      {
+        p: 'Our founder used to be very shy. He still posted every day for 60 days, with almost nothing to show for it at first. You can read that story in [how to build a personal brand](/guides/how-to-build-a-personal-brand).',
+      },
+      { h: 'What studies say about being tired after people' },
+      {
+        p: '**The tiredness comes later.** A researcher at the University of Helsinki asked 74 students four times a day how sociable they had been and how tired they were. After sociable moments, people were more tired two to three hours later. The study did not find that this was only true for introverts. It was too small to rule out a difference, and it says nothing about cameras. Still, it gives you a rule you can try: do not plan a sales call for the afternoon after a morning of filming.',
+      },
+      {
+        p: '**You may expect it to be worse than it is.** Researchers at Duke and Johns Hopkins put 146 students in a room with strangers for 20 minutes. The less outgoing they were, the worse they expected to feel afterwards. Most of them felt better than before. The 17 percent who were the most introverted did not. So do not force yourself, and do not trust the feeling before the first video too much either.',
+      },
+      {
+        p: '**You judge yourself harder than others do.** At the University of Jyväskylä in Finland, 95 students gave a speech with an audience on a screen. They gave themselves clearly lower marks than the people who rated them. Before you delete a video, ask one person if it is clear. That is a better test than your own feeling about your voice.',
+      },
+      { h: 'Ten kinds of posts, from quiet to loud' },
+      {
+        p: 'You do not have to use all of them. Choose two quiet ones and one with your face, and learn to do those well.',
+      },
+      {
+        table: {
+          caption: 'What each kind of post asks of you',
+          head: ['Post', 'What you do', 'Your face', 'Your voice'],
+          rows: [
+            ['A written post or a set of pictures', 'You write it alone', 'No', 'No'],
+            ['Your hands at work, with text on screen', 'You film what you already do', 'No', 'No'],
+            ['Before and after', 'You film the start and the end', 'No', 'No'],
+            ['A screen recording that you explain', 'You talk to a screen, and can stop at any time', 'No', 'Yes'],
+            ['Your work, with your voice added later', 'You read your own text, as often as you like', 'No', 'Yes'],
+            ['You at work, with your voice added later', 'You do your work and do not talk', 'Yes', 'Yes'],
+            ['One question, one answer', 'You answer for half a minute', 'Yes', 'Yes'],
+            ['A friend asks and you answer', 'You talk to a person and forget the camera', 'Yes', 'Yes'],
+            ['A long talk, cut into short parts', 'You talk once and post many times', 'Yes', 'Yes'],
+            ['Going live', 'You talk, and people answer right away', 'Yes', 'Yes'],
+          ],
+        },
+      },
+      {
+        p: 'Quiet does not mean that nothing moves. In our own tests on Instagram, plain text cards with no face and no movement were the only format that kept ending near 0 views. If your face is not in it, show hands, a screen or something that changes. The tests are in [what 83 real reels show](/guides/instagram-trial-reels).',
+      },
+      {
+        p: 'The long talk is the one we would try first. Ask a friend to sit next to the camera and ask you five questions. You only have to talk once, and it can give you several posts. Our guide on [how to clip a podcast](/guides/how-to-clip-a-podcast) helps you find the parts that work alone.',
+      },
+      { h: 'Do you have to show your face?' },
+      {
+        p: 'Not in every post. A review of 41 studies on teaching videos found no clear answer on whether people learn more when they can see the teacher, and in many of the studies it did not help. People did tend to like seeing someone. Those were lessons and not social media, so take it as a hint: an explanation can work without you in the picture.',
+      },
+      {
+        p: 'For a personal brand we would still show your face now and then, because people hire a person they feel they know. Show it in the posts where you give an opinion, tell a story or speak about your clients. Leave it out where the hands or the screen say more.',
+      },
+      {
+        p: 'You also do not have to act like an outgoing person. In a study from Wuhan University, two people watched the videos of 177 TikTok users and guessed their personality. Being outgoing was the only trait they got right at all, and even there their guesses were only weakly right. So viewers can hardly tell if you are an introvert. They notice much sooner if you are not clear.',
+      },
+      { h: 'A filming day that does not empty you' },
+      {
+        ol: [
+          '**The day before,** write three questions you hear often, with one line of answer for each. Do not write a full script. Reading it out makes most people stiff.',
+          '**Start with the easiest one.** The first video is for warming up, so it does not matter if you throw it away.',
+          '**Talk to one person.** Put a photo of a client or a friend next to the lens, or ask someone to sit there.',
+          '**Stop at your limit.** Stop after an hour, even if it goes well. You want to be willing to do this again.',
+          '**Keep the next three hours free of people.** Do not watch the videos yet. Edit them on another day, when you are kinder to yourself.',
+        ],
+      },
+      { h: 'Answering people without being online all day' },
+      {
+        p: 'A new client often starts with a comment or a message, so do not skip them. Give them a fixed place in the day. For a small page, start with fifteen minutes at the same time each day.',
+      },
+      {
+        ul: [
+          '**Answer questions about your work first.** Then the kind words. You can leave the rest.',
+          '**Save your good answers.** The same question will come back, and it may be your next post.',
+          '**Move real interest to one call.** One call with a person who needs help is easier than fifty short chats. Our guide on [how to get clients from Instagram](/guides/get-clients-from-instagram) shows how to ask.',
+        ],
+      },
+      { h: 'Your first four weeks' },
+      {
+        table: {
+          caption: 'A calm start for one person, three posts a week',
+          head: ['Week', 'With people or a camera', 'Alone'],
+          rows: [
+            [
+              '1',
+              'Film three short answers in one hour',
+              'Write down twelve questions people ask you. Make two quiet posts',
+            ],
+            ['2', 'Fifteen minutes of replies a day', 'Edit the answers. Post one, and two quiet posts'],
+            ['3', 'Film three more, with a friend who asks', 'Post one answer, and two quiet posts'],
+            [
+              '4',
+              'Fifteen minutes of replies a day',
+              'Post one answer and two quiet posts. Then look at which posts made people ask about your work',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'After four weeks, ask yourself two things. Did the right people write to you? And could you do this for another two months? If the second answer is no, make fewer posts. Our [content pillar planner](/guides/content-pillars) helps you choose what the posts are about.',
+      },
+    ],
+    questions: [
+      [
+        'Can an introvert be good on camera?',
+        'Yes. A video is prepared, short and can be done again, which suits people who like to think before they speak. You do not need a loud voice. You need one clear point.',
+      ],
+      [
+        'Do I have to post every day?',
+        'No. We suggest three posts a week that you can keep up for at least 60 days. If three is too much, make two. A plan you can keep beats one that burns you out.',
+      ],
+      [
+        'Is LinkedIn better than Instagram for introverts?',
+        'Written posts are normal on LinkedIn, so you can start there without a camera. But go where your clients are. If they are on Instagram, start with pictures, text and your hands at work.',
+      ],
+      [
+        'Can someone else do it for me?',
+        'Partly. Someone else can plan, edit and post, and that takes away much of the work around the videos. The opinions and the stories have to come from you. You can see how we split the work on [our services page](/services).',
+      ],
+      [
+        'What if I feel real fear when I have to speak?',
+        'Start with posts without your voice, and take small steps. If the fear also gets in the way of your work or your private life, talk to a doctor or a therapist. A content plan is not the right help for that.',
+      ],
+    ],
+    sources: [
+      [
+        'Leikas, University of Helsinki: sociable behavior is related to later fatigue (2020)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC7260435/',
+      ],
+      [
+        'Duffy and others, Duke and Johns Hopkins: what people low in extraversion expect from meeting others (2018)',
+        'https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0199146',
+      ],
+      [
+        'Gallego and others, University of Jyväskylä: measuring public speaking anxiety (2021)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC9158251/',
+      ],
+      [
+        'Polat, Ataturk University: a review of 41 studies on seeing the teacher in videos (2022)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC9786415/',
+      ],
+      [
+        'Dong and Xie, Wuhan University: personality in short video selfies (2023)',
+        'https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1072344/pdf',
+      ],
+    ],
+    next: ['/guides/content-pillars', '/guides/how-to-build-a-personal-brand', '/guides/get-clients-from-instagram'],
     cta: 'branding',
   },
 ]

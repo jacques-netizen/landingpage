@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder, filming day planner. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1831,8 +1831,153 @@ Evidence: good, large surveys of US adults, about news only.
 - 70 percent of those under 30 mostly get political news because they come across it.
 - Use: keep strong text next to every video. Young people read too.
 
+### 2026-12-31
+
+370 minutes counted, 16 sources: 208 minutes on search, reading and trust (8 sources) and 162 on introverts, tiredness and
+being on camera (8 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text, this time page by
+page to the references for most papers; the main session worked from their notes and had the key sentences sent word for word.
+Minutes are cautious estimates from the length of the text at 240 words a minute, without references.
+
+Opened and not counted: a Helsinki study on agreeableness and a paper on kinds of video lectures (no word count kept), Google's list
+of changes (nothing new since 11 December), and three pages that rank for "personal branding for introverts" (looked at only to
+see what is missing there). Still to read, blocked by a rate limit today: https://arxiv.org/html/2612.44610 (Zero-click news),
+https://arxiv.org/html/2609.24106 (what the web's questions are made of) and https://arxiv.org/pdf/2610.40855 (ProdCrawl).
+
+#### Reliability criteria for news websites
+
+Heuer (Harvard, Bremen) and Glassman (Harvard), 2024. https://arxiv.org/pdf/2407.03865
+Paper, main text. 50 minutes. Evidence: fair. Talks with 23 members of a German parliament and 20 US journalists, about three unreliable sites only.
+
+- Both groups looked at the content first (78 and 85 percent of them).
+- Journalists checked the authors far more often than the others did (90 against 39 percent). Politicians noticed the ads (87 against 20).
+- Look, style and what a site says about itself are easy to fake. Sources, authors and reputation are hard to fake.
+- Use: keep sources and "Who made this page" on every guide. Do not expect a nicer look to bring trust.
+
+#### Worth the wait? Answers that look prepared
+
+Chen, Zhu (Stevens Institute) and Zheng (Massachusetts Boston), about November 2026. https://arxiv.org/pdf/2611.33050v1
+Paper, main text. 50 minutes. Evidence: good for the chance test, 11,699 answers in a French public service. About chat answers and not web pages.
+
+- The same answer won 57 percent of the votes when it was new and 29 percent when it was played back from storage.
+- Waiting longer had no clear effect on the votes, and slightly fewer people asked a second question.
+- Use: background only. Our tools answer at once, and that should stay so.
+
+#### Mining missing links from how people move
+
+West, Paranjape and Leskovec (Stanford), The Web Conference 2015. https://arxiv.org/pdf/1503.04208
+Paper, main text. 37 minutes. Evidence: fair. About a million paths from two games on Wikipedia, people rated links for 100 pages.
+
+- Good places for a new link are pages people already pass on their way to the target and that already mention it.
+- Links found this way were rated good more often than links found without the paths (55 against 38 percent).
+- Use: today. The new guide is linked from the exact answers about being an introvert and about how often to post.
+
+#### Visual complexity and learning from the web
+
+Gritz, Hoppe and Ewerth (TIB and Leibniz University Hannover), 2025. https://arxiv.org/pdf/2501.05289
+Paper, in full. 25 minutes. Evidence: weak to fair. About 112 people, one topic. The summary of the paper says more than its table does.
+
+- How well a page fitted the question said more about what people learned than how the page looked. Both effects were small.
+- Use: spend time on the answer before the look.
+
+#### Do AI Overviews benefit search engines?
+
+Wu and others (Zhejiang, Chicago, North Carolina), January 2026. https://arxiv.org/pdf/2601.22493
+Paper, main text. 23 minutes. Evidence: mostly mathematics, with a small test of 50 people and 24 searches.
+
+- With an AI answer on top, the normal results together got about a third less attention. With links inside the answer, part of it came back.
+- Use: background only.
+
+#### Simpler text and what people understand
+
+Guidroz and others (Google), 2025. https://arxiv.org/pdf/2505.01980
+Paper, main text. 17 minutes. Evidence: good, 4,563 people chosen by chance for each version. Google tests its own model here.
+
+- With the simpler version people answered 48.2 percent of the questions right, and 44.3 percent with the original.
+- The gain was largest for medical research (14.6 points), and people found the text easier.
+- Use: today. Studies in the new guide are told in plain words, with what they do not show.
+
+#### Google: new reports, and Discover
+
+- New reports for AI features in Search Console, 2026-12-01. 3 minutes. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+- Discover, updated 2026-12-01. 3 minutes. https://developers.google.com/search/docs/appearance/google-discover
+
+Evidence: official, and Google is a party with its own interests.
+
+- Search Console now shows clicks for AI answers, and also takes Instagram, TikTok, YouTube and X accounts.
+- A large picture needs a width of 1200 pixels and permission by a line on the page. Pictures that fit the page beat a general one.
+- Use: today. Guides, results and services now give that permission. Still to do: one picture for each guide.
+
+#### Sociable behavior and later fatigue
+
+Leikas (Helsinki), Heliyon 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7260435/
+Paper, in full. 18 minutes. Evidence: fair. 74 students, four reports a day for four days, their own judgment.
+
+- After more sociable moments people were more tired two to three hours later.
+- The study was too small to say if this is different for introverts.
+- Use: in the guide, with that limit.
+
+#### Low extraversion and meeting strangers
+
+Duffy and others (Duke, Johns Hopkins, one author at Merkle, a marketing company), PLOS ONE 2018. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0199146
+Paper, first third, results only from its own summary. 10 minutes. Evidence: fair, 146 students, 20 minutes.
+
+- Less outgoing people expected to feel worse. All but the least outgoing 17 percent felt better afterwards.
+- Use: in the guide.
+
+#### Measuring public speaking anxiety
+
+Gallego and others (Jyväskylä, Dublin), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC9158251/
+Paper, in full. 17 minutes. Evidence: fair, 95 students, one speech.
+
+- Speakers gave themselves lower marks than observers did (38.58 against 56.28).
+- How afraid people said they were did not match what was measured in their bodies.
+- Use: the advice to ask someone else before deleting a video.
+
+#### Seeing the teacher in videos
+
+Polat (Ataturk University), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9786415/
+Review, in full. 31 minutes. Evidence: fair, 41 studies described in words, no count of effects.
+
+- No clear gain for learning from seeing the teacher. People tended to like it.
+- Use: the part on showing your face.
+
+#### Video format and engagement
+
+Lackmann and others (HEC Montréal), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC7908978/
+Paper, first third. 14 minutes. Evidence: weak, 26 people. Use: not used.
+
+#### Personality in Instagram profiles
+
+Harris and Bardey (London College of Fashion), 2019. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00871/pdf
+Paper, in full. 25 minutes. Evidence: weak, four profiles and 65 observers.
+
+- Observers did not agree on who was outgoing. Use: background only.
+
+#### Personality in short videos
+
+Dong and Xie (Wuhan), 2023. https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1072344/pdf
+Paper, in full. 22 minutes. Evidence: fair, 177 users of TikTok, only two observers.
+
+- Being outgoing was the only trait observers got right, and the link was weak (0.16).
+- Use: in the guide.
+
+#### Outgoing people and introverts on Weibo
+
+Zhou, Xu and Zhao (Beihang), 2017. https://arxiv.org/pdf/1703.06637
+Paper, in full. 25 minutes. Evidence: weak. A program that was right 42 percent of the time chose who was an introvert.
+
+- Use: not used on the site.
+
 ## What changed and what we expect
 
+- 2026-12-31: new guide /guides/personal-branding-for-introverts with a planner that splits a month of posts into talking and quiet
+  ones, linked from two older guides at the answers about introverts and about how often to post. Expected: shown for longer questions
+  from people who do not like to be on camera. Of three pages that rank, none had a tool, a number of hours or a study. Large
+  sites hold the first page. Look at it from 2027-01-18. What counts is bookings with web-personal-branding-for-introverts.
+- 2026-12-31: guides, results and services allow Google to show their picture large. The home page is left alone until 2027-01-16.
+  Expected: at most a few more visits from Discover, which nobody can plan with.
 - 2026-12-30: new guide /guides/how-to-clip-a-podcast with a finder for passages that can stand alone, linked from /services and
   three older guides. Expected: shown for longer questions from podcast makers about which moments to cut. Companies that sell
   editing tools hold the first page. Of three of their pages, none shows how to choose between moments of one episode, has its

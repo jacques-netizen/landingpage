@@ -53,6 +53,8 @@ export function brandMetadata(path: string): Metadata {
     ...(origin ? { metadataBase: new URL(origin), alternates: { canonical: path } } : {}),
     title: page.title,
     description: page.description,
+    // Lets Google show the page's picture large; without this it may only use a small one.
+    ...(page.updated ? { robots: { 'max-image-preview': 'large' as const } } : {}),
     openGraph: {
       type: page.updated ? 'article' : 'website',
       siteName: "Maison d'Élites",
