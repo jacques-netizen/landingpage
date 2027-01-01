@@ -21,6 +21,7 @@ export type Block =
   | { coach: true }
   | { moments: true }
   | { quiet: true }
+  | { insights: true }
 
 export type Topic =
   'Reach on Instagram' | 'Personal branding' | 'Clipping campaigns' | 'For clippers' | 'Client results' | 'What we do'

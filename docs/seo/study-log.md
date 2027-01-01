@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder, filming day planner. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder, filming day planner, opening or middle comparison. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -1970,8 +1970,169 @@ Paper, in full. 25 minutes. Evidence: weak. A program that was right 42 percent 
 
 - Use: not used on the site.
 
+### 2027-01-01
+
+416 minutes counted, 17 sources: 144 minutes on search (6 sources), 213 on watching and leaving videos (8 sources) and 59 on how
+people understand numbers (3 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text; the main session
+worked from their notes. Only text that came through word for word counts, at six characters a word and 240 words a minute, without
+references. All minutes are estimates from the length of the text. Where a page was cut, the rest came as a summary and is not counted.
+
+Opened and not counted: Meta's list of reel numbers for developers and an article on the skip rate (used as sources in the guide,
+too short to count), two pages by Instagram and Facebook for creators, and three pages that rank for "what is a good skip rate"
+(looked at only to see what is missing there).
+Left out: "What Drives AI Citations" and "What Gets Cited", for the reason given on 2026-12-22.
+Still to read, blocked by a rate limit today: https://arxiv.org/html/2612.44610 (Zero-click news),
+https://arxiv.org/html/2609.24106 (what the web's questions are made of), https://arxiv.org/pdf/2610.40855 (ProdCrawl) and
+https://arxiv.org/pdf/2612.49665 (engagement signals in AI search, check first who the authors work for).
+
+#### Neural prioritisation for web crawling
+
+Pezzuti, Tonellotto (Pisa) and MacAvaney (Glasgow), ICTIR 2025. https://arxiv.org/pdf/2506.16146
+Paper, in full. 26 minutes. Evidence: fair. A simulated crawl of 29 million pages, one page at a time.
+
+- Crawling pages that a model rates as good first found useful pages up to 149 percent more often, for searches written as full questions.
+- For short keyword searches the gain was at most 20 percent, and one version was a little slower than plain crawling.
+- Pages got a better place in the line when good pages linked to them.
+- Use: link every new guide from our best older ones on the day it appears. Done today.
+
+#### Host-aware web crawling
+
+Ostendorff (Common Crawl Foundation, a nonprofit), October 2026. https://arxiv.org/pdf/2610.13321
+Paper, main text. 20 minutes. Evidence: fair. Three million documents and a simulation. It is about collecting text for AI, not about Google.
+
+- Between 43 and 62 percent of the differences in page quality were differences between whole sites.
+- Three to five pages already said a good deal about the rest of a site (0.53 to 0.57).
+- How well a site was linked was a weak sign of quality.
+- Use: one weak page can say something about all pages. Improve or remove before adding.
+
+#### Understanding ChatGPT citations
+
+Jiang and others (Xi'an Jiaotong University, National University of Singapore, one affiliation with a power company), 2026. https://arxiv.org/pdf/2610.15382
+Paper, in full. 31 minutes. Evidence: fair. Only 80 questions, asked up to 20 times between March and July 2026.
+
+- With the newest version, 44.5 percent of the pages it considered turned up in only one of the repeated runs.
+- Sites and names came back more reliably than single pages.
+- Use: never judge our place in AI answers from one try. Being known by name counts for more than one page.
+
+#### WebFAQ, questions and answers from the web
+
+Dinzinger and others (Passau), 2025. https://arxiv.org/pdf/2502.20936
+Paper, main text. 27 minutes. Evidence: good as a data set, 96 million pairs in 75 languages. Nothing about ranking.
+
+- The pairs come from question markup on pages. Repeated and nearly equal questions were thrown out.
+- Use: a question has to make sense on its own, and the same question should not stand on several guides.
+
+#### Google: two help pages for Search Console
+
+- Page indexing report. 20 minutes, first two thirds. https://support.google.com/webmasters/answer/7440203
+- URL Inspection tool. 20 minutes, first two thirds. https://support.google.com/webmasters/answer/9012289
+
+Evidence: official, and Google is a party with its own interests.
+
+- Google says a site with fewer than 500 pages probably does not need the indexing report, and that a search for the site is enough.
+- A new page can take a week or so before Google starts. It has to be linked from a known page or stand in a sitemap.
+- "URL is on Google" does not promise that the page shows in results.
+- Use: when Search Console is open again, inspect the home page and five main guides first.
+
+#### Beyond views, how much of a video people watch
+
+Wu, Rizoiu and Xie (Australian National University, CSIRO), 2018. https://arxiv.org/pdf/1709.02541
+Paper, main text. 32 minutes. Evidence: good, 5.3 million YouTube videos from 2016, mostly long ones that were shared on Twitter.
+
+- The length alone explained more than 58 percent of the differences in the share of a video that is watched.
+- Who made the video was the strongest sign after that.
+- Many views and much watching are two different things, mostly outside the top videos.
+- Use: today. The new tool only compares reels of about the same length.
+
+#### Counting how the seconds count
+
+Masood and others (Illinois), 2025. https://arxiv.org/pdf/2503.20030
+Paper, first 70 percent. 48 minutes. Evidence: fair. 68 people in a test and the history of 100, mostly students.
+
+- On one day about half of the watching went to five kinds of videos, over six months only 22 percent.
+- Likes and shares hardly changed what the same person saw next.
+- Use: background only. It is about what a viewer gets, not about how far a video goes.
+
+#### Watch time and bias in YouTube Shorts
+
+Dagtas, Cakmak and Agarwal (Arkansas at Little Rock, Berkeley), 2025. https://arxiv.org/pdf/2507.04534
+Paper, main text. 12 minutes. Evidence: weak to fair, robots and not people, about news topics. Use: not used.
+
+#### Predicting who stays after five seconds
+
+Sun and others (East China Normal, Shanghai Jiao Tong, City University of Hong Kong), 2025. https://arxiv.org/pdf/2508.02516
+Paper, main text. 20 minutes. Evidence: fair, a contest with Snapchat videos of 5 to 60 seconds.
+
+- They measure the same thing as a skip rate: the share of people who are still there after five seconds.
+- Use: supports reading the start of a video apart from the rest.
+
+#### The measurement gap in short videos
+
+Chang and others (Google, YouTube), September 2026. https://arxiv.org/pdf/2609.32839
+Paper, main text. 19 minutes. Evidence: a company writing about its own product, sample not given.
+
+- Rating videos by how much of them is finished favors short videos.
+- Use: same lesson as Wu and others. Length first, then the number.
+
+#### Retentive relevance
+
+Bakhshi and others (Meta), 2025. https://arxiv.org/pdf/2510.07621
+Paper, main text. 33 minutes. Evidence: fair, large surveys in 18 countries, but Meta studies itself and shares no data.
+
+- Asking people if they would come back for more posts like this said more about the next day than likes or other questions did.
+- The gain in a live test was very small.
+- Use: background. It fits our advice to look at who writes to you, and not at views alone.
+
+#### From engagement to value
+
+Milli and Hardt (Berkeley), Belli (Twitter), 2020. https://arxiv.org/pdf/2008.12623
+Paper, main text. 26 minutes. Evidence: fair, three days of Twitter notifications. Both Berkeley authors were paid by Twitter.
+
+- Sharing and liking said more about what people value than playing a video did.
+- Use: the order in the new guide. Watching first, then shares and followers.
+
+#### How students watch lectures on YouTube
+
+Doherty (University College Dublin), 2023. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0284133
+Paper, main text. 23 minutes. Evidence: fair, 56 lectures, 4,338 views, one course.
+
+- The average watch time of a lecture went from 34 to 142 percent of its length, so playing again can push it above the full length.
+- Shorter parts were watched for longer. Use: the tool says so when watch time is above the length of the reel.
+
+#### Percentages, counts or charts
+
+Aubertin and others (Halle-Wittenberg, Oslo), 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC9915941/
+Paper, in full. 17 minutes. Evidence: fair, 227 people chosen by chance for one of three forms, about medicine.
+
+- People understood all three forms about equally well. Use: one clear number is enough, no chart needed.
+
+#### How people make sense of a personal result
+
+Damman and others (Amsterdam, Dutch health institute), 2017. https://pmc.ncbi.nlm.nih.gov/articles/PMC5600228/
+Paper, most of the text. 22 minutes. Evidence: weak to fair, 16 people who filled in a health calculator.
+
+- They remembered the percentage (15 of 16) far better than the count (6) or the word next to it (5).
+- They found it hard to say what the number meant for them.
+- Use: today. The tool shows a percentage first and ends with one thing to do.
+
+#### Percentages with a label
+
+Sinayev, Peters, Tusler (Ohio State) and Fraenkel (Yale), 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4592369/
+Paper, first part up to the discussion. 20 minutes. Evidence: fair, 368 people, one made-up choice about a medicine.
+
+- 95 percent understood a percentage with a plain label, against 81 percent on average for the other forms.
+- Use: today. Every number in the tool has a sentence that says what it means.
+
 ## What changed and what we expect
 
+- 2027-01-01: new guide /guides/instagram-reel-insights with a tool that compares two reels and tells the opening from the middle,
+  linked from three older guides. Expected: shown for longer questions about the skip rate and the watch time of reels. Companies
+  that sell tools hold the first page. Of three of their pages, none has a tool on the page or its own numbers, and two already
+  explain the difference between opening and middle in words. Look at it from 2027-01-19. What counts is bookings with
+  web-instagram-reel-insights.
+- 2027-01-01: two older guides used the name view rate, which Instagram has replaced with skip rate. Fixed. Expected: no visible effect.
 - 2026-12-31: new guide /guides/personal-branding-for-introverts with a planner that splits a month of posts into talking and quiet
   ones, linked from two older guides at the answers about introverts and about how often to post. Expected: shown for longer questions
   from people who do not like to be on camera. Of three pages that rank, none had a tool, a number of hours or a study. Large

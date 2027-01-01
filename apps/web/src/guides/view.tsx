@@ -12,6 +12,7 @@ import { CoachCalculator } from './coach-calculator'
 import { FollowerCalculator } from './follower-calculator'
 import s from './guides.module.css'
 import { HookBuilder } from './hook-builder'
+import { InsightReader } from './insight-reader'
 import { MomentFinder } from './moment-finder'
 import { PillarPlanner } from './pillar-planner'
 import { QuietPlanner } from './quiet-planner'
@@ -103,6 +104,7 @@ function BlockView({ block }: { block: Block }) {
   if ('coach' in block) return <CoachCalculator />
   if ('moments' in block) return <MomentFinder />
   if ('quiet' in block) return <QuietPlanner />
+  if ('insights' in block) return <InsightReader />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>

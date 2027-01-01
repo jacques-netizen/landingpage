@@ -12,6 +12,7 @@ import { clientMath } from '../src/guides/client-math'
 import { coachMath } from '../src/guides/coach-math'
 import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
+import { chanceGap, compareInsights, INSIGHT_EXAMPLE, splitGap, stayed } from '../src/guides/insight-check'
 import { findMoments, MOMENT_EXAMPLE } from '../src/guides/moment-check'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
 import { minutesText, quietPlan } from '../src/guides/quiet-plan'
@@ -310,6 +311,36 @@ describe('what search engines read about the brand site', () => {
       '1 hour 15 minutes',
       '3 hours',
     ])
+  })
+
+  it('tells a weak opening from a weak middle, with the example the guide prints', () => {
+    const [a, b] = INSIGHT_EXAMPLE
+    expect([stayed(a), stayed(b)].map(Math.round)).toEqual([16, 13])
+    const split = splitGap(a, b)
+    expect(split.opening + split.middle).toBeCloseTo(b.average - a.average)
+    const text = (x: typeof a, y: typeof a) => JSON.stringify(compareInsights(x, y))
+    expect(text(a, b)).toMatch(
+      /second reel has the better opening.*first reel holds people better.*2 seconds longer.*opening of the second reel on the middle part of the first/,
+    )
+    // Swapping the two reels tells the same story.
+    expect(text(b, a)).toMatch(
+      /first reel has the better opening.*second reel holds people better.*2 seconds shorter.*opening of the first reel on the middle part of the second/,
+    )
+    expect(text(a, { ...a, skip: 52 })).toMatch(/openings did about the same.*no clear gap.*too close to learn/)
+    expect(text(a, { ...b, length: 60 })).toMatch(/lengths are too different/)
+    expect(text(a, { ...b, length: 60 })).not.toMatch(/took away|holds people better/)
+    expect(text({ length: 20, average: 25, skip: 20 }, { length: 20, average: 8, skip: 60 })).toMatch(
+      /watched it again.*new version of the first reel/,
+    )
+    for (const [bad, why] of [
+      [{ ...a, average: 0 }, /Fill in/],
+      [{ ...a, length: 3 }, /too short/],
+      [{ ...a, skip: 100 }, /below 100/],
+      [{ ...a, average: 1 }, /do not fit together/],
+    ] as const)
+      expect(compareInsights(bad, b)).toMatchObject({ problem: expect.stringMatching(why) })
+    // The table of gaps that can be luck.
+    expect([200, 500, 1000, 5000].map((v) => Math.round(chanceGap(v)))).toEqual([10, 6, 4, 2])
   })
 
   it('allows a large picture for articles and leaves the home page as it is', () => {
