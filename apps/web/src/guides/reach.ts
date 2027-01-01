@@ -13,7 +13,7 @@ export const REACH: Article[] = [
     answer:
       'Views alone do not tell you if a reel is good. Fill in four numbers from your insights. You see where the reel stands next to 83 reels from our founder’s own account, and which number to work on.',
     published: day,
-    updated: day,
+    updated: '2027-01-01',
     blocks: [
       { checker: true },
       { h: 'Where to find your numbers' },
@@ -24,7 +24,7 @@ export const REACH: Article[] = [
       {
         ul: [
           '**Few views and few shares:** the opening is the first thing to change. Most people never got to your point. Our [hook builder](/guides/instagram-reel-hooks) gives you six new first lines. If many of your reels end here, see [reels stuck at 200 views](/guides/reels-stuck-at-200-views).',
-          '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line.',
+          '**Few views and many shares:** the video is good and the start is weak. Keep the content and try a new first line. To see if the opening or the middle is the weak part, [compare two of your reels](/guides/instagram-reel-insights).',
           '**Many views and few new followers:** people enjoyed the moment and did not notice you. Make it clear who you are, in the video and in [your bio](/guides/instagram-bio).',
           '**Many views and many shares:** make a new version this week.',
         ],
@@ -270,7 +270,7 @@ export const REACH: Article[] = [
     answer:
       'A hook is the first thing people hear and see in a video. A good one makes clear in about three seconds who the video is for and what they will find out. Say the problem, leave one thing open, and answer it in the video. Skip the greeting.',
     published: '2026-12-26',
-    updated: '2026-12-26',
+    updated: '2027-01-01',
     blocks: [
       { hooks: true },
       { h: 'Why the first line decides so much' },
@@ -398,7 +398,7 @@ export const REACH: Article[] = [
         ],
       },
       {
-        p: 'Instagram shows a number for this in the insights of a reel. It calls it the **view rate**: the share of people who keep watching after the first three seconds. Compare it between your own reels. One test with two videos can still be luck, so look for the kind of opening that wins again and again.',
+        p: 'Instagram shows a number for this in the insights of a reel. It calls it the **skip rate**: the share of views that ended in the first three seconds. Lower is better. One test with two videos can still be luck, so see [how big the gap has to be](/guides/instagram-reel-insights) and look for the kind of opening that wins again and again.',
       },
     ],
     questions: [
@@ -449,6 +449,151 @@ export const REACH: Article[] = [
       ],
     ],
     next: ['/guides/how-to-go-viral', '/guides/instagram-trial-reels', '/guides/reel-checker'],
+    cta: 'branding',
+  },
+  {
+    slug: 'instagram-reel-insights',
+    topic: 'Reach on Instagram',
+    title: 'How to read reel insights: is it the opening or the middle?',
+    metaTitle: 'Reel Insights: Skip Rate and Watch Time Explained',
+    description:
+      'Compare two of your reels and see if the opening or the middle made the difference. With real skip rates and the gap that can still be luck.',
+    answer:
+      'Read the skip rate first. It tells you if the opening works. Then look at the average watch time, but not on its own: people who skip pull it down, so a good middle part can hide behind a weak opening. The tool below takes the two apart.',
+    published: '2027-01-01',
+    updated: '2027-01-01',
+    blocks: [
+      { insights: true },
+      { h: 'What the two numbers mean' },
+      {
+        p: '**Skip rate** is the share of views from people who left in the first three seconds. Instagram counts the first time the reel starts for someone, and not the times it plays again. A lower number is better.',
+      },
+      {
+        p: '**Average watch time** is how long people watch on average, in seconds. Everybody is in that number, also the people who left after one second. That is why it can fool you.',
+      },
+      {
+        p: 'You may still read about the **view rate**. That was the other side of the same number: the share of people who kept watching after three seconds. In August 2025 Instagram said that the skip rate would replace it.',
+      },
+      { h: 'A higher watch time can hide a weaker video' },
+      {
+        p: 'This is the made-up example in the tool. Both reels are 30 seconds long.',
+      },
+      {
+        table: {
+          caption: 'Two reels of 30 seconds',
+          head: ['', 'First reel', 'Second reel'],
+          rows: [
+            ['Average watch time', '8 seconds', '10 seconds'],
+            ['Skip rate', '55 percent', '28 percent'],
+            ['Watched by the people who stayed', 'About 16 seconds', 'About 13 seconds'],
+          ],
+        },
+      },
+      {
+        p: 'With only the first row, you would say the second reel is better and copy all of it. The last row tells another story. The second reel won at the start. Once people stayed, the first reel kept them longer.',
+      },
+      {
+        p: 'So there are two good parts here, in two different videos. We would put the second opening on the first middle part and test that. It stays a test. A strong opening also keeps people who are only a little interested, and some of them leave a bit later. That alone can make a middle part look weaker.',
+      },
+      { h: 'What is a good skip rate?' },
+      {
+        p: 'We found no official number from Instagram. On our founder’s own account, more than half of the views on a normal reel end in the first three seconds. On the reels that broke out it was between 25 and 30 percent. That is one account about business and content, so your own last ten reels are a better measure than ours.',
+      },
+      { h: 'What is a good average watch time?' },
+      {
+        p: 'That depends mostly on the length. Researchers at the Australian National University looked at 5.3 million YouTube videos. The length alone explained more than 58 percent of the differences in how much of a video people watched. Those were mostly long videos from 2016, so the exact number is not about reels. The rule is still useful: compare a 15 second reel with other reels of 15 seconds, and never with one of 60.',
+      },
+      { h: 'How big does the gap have to be?' },
+      {
+        p: 'Two reels never have exactly the same skip rate. A part of the gap is luck, and with few views it is a large part. We worked out how far two equally good openings can lie apart by chance alone.',
+      },
+      {
+        table: {
+          caption: 'Gap in skip rate that can still be luck',
+          head: ['Views on each reel', 'Gap that can be luck'],
+          rows: [
+            ['200', 'Up to 10 points'],
+            ['500', 'Up to 6 points'],
+            ['1,000', 'Up to 4 points'],
+            ['5,000', 'Up to 2 points'],
+          ],
+        },
+      },
+      {
+        p: 'So 50 against 44 percent says nothing at 200 views, and it says something at 5,000. The sum is for a skip rate near 50 percent and would hold in 95 of 100 cases, if the same kind of people saw both reels. That last part is never quite true, because one reel may reach more of your followers. Look for a kind of opening that wins several times.',
+      },
+      { h: 'Read your insights in this order' },
+      {
+        ol: [
+          '**Wait three days.** Meta writes in its guide for developers that these numbers can be up to 48 hours behind, and many reels start slowly.',
+          '**Skip rate.** If it is above your usual number, work on the opening. Nothing later in the video can fix it.',
+          '**Watch time of the people who stayed.** The tool works it out. If it is low for the length, the middle does not keep the promise of the opening.',
+          '**The line in the retention chart.** It always goes down. Look for the place where it drops faster, and watch what you say there.',
+          '**Shares and new followers.** They tell you if the video did something for people. Our [reel checker](/guides/reel-checker) compares both with real reels.',
+        ],
+      },
+      { h: 'What to change' },
+      {
+        table: {
+          caption: 'Four results and the next step',
+          head: ['Opening', 'Middle', 'Do this next'],
+          rows: [
+            ['Weak', 'Good', 'Keep the video and write [two new first lines](/guides/instagram-reel-hooks)'],
+            ['Good', 'Weak', 'Keep the opening. Cut the slow part and bring the answer forward'],
+            ['Good', 'Good', 'Make a new version this week. Keep the opening and change the part after it'],
+            ['Weak', 'Weak', 'Leave it. Start from an idea that already worked for you'],
+          ],
+        },
+      },
+      {
+        p: 'Here is what a new middle part can do. Two reels on our founder’s account opened with the same line. One got 117,000 views and the other 765,000. Only the part after the opening was different.',
+      },
+      { h: 'How the tool does the sum' },
+      {
+        p: 'Instagram does not show when exactly people skipped, only that it was in the first three seconds. We count one and a half seconds for each of them, take that out of the average, and share the rest among the people who stayed. In the example that is 8 seconds minus 0.8, divided by 45 percent, which makes about 16.',
+      },
+      {
+        p: 'The tool then does the sum again as if everybody had left at once, and as if everybody had left after three seconds. It only names a better middle part when all three sums agree and the gap is at least one second. For the openings it wants a gap of five points, which is a little more than luck gives at 1,000 views.',
+      },
+    ],
+    questions: [
+      [
+        'Where do I find the skip rate of a reel?',
+        'Open the reel in the Instagram app and tap **View insights**. You need a professional account.',
+      ],
+      [
+        'Can the average watch time be longer than the reel?',
+        'Yes. Meta counts the time people spend on playing a reel again in the total watch time. A short reel that people play twice can end up above its own length.',
+      ],
+      [
+        'Why is my skip rate high when my followers like my videos?',
+        'Reels are mostly shown to people who do not follow you. They do not know you yet, so they decide faster. Say what the video is about before you say who you are.',
+      ],
+      [
+        'Which number matters most?',
+        'For reach we look at the skip rate first and the shares second. For your business neither is enough. Look at who writes to you after the video, as in our guide on [views but no sales](/guides/views-but-no-sales).',
+      ],
+      [
+        'Does this work for TikTok and YouTube Shorts?',
+        'The thinking is the same: take the people who left at the start apart from the people who stayed. The apps count in different ways, so do not compare a number from one app with a number from another.',
+      ],
+      ['Do you save my numbers?', 'No. The sum happens on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      [
+        'Meta: how the skip rate and the watch time of a reel are counted (2026)',
+        'https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights',
+      ],
+      [
+        'Social Media Today: Instagram adds the retention chart and the skip rate (2025)',
+        'https://www.socialmediatoday.com/news/instagram-adds-retention-insights-reels/758464/',
+      ],
+      [
+        'Wu, Rizoiu and Xie: how length changes how much of a video people watch (2018)',
+        'https://arxiv.org/pdf/1709.02541',
+      ],
+    ],
+    next: ['/guides/instagram-reel-hooks', '/guides/reel-checker', '/guides/instagram-trial-reels'],
     cta: 'branding',
   },
   {
@@ -609,7 +754,7 @@ export const REACH: Article[] = [
     answer:
       'Followers no longer guarantee views. Instagram decides post by post, and it looks mostly at how long people watch, how many like it and how many send it to someone. A drop in views is nearly always about the first seconds of the video, and that is something you can fix.',
     published: day,
-    updated: day,
+    updated: '2027-01-01',
     blocks: [
       {
         p: 'We hear this on many calls. Someone has 100,000 followers, and the last 20 posts barely passed 5,000 views. The first thought is a shadowban. Most of the time the reason is simpler. If your reels stop much earlier, start with [reels stuck at 200 views](/guides/reels-stuck-at-200-views).',
@@ -651,7 +796,7 @@ export const REACH: Article[] = [
         p: 'On our founder’s account, more than half of the viewers skip a normal reel in the first seconds. On the reels that broke out, it was between 25 and 30 percent. We have not seen a big reel on that account without that change at the start.',
       },
       {
-        p: 'Instagram looks at the same moment from the other side. It calls it the **view rate**: the share of people who keep watching after the first three seconds. It first shows a new reel to a small group of people who do not follow you, and then shows the best ones to more people.',
+        p: 'You find this number in the insights of a reel as the **skip rate**. Our guide on [reading reel insights](/guides/instagram-reel-insights) has a tool that tells a weak opening from a weak middle part. Instagram first shows a new reel to a small group of people who do not follow you, and then shows the best ones to more people.',
       },
       { h: 'When something really is wrong' },
       {
@@ -696,7 +841,7 @@ export const REACH: Article[] = [
         'https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/',
       ],
     ],
-    next: ['/guides/reels-stuck-at-200-views', '/guides/instagram-reel-hooks', '/guides/reel-checker'],
+    next: ['/guides/reels-stuck-at-200-views', '/guides/instagram-reel-insights', '/guides/reel-checker'],
     cta: 'branding',
   },
   {
