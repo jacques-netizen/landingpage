@@ -13,7 +13,7 @@ export const BRANDING: Article[] = [
     answer:
       'Start with two answers: why you do this, and who it is for. Choose three topics you want to be known for. Study videos that already work, make your own versions, and post for at least 60 days. Give people one clear next step from the first day.',
     published: day,
-    updated: '2026-12-31',
+    updated: '2027-01-02',
     blocks: [
       {
         p: 'Most people post when they have an idea or when they have time. They get stuck under 10,000 views. When one video finally does well, nobody follows and nobody buys. The missing part is a plan. You can follow this one on your own. If you are thinking about paying for help, first read [do you need a personal branding coach?](/guides/personal-branding-coach)',
@@ -54,7 +54,7 @@ export const BRANDING: Article[] = [
       },
       { h: '4. Post for 60 days before you judge it' },
       {
-        p: 'Our founder posted every day for 60 days with almost nothing to show for it. The idea for the video that changed things came on day 59. That is one story and not a rule. The lesson is that two weeks tells you nothing.',
+        p: 'Our founder posted every day for 60 days with almost nothing to show for it. The idea for the video that changed things came on day 59. That is one story and not a rule. The lesson is that two weeks tells you nothing. You can work out [how long it may take you](/guides/how-long-to-build-a-personal-brand) from your own numbers.',
       },
       {
         ul: [
@@ -75,8 +75,8 @@ export const BRANDING: Article[] = [
     ],
     questions: [
       [
-        'How long does it take to build a personal brand?',
-        'Plan for months. Give it at least 60 days of steady posting before you decide what works. Some people see a jump sooner, and nobody can promise you when.',
+        'When will I know if it is working?',
+        'Give it at least 60 days of steady posting before you decide. Some people see a jump sooner, and nobody can promise you when. Our guide on [how long it takes](/guides/how-long-to-build-a-personal-brand) has the numbers of 83 real reels and a sum for yours.',
       ],
       [
         'Which platform should I start on?',
@@ -92,6 +92,7 @@ export const BRANDING: Article[] = [
       ],
     ],
     next: [
+      '/guides/how-long-to-build-a-personal-brand',
       '/guides/content-pillars',
       '/guides/personal-branding-for-introverts',
       '/guides/get-clients-from-instagram',
@@ -1037,6 +1038,181 @@ export const BRANDING: Article[] = [
       ],
     ],
     next: ['/guides/content-pillars', '/guides/how-to-build-a-personal-brand', '/guides/get-clients-from-instagram'],
+    cta: 'branding',
+  },
+  {
+    slug: 'how-long-to-build-a-personal-brand',
+    topic: 'Personal branding',
+    title: 'How long does it take to build a personal brand?',
+    metaTitle: 'How Long Does It Take to Build a Personal Brand?',
+    description:
+      'Work out how many weeks it takes until one post stands out, from your own numbers. With the count of 83 real reels and what studies say about keeping going.',
+    answer:
+      'Plan for months. On our founder’s account, 3 of 83 reels got at least five times the normal views. With three posts a week, that gives you an even chance of one such reel after about seven weeks, and nine chances in ten after about five months. Clients can come sooner or later than that.',
+    published: '2027-01-02',
+    updated: '2027-01-02',
+    blocks: [
+      { pace: true },
+      {
+        p: 'To find your middle post, put the views of your last posts in order, from low to high, and take the one in the center. Then count how many got at least five times as many views. Leave out posts from the last three days, because they are still growing.',
+      },
+      { h: 'What 83 real reels say about time' },
+      {
+        p: 'We wrote down every reel Instagram listed for our founder’s account over 90 days, up to 22 December 2026. The middle one had 1,800 views. Three of them had at least five times as many: 12,100, 23,800 and 38,100. So about 4 in 100 stood out.',
+      },
+      {
+        table: {
+          caption: 'Weeks until one reel stands out, when 3 in 83 do',
+          head: ['Posts a week', 'Even chance', 'Nine chances in ten'],
+          rows: [
+            ['1', '19 weeks', '63 weeks'],
+            ['3', '7 weeks', '21 weeks'],
+            ['5', '4 weeks', '13 weeks'],
+            ['7', '3 weeks', '9 weeks'],
+          ],
+        },
+      },
+      {
+        p: 'Read this as a plan and not as a forecast. Three is a small count, so the true share can be anywhere from about 1 to 10 in 100. The sum also says that every post has the same chance. In real life you can get better, and a new page can start lower. It is one account, with trial reels and normal reels together.',
+      },
+      { h: 'Four clocks that run at different speeds' },
+      {
+        p: 'People ask for one number, but four things are growing at the same time. Most disappointment comes from looking at the wrong one.',
+      },
+      {
+        table: {
+          caption: 'What grows, and how long to plan for it',
+          head: ['What grows', 'How you can tell', 'Time to plan'],
+          rows: [
+            [
+              'People understand what you do',
+              'A stranger looks at your page for five seconds and can say who it is for',
+              'One day. Start with [your bio](/guides/instagram-bio)',
+            ],
+            [
+              'Posting becomes normal for you',
+              'You do it without talking yourself into it',
+              'Two to five months, going by studies on other habits',
+            ],
+            ['One post stands out', 'It gets five times your normal views', 'Weeks to months. Use the sum at the top'],
+            [
+              'People write to you about your work',
+              'Messages and calls, and not likes',
+              'We cannot give you a number. It depends on what you sell and on [your next step](/guides/views-but-no-sales)',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'The last one does not have to wait for the third. A small page can win a client when the right person asks a question and gets a good answer. Our guide on [getting clients from Instagram](/guides/get-clients-from-instagram) is about that part.',
+      },
+      { h: 'Two real timelines' },
+      {
+        p: '**Our founder** posted every day for 60 days with almost nothing to show for it. The idea that changed things came on day 59. A plan of one month would have ended too early.',
+      },
+      {
+        p: '**Hubert** had reels with around 500 views. Later, one period of 30 days brought him 86 million views and 22,028 new followers. That month is the part people see. It came after he had changed how he chose his topics, and a result like that is rare. Read [what he changed](/results/hubert).',
+      },
+      { h: 'What studies say about keeping going' },
+      {
+        p: '**Your best post can come at nearly any time.** Researchers at New York University Abu Dhabi looked at 14,091 people who publish free software. The most used piece of work came almost as if a lottery had picked the moment, only a little earlier. Software is not video, so take it as a hint. A weak first month does not tell you that your best post will not come.',
+      },
+      {
+        p: '**The next try should come sooner.** Researchers at Northwestern University and the University of Chicago followed people who failed again and again, among them scientists who asked for money and founders of companies. Those who made it in the end had not started out better. But they needed less and less time between their tries, and the gap between the two groups showed from the second try. This does not prove that speed is the cause. We would use it like this: after a weak post, change one thing and post again in the same week.',
+      },
+      {
+        p: '**A habit takes longer than 21 days.** The University of South Australia reviewed 20 studies on healthy habits. In two of them, the people who got there needed 59 and 66 days in the middle, and single people needed between 4 and 335 days. The authors tell you to plan for two to five months. Habits that people had chosen themselves held better. So did morning stretching compared with the evening, in one of the studies.',
+      },
+      {
+        p: '**Few likes slow you down without you noticing.** A team from the University of Amsterdam and other universities studied 851,946 Instagram posts by 2,039 people. When the likes had been good lately, people posted again about 18 percent sooner, or about eight hours. When they were low, the gap grew. So decide on your posting days before you look at any numbers.',
+      },
+      { h: 'When to go on, change or stop' },
+      {
+        table: {
+          caption: 'Three moments to look back, with three posts a week',
+          head: ['When', 'Ask yourself', 'If the answer is no'],
+          rows: [
+            [
+              'After 4 weeks, 12 posts',
+              'Did I post on the days I planned?',
+              'Make the plan smaller. Two posts you keep up beat five you drop',
+            ],
+            [
+              'After 12 weeks, 36 posts',
+              'Is the middle of my last ten posts higher than the middle of my first ten?',
+              'Keep the topic and change the format or [the opening](/guides/instagram-reel-hooks)',
+            ],
+            [
+              'After 24 weeks, 72 posts',
+              'Did the right people write to me at least a few times?',
+              'Change who you talk to, or what you offer them. More posts alone will not fix it',
+            ],
+          ],
+        },
+      },
+      {
+        p: 'Look at the middle post and not at the average. One lucky reel can lift an average for weeks while everything else stays the same.',
+      },
+      { h: 'What makes it go faster' },
+      {
+        ul: [
+          '**Make the good one again.** When a post stands out, keep its opening and give it a new middle part. Start there, and not with a new idea.',
+          '**Have a next step from the first day.** A reel can stand out in week two. If there is nothing to do on your page, that attention is gone by week three.',
+          '**Make several posts in one go.** A bad week then does not turn into a gap. The [content pillar planner](/guides/content-pillars) gives you your first twelve.',
+          '**Look at what people skip.** It shows you what to change next. See [how to read reel insights](/guides/instagram-reel-insights).',
+        ],
+      },
+      { h: 'Is it worth the time?' },
+      {
+        p: 'It depends on what one new client or one better job is worth to you. Researchers at the Vrije Universiteit Amsterdam asked 263 people about this. Those who did more for their personal brand also felt more sure that they could find work, and people who felt that way were happier with their career. It was one survey, so it cannot say what came first.',
+      },
+    ],
+    questions: [
+      [
+        'Can I build a personal brand in 30 days?',
+        'In 30 days you can have a clear page, a posting rhythm and your first ten to fifteen posts. You may have one that stands out. Being known for something takes longer, because people have to meet you more than once.',
+      ],
+      [
+        'Does posting every day make it faster?',
+        'You get more chances in the same time, as the table shows. It only helps if the posts stay good and you can keep it up. If daily posting makes you stop after a month, three a week is faster.',
+      ],
+      [
+        'How many followers do I need before I can sell something?',
+        'There is no fixed number. What counts is how many of the right people see you and know what to do next. You can offer your help from the first post.',
+      ],
+      [
+        'Can I pay to make it go faster?',
+        'You can pay for reach with ads or a [clipping campaign](/guides/clipping-vs-paid-ads), and you can pay someone to edit. That brings more people to your page. It does not decide what you stand for, so do that part first.',
+      ],
+      [
+        'I have posted for a year and nothing happens. Should I give up?',
+        'Count first. If you made 20 posts in that year, you have hardly started. If you made 150 and your middle post has not moved, stop making the same thing. Let someone who does not know you look at your page and tell you what you do.',
+      ],
+      ['Do you save my numbers?', 'No. The sum happens on your own phone or computer. Nothing is sent to us.'],
+    ],
+    sources: [
+      [
+        'Ibrahim and Zaki, New York University Abu Dhabi: chance and lasting advantage in software careers (2026)',
+        'https://arxiv.org/pdf/2609.09687',
+      ],
+      [
+        'Yin and others, Northwestern and Chicago: how failure unfolds in science and startups (2019)',
+        'https://arxiv.org/pdf/1903.07562',
+      ],
+      [
+        'Singh and others, University of South Australia: time to form a habit, a review of 20 studies (2024)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/',
+      ],
+      [
+        'Lindström and others: likes and the time between posts (2021)',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC7910435/',
+      ],
+      [
+        'Gorbatov and others, Vrije Universiteit Amsterdam: personal branding and careers (2019)',
+        'https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02662/pdf',
+      ],
+    ],
+    next: ['/guides/how-to-build-a-personal-brand', '/guides/content-pillars', '/guides/views-to-followers-calculator'],
     cta: 'branding',
   },
 ]

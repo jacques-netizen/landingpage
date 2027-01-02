@@ -14,6 +14,7 @@ import { followerMath, roundPlan } from '../src/guides/follower-math'
 import { checkHook, HOOK_EXAMPLE, hookLines, WORDS_IN_THREE_SECONDS } from '../src/guides/hook-check'
 import { chanceGap, compareInsights, INSIGHT_EXAMPLE, splitGap, stayed } from '../src/guides/insight-check'
 import { findMoments, MOMENT_EXAMPLE } from '../src/guides/moment-check'
+import { chanceIn, pace, PACE_EXAMPLE, postsFor, shareRange } from '../src/guides/pace-math'
 import { PILLAR_EXAMPLE, planPillars } from '../src/guides/pillar-check'
 import { minutesText, quietPlan } from '../src/guides/quiet-plan'
 import { REEL_VIEWS } from '../src/guides/reels'
@@ -341,6 +342,34 @@ describe('what search engines read about the brand site', () => {
       expect(compareInsights(bad, b)).toMatchObject({ problem: expect.stringMatching(why) })
     // The table of gaps that can be luck.
     expect([200, 500, 1000, 5000].map((v) => Math.round(chanceGap(v)))).toEqual([10, 6, 4, 2])
+  })
+
+  it('works out the weeks until one post stands out, with the numbers the guide prints', () => {
+    expect(PACE_EXAMPLE).toEqual({ posts: 83, big: 3, week: 3 })
+    const share = 3 / 83
+    expect([1, 3, 5, 7].map((w) => [0.5, 0.9].map((c) => Math.ceil(postsFor(c, share) / w)))).toEqual([
+      [19, 63],
+      [7, 21],
+      [4, 13],
+      [3, 9],
+    ])
+    for (const c of [0.5, 0.9]) {
+      const n = postsFor(c, share)
+      expect(chanceIn(n, share)).toBeGreaterThanOrEqual(c)
+      expect(chanceIn(n - 1, share)).toBeLessThan(c)
+    }
+    expect(shareRange(3, 83).map((v) => Math.round(100 * v))).toEqual([1, 10])
+    expect(pace(PACE_EXAMPLE)).toMatchObject({ headline: 'About 7 weeks', after: expect.stringMatching(/19 posts/) })
+    expect(JSON.stringify(pace(PACE_EXAMPLE))).toMatch(/about 21 weeks.*from 3 weeks to 19 weeks.*73 chances in 100/)
+    expect(pace({ posts: 40, big: 0, week: 3 })).toMatchObject({ headline: 'Not known yet' })
+    expect(JSON.stringify(pace({ posts: 40, big: 0, week: 3 }))).not.toMatch(/Infinity|NaN/)
+    for (const [bad, why] of [
+      [{ posts: 0, big: 0, week: 3 }, /Fill in/],
+      [{ posts: 30, big: 1, week: 0 }, /Fill in/],
+      [{ posts: 9, big: 1, week: 3 }, /at least 10/],
+      [{ posts: 20, big: 11, week: 3 }, /More than half/],
+    ] as const)
+      expect(pace(bad)).toMatchObject({ problem: expect.stringMatching(why) })
   })
 
   it('allows a large picture for articles and leaves the home page as it is', () => {

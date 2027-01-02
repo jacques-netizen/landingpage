@@ -45,7 +45,7 @@ do that. In this order of weight:
 
 1. **Tools and original data.** Things people use, come back to and link to. Build one new tool or data page
    at least once a week. Done: reel checker, views to followers calculator, bio builder, client planner, clipping brief
-   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder, filming day planner, opening or middle comparison. Next: likes to views checker, a yearly report on real reel numbers with the full table.
+   builder, hook builder, content pillar planner, coaching cost check, stalled reels check, podcast moment finder, filming day planner, opening or middle comparison, weeks until a post stands out. Next: likes to views checker, a yearly report on real reel numbers with the full table.
 2. **Cover every offer, and big questions before small ones.** Personal branding, content, Instagram, TikTok
    and getting clients have far more searches than clipping. Out of every four new pages, two are about
    personal branding or getting clients, one is about reach or content, and at most one is about clipping.
@@ -2125,8 +2125,148 @@ Paper, first part up to the discussion. 20 minutes. Evidence: fair, 368 people, 
 - 95 percent understood a percentage with a plain label, against 81 percent on average for the other forms.
 - Use: today. Every number in the tool has a sentence that says what it means.
 
+### 2027-01-02
+
+345 minutes counted, 14 sources: 88 minutes on search (5 sources), 153 on success, habits and posting (6 sources) and 104 on
+personal branding and on how people read uncertain numbers (3 sources).
+
+How it was counted: again no cloud browser, so no videos. Helper agents opened each page and read the raw text, long ones in two
+parts; the main session worked from their notes. Only text that came through word for word counts, at six characters a word and 240
+words a minute, without references. All minutes are estimates from the length of the text, rounded down where captions, formulas
+or menus were mixed in.
+
+Left out: "How soon AI crawlers fetch new pages" and "Refetch times of AI crawlers" (both authors work at Prerender, which sells
+a service for this), "Scoring With the Engine" (the author's company sells AI visibility), "Don't Measure Once" (one author has a
+second employer we could not place).
+Still to read: https://arxiv.org/html/2612.18464 (SnapIR, web search over time) and https://arxiv.org/html/1909.07956.pdf (success
+and luck in creative careers), both blocked by a rate limit today.
+Checks today: home, guides, results and two articles were read through the fetch service. The copy of the home page it gave us was
+an old one from October. The sitemap and robots.txt could not be opened from here; the tests and the local build cover both.
+
+#### The egalitarian effect of search engines
+
+Fortunato, Flammini, Menczer, Vespignani (Indiana, Bielefeld), 2005. https://arxiv.org/pdf/cs.CY/0511005
+Paper, main text. 18 minutes. Evidence: fair but old, 28,164 sites and search logs from 2001.
+
+- Popular sites got less extra traffic from search than a model of pure popularity expects.
+- The reason they give: searches are specific, and a specific search only finds a few pages.
+- Use: a narrow question is where a small site can be found. Today's guide answers one.
+
+#### Shuffling a stacked deck
+
+Pandey, Olston (Carnegie Mellon), Roy, Cho (UCLA), Chakrabarti (IIT Bombay), 2005. https://arxiv.org/pdf/cs/0503011
+Paper, up to section 6.3. 26 minutes. Evidence: fair, a model and a test with 962 people over 45 days on a page with jokes.
+
+- When ranking goes by popularity, new good pages stay unseen because nobody has seen them.
+- Showing some unknown pages on purpose raised the share of votes for funny by about 60 percent.
+- Use: a new page starts unseen, so send people to it from pages that are seen. Links from three older guides today.
+
+#### Ranking nodes in growing networks
+
+Mariani, Medo, Zhang (Fribourg), 2015. https://arxiv.org/pdf/1509.01476
+Paper, main text. 25 minutes. Evidence: fair, simulations, scientific papers and the site Digg. Not the web as a whole.
+
+- Ranking by links can favor old pages, or new ones, depending on how fast things lose their relevance.
+- Among scientific papers it favored old ones strongly.
+- Use: background. Do not read a slow start of a new page as a verdict on it.
+
+#### Google: two help pages on the performance report
+
+- What are impressions, position and clicks? 15 minutes. https://support.google.com/webmasters/answer/7042828?hl=en
+- Common tasks and use cases. 4 minutes. https://support.google.com/webmasters/answer/17010961?hl=en
+
+Evidence: official, and Google is a party with its own interests.
+
+- Position is the average of our highest place for each search where we were shown.
+- All links inside one AI Overview get the same position, so a good position can mean an AI answer.
+- Google advises to watch the trend of impressions and clicks more than the position.
+- Use: for the report once Search Console is open. Impressions first, and position never alone.
+
+#### How failure unfolds in science and startups
+
+Yin, Yang Wang, Dashun Wang (Northwestern), Evans (Chicago), 2019. https://arxiv.org/pdf/1903.07562
+Paper, main text and part of the supplement. 38 minutes. Evidence: good size, 776,721 grant applications and 58,111 startups among
+others. It shows what goes together. One of the results on quality is not significant at the usual limit (p = 0.09).
+
+- People who made it in the end did not start better than those who did not.
+- Their time between tries became shorter, and the difference showed from the second try.
+- Use: today, in the guide.
+
+#### Chance and lasting advantage in software careers
+
+Ibrahim, Zaki (New York University Abu Dhabi), 2026. https://arxiv.org/pdf/2609.09687
+Paper, first part with the result on timing. 27 minutes. Evidence: good size, 14,091 careers in the main test. Preprint.
+
+- The most used work came at 0.548 of the way on average, where a lottery would give 0.562.
+- Use: today, in the guide, with the limit that software is not video.
+
+#### To go viral
+
+Cintrón-Arias (East Tennessee State), 2014. https://arxiv.org/html/1402.3499
+Paper, in full. 16 minutes. Evidence: weak, one video.
+
+- The early views of one very big video grew at a steady rate every day, like a rumor.
+- Use: not used.
+
+#### Time to form a habit
+
+Singh, Murphy, Maher, Smith (South Australia), 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/
+Paper, in full. 29 minutes. Evidence: fair, 20 studies with 2,601 people, 11 of them with a high risk of bias. Only four measured time.
+
+- Medians of 59 and 66 days, means from 91 to 154, and 4 to 335 days for single people. The authors say two to five months.
+- Habits people chose themselves were stronger, and so was morning stretching.
+- Use: today, in the guide, named as health habits.
+
+#### Likes and the time between posts
+
+Lindström, Schultner, Amodio (Amsterdam), Bellander (Karolinska), Chang (Boston), Tobler (Zurich), 2021.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7910435/
+Paper, all but part of the methods. 33 minutes. Evidence: good, 851,946 Instagram posts, two more data sets and an experiment with 176
+people that found the same direction.
+
+- After a time with many likes people posted again about 18 percent sooner, or about eight hours.
+- Use: today. Decide on posting days before looking at numbers.
+
+#### Attention and productivity on YouTube
+
+Huberman, Romero, Wu (HP Laboratories), 2008. https://arxiv.org/pdf/0809.3030
+Paper, in full. 10 minutes. Evidence: fair, 9.9 million videos by 579,471 people. The authors say it does not prove cause.
+
+- More views in one period went with more uploads in the next, and views fell before people stopped.
+- Use: same lesson as the paper above, from another site.
+
+#### Personal branding, a review of 100 papers
+
+Gorbatov, Khapova, Lysova (Vrije Universiteit Amsterdam), 2018.
+https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02238/pdf
+Paper, first part. 27 minutes. Evidence: a review. Only 17 of the 100 papers had numbers.
+
+- There is little measured evidence on what personal branding does, and nothing in the part we read on how long it takes.
+- Use: no promise in the guide, and our own count instead.
+
+#### Get noticed to get ahead
+
+The same authors, 2019.
+https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02662/pdf
+Paper, in full. 44 minutes. Evidence: weak to fair, surveys of 263 and 214 people, asked once.
+
+- People who did more for their personal brand felt more sure of finding work (path 0.61), and through that happier with their career.
+- Use: in the guide, with the limit that it cannot show what came first.
+
+#### Uncertain numbers and trust
+
+Kerr and others (Cambridge, Otago, Groningen, Humboldt), 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10663791/
+Paper, in full. 33 minutes. Evidence: good, 10,519 people in 12 countries and 2,309 in the UK, chosen by chance for each wording.
+
+- A range in numbers cost little or no trust. "There is some uncertainty" in words cost more.
+- Use: today. The new tool prints the earliest and the latest week that our count allows.
+
 ## What changed and what we expect
 
+- 2027-01-02: new guide /guides/how-long-to-build-a-personal-brand with a sum for the weeks until one post stands out, linked from
+  three older guides. Expected: shown for longer questions about how long a personal brand or growth takes. Of three pages
+  that answer it, none has a tool, its own count or a study on time. The main branding guide no longer asks the same question. Look
+  at it from 2027-01-19. What counts is bookings with web-how-long-to-build-a-personal-brand.
 - 2027-01-01: new guide /guides/instagram-reel-insights with a tool that compares two reels and tells the opening from the middle,
   linked from three older guides. Expected: shown for longer questions about the skip rate and the watch time of reels. Companies
   that sell tools hold the first page. Of three of their pages, none has a tool on the page or its own numbers, and two already

@@ -157,7 +157,7 @@ export const REACH: Article[] = [
     answer:
       'Most trial reels stop somewhere between 1,000 and 2,500 views, and that is normal. A few carry the whole account. If yours sits at 0, wait 24 hours, check that your account can be recommended, and check that you did not reuse an old video.',
     published: day,
-    updated: day,
+    updated: '2027-01-02',
     blocks: [
       {
         p: 'Our founder posts trial reels on his own account almost every day. We opened the insights on 22 December 2026 and wrote down every reel Instagram listed for the last 90 days: 83 reels, trial reels and normal reels together. Nothing was left out, including the ones that failed.',
@@ -172,7 +172,7 @@ export const REACH: Article[] = [
         ],
       },
       {
-        p: 'So if you post ten trial reels and nine of them stop at 1,500, nothing is broken. That is what posting looks like, even on an account that has had reels with hundreds of thousands of views. If yours stop at a few hundred, check if it is [luck or a pattern](/guides/reels-stuck-at-200-views).',
+        p: 'So if you post ten trial reels and nine of them stop at 1,500, nothing is broken. That is what posting looks like, even on an account that has had reels with hundreds of thousands of views. If yours stop at a few hundred, check if it is [luck or a pattern](/guides/reels-stuck-at-200-views). You can also work out [how many posts it takes until one stands out](/guides/how-long-to-build-a-personal-brand).',
       },
       { h: 'Trial reels stuck at 0 views' },
       {
@@ -854,7 +854,7 @@ export const REACH: Article[] = [
     answer:
       'Find a video that did far better than the rest of that person’s page. Split it into three parts: the hook, the body and the call to action. Write down why each part worked. Then use the reasons, not the video, for your own audience.',
     published: day,
-    updated: day,
+    updated: '2027-01-02',
     blocks: [
       {
         p: 'Nobody can tell you which video will go viral. What we can say after many campaigns is that a flop is easier to predict. A slow start, bad sound or a video that feels off will not travel. So take away the reasons to scroll past, and try often enough to get lucky.',
@@ -904,7 +904,7 @@ export const REACH: Article[] = [
     questions: [
       [
         'How many videos does it take?',
-        'More than people expect. In our count of 83 reels, the best three brought in more than a third of all the views. You cannot know in advance which three.',
+        'More than people expect. In our count of 83 reels, the best three brought in more than a third of all the views. You cannot know in advance which three. Our sum for [how many weeks it takes](/guides/how-long-to-build-a-personal-brand) works with your own numbers.',
       ],
       [
         'Can you pay to go viral?',
@@ -916,7 +916,11 @@ export const REACH: Article[] = [
       ],
     ],
     sources: [['Ling and others: what 400 TikTok videos have in common (2021)', 'https://arxiv.org/pdf/2111.02452v1']],
-    next: ['/guides/instagram-reel-hooks', '/guides/instagram-trial-reels', '/guides/how-to-build-a-personal-brand'],
+    next: [
+      '/guides/instagram-reel-hooks',
+      '/guides/instagram-trial-reels',
+      '/guides/how-long-to-build-a-personal-brand',
+    ],
     cta: 'branding',
   },
 ]

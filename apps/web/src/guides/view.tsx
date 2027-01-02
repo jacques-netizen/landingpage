@@ -14,6 +14,7 @@ import s from './guides.module.css'
 import { HookBuilder } from './hook-builder'
 import { InsightReader } from './insight-reader'
 import { MomentFinder } from './moment-finder'
+import { PaceCalculator } from './pace-calculator'
 import { PillarPlanner } from './pillar-planner'
 import { QuietPlanner } from './quiet-planner'
 import { ReelChecker } from './reel-checker'
@@ -105,6 +106,7 @@ function BlockView({ block }: { block: Block }) {
   if ('moments' in block) return <MomentFinder />
   if ('quiet' in block) return <QuietPlanner />
   if ('insights' in block) return <InsightReader />
+  if ('pace' in block) return <PaceCalculator />
   const { caption, head, rows } = block.table
   return (
     <div className={s.scroll}>
